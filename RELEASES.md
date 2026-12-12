@@ -33,7 +33,7 @@ sha256sum waimaoya_skill_v6.zip
 ## 三、包与仓库的关系
 
 - **附件内容 = 仓库源码主干的可分发部分**。`waimaoya_skill_v6.zip` 的 2185 个条目在 `main` 中全部存在，正文内容差异为 0；其中 366 个文件仅行尾不同（仓库 `.gitattributes` 强制 `eol=lf`，历史包为 CRLF），按 `CRLF→LF` 归一化后逐字节相等。
-- 仓库另有 12 个文件不在附件内，属仓库配套件而非运行时内容：`LICENSE`、`README.md`、`RELEASES.md`、`.gitattributes`、`.gitignore`、`.github/ISSUE_TEMPLATE/*`（4 个）、`tools/*`（4 个，含发版工具真源 `release.py`）。
+- 仓库另有 13 个文件不在附件内，属仓库配套件而非运行时内容：`LICENSE`、`README.md`、`RELEASES.md`、`.gitattributes`、`.gitignore`、`.github/ISSUE_TEMPLATE/*`（4 个）、`tools/*`（4 个，含发版工具真源 `release.py`）。
 - 附件顶层直接是 `SKILL.md`、`INSTALL.md`、`docs/`、`scripts/` 等，**解压后不要再套一层目录**，目标目录名用 `waimaoya-site-manager-v6/`。
 - `node_modules/` 不入包，需要 SVG/图标渲染能力时在包根执行 `npm ci --omit=dev`。
 
