@@ -1,0 +1,9 @@
+# 统一 LF 存储，保证工作副本与发布包字节一致（跨平台克隆一致）
+* text=auto eol=lf
+
+# 明确二进制，避免被当作文本转换
+*.png binary
+*.jpg binary
+*.webp binary
+*.zip binary
+*.ico binary
