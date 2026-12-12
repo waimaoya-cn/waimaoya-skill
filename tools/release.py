@@ -20,6 +20,8 @@ WaiMaoYa Skill 发版工具 —— 解压 → 覆盖 → 提交 → 打 tag → 
   · [PRE] 前置自检全部前移到写入之前：工作区干净 / 本地与远端同步 / tag 未被占用 /
     Release 未存在 / 包内版本号与目标一致 / 入口文件齐全。任一项不过即中止，不产生半成品提交
   · 发版后匿名下载附件并比对 SHA256，三方一致才算成功
+  · 发布记录与 Release 正文的校验段由脚本生成（体积 + SHA256 一律取自实际文件），
+    不手写哈希或字节数；两者都在提交之前写好，保证 tag 指向的提交里就带着自己那一行
 """
 import argparse
 import hashlib
@@ -30,6 +32,7 @@ import shutil
 import subprocess
 import sys
 import tempfile
+import time
 
 ROOT = os.environ.get("WB_ROOT", r"D:/外贸鸭/外贸鸭Skill")
 _HERE = os.path.dirname(os.path.abspath(__file__))
@@ -41,7 +44,8 @@ REPO = os.environ.get("WB_REPO", _DERIVED_REPO)
 ZIPS = os.environ.get("WB_ZIPS", os.path.join(ROOT, "原始skill包"))
 
 # 仓库自有、发布包内没有、绝不能被覆盖或删除的文件
-PROTECTED = {".git", ".github", ".gitignore", ".gitattributes", "README.md", "LICENSE", "assets", "tools"}
+PROTECTED = {".git", ".github", ".gitignore", ".gitattributes", "README.md", "RELEASES.md",
+             "LICENSE", "assets", "tools"}
 
 
 # ---------- 基础工具 ----------
@@ -66,6 +70,112 @@ def norm(path):
     if b"\x00" in b[:8192]:      # 二进制
         return b
     return b.replace(b"\r\n", b"\n")
+
+
+# ---------- 发布记录（RELEASES.md）与 Release 正文校验段 ----------
+RELEASES_DOC = "RELEASES.md"
+
+RELEASES_TMPL = """# 发布记录
+
+发布版以 **Git tag + Release 附件**为准，附件命名 `waimaoya_skill_vX.Y.Z.zip`。本文件登记每个发布包的体积与 SHA256，用于下载后自证「拿到的是官方原始包」。
+
+## 一、发布版一览
+
+| 版本 | 包名（目录名） | Release 附件 | 体积 | SHA256 | 发布日期 | 发布入口 |
+| --- | --- | --- | ---: | --- | --- | --- |
+"""
+
+VERIFY_HEAD = "## 校验"
+
+
+def today():
+    """发布日期（本地时区）。表格只精确到日：附件发布的分钟级时间以 Release 页面为准。"""
+    return time.strftime("%Y-%m-%d")
+
+
+def pkg_name(tmp):
+    pj = os.path.join(tmp, "package.json")
+    if os.path.isfile(pj):
+        try:
+            return json.load(open(pj, encoding="utf-8")).get("name") or "—"
+        except Exception:
+            pass
+    return "—"
+
+
+def releases_upsert(text, ver, name, aname, size, zsha, tag, owner, repo):
+    """在 RELEASES.md 的版本表里插入或更新一行；返回 (新文本, 动作)。
+
+    体积与 SHA256 只从实际文件取，不接受手写值——手抄 64 位哈希出错时，
+    下载者按文档校验会误判「包被篡改」，这类事故比版本号写错更伤信任。
+    """
+    row = (f"| **{ver}** | `{name}` | `{aname}` | {size:,} B | `{zsha}` | {today()} | "
+           f"[{tag}](https://github.com/{owner}/{repo}/releases/tag/{tag}) |")
+    text = text or RELEASES_TMPL
+    lines = text.splitlines()
+
+    hdr = next((i for i, l in enumerate(lines) if l.strip().startswith("| 版本")), None)
+    if hdr is None:                      # 文件存在但没有版本表：补表头
+        lines = RELEASES_TMPL.rstrip("\n").splitlines() + [""] + lines
+        hdr = next(i for i, l in enumerate(lines) if l.strip().startswith("| 版本"))
+
+    start = hdr + 2                      # 跳过分隔行
+    end = start
+    while end < len(lines) and lines[end].strip().startswith("|"):
+        end += 1
+
+    hit = None
+    for k in range(start, end):
+        cells = lines[k].split("|")
+        first = cells[1] if len(cells) > 1 else ""
+        if first.strip().strip("*` ") == ver:
+            hit = k
+    if hit is not None:
+        lines[hit] = row
+        action = "更新"
+    else:
+        lines.insert(start, row)
+        action = "新增"
+
+    out = "\n".join(lines)
+    out = re.sub(r"现行版本：\*\*[\d.]+\*\*", f"现行版本：**{ver}**", out)
+    if "现行版本：" not in out:          # 首次生成：补一行现行版本
+        out = out.replace("## 一、发布版一览", f"现行版本：**{ver}**。`main` 分支为源码主干。\n\n## 一、发布版一览", 1)
+    return (out if out.endswith("\n") else out + "\n"), action
+
+
+def verify_section(aname, size, zsha, owner, repo):
+    return (
+        "## 校验\n\n"
+        f"- 附件：`{aname}`，体积 **{size:,} 字节**\n"
+        f"- SHA256：`{zsha}`\n"
+        f"- 自证方法：`sha256sum {aname}`（macOS `shasum -a 256`；"
+        f"Windows `Get-FileHash .\\{aname} -Algorithm SHA256`），"
+        "结果与上面逐字符一致，即为官方发布的原始包\n"
+        f"- 全部版本与校验值对照见 [RELEASES.md](https://github.com/{owner}/{repo}/blob/main/{RELEASES_DOC})\n\n"
+    )
+
+
+def with_verify_section(body, section):
+    """把校验段放进正文：已有同名小节则整段替换，否则插在「许可」前（无则追加）。"""
+    if VERIFY_HEAD in body:
+        i = body.index(VERIFY_HEAD)
+        m = re.search(r"(?m)^## ", body[i + len(VERIFY_HEAD):])
+        j = i + len(VERIFY_HEAD) + m.start() if m else len(body)
+        return body[:i] + section + body[j:]
+    for anchor in ("## 许可", "## 安装"):
+        if anchor in body:
+            k = body.index(anchor)
+            return body[:k] + section + body[k:]
+    return body.rstrip() + "\n\n" + section
+
+
+def load_notes(args, ver, tag, zp, zsha):
+    for cand in (args.notes, os.path.join(REPO, "changelog", f"{ver}.md"),
+                 os.path.join(REPO, "changelog", f"{tag}.md")):
+        if cand and os.path.isfile(cand):
+            return open(cand, encoding="utf-8").read()
+    return f"## {ver}\n\n发布包 {os.path.basename(zp)}\n\nSHA256 `{zsha}`"
 
 
 def token():
@@ -285,8 +395,26 @@ def main():
 
     # 5) 版本一致性已在 [PRE] 前置自检里校验，这里不再重复
 
+    # 4.5) 生成发布记录行与 Release 正文校验段（体积/哈希均取自实际文件）
+    #      必须在提交之前生成：tag 指向的那个提交里就该包含自己这一行
+    doc_path = os.path.join(REPO, RELEASES_DOC)
+    doc_old = open(doc_path, encoding="utf-8").read() if os.path.isfile(doc_path) else ""
+    doc_new, row_action = releases_upsert(doc_old, ver, pkg_name(tmp), os.path.basename(zp),
+                                          os.path.getsize(zp), zsha, tag, owner, repo)
+    notes = with_verify_section(
+        load_notes(args, ver, tag, zp, zsha),
+        verify_section(os.path.basename(zp), os.path.getsize(zp), zsha, owner, repo))
+    doc_changed = doc_new != doc_old
+    print(f"[3.5/6] {RELEASES_DOC}：版本行 {row_action}"
+          + ("（内容有变化，将随发版提交）" if doc_changed else "（内容无变化）")
+          + f"｜Release 正文含「校验」段 {len(notes)} 字符")
+
     if args.dry_run:
         print("[4/6] dry-run：未写入、未提交、未推送")
+        print("      将写入的版本行：")
+        for line in doc_new.splitlines():
+            if line.startswith("|") and f"**{ver}**" in line:
+                print("        " + line)
         shutil.rmtree(tmp, ignore_errors=True)
         print("\n结果：比对完成。去掉 --dry-run 即执行发版。")
         return 0
@@ -313,7 +441,11 @@ def main():
                 pass
     print(f"[4/6] ✓ 已写入 {len(to_write)} 个文件，删除 {len(to_delete)} 个")
 
-    # 7) 提交推送
+    # 7) 提交推送（发布记录随发版一起提交，保证 tag 内容自洽）
+    if doc_changed:
+        with open(doc_path, "w", encoding="utf-8", newline="\n") as f:
+            f.write(doc_new)
+        print(f"      {RELEASES_DOC} 已更新（{row_action} {ver} 行）")
     run(["git", "add", "-A"], cwd=REPO)
     rc, out, _ = run(["git", "status", "--porcelain"], cwd=REPO)
     if not out:
@@ -330,16 +462,7 @@ def main():
         rc, o, e = run(["git", "push", "-f", "origin", tag], cwd=REPO)
         print("      tag   :", "OK" if rc == 0 else "✗ " + (e or o)[:300])
 
-    # 8) Release
-    notes = ""
-    for cand in (args.notes, os.path.join(REPO, "changelog", f"{ver}.md"),
-                 os.path.join(REPO, "changelog", f"{tag}.md")):
-        if cand and os.path.isfile(cand):
-            notes = open(cand, encoding="utf-8").read()
-            break
-    if not notes:
-        notes = f"## {ver}\n\n发布包 {os.path.basename(zp)}\n\nSHA256 `{zsha}`"
-
+    # 8) Release（正文已在上方生成，含「校验」段）
     rel = api("GET", f"/repos/{owner}/{repo}/releases/tags/{tag}")
     payload = {"tag_name": tag, "name": f"WaiMaoYa 独立站管家 Skill {tag}",
                "body": notes, "draft": False, "prerelease": False}
