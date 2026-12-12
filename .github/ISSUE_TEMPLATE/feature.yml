@@ -1,0 +1,50 @@
+name: 功能建议
+description: 希望新增能力、改进工作流、优化输出质量
+title: "[建议] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        建议越贴近真实业务场景越容易被采纳。请尽量说明「你现在怎么做这件事、卡在哪」，
+        而不只是「希望能加一个 XX」。
+  - type: textarea
+    id: scenario
+    attributes:
+      label: 业务场景
+      description: 你是做什么业务的、这个需求出现在哪个环节
+      placeholder: 例：做工业配件 B2B 站，每次上新 200 个 SKU，需要按客户行业批量生成应用场景描述
+    validations:
+      required: true
+  - type: textarea
+    id: pain
+    attributes:
+      label: 当前卡点
+      description: 现在用什么办法解决，为什么不够用
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 期望的能力
+      description: 你希望 AI 说一句什么话，就能完成什么结果
+    validations:
+      required: true
+  - type: dropdown
+    id: scope
+    attributes:
+      label: 影响范围
+      options:
+        - 单一模块
+        - 多个模块联动
+        - 影响整条工作流
+        - 不确定
+    validations:
+      required: true
+  - type: input
+    id: module
+    attributes:
+      label: 相关模块（如有）
+      placeholder: 例：商品 / 多语言 / SEO / GEO / 装修 / 导入
+    validations:
+      required: false
