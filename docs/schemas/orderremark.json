@@ -1,0 +1,158 @@
+{
+  "module": "orderremark",
+  "label": "订单结账备注",
+  "apis": [
+    {
+      "id": "get",
+      "label": "订单结账备注-获取配置",
+      "method": "GET",
+      "path": "/api/skill/addons-orderremark/get",
+      "params": {},
+      "note": "获取插件开关状态。与set配对使用。",
+      "returns": "{ status }；返回字段: code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "set",
+      "label": "订单结账备注-保存配置",
+      "method": "POST",
+      "path": "/api/skill/addons-orderremark/set",
+      "params": {
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "插件开关状态：1开启，2关闭；1开启 2关闭"
+        }
+      },
+      "note": "保存插件开关。⚠️ status传空或缺失时返回200但配置不保存（保持原值，实测）。建议先get再set。",
+      "returns": "[object Object]；返回字段: code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "list",
+      "label": "订单结账备注-列表",
+      "method": "GET",
+      "path": "/api/skill/addons-orderremark/list",
+      "params": {},
+      "note": "分页获取备注方案列表。config为日期配置（type=2用start_time/end_time毫秒时间戳；type=3用相对天数）。",
+      "returns": "{ list: [{id,name,type,status,is_required,title,description,input_label,is_all_country,country_codes,position,config}], total, pageSize, totalPage }；返回字段: code, data, message",
+      "params_query": {
+        "pageNum": {
+          "type": "int",
+          "required": false,
+          "note": "页码，从 1 开始，默认 1；页码，默认1"
+        },
+        "pageSize": {
+          "type": "int",
+          "required": false,
+          "note": "每页数量，默认 20；每页数量，默认20"
+        }
+      }
+    },
+    {
+      "id": "info",
+      "label": "订单结账备注-详情",
+      "method": "GET",
+      "path": "/api/skill/addons-orderremark/info",
+      "params": {},
+      "note": "获取单个备注方案完整详情。可作为save更新请求体参考。id不存在返回200+data=null（非错误）。",
+      "returns": "备注方案完整对象；返回字段: code, data, message",
+      "params_query": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "备注方案 ID"
+        }
+      }
+    },
+    {
+      "id": "save",
+      "label": "订单结账备注-保存",
+      "method": "POST",
+      "path": "/api/skill/addons-orderremark/save",
+      "params": {
+        "id": {
+          "type": "int",
+          "required": false,
+          "note": "备注方案 ID，**更新时必传**，新增时无需传递；更新时必传；新增省略"
+        },
+        "name": {
+          "type": "string",
+          "required": true,
+          "note": "方案名称"
+        },
+        "is_required": {
+          "type": "int",
+          "required": true,
+          "note": "是否必填：1是，2否；1必填 2非必填"
+        },
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "状态：1开启，2关闭；1开启 2关闭"
+        },
+        "type": {
+          "type": "int",
+          "required": true,
+          "note": "备注类型：1代表文本输入框，2代表固定日期范围，3代表日期范围；请按 1/2/3 使用；1文本输入框 2固定日期范围 3日期范围；仅校验非空（其他值也能保存但前台不渲染）"
+        },
+        "config": {
+          "type": "json",
+          "required": false,
+          "note": "日期配置（type=2 或 3 时使用），详见下方说明；type=2:{start_time,end_time}毫秒时间戳；type=3:{type_3_start_time,type_3_end_time}相对天数"
+        },
+        "title": {
+          "type": "Object",
+          "required": true,
+          "note": "标题，多语言对象，结构：`{\"name\": \"标题\", \"lang_params\": {}}；标题 {name, lang_params}"
+        },
+        "description": {
+          "type": "Object",
+          "required": false,
+          "note": "描述，多语言对象（选填），结构同 `title；描述 {name, lang_params}（选填）"
+        },
+        "input_label": {
+          "type": "Object",
+          "required": true,
+          "note": "Label 名称，多语言对象，结构同 `title；Label {name, lang_params}"
+        },
+        "is_all_country": {
+          "type": "int",
+          "required": true,
+          "note": "支持的国家：1代表所有国家，2代表指定国家；1所有国家 2指定国家"
+        },
+        "country_codes": {
+          "type": "json",
+          "required": false,
+          "note": "指定的国家代码数组（is_all_country=2 时必填）；is_all_country=2时传国家代码数组（如[\"CN\"]）"
+        },
+        "position": {
+          "type": "int",
+          "required": false,
+          "note": "权重，不传时默认为 0；权重，默认0"
+        }
+      },
+      "note": "新增（不带id）/更新（带id）备注方案。⚠️ type仅校验非空（传9也能保存，实测）；更新建议先info全量提交（部分字段可能被重置）。",
+      "returns": "保存后的方案完整数据（含id；config未传返回空串，详情接口返回[]）；返回字段: code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "delete",
+      "label": "订单结账备注-删除",
+      "method": "POST",
+      "path": "/api/skill/addons-orderremark/delete",
+      "params": {
+        "ids": {
+          "type": "Array[int]",
+          "required": true,
+          "note": "备注方案 ID 数组，如 `[12]`、`[9, 12]；方案ID数组"
+        }
+      },
+      "note": "批量删除备注方案。ids非法报105111003；不存在id报105111004。",
+      "returns": "[object Object]；返回字段: code, data, message",
+      "danger": true,
+      "warning": "删除不可恢复",
+      "params_query": {}
+    }
+  ]
+}

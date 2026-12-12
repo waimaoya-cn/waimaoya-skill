@@ -1,0 +1,873 @@
+{
+  "module": "language",
+  "label": "多语言",
+  "status": "active",
+  "apis": [
+    {
+      "id": "config-get",
+      "label": "获取多语言配置",
+      "method": "GET",
+      "path": "/api/skill/addons-language/get",
+      "danger": false,
+      "note": "返回插件开关/自动切换/显示位置/默认翻译/二次搜索。",
+      "params_query": {},
+      "params": {},
+      "returns": "返回字段: code, message, data, status, auto_change_by_browser_lang, front_show_position, default_use_translate, product_second_search"
+    },
+    {
+      "id": "config-set",
+      "label": "保存多语言配置",
+      "method": "POST",
+      "path": "/api/skill/addons-language/set",
+      "danger": false,
+      "note": "全量覆盖。先get获取当前配置再修改。",
+      "params_query": {},
+      "params": {
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "多语言插件开关。`1` = 开启，`2` = 关闭"
+        },
+        "auto_change_by_browser_lang": {
+          "type": "int",
+          "required": true,
+          "note": "根据浏览器语言自动切换。`1` = 开启，`2` = 关闭。开启后根据用户浏览器语言自动切换对应语言，无对应语言时显示店铺默认语言"
+        },
+        "front_show_position": {
+          "type": "int",
+          "required": true,
+          "note": "语言切换器显示位置。`1` = 顶部，`2` = 底部，`3` = 顶部和底部"
+        },
+        "default_use_translate": {
+          "type": "int",
+          "required": true,
+          "note": "默认语言翻译。`1` = 开启，`2` = 关闭。当商品内容是 A 语言但店铺默认语言改为 B 语言时，开启后商品数据加载 B 语言翻译，而非显示 A 语言原文"
+        },
+        "product_second_search": {
+          "type": "int",
+          "required": true,
+          "note": "产品翻译二次搜索。`1` = 开启，`2` = 关闭。开启后翻译语言下搜索结果为空时，会对产品原始数据再次搜索并返回结果"
+        }
+      },
+      "returns": "返回字段: code, message, data"
+    },
+    {
+      "id": "all-languages",
+      "label": "所有语言列表",
+      "method": "GET",
+      "path": "/api/skill/addons-language/get-all-languages",
+      "danger": false,
+      "note": "26种语言。code用于lang_code。",
+      "params_query": {},
+      "params": {},
+      "returns": "返回字段: code, message, data, base_languages, shop_base_language_code, code, chinese_name, origin_name, english_name, full_code, currency_code, country_code"
+    },
+    {
+      "id": "shop-languages",
+      "label": "店铺已配置语言",
+      "method": "GET",
+      "path": "/api/skill/addons-language/get-languages",
+      "danger": false,
+      "note": "返回已配置列表+shop_base_language_code。",
+      "params_query": {},
+      "params": {},
+      "returns": "返回字段: code, message, data, list, shop_base_language_code, id, shop_id, full_code, origin_name, chinese_name, english_name, code"
+    },
+    {
+      "id": "save-language",
+      "label": "保存店铺语言",
+      "method": "POST",
+      "path": "/api/skill/addons-language/save-language",
+      "danger": true,
+      "note": "全量替换。传入language_list为最终列表。",
+      "params_query": {},
+      "params": {
+        "language_list": {
+          "type": "Array[Object]",
+          "required": true,
+          "items": {
+            "code": {
+              "type": "string",
+              "required": true
+            },
+            "chinese_name": {
+              "type": "string",
+              "required": true
+            },
+            "origin_name": {
+              "type": "string",
+              "required": true
+            },
+            "english_name": {
+              "type": "string",
+              "required": true
+            },
+            "full_code": {
+              "type": "string",
+              "required": true
+            },
+            "position": {
+              "type": "int",
+              "required": true
+            }
+          },
+          "note": "语言列表。全量替换店铺当前的语言配置"
+        },
+        "code": {
+          "type": "string",
+          "required": true,
+          "note": "语言简码。从 [插件：多语言-所有语言](docs/language/all-languages.md) 的 `code` 字段获取"
+        },
+        "chinese_name": {
+          "type": "string",
+          "required": true,
+          "note": "中文名称"
+        },
+        "origin_name": {
+          "type": "string",
+          "required": true,
+          "note": "语言原生名称"
+        },
+        "english_name": {
+          "type": "string",
+          "required": true,
+          "note": "英文名称"
+        },
+        "full_code": {
+          "type": "string",
+          "required": true,
+          "note": "完整语言代码，如 `zh-CN`、`en-US"
+        },
+        "position": {
+          "type": "int",
+          "required": true,
+          "note": "排序位置。数值越小越靠前"
+        }
+      },
+      "returns": "返回字段: code, message, data"
+    },
+    {
+      "id": "translate-langs",
+      "label": "翻译语言列表",
+      "method": "GET",
+      "path": "/api/skill/addons-language/get-translate-langs",
+      "danger": false,
+      "note": "翻译编辑第一步。受default_use_translate影响。",
+      "params_query": {},
+      "params": {},
+      "returns": "返回字段: code, message, data, languages, shop_lang_code, code, full_code, origin_name, chinese_name, english_name"
+    },
+    {
+      "id": "get-collection-translate",
+      "label": "获取专辑翻译",
+      "method": "GET",
+      "path": "/api/skill/addons-language/get-collection-translate",
+      "danger": false,
+      "note": "collection_id。6字段翻译。",
+      "params_query": {
+        "collection_id": {
+          "type": "int",
+          "required": true,
+          "note": "商品专辑 ID"
+        }
+      },
+      "params": {},
+      "returns": "返回字段: code, message, data, collection_data, collection_tranlate, title, body_html, meta_title, meta_keywords, meta_description, id, shop_id"
+    },
+    {
+      "id": "save-collection-translate",
+      "label": "保存专辑翻译",
+      "method": "POST",
+      "path": "/api/skill/addons-language/save-collection-translate",
+      "danger": false,
+      "note": "collection_id+collection_translate数组。",
+      "params_query": {},
+      "params": {
+        "collection_id": {
+          "type": "string/int",
+          "required": true,
+          "note": "专辑 ID"
+        },
+        "collection_translate": {
+          "type": "Array[Object]",
+          "required": true,
+          "items": {
+            "lang_code": {
+              "type": "string",
+              "required": true
+            },
+            "title": {
+              "type": "string",
+              "required": true
+            },
+            "body_html": {
+              "type": "string",
+              "required": true
+            },
+            "meta_title": {
+              "type": "string",
+              "required": true
+            },
+            "meta_keywords": {
+              "type": "string",
+              "required": true
+            },
+            "meta_description": {
+              "type": "string",
+              "required": true
+            }
+          },
+          "note": "翻译数据列表。可分批保存，每个语言内部需传齐全部 5 个字段，但值可为空"
+        }
+      },
+      "returns": "返回字段: code, message, data"
+    },
+    {
+      "id": "get-blog-article-translate",
+      "label": "获取博客文章翻译",
+      "method": "GET",
+      "path": "/api/skill/addons-language/get-blog-article-translate",
+      "danger": false,
+      "note": "article_id。6字段翻译(含summary_html)。",
+      "params_query": {
+        "article_id": {
+          "type": "int",
+          "required": true,
+          "note": "博客文章 ID"
+        }
+      },
+      "params": {},
+      "returns": "返回字段: code, message, data, article_data, article_tranlate, title, summary_html, body_html, meta_title, meta_keywords, meta_description, id"
+    },
+    {
+      "id": "save-blog-article-translate",
+      "label": "保存博客文章翻译",
+      "method": "POST",
+      "path": "/api/skill/addons-language/save-blog-article-translate",
+      "danger": false,
+      "note": "article_id+blog_article_translate数组。",
+      "params_query": {},
+      "params": {
+        "article_id": {
+          "type": "string/int",
+          "required": true,
+          "note": "博客文章 ID"
+        },
+        "blog_article_translate": {
+          "type": "Array[Object]",
+          "required": true,
+          "items": {
+            "lang_code": {
+              "type": "string",
+              "required": true
+            },
+            "title": {
+              "type": "string",
+              "required": true
+            },
+            "summary_html": {
+              "type": "string",
+              "required": true
+            },
+            "body_html": {
+              "type": "string",
+              "required": true
+            },
+            "meta_title": {
+              "type": "string",
+              "required": true
+            },
+            "meta_keywords": {
+              "type": "string",
+              "required": true
+            },
+            "meta_description": {
+              "type": "string",
+              "required": true
+            }
+          },
+          "note": "翻译数据列表。可分批保存，每个语言内部需传齐全部 6 个字段，但值可为空"
+        },
+        "lang_code": {
+          "type": "string",
+          "required": true,
+          "note": "语言简码。从 [插件：多语言-翻译语言列表](docs/language/translate-langs.md) 的 `code` 获取"
+        },
+        "title": {
+          "type": "string",
+          "required": true,
+          "note": "翻译后的文章标题，无内容传空字符串 `\"\""
+        },
+        "summary_html": {
+          "type": "string",
+          "required": true,
+          "note": "翻译后的摘要（支持 HTML），无内容传空字符串 `\"\""
+        },
+        "body_html": {
+          "type": "string",
+          "required": true,
+          "note": "翻译后的正文（支持 HTML），无内容传空字符串 `\"\""
+        },
+        "meta_title": {
+          "type": "string",
+          "required": true,
+          "note": "翻译后的 SEO 标题，无内容传空字符串 `\"\""
+        },
+        "meta_keywords": {
+          "type": "string",
+          "required": true,
+          "note": "翻译后的 SEO 关键词，无内容传空字符串 `\"\""
+        },
+        "meta_description": {
+          "type": "string",
+          "required": true,
+          "note": "翻译后的 SEO 描述，无内容传空字符串 `\"\""
+        }
+      },
+      "returns": "返回字段: code, message, data"
+    },
+    {
+      "id": "get-blog-collection-translate",
+      "label": "获取博客专辑翻译",
+      "method": "GET",
+      "path": "/api/skill/addons-language/get-blog-collection-translate",
+      "danger": false,
+      "note": "collection_id。5字段翻译。",
+      "params_query": {
+        "collection_id": {
+          "type": "int",
+          "required": true,
+          "note": "博客专辑 ID"
+        }
+      },
+      "params": {},
+      "returns": "返回字段: code, message, data, collection_data, collection_tranlate, title, body_html, meta_title, meta_keywords, meta_description, id, shop_id"
+    },
+    {
+      "id": "save-blog-collection-translate",
+      "label": "保存博客专辑翻译",
+      "method": "POST",
+      "path": "/api/skill/addons-language/save-blog-collection-translate",
+      "danger": false,
+      "note": "collection_id+blog_collection_translate数组。",
+      "params_query": {},
+      "params": {
+        "collection_id": {
+          "type": "string/int",
+          "required": true,
+          "note": "博客专辑 ID"
+        },
+        "collection_translate": {
+          "type": "Array[Object]",
+          "required": true,
+          "items": {
+            "lang_code": {
+              "type": "string",
+              "required": true
+            },
+            "title": {
+              "type": "string",
+              "required": true
+            },
+            "body_html": {
+              "type": "string",
+              "required": true
+            },
+            "meta_title": {
+              "type": "string",
+              "required": true
+            },
+            "meta_keywords": {
+              "type": "string",
+              "required": true
+            },
+            "meta_description": {
+              "type": "string",
+              "required": true
+            }
+          },
+          "note": "翻译数据列表。可分批保存，每个语言内部需传齐全部 5 个字段，但值可为空"
+        },
+        "lang_code": {
+          "type": "string",
+          "required": true,
+          "note": "语言简码。从 [插件：多语言-翻译语言列表](docs/language/translate-langs.md) 的 `code` 获取"
+        },
+        "title": {
+          "type": "string",
+          "required": true,
+          "note": "翻译后的专辑标题，无内容传空字符串 `\"\""
+        },
+        "body_html": {
+          "type": "string",
+          "required": true,
+          "note": "翻译后的专辑描述（支持 HTML），无内容传空字符串 `\"\""
+        },
+        "meta_title": {
+          "type": "string",
+          "required": true,
+          "note": "翻译后的 SEO 标题，无内容传空字符串 `\"\""
+        },
+        "meta_keywords": {
+          "type": "string",
+          "required": true,
+          "note": "翻译后的 SEO 关键词，无内容传空字符串 `\"\""
+        },
+        "meta_description": {
+          "type": "string",
+          "required": true,
+          "note": "翻译后的 SEO 描述，无内容传空字符串 `\"\""
+        }
+      },
+      "returns": "返回字段: code, message, data"
+    },
+    {
+      "id": "get-page-translate",
+      "label": "获取自定义页面翻译",
+      "method": "GET",
+      "path": "/api/skill/addons-language/get-page-translate",
+      "danger": false,
+      "note": "page_id。5字段翻译。",
+      "params_query": {
+        "page_id": {
+          "type": "int",
+          "required": true,
+          "note": "自定义页面 ID"
+        }
+      },
+      "params": {},
+      "returns": "返回字段: code, message, data, page_data, page_tranlate, title, body_html, meta_title, meta_keywords, meta_description, id, shop_id"
+    },
+    {
+      "id": "save-page-translate",
+      "label": "保存自定义页面翻译",
+      "method": "POST",
+      "path": "/api/skill/addons-language/save-page-translate",
+      "danger": false,
+      "note": "page_id+page_translate数组。",
+      "params_query": {},
+      "params": {
+        "page_id": {
+          "type": "string/int",
+          "required": true,
+          "note": "自定义页面 ID"
+        },
+        "page_translate": {
+          "type": "Array[Object]",
+          "required": true,
+          "items": {
+            "lang_code": {
+              "type": "string",
+              "required": true
+            },
+            "title": {
+              "type": "string",
+              "required": true
+            },
+            "body_html": {
+              "type": "string",
+              "required": true
+            },
+            "meta_title": {
+              "type": "string",
+              "required": true
+            },
+            "meta_keywords": {
+              "type": "string",
+              "required": true
+            },
+            "meta_description": {
+              "type": "string",
+              "required": true
+            }
+          },
+          "note": "翻译数据列表。可分批保存，每个语言内部需传齐全部 5 个字段，但值可为空"
+        },
+        "lang_code": {
+          "type": "string",
+          "required": true,
+          "note": "语言简码。从 [插件：多语言-翻译语言列表](docs/language/translate-langs.md) 的 `code` 获取"
+        },
+        "title": {
+          "type": "string",
+          "required": true,
+          "note": "翻译后的页面标题，无内容传空字符串 `\"\""
+        },
+        "body_html": {
+          "type": "string",
+          "required": true,
+          "note": "翻译后的页面内容（支持 HTML），无内容传空字符串 `\"\""
+        },
+        "meta_title": {
+          "type": "string",
+          "required": true,
+          "note": "翻译后的 SEO 标题，无内容传空字符串 `\"\""
+        },
+        "meta_keywords": {
+          "type": "string",
+          "required": true,
+          "note": "翻译后的 SEO 关键词，无内容传空字符串 `\"\""
+        },
+        "meta_description": {
+          "type": "string",
+          "required": true,
+          "note": "翻译后的 SEO 描述，无内容传空字符串 `\"\""
+        }
+      },
+      "returns": "返回字段: code, message, data"
+    },
+    {
+      "id": "get-menu-item-translate",
+      "label": "获取菜单子项翻译",
+      "method": "GET",
+      "path": "/api/skill/addons-language/get-menu-item-translate",
+      "danger": false,
+      "note": "menu_item_id。2字段:menu_name/url_value。",
+      "params_query": {
+        "menu_item_id": {
+          "type": "int",
+          "required": true,
+          "note": "菜单项 ID。从 [菜单树-详细](menu/info.md) 返回的 `menu_tree_items` 中获取；菜单项 ID。从 [菜单树-详细](../menu/info.md) 返回的 `menu_tree_items` 中获取；菜单项 ID。从 [菜单树-详细](docs/menu/info.md) 返回的 `menu_tree_items` 中获取"
+        }
+      },
+      "params": {},
+      "returns": "返回字段: code, message, data, menu_item_data, menu_item_tranlate, name, id, shop_id, menu_item_id, lang_code, name, created_at"
+    },
+    {
+      "id": "save-menu-item-translate",
+      "label": "保存菜单子项翻译",
+      "method": "POST",
+      "path": "/api/skill/addons-language/save-menu-item-translate",
+      "danger": false,
+      "note": "menu_item_id+menu_item_translate数组。",
+      "params_query": {},
+      "params": {
+        "menu_item_id": {
+          "type": "string/int",
+          "required": true,
+          "note": "菜单项 ID"
+        },
+        "menu_item_translate": {
+          "type": "Array[Object]",
+          "required": true,
+          "items": {
+            "lang_code": {
+              "type": "string",
+              "required": true
+            },
+            "name": {
+              "type": "string",
+              "required": true
+            }
+          },
+          "note": "翻译数据列表。每项只需 `lang_code` 和 `name"
+        }
+      },
+      "returns": "返回字段: code, message, data"
+    },
+    {
+      "id": "get-home-seo-translate",
+      "label": "获取首页SEO翻译",
+      "method": "GET",
+      "path": "/api/skill/addons-language/get-site-seo-translate",
+      "danger": false,
+      "note": "无参数。首页固定。3字段:meta_title/keywords/description。",
+      "params_query": {},
+      "params": {},
+      "returns": "返回字段: code, message, data, default, translate, title, description, keywords, lang_code, title, description, keywords"
+    },
+    {
+      "id": "save-home-seo-translate",
+      "label": "保存首页SEO翻译",
+      "method": "POST",
+      "path": "/api/skill/addons-language/set-site-seo-translate",
+      "danger": false,
+      "note": "site_seo_translate数组。无entity_id。",
+      "params_query": {},
+      "params": {
+        "site_seo_translate": {
+          "type": "Array[Object]",
+          "required": true,
+          "items": {
+            "lang_code": {
+              "type": "string",
+              "required": true
+            },
+            "title": {
+              "type": "string",
+              "required": true
+            },
+            "keywords": {
+              "type": "string",
+              "required": true
+            },
+            "description": {
+              "type": "string",
+              "required": true
+            }
+          },
+          "note": "翻译数据列表。可分批保存，每项含 4 个字段"
+        },
+        "lang_code": {
+          "type": "string",
+          "required": true,
+          "note": "语言简码。从 [插件：多语言-翻译语言列表](docs/language/translate-langs.md) 的 `code` 获取"
+        },
+        "title": {
+          "type": "string",
+          "required": true,
+          "note": "翻译后的 SEO 标题，无内容传空字符串 `\"\""
+        },
+        "keywords": {
+          "type": "string",
+          "required": true,
+          "note": "翻译后的 SEO 关键词，无内容传空字符串 `\"\""
+        },
+        "description": {
+          "type": "string",
+          "required": true,
+          "note": "翻译后的 SEO 描述，无内容传空字符串 `\"\""
+        }
+      },
+      "returns": "返回字段: code, message, data"
+    },
+    {
+      "id": "get-product-translate-data",
+      "label": "获取商品翻译数据",
+      "method": "GET",
+      "path": "/api/skill/addons-language/get-product-translate",
+      "danger": false,
+      "note": "商品批量翻译入口。一次性返回6组数据:主体+Option+Item。",
+      "params_query": {
+        "product_id": {
+          "type": "int",
+          "required": true,
+          "note": "商品 ID"
+        }
+      },
+      "params": {},
+      "returns": "返回字段: code, message, data, title, sub_title, body_html, meta_title, meta_keywords, meta_description, feed_title, feed_description, lang_code"
+    },
+    {
+      "id": "save-product-translate-body",
+      "label": "保存商品主体翻译",
+      "method": "POST",
+      "path": "/api/skill/addons-language/save-product-translate",
+      "danger": false,
+      "note": "product_id+product_translate数组。每语言传齐8字段。",
+      "params_query": {},
+      "params": {
+        "product_id": {
+          "type": "string/int",
+          "required": true,
+          "note": "商品 ID"
+        },
+        "product_translate": {
+          "type": "Array[Object]",
+          "required": true,
+          "items": {
+            "lang_code": {
+              "type": "string",
+              "required": true
+            },
+            "title": {
+              "type": "string",
+              "required": true
+            },
+            "sub_title": {
+              "type": "string",
+              "required": true
+            },
+            "body_html": {
+              "type": "string",
+              "required": true
+            },
+            "meta_title": {
+              "type": "string",
+              "required": true
+            },
+            "meta_keywords": {
+              "type": "string",
+              "required": true
+            },
+            "meta_description": {
+              "type": "string",
+              "required": true
+            },
+            "feed_title": {
+              "type": "string",
+              "required": true
+            },
+            "feed_description": {
+              "type": "string",
+              "required": true
+            }
+          },
+          "note": "翻译数据列表。可以只传入本次要保存的语言，其他语言可后续分批保存。每个语言内部需传齐全部 8 个翻译字段，但字段值可为空字符串"
+        },
+        "lang_code": {
+          "type": "string",
+          "required": true,
+          "note": "语言简码，如 `cn`、`en`。从 [插件：多语言-翻译语言列表](docs/language/translate-langs.md) 的 `code` 获取"
+        },
+        "title": {
+          "type": "string",
+          "required": true,
+          "note": "翻译后的商品标题，无内容传空字符串 `\"\""
+        },
+        "sub_title": {
+          "type": "string",
+          "required": true,
+          "note": "翻译后的副标题，无内容传空字符串 `\"\""
+        },
+        "body_html": {
+          "type": "string",
+          "required": true,
+          "note": "翻译后的商品描述（支持 HTML），无内容传空字符串 `\"\""
+        },
+        "meta_title": {
+          "type": "string",
+          "required": true,
+          "note": "翻译后的 SEO 标题，无内容传空字符串 `\"\""
+        },
+        "meta_keywords": {
+          "type": "string",
+          "required": true,
+          "note": "翻译后的 SEO 关键词，无内容传空字符串 `\"\""
+        },
+        "meta_description": {
+          "type": "string",
+          "required": true,
+          "note": "翻译后的 SEO 描述，无内容传空字符串 `\"\""
+        },
+        "feed_title": {
+          "type": "string",
+          "required": true,
+          "note": "翻译后的 Feed 标题，无内容传空字符串 `\"\""
+        },
+        "feed_description": {
+          "type": "string",
+          "required": true,
+          "note": "翻译后的 Feed 描述，无内容传空字符串 `\"\""
+        }
+      },
+      "returns": "返回字段: code, message, data"
+    },
+    {
+      "id": "get-option-translate",
+      "label": "获取商品Option翻译(分页)",
+      "method": "GET",
+      "path": "/api/skill/addons-language/get-option-translate",
+      "danger": false,
+      "note": "按语言分页获取全部规格Option(name)及其翻译。type=1。",
+      "params_query": {
+        "lang_code": {
+          "type": "string",
+          "required": true,
+          "note": "语言简码，如 `cn`、`en`。从 [插件：多语言-翻译语言列表](docs/language/translate-langs.md) 获取"
+        },
+        "pageNum": {
+          "type": "int",
+          "required": false,
+          "note": "页码，从 1 开始，默认 1"
+        },
+        "numPerPage": {
+          "type": "int",
+          "required": false,
+          "note": "每页条数，默认 30"
+        }
+      },
+      "params": {},
+      "returns": "返回字段: code, message"
+    },
+    {
+      "id": "get-option-item-translate",
+      "label": "获取商品Option Items翻译(分页)",
+      "method": "GET",
+      "path": "/api/skill/addons-language/get-option-item-translate",
+      "danger": false,
+      "note": "按语言分页获取全部规格值Item(name)及其翻译。type=2。",
+      "params_query": {
+        "lang_code": {
+          "type": "string",
+          "required": true,
+          "note": "语言简码，如 `cn`、`en`。从 [插件：多语言-翻译语言列表](docs/language/translate-langs.md) 获取"
+        },
+        "pageNum": {
+          "type": "int",
+          "required": false,
+          "note": "页码，从 1 开始，默认 1"
+        },
+        "numPerPage": {
+          "type": "int",
+          "required": false,
+          "note": "每页条数，默认 30"
+        }
+      },
+      "params": {},
+      "returns": "返回字段: code, message"
+    },
+    {
+      "id": "save-product-option-translate",
+      "label": "保存商品Option翻译",
+      "method": "POST",
+      "path": "/api/skill/addons-language/save-option-translate",
+      "danger": false,
+      "note": "按语言简码分组。translate的key用规格名name而非ID。",
+      "params_query": {},
+      "params": {
+        "variant_option_langs": {
+          "type": "Object",
+          "required": true,
+          "note": "Option 翻译数据。结构与获取接口的 `product_options_translate` 一致；外层key=语言简码，每项{lang_code, translate:{规格名:译文}}"
+        },
+        "lang_code": {
+          "type": "string",
+          "required": false,
+          "note": "语言简码"
+        },
+        "translate": {
+          "type": "Object",
+          "required": false,
+          "note": "翻译键值对。key = Option 原始值（如 `Color`、`Size`），value = 翻译文本"
+        }
+      },
+      "returns": "返回字段: code, message, data"
+    },
+    {
+      "id": "save-product-item-translate",
+      "label": "保存商品Item翻译",
+      "method": "POST",
+      "path": "/api/skill/addons-language/save-option-item-translate",
+      "danger": false,
+      "note": "按语言简码分组。translate的key用规格值name而非ID。",
+      "params_query": {},
+      "params": {
+        "product_option_items_translate": {
+          "type": "Object",
+          "required": true,
+          "note": "Item 翻译数据。结构与获取接口的 `product_option_items_translate` 一致；外层key=语言简码，每项{lang_code, translate:{规格值:译文}}"
+        },
+        "lang_code": {
+          "type": "string",
+          "required": false,
+          "note": "语言简码"
+        },
+        "translate": {
+          "type": "Object",
+          "required": false,
+          "note": "翻译键值对。key = Item 原始值（如 `Blue`、`XL`），value = 翻译文本"
+        }
+      },
+      "returns": "返回字段: code, message, data"
+    },
+    {
+      "id": "workflow-product-translate",
+      "label": "商品批量翻译工作流",
+      "method": "WORKFLOW",
+      "path": "",
+      "danger": false,
+      "note": "四步：确认商品范围→确认语言→确认强制→逐商品获取+翻译+保存。自包含不依赖外部API文档。"
+    }
+  ]
+}

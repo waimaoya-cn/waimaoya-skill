@@ -1,0 +1,32 @@
+{
+  "module": "cfsaas",
+  "label": "cloudflare saas",
+  "apis": [
+    {
+      "id": "get",
+      "label": "cloudflare saas-获取配置",
+      "method": "GET",
+      "path": "/api/skill/addons-cfsaas/get",
+      "params": {},
+      "note": "获取配置(status商家端/admin_status服务端/admin_is_force服务端强制)。保存前先get判断是否可改。",
+      "returns": "{ status, admin_status, admin_is_force }；返回字段: code, message",
+      "params_query": {}
+    },
+    {
+      "id": "set",
+      "label": "cloudflare saas-保存配置",
+      "method": "POST",
+      "path": "/api/skill/addons-cfsaas/set",
+      "params": {
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "cloudflare saas 插件的开启状态。`1` 开启，`2` 关闭；1=开启 2=关闭"
+        }
+      },
+      "note": "保存商家端status。⚠仅当get返回admin_status=1且admin_is_force=2时可保存；admin_status=2或admin_is_force=1时禁止调用。",
+      "returns": "[object Object]；返回字段: code, data, message",
+      "params_query": {}
+    }
+  ]
+}

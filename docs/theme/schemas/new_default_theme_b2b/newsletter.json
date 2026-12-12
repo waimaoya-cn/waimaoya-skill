@@ -1,0 +1,650 @@
+{
+  "name": {
+    "text": "邮件订阅",
+    "lang_params": {
+      "en": "Newsletter",
+      "tw": "郵件訂閱"
+    }
+  },
+  "disabled_on": {
+    "groups": [
+      "header"
+    ]
+  },
+  "settings": [
+    {
+      "type": "header",
+      "content": {
+        "text": "布局",
+        "lang_params": {
+          "en": "Layout",
+          "tw": "佈局"
+        }
+      }
+    },
+    {
+      "type": "select",
+      "id": "container",
+      "label": {
+        "text": "容器类型",
+        "lang_params": {
+          "en": "Container type",
+          "tw": "容器類型"
+        }
+      },
+      "default": "w-full",
+      "options": [
+        {
+          "value": "container-fluid",
+          "label": {
+            "text": "默认",
+            "lang_params": {
+              "en": "Default",
+              "tw": "默認"
+            }
+          }
+        },
+        {
+          "value": "w-full",
+          "label": {
+            "text": "全宽",
+            "lang_params": {
+              "en": "Full width",
+              "tw": "全寬"
+            }
+          }
+        },
+        {
+          "value": "container",
+          "label": {
+            "text": "使用容器框",
+            "lang_params": {
+              "en": "Use container box",
+              "tw": "使用容器框"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": {
+        "text": "配色方案",
+        "lang_params": {
+          "en": "Color scheme",
+          "tw": "配色方案"
+        }
+      }
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "内容",
+        "lang_params": {
+          "en": "Content",
+          "tw": "內容"
+        }
+      }
+    },
+    {
+      "type": "select",
+      "id": "form_layout",
+      "label": {
+        "text": "表单布局",
+        "lang_params": {
+          "en": "Form layout",
+          "tw": "表單佈局"
+        }
+      },
+      "default": "vertical",
+      "options": [
+        {
+          "value": "vertical",
+          "label": {
+            "text": "垂直",
+            "lang_params": {
+              "en": "Vertical",
+              "tw": "垂直"
+            }
+          }
+        },
+        {
+          "value": "horizontal",
+          "label": {
+            "text": "水平",
+            "lang_params": {
+              "en": "Horizontal",
+              "tw": "水平"
+            }
+          }
+        },
+        {
+          "value": "with_image",
+          "label": {
+            "text": "带图片的表单",
+            "lang_params": {
+              "en": "Form with image",
+              "tw": "帶圖片的表單"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "select",
+      "id": "form_design",
+      "label": {
+        "text": "表单样式",
+        "lang_params": {
+          "en": "Form style",
+          "tw": "表單樣式"
+        }
+      },
+      "default": "1",
+      "options": [
+        {
+          "value": "1",
+          "label": {
+            "text": "边框样式",
+            "lang_params": {
+              "en": "Bordered",
+              "tw": "邊框樣式"
+            }
+          }
+        },
+        {
+          "value": "2",
+          "label": {
+            "text": "简约样式",
+            "lang_params": {
+              "en": "Minimal",
+              "tw": "簡約樣式"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "language_input",
+      "id": "heading",
+      "label": {
+        "text": "标题",
+        "lang_params": {
+          "en": "Heading",
+          "tw": "標題"
+        }
+      },
+      "default": {
+        "text": "Stay up to date with all fashion news<br> and exclusive offers",
+        "lang_params": {}
+      }
+    },
+    {
+      "type": "language_input",
+      "id": "description",
+      "input_type": "textarea",
+      "rows": 4,
+      "label": {
+        "text": "描述",
+        "lang_params": {
+          "en": "Description",
+          "tw": "描述"
+        }
+      }
+    },
+    {
+      "type": "select",
+      "id": "text_size",
+      "label": {
+        "text": "文本大小",
+        "lang_params": {
+          "en": "Text size",
+          "tw": "文本大小"
+        }
+      },
+      "options": [
+        {
+          "value": "h3",
+          "label": {
+            "text": "小",
+            "lang_params": {
+              "en": "Small",
+              "tw": "小"
+            }
+          }
+        },
+        {
+          "value": "h2",
+          "label": {
+            "text": "中",
+            "lang_params": {
+              "en": "Medium",
+              "tw": "中"
+            }
+          }
+        },
+        {
+          "value": "h1",
+          "label": {
+            "text": "大",
+            "lang_params": {
+              "en": "Large",
+              "tw": "大"
+            }
+          }
+        }
+      ],
+      "default": "h2"
+    },
+    {
+      "type": "language_input",
+      "id": "email_placeholder",
+      "label": {
+        "text": "邮箱占位文本",
+        "lang_params": {
+          "en": "Email placeholder text",
+          "tw": "郵箱佔位文本"
+        }
+      },
+      "default": {
+        "text": "Enter your email",
+        "lang_params": {}
+      }
+    },
+    {
+      "type": "language_input",
+      "id": "submit_button",
+      "label": {
+        "text": "按钮标签",
+        "lang_params": {
+          "en": "Button label",
+          "tw": "按鈕標籤"
+        }
+      },
+      "default": {
+        "text": "Subscribe",
+        "lang_params": {}
+      },
+      "info": {
+        "text": "留空使用图标",
+        "lang_params": {
+          "en": "Leave blank to use icon",
+          "tw": "留空使用圖標"
+        }
+      }
+    },
+    {
+      "type": "select",
+      "id": "text_color",
+      "label": {
+        "text": "文本颜色",
+        "lang_params": {
+          "en": "Text color",
+          "tw": "文本顏色"
+        }
+      },
+      "default": "inherit",
+      "options": [
+        {
+          "value": "black",
+          "label": {
+            "text": "深色",
+            "lang_params": {
+              "en": "Dark",
+              "tw": "深色"
+            }
+          }
+        },
+        {
+          "value": "white",
+          "label": {
+            "text": "浅色",
+            "lang_params": {
+              "en": "Light",
+              "tw": "淺色"
+            }
+          }
+        },
+        {
+          "value": "inherit",
+          "label": {
+            "text": "继承",
+            "lang_params": {
+              "en": "Inherit",
+              "tw": "繼承"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "checkbox",
+      "id": "show_icon",
+      "label": {
+        "text": "显示图标",
+        "lang_params": {
+          "en": "Show icon",
+          "tw": "顯示圖標"
+        }
+      },
+      "default": true
+    },
+    {
+      "type": "image_picker",
+      "id": "icon_img",
+      "label": {
+        "text": "图标图片",
+        "lang_params": {
+          "en": "Icon image",
+          "tw": "圖標圖片"
+        }
+      },
+      "recommended_image_size": {
+        "width": 100,
+        "height": 100
+      },
+      "info": {
+        "text": "建议使用 100 x 100 像素",
+        "lang_params": {
+          "en": "100 x 100 recommended",
+          "tw": "建議 100 x 100 像素"
+        }
+      }
+    },
+    {
+      "type": "text",
+      "id": "icon_img_width",
+      "label": {
+        "text": "图标图片宽度(像素)",
+        "lang_params": {
+          "en": "Icon image width (px)",
+          "tw": "圖標圖片寬度(像素)"
+        }
+      },
+      "default": "30"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_agreement",
+      "label": {
+        "text": "显示\"条款与条件\"复选框",
+        "lang_params": {
+          "en": "Show \"Terms & conditions\" checkbox",
+          "tw": "顯示\"條款與條件\"複選框"
+        }
+      },
+      "default": false
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "区块内边距",
+        "lang_params": {
+          "en": "Section Padding",
+          "tw": "區塊內邊距"
+        }
+      }
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": {
+        "text": "上内边距",
+        "lang_params": {
+          "en": "Padding Top",
+          "tw": "上內邊距"
+        }
+      },
+      "default": 50,
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": {
+        "text": "下内边距",
+        "lang_params": {
+          "en": "Padding Bottom",
+          "tw": "下內邊距"
+        }
+      },
+      "default": 50,
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "unit": "px"
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "动画",
+        "lang_params": {
+          "en": "Animations",
+          "tw": "動畫"
+        }
+      }
+    },
+    {
+      "type": "select",
+      "id": "animations",
+      "label": {
+        "text": "视图中可见的动画",
+        "lang_params": {
+          "en": "Visible in the view animation",
+          "tw": "視圖中可見的動畫"
+        }
+      },
+      "default": "inherit",
+      "options": [
+        {
+          "value": "inherit",
+          "label": {
+            "text": "继承全局设置",
+            "lang_params": {
+              "en": "Inherit global setting",
+              "tw": "繼承全局設置"
+            }
+          }
+        },
+        {
+          "value": "fade-in",
+          "label": {
+            "text": "淡入",
+            "lang_params": {
+              "en": "Fade in",
+              "tw": "淡入"
+            }
+          }
+        },
+        {
+          "value": "fade-in-up",
+          "label": {
+            "text": "向上淡入",
+            "lang_params": {
+              "en": "Fade in up",
+              "tw": "向上淡入"
+            }
+          }
+        },
+        {
+          "value": "fade-in-left",
+          "label": {
+            "text": "向左淡入",
+            "lang_params": {
+              "en": "Fade in left",
+              "tw": "向左淡入"
+            }
+          }
+        },
+        {
+          "value": "fade-in-right",
+          "label": {
+            "text": "向右淡入",
+            "lang_params": {
+              "en": "Fade in right",
+              "tw": "向右淡入"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "自定义属性",
+        "lang_params": {
+          "en": "Custom Attributes",
+          "tw": "自訂屬性"
+        }
+      }
+    },
+    {
+      "type": "text",
+      "id": "custom_class",
+      "label": {
+        "text": "自定义classes",
+        "lang_params": {
+          "en": "Custom classes",
+          "tw": "自訂classes"
+        }
+      }
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "自定义css代码",
+        "lang_params": {
+          "en": "Custom css code",
+          "tw": "自訂css程式碼"
+        }
+      }
+    },
+    {
+      "type": "text",
+      "id": "custom_css",
+      "input_type": "textarea",
+      "rows": 4,
+      "label": {
+        "text": "CSS仅限此卡片使用",
+        "lang_params": {
+          "en": "CSS is only used for this card",
+          "tw": "css僅此卡片使用"
+        }
+      },
+      "default": "",
+      "info": {
+        "text": "您可以在这里填写自定义css，譬如： h2 { font-size:20px }。若要将自定义样式添加到您的整个在线商店，请到全局配置里面添加css",
+        "lang_params": {
+          "en": "You can fill in custom CSS here, for example: h2 { font-size:20px }. To add custom styles to your entire online store, please add CSS in the global configuration",
+          "tw": "您可以在這裡填寫自訂css，譬如： h2 { font-size:20px }。若要將自訂樣式新增至您的整個線上商店，請到全域配置裡面新增css"
+        }
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "type": "image",
+      "name": {
+        "text": "图片",
+        "lang_params": {
+          "en": "Image",
+          "tw": "圖片"
+        }
+      },
+      "limit": 1,
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": {
+            "text": "图片",
+            "lang_params": {
+              "en": "Image",
+              "tw": "圖片"
+            }
+          },
+          "recommended_image_size": {
+            "width": 600,
+            "height": 600
+          },
+          "info": {
+            "text": "建议使用 600 x 600 像素",
+            "lang_params": {
+              "en": "600 x 600 recommended",
+              "tw": "建議 600 x 600 像素"
+            }
+          }
+        },
+        {
+          "type": "select",
+          "id": "image_width",
+          "label": {
+            "text": "宽度",
+            "lang_params": {
+              "en": "Width",
+              "tw": "寬度"
+            }
+          },
+          "default": "66%",
+          "options": [
+            {
+              "value": "16%",
+              "label": "16%"
+            },
+            {
+              "value": "25%",
+              "label": "25%"
+            },
+            {
+              "value": "33%",
+              "label": "33%"
+            },
+            {
+              "value": "50%",
+              "label": "50%"
+            },
+            {
+              "value": "66%",
+              "label": "66%"
+            },
+            {
+              "value": "75%",
+              "label": "75%"
+            },
+            {
+              "value": "83%",
+              "label": "83%"
+            },
+            {
+              "value": "100%",
+              "label": "100%"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": {
+        "text": "邮件订阅",
+        "lang_params": {
+          "en": "Newsletter",
+          "tw": "郵件訂閱"
+        }
+      },
+      "card_type": "form",
+      "category": {
+        "text": "服务",
+        "lang_params": {
+          "en": "Services",
+          "tw": "服務"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,302 @@
+{
+  "module": "prodattr",
+  "label": "商品附加属性",
+  "apis": [
+    {
+      "id": "get",
+      "label": "商品附加属性-获取配置",
+      "method": "GET",
+      "path": "/api/skill/addons-prodattr/get",
+      "params": {},
+      "note": "获取插件配置(status/show_type)。先get再set。",
+      "returns": "{ status, show_type }；返回字段: code, message",
+      "params_query": {}
+    },
+    {
+      "id": "set",
+      "label": "商品附加属性-保存配置",
+      "method": "POST",
+      "path": "/api/skill/addons-prodattr/set",
+      "params": {
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "插件开启状态。`1` 开启，`2` 关闭；1=开启 2=关闭"
+        },
+        "show_type": {
+          "type": "int",
+          "required": true,
+          "note": "显示位置。`1` 商品描述内容顶部，`2` 商品描述右侧的 tab 中显示；1=描述内容顶部 2=描述右侧tab"
+        }
+      },
+      "note": "保存插件配置。按字段更新，未提交字段保持原值（实测确认）。",
+      "returns": "[object Object]；返回字段: code, message, data",
+      "params_query": {}
+    },
+    {
+      "id": "attr-list",
+      "label": "商品附加属性-属性列表",
+      "method": "GET",
+      "path": "/api/skill/addons-prodattr/attr-list",
+      "params": {},
+      "note": "分页属性列表。",
+      "returns": "{ list, total, pageSize, totalPage }；返回字段: code, message",
+      "params_query": {
+        "pageNum": {
+          "type": "int",
+          "required": false,
+          "note": "页码，默认 `1`；页码，默认 `1"
+        },
+        "pageSize": {
+          "type": "int",
+          "required": false,
+          "note": "每页大小，默认 `10`；每页大小，默认 `10"
+        }
+      }
+    },
+    {
+      "id": "attr-select-list",
+      "label": "商品附加属性-属性下拉列表",
+      "method": "GET",
+      "path": "/api/skill/addons-prodattr/attr-enable-list",
+      "params": {},
+      "note": "已激活属性，无分页，下拉选择用。返回包在data.attrs中(实测确认)。",
+      "returns": "{ attrs: [{id, name}] }；返回字段: code, message",
+      "params_query": {}
+    },
+    {
+      "id": "attr-info",
+      "label": "商品附加属性-属性详情",
+      "method": "GET",
+      "path": "/api/skill/addons-prodattr/attr-info",
+      "params": {},
+      "note": "属性详情。更新前先info。",
+      "returns": "属性对象(含name/languages)；返回字段: code, message",
+      "params_query": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "属性 ID"
+        }
+      }
+    },
+    {
+      "id": "attr-create",
+      "label": "商品附加属性-属性创建",
+      "method": "POST",
+      "path": "/api/skill/addons-prodattr/attr-create",
+      "params": {
+        "name": {
+          "type": "string",
+          "required": true,
+          "note": "属性名称（默认语言）；必填且不能为空字符串（为空报106901002）"
+        },
+        "languages": {
+          "type": "object",
+          "required": false,
+          "note": "属性名称的多语言翻译。key 为语言 code（如 `cn`、`tw`），value 为对应语言的名称；{语言code:名称}"
+        }
+      },
+      "note": "创建属性。name为空报106901002。",
+      "returns": "创建的属性对象；返回字段: code, message",
+      "params_query": {}
+    },
+    {
+      "id": "attr-update",
+      "label": "商品附加属性-属性更新",
+      "method": "POST",
+      "path": "/api/skill/addons-prodattr/attr-update",
+      "params": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "属性 ID"
+        },
+        "name": {
+          "type": "string",
+          "required": true,
+          "note": "属性名称（默认语言）；必填且不能为空字符串（为空报106901002）"
+        },
+        "languages": {
+          "type": "object",
+          "required": false,
+          "note": "属性名称的多语言翻译。key 为语言 code"
+        }
+      },
+      "note": "更新属性。先info再改。",
+      "returns": "更新后的属性对象；返回字段: code, message",
+      "params_query": {}
+    },
+    {
+      "id": "attr-delete",
+      "label": "商品附加属性-属性删除",
+      "method": "POST",
+      "path": "/api/skill/addons-prodattr/attr-delete",
+      "params": {
+        "ids": {
+          "type": "Array[int]",
+          "required": true,
+          "note": "属性 ID 列表"
+        }
+      },
+      "note": "批量删除属性(连同子项)。不可逆。",
+      "returns": "[object Object]；返回字段: code, message, data",
+      "danger": true,
+      "warning": "删除不可恢复",
+      "params_query": {}
+    },
+    {
+      "id": "attr-and-items",
+      "label": "商品附加属性-所有属性及子项",
+      "method": "GET",
+      "path": "/api/skill/addons-prodattr/get-attr-all-and-items",
+      "params": {},
+      "note": "一次性获取所有属性及其子项。⚠返回data.data双层结构(实测确认)。批量设置商品属性时取attr_id/item_ids。",
+      "returns": "{ data: [属性数组，每项含items子项] }",
+      "params_query": {}
+    },
+    {
+      "id": "items-list",
+      "label": "商品附加属性-子项列表",
+      "method": "GET",
+      "path": "/api/skill/addons-prodattr/items-list",
+      "params": {},
+      "note": "指定属性下的子项列表。",
+      "returns": "子项数组；返回字段: code, message",
+      "params_query": {
+        "attr_id": {
+          "type": "int",
+          "required": true,
+          "note": "属性 ID"
+        }
+      }
+    },
+    {
+      "id": "items-save",
+      "label": "商品附加属性-子项保存",
+      "method": "POST",
+      "path": "/api/skill/addons-prodattr/items-save",
+      "params": {
+        "id": {
+          "type": "int",
+          "required": false,
+          "note": "子项 ID。传入时为更新，不传时为新建；子项ID，传=更新，不传=新建"
+        },
+        "attr_id": {
+          "type": "int",
+          "required": true,
+          "note": "所属属性 ID"
+        },
+        "name": {
+          "type": "string",
+          "required": true,
+          "note": "子项名称；必填且不能为空字符串（为空报106901002）"
+        },
+        "languages": {
+          "type": "object",
+          "required": false,
+          "note": "子项名称的多语言翻译。key 为语言 code"
+        }
+      },
+      "note": "新增/更新单个子项。attr_id空报106901006。",
+      "returns": "子项对象；返回字段: code, message",
+      "params_query": {}
+    },
+    {
+      "id": "items-save-all",
+      "label": "商品附加属性-子项保存多个",
+      "method": "POST",
+      "path": "/api/skill/addons-prodattr/items-save-all",
+      "params": {
+        "items": {
+          "type": "Array[Object]",
+          "required": true,
+          "items": {
+            "id": {
+              "type": "int",
+              "required": false,
+              "note": "子项 ID。传入时为更新，不传时为新建"
+            },
+            "attr_id": {
+              "type": "int",
+              "required": true,
+              "note": "所属属性 ID"
+            },
+            "name": {
+              "type": "string",
+              "required": true,
+              "note": "子项名称"
+            },
+            "languages": {
+              "type": "Object",
+              "required": false,
+              "note": "子项名称的多语言翻译。key 为语言 code"
+            }
+          },
+          "note": "子项数据数组"
+        }
+      },
+      "note": "批量新增/更新子项。",
+      "returns": "子项数组；返回字段: code, message, data",
+      "params_query": {}
+    },
+    {
+      "id": "items-delete",
+      "label": "商品附加属性-子项删除",
+      "method": "POST",
+      "path": "/api/skill/addons-prodattr/items-delete",
+      "params": {
+        "ids": {
+          "type": "Array[int]",
+          "required": true,
+          "note": "子项 ID 列表。ID 通过 [子项-列表](docs/prodattr/items-list.md) 返回的 `id` 字段获取"
+        }
+      },
+      "note": "批量删除子项。不可逆。",
+      "returns": "[object Object]；返回字段: code, message, data",
+      "danger": true,
+      "warning": "删除不可恢复",
+      "params_query": {}
+    },
+    {
+      "id": "mutil-product-set-attr",
+      "label": "商品附加属性-商品批量设置",
+      "method": "POST",
+      "path": "/api/skill/addons-prodattr/product-mutil-update",
+      "params": {
+        "product_ids": {
+          "type": "Array[int]",
+          "required": true,
+          "note": "商品 ID 列表。通过 [商品-列表](docs/products/api/product-list.md) 搜索获取；来自商品列表"
+        },
+        "attr_infos": {
+          "type": "Array[Object]",
+          "required": true,
+          "items": {
+            "attr_id": {
+              "type": "int",
+              "required": true,
+              "note": "属性 ID。通过 [所有属性以及子项列表](prodattr/attr-and-items.md) 获取"
+            },
+            "item_ids": {
+              "type": "Array",
+              "required": true,
+              "note": "属性子项 ID 列表。通过 [所有属性以及子项列表](prodattr/attr-and-items.md) 获取"
+            }
+          },
+          "note": "商品添加的附加属性信息数组"
+        },
+        "update_type": {
+          "type": "int",
+          "required": true,
+          "note": "更新类型。`1` 覆盖：将商品之前添加的附加属性全部清除，重新添加本次传入的属性；`2` 仅更新：保留商品之前的附加属性值，仅更新本次传入的属性；1=覆盖(清除原有重设) 2=仅更新(保留原有)"
+        }
+      },
+      "note": "商品批量设置附加属性。update_type=1覆盖(清原有重设)/2仅更新。覆盖操作有副作用，先确认。",
+      "returns": "[object Object]；返回字段: code, message, data",
+      "params_query": {},
+      "danger": true,
+      "warning": "update_type=1 覆盖会清除商品原有附加属性"
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "module": "customfile",
+  "label": "自定义文件",
+  "apis": [
+    {
+      "id": "list",
+      "label": "自定义文件-列表",
+      "method": "GET",
+      "path": "/api/skill/addons-customfile/list",
+      "params": {},
+      "note": "分页列表查询，支持按文件名和状态筛选。file_name不可重复，创建前先查。",
+      "returns": "{ list: [], total, totalPage }；返回字段: code, message",
+      "params_query": {
+        "pageNum": {
+          "type": "int",
+          "required": false,
+          "note": "页码，从 1 开始"
+        },
+        "pageSize": {
+          "type": "int",
+          "required": false,
+          "note": "每页条数"
+        },
+        "file_name": {
+          "type": "string",
+          "required": false,
+          "note": "文件名称，全量匹配（非模糊搜索）"
+        },
+        "status": {
+          "type": "int",
+          "required": false,
+          "note": "状态：`1` 开启，`2` 关闭"
+        }
+      }
+    },
+    {
+      "id": "info",
+      "label": "自定义文件-详细",
+      "method": "GET",
+      "path": "/api/skill/addons-customfile/info",
+      "params": {},
+      "note": "获取单个文件的完整信息。更新前先info拿到完整数据。",
+      "returns": "{ id, status, file_name, type, body_text, body_url }；返回字段: code, message",
+      "params_query": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "记录 ID，通过 [列表](customfile/list.md) 获取；记录 ID，通过 [列表](../customfile/list.md) 获取；记录 ID，通过 [列表](docs/customfile/list.md) 获取"
+        }
+      }
+    },
+    {
+      "id": "create",
+      "label": "自定义文件-创建",
+      "method": "POST",
+      "path": "/api/skill/addons-customfile/create",
+      "params": {
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "状态：`1` 开启，`2` 关闭"
+        },
+        "file_name": {
+          "type": "string",
+          "required": true,
+          "note": "文件访问路径。如 `robots.txt` 对应 `https://域名/robots.txt`。全局唯一，不可重复"
+        },
+        "type": {
+          "type": "int",
+          "required": true,
+          "note": "类型：`1` 文件内容，`2` 301 永久跳转，`3` 302 临时跳转"
+        },
+        "body_text": {
+          "type": "string",
+          "required": false,
+          "note": "文件内容，`type = 1` 时必填"
+        },
+        "body_url": {
+          "type": "string",
+          "required": false,
+          "note": "跳转目标 URL 路径，`type = 2` 或 `3` 时必填"
+        }
+      },
+      "note": "file_name全局唯一，重复创建报错。创建前用list查询校验。",
+      "returns": "创建后的记录对象含id；返回字段: code, message",
+      "params_query": {}
+    },
+    {
+      "id": "update",
+      "label": "自定义文件-更新",
+      "method": "POST",
+      "path": "/api/skill/addons-customfile/update",
+      "params": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "记录 ID，通过 [列表](customfile/list.md) 或 [详细](customfile/info.md) 获取；记录 ID，通过 [列表](../customfile/list.md) 或 [详细](../customfile/info.md) 获取；记录 ID，通过 [列表](docs/customfile/list.md) 或 [详细](docs/customfile/info.md) 获取"
+        },
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "状态：`1` 开启，`2` 关闭"
+        },
+        "file_name": {
+          "type": "string",
+          "required": true,
+          "note": "文件访问路径。全局唯一，不可修改为已存在的文件名"
+        },
+        "type": {
+          "type": "int",
+          "required": true,
+          "note": "类型：`1` 文件内容，`2` 301 永久跳转，`3` 302 临时跳转"
+        },
+        "body_text": {
+          "type": "string",
+          "required": false,
+          "note": "文件内容，`type = 1` 时必填"
+        },
+        "body_url": {
+          "type": "string",
+          "required": false,
+          "note": "跳转目标 URL 路径，`type = 2` 或 `3` 时必填"
+        }
+      },
+      "note": "先info/拿到完整数据再修改。file_name不可重复。",
+      "returns": "更新后的记录对象；返回字段: code, message",
+      "params_query": {}
+    },
+    {
+      "id": "change-status",
+      "label": "自定义文件-更改状态",
+      "method": "POST",
+      "path": "/api/skill/addons-customfile/change-status",
+      "params": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "记录 ID，通过 [列表](customfile/list.md) 获取；记录 ID，通过 [列表](../customfile/list.md) 获取；记录 ID，通过 [列表](docs/customfile/list.md) 获取"
+        },
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "状态：`1` 开启，`2` 关闭"
+        }
+      },
+      "returns": "[object Object]；返回字段: code, message, data",
+      "params_query": {}
+    },
+    {
+      "id": "delete",
+      "label": "自定义文件-删除",
+      "method": "POST",
+      "path": "/api/skill/addons-customfile/delete",
+      "params": {
+        "ids": {
+          "type": "array[int]",
+          "required": true,
+          "note": "要删除的记录 ID 数组，通过 [列表](docs/customfile/list.md) 获取"
+        }
+      },
+      "note": "支持批量删除。不可逆。",
+      "returns": "[object Object]；返回字段: code, message, data",
+      "danger": true,
+      "warning": "删除不可恢复",
+      "params_query": {}
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "module": "prodreview",
+  "label": "商品评论汇总",
+  "apis": [
+    {
+      "id": "get",
+      "label": "商品评论汇总-获取配置",
+      "method": "GET",
+      "path": "/api/skill/addons-prodreview/get",
+      "params": {},
+      "note": "获取插件配置（状态/标题/描述/封面/菜单显示/SEO）。未配置时status默认2、其余为空。",
+      "returns": "{ status, title{name,lang_params,color}, description, image, is_show_review_menu, meta_title, meta_keywords, meta_description }；返回字段: code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "set",
+      "label": "商品评论汇总-保存配置",
+      "method": "POST",
+      "path": "/api/skill/addons-prodreview/set",
+      "params": {
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "状态：1开启，2关闭；1开启 2关闭（缺省提交时置2）"
+        },
+        "is_show_review_menu": {
+          "type": "int",
+          "required": true,
+          "note": "评论菜单是否显示：1显示，2隐藏；1显示 2隐藏（缺省提交时置2）"
+        },
+        "title": {
+          "type": "Object",
+          "required": true,
+          "note": "商品评论页标题，支持多语言；页标题 {name, lang_params, color}"
+        },
+        "description": {
+          "type": "Object",
+          "required": true,
+          "note": "商品评论页描述，支持多语言；页描述 {name, lang_params}"
+        },
+        "image": {
+          "type": "string",
+          "required": true,
+          "note": "商品评论页封面图；封面图（相对路径需api_base_url拼接）"
+        },
+        "meta_title": {
+          "type": "Object",
+          "required": true,
+          "note": "Meta Title，支持多语言；SEO Meta Title {name, lang_params}"
+        },
+        "meta_keywords": {
+          "type": "Object",
+          "required": true,
+          "note": "Meta Keywords，支持多语言；SEO Meta Keywords {name, lang_params}"
+        },
+        "meta_description": {
+          "type": "Object",
+          "required": true,
+          "note": "Meta Description，支持多语言；SEO Meta Description {name, lang_params}"
+        }
+      },
+      "note": "保存插件配置。按字段更新（实测）：status/is_show_review_menu缺省置2，title/description/image/meta_*缺省保留原值；建议完整提交。",
+      "returns": "[object Object]；返回字段: code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "list",
+      "label": "商品评论汇总-评论菜单-列表",
+      "method": "GET",
+      "path": "/api/skill/addons-prodreview/list",
+      "params": {},
+      "note": "分页获取评论菜单列表；pageNum/pageSize不传返回全部。",
+      "returns": "{ list: [{id, title, status, collection_ids}], total, pageSize, totalPage }；返回字段: code, data, message",
+      "params_query": {
+        "pageNum": {
+          "type": "int",
+          "required": false,
+          "note": "页码，从 1 开始。不传返回全部菜单；页码；不传返回全部"
+        },
+        "pageSize": {
+          "type": "int",
+          "required": false,
+          "note": "每页数量。不传返回全部菜单；每页数量；不传返回全部"
+        }
+      }
+    },
+    {
+      "id": "info",
+      "label": "商品评论汇总-评论菜单-详情",
+      "method": "GET",
+      "path": "/api/skill/addons-prodreview/info",
+      "params": {},
+      "note": "获取单个评论菜单详情。可作为save更新请求体参考。id空报108002003；id不存在返回200+data=null。",
+      "returns": "{id, title, status, collection_ids}；返回字段: code, data, message",
+      "params_query": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "评论菜单 ID"
+        }
+      }
+    },
+    {
+      "id": "save",
+      "label": "商品评论汇总-评论菜单-保存",
+      "method": "POST",
+      "path": "/api/skill/addons-prodreview/save",
+      "params": {
+        "id": {
+          "type": "int",
+          "required": false,
+          "note": "评论菜单 ID，**更新时必传**，新增时无需传递；更新时必传；新增省略"
+        },
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "状态：1开启，2关闭；1开启 2关闭"
+        },
+        "title": {
+          "type": "Object",
+          "required": true,
+          "note": "菜单名称，多语言字段；菜单名称 {name, lang_params}，name非空"
+        },
+        "collection_ids": {
+          "type": "Array",
+          "required": true,
+          "note": "专辑 id 数组，通过 [商品专辑-列表](docs/collections/list.md) 获取；关联专辑id数组（非空，见collections模块）"
+        }
+      },
+      "note": "新增（不带id）/更新（带id）评论菜单。校验严格：status缺省或非1/2、collection_ids非空数组、title非空，否则108002002（更新必须携带status，实测）。",
+      "returns": "保存后的菜单完整数据（含id）；返回字段: code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "delete",
+      "label": "商品评论汇总-评论菜单-删除",
+      "method": "POST",
+      "path": "/api/skill/addons-prodreview/delete",
+      "params": {
+        "ids": {
+          "type": "Array[int]",
+          "required": true,
+          "note": "评论菜单 ID 数组，如 `[11]`、`[17, 18]；菜单ID数组，如[11]或[17,18]"
+        }
+      },
+      "note": "批量删除评论菜单。ids非法报108002005；删除失败报108002006。",
+      "returns": "[object Object]；返回字段: code, data, message",
+      "danger": true,
+      "warning": "删除不可恢复",
+      "params_query": {}
+    }
+  ]
+}

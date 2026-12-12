@@ -1,0 +1,239 @@
+{
+  "module": "colladvertise",
+  "label": "专辑商品广告",
+  "apis": [
+    {
+      "id": "list",
+      "label": "专辑商品广告-列表",
+      "method": "GET",
+      "path": "/api/skill/addons-colladvertise/list",
+      "params": {},
+      "note": "分页列表。B2C专属插件。",
+      "returns": "{ list:[], total, pageSize, totalPage }；返回字段: list, total, pageSize, totalPage, id, shop_id, status, collection_id, page_num, position, image, title",
+      "params_query": {
+        "pageNum": {
+          "type": "int",
+          "required": false,
+          "note": "当前页码，从 1 开始，缺省为 1"
+        },
+        "pageSize": {
+          "type": "int",
+          "required": false,
+          "note": "每页条数，缺省为 20"
+        }
+      }
+    },
+    {
+      "id": "info",
+      "label": "专辑商品广告-详情",
+      "method": "GET",
+      "path": "/api/skill/addons-colladvertise/info",
+      "params": {},
+      "note": "广告详情。更新前先info。",
+      "returns": "广告对象(直接返回，含collection_id/page_num/position/image/title/url链接选择器)；返回字段: code, message, name, lang_params, url_type, url_value, object_id, object_title",
+      "params_query": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "广告 ID"
+        }
+      }
+    },
+    {
+      "id": "create",
+      "label": "专辑商品广告-创建",
+      "method": "POST",
+      "path": "/api/skill/addons-colladvertise/create",
+      "params": {
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "状态，1开启，2关闭"
+        },
+        "collection_id": {
+          "type": "int",
+          "required": true,
+          "note": "商品专辑 ID，通过 [商品专辑-列表](docs/collections/list.md) 得到；专辑ID"
+        },
+        "page_num": {
+          "type": "int",
+          "required": true,
+          "note": "显示在第几页"
+        },
+        "position": {
+          "type": "int",
+          "required": true,
+          "note": "显示在第几个位置"
+        },
+        "image": {
+          "type": "string",
+          "required": true,
+          "note": "广告图路径。如果图片值不是 http 开头，可以通过 [得到网站基础URL](docs/shop-info/site_base_url.md) 返回的 `api_base_url` 拼接得到图片的完整 url。如果想要图片上传，可以通过 [图片-上传图片](docs/base-images/upload.md)；广告图路径(非http用api_base_url拼接)"
+        },
+        "title": {
+          "type": "object",
+          "required": true,
+          "note": "广告文字标题，支持多语言（含 `name` 默认文字和 `lang_params` 多语言翻译对象）；缺省提交时接口报错；{name必填, lang_params选填}多语言"
+        },
+        "url": {
+          "type": "object",
+          "required": true,
+          "note": "点击图片和文字触发的链接，是链接选择器，下面进行详细的说明；链接选择器{url_type,url_value,object_id?,object_title?}"
+        },
+        "name": {
+          "type": "string",
+          "required": true,
+          "note": "默认文字"
+        },
+        "lang_params": {
+          "type": "Object",
+          "required": false,
+          "note": "多语言翻译对象，如 `{\"cn\": \"广告图片\"}"
+        },
+        "url_type": {
+          "type": "int",
+          "required": true,
+          "note": "链接类型 code。取值详见下表"
+        },
+        "url_value": {
+          "type": "string",
+          "required": true,
+          "note": "链接值"
+        },
+        "object_id": {
+          "type": "int",
+          "required": false,
+          "note": "链接类型对应的实体 ID（如商品 ID、页面 ID 等）"
+        },
+        "object_title": {
+          "type": "string",
+          "required": false,
+          "note": "对应实体的标题"
+        }
+      },
+      "note": "创建专辑广告。url为链接选择器(枚举见info返回)。title缺省提交报错。",
+      "returns": "创建的广告对象(含id)；返回字段: code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "update",
+      "label": "专辑商品广告-更新",
+      "method": "POST",
+      "path": "/api/skill/addons-colladvertise/update",
+      "params": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "广告 ID"
+        },
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "状态，1开启，2关闭"
+        },
+        "collection_id": {
+          "type": "int",
+          "required": true,
+          "note": "商品专辑 ID，通过 [商品专辑-列表](docs/collections/list.md) 得到"
+        },
+        "page_num": {
+          "type": "int",
+          "required": true,
+          "note": "显示在第几页"
+        },
+        "position": {
+          "type": "int",
+          "required": true,
+          "note": "显示在第几个位置"
+        },
+        "image": {
+          "type": "string",
+          "required": true,
+          "note": "广告图路径。如果图片值不是 http 开头，可以通过 [得到网站基础URL](docs/shop-info/site_base_url.md) 返回的 `api_base_url` 拼接得到图片的完整 url。如果想要图片上传，可以通过 [图片-上传图片](docs/base-images/upload.md)"
+        },
+        "title": {
+          "type": "object",
+          "required": true,
+          "note": "广告文字标题，支持多语言（含 `name` 默认文字和 `lang_params` 多语言翻译对象）；缺省提交时接口报错"
+        },
+        "url": {
+          "type": "object",
+          "required": true,
+          "note": "点击图片和文字触发的链接，是链接选择器，下面进行详细的说明"
+        },
+        "name": {
+          "type": "string",
+          "required": true,
+          "note": "默认文字"
+        },
+        "lang_params": {
+          "type": "Object",
+          "required": false,
+          "note": "多语言翻译对象，如 `{\"cn\": \"广告图片\"}"
+        },
+        "url_type": {
+          "type": "int",
+          "required": true,
+          "note": "链接类型 code。取值详见下表"
+        },
+        "url_value": {
+          "type": "string",
+          "required": true,
+          "note": "链接值"
+        },
+        "object_id": {
+          "type": "int",
+          "required": false,
+          "note": "链接类型对应的实体 ID（如商品 ID、页面 ID 等）"
+        },
+        "object_title": {
+          "type": "string",
+          "required": false,
+          "note": "对应实体的标题"
+        }
+      },
+      "note": "更新。参数同create+id。先info。",
+      "returns": "更新后的广告对象；返回字段: code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "change-status",
+      "label": "专辑商品广告-更改状态",
+      "method": "POST",
+      "path": "/api/skill/addons-colladvertise/change-status",
+      "params": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "广告 ID"
+        },
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "状态，1开启，2关闭"
+        }
+      },
+      "note": "开启/关闭单个广告。",
+      "returns": "[object Object]；返回字段: code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "delete",
+      "label": "专辑商品广告-删除",
+      "method": "POST",
+      "path": "/api/skill/addons-colladvertise/delete",
+      "params": {
+        "ids": {
+          "type": "Array[int]",
+          "required": true,
+          "note": "要删除的广告 ID 数组，支持批量删除"
+        }
+      },
+      "note": "批量删除。不可逆。",
+      "returns": "[object Object]；返回字段: code, data, message",
+      "danger": true,
+      "warning": "删除不可恢复",
+      "params_query": {}
+    }
+  ]
+}

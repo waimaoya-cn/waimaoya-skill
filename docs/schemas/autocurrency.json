@@ -1,0 +1,54 @@
+{
+  "module": "autocurrency",
+  "label": "访客国家货币弹窗",
+  "apis": [
+    {
+      "id": "get",
+      "label": "访客国家货币弹窗-获取配置",
+      "method": "GET",
+      "path": "/api/skill/addons-autocurrency/get",
+      "note": "获取访客国家货币弹窗插件的配置信息（状态、触发页面、延迟时间、下次弹窗时间）。",
+      "returns": "code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "page-types",
+      "label": "访客国家货币弹窗-页面类型",
+      "method": "GET",
+      "path": "/api/skill/addons-autocurrency/get-page-types",
+      "note": "获取访客国家货币弹窗的触发页面类型列表，供保存配置时 `target_page_value` 字段使用。",
+      "returns": "code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "set",
+      "label": "访客国家货币弹窗-保存配置",
+      "method": "POST",
+      "path": "/api/skill/addons-autocurrency/set",
+      "note": "保存访客国家货币弹窗插件的配置信息（状态、触发页面、延迟时间、下次弹窗时间）。",
+      "returns": "code, data, message",
+      "params": {
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "插件状态：1开启，2关闭"
+        },
+        "target_page_value": {
+          "type": "Array",
+          "required": true,
+          "note": "触发页面，顾客访问这些页面触发访客国家货币弹窗，通过 [访客国家货币弹窗-页面类型](docs/autocurrency/page-types.md) 获取页面类型列表"
+        },
+        "popup_delay": {
+          "type": "int",
+          "required": true,
+          "note": "延迟弹窗时间，单位：秒。顾客第一次访问，页面加载完成后，延迟多少秒后，再弹窗"
+        },
+        "expire_days": {
+          "type": "int",
+          "required": true,
+          "note": "下次弹窗时间，用户关闭弹窗后，下次什么时候继续弹窗，也就是间隔多少天"
+        }
+      }
+    }
+  ]
+}

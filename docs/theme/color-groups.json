@@ -1,0 +1,2882 @@
+{
+  "01-apple": {
+    "name": "01 Apple",
+    "schemes": {
+      "default": {
+        "name": "Default",
+        "settings": {
+          "background": "#FFFFFF",
+          "background_secondary": "#f5f5f5",
+          "background_gradient": "",
+          "text": "#666666",
+          "subtext": "#E5E5EA",
+          "heading_text": "#000000",
+          "button": "#0071E3",
+          "button_label": "#FFFFFF",
+          "outline_button_label": "#666666",
+          "button_hover": "#0682ff",
+          "button_text_hover": "#FFFFFF",
+          "price_sale": "#f20000",
+          "price_regular": "#666666",
+          "form_field": "#f5f5f5",
+          "form_field_label": "#666666",
+          "tooltip": "#000000",
+          "tooltip_label": "#FFFFFF",
+          "border": "#E5E5EA"
+        }
+      },
+      "footer": {
+        "name": "Footer",
+        "settings": {
+          "background": "#f0f0f0",
+          "background_secondary": "#e9e9e9",
+          "background_gradient": "",
+          "text": "#5c5c5c",
+          "subtext": "#bfbfcb",
+          "heading_text": "#050505",
+          "button": "#0071E3",
+          "button_label": "#FFFFFF",
+          "outline_button_label": "#5c5c5c",
+          "button_hover": "#0682ff",
+          "button_text_hover": "#FFFFFF",
+          "price_sale": "#f20000",
+          "price_regular": "#5c5c5c",
+          "form_field": "#e9e9e9",
+          "form_field_label": "#5c5c5c",
+          "tooltip": "#000000",
+          "tooltip_label": "#f0f0f0",
+          "border": "#bfbfcb"
+        }
+      },
+      "badge-hot": {
+        "name": "Badge Hot",
+        "settings": {
+          "background": "#9C27B0",
+          "text": "#FFFFFF",
+          "button": "#FFFFFF",
+          "button_label": "#9C27B0"
+        }
+      },
+      "badge-sale": {
+        "name": "Badge Sale",
+        "settings": {
+          "background": "#304FFE",
+          "text": "#FFFFFF",
+          "button": "#FFFFFF",
+          "button_label": "#304FFE"
+        }
+      }
+    },
+    "heading_contrast": 5101,
+    "palette_name": "01 纯粹极简",
+    "palette_num": "01"
+  },
+  "02-aesop": {
+    "name": "02 Aesop",
+    "schemes": {
+      "default": {
+        "name": "Default",
+        "settings": {
+          "background": "#FAF7F2",
+          "background_secondary": "#f5eee4",
+          "background_gradient": "",
+          "text": "#6B6B66",
+          "subtext": "#E5E0D5",
+          "heading_text": "#2D2A26",
+          "button": "#2C5F2D",
+          "button_label": "#FFFFFF",
+          "outline_button_label": "#6B6B66",
+          "button_hover": "#3a7d3b",
+          "button_text_hover": "#FFFFFF",
+          "price_sale": "#cf7a26",
+          "price_regular": "#6B6B66",
+          "form_field": "#f5eee4",
+          "form_field_label": "#6B6B66",
+          "tooltip": "#2D2A26",
+          "tooltip_label": "#FAF7F2",
+          "border": "#E5E0D5"
+        }
+      },
+      "footer": {
+        "name": "Footer",
+        "settings": {
+          "background": "#f2eadd",
+          "background_secondary": "#eee4d3",
+          "background_gradient": "",
+          "text": "#60605c",
+          "subtext": "#ccc2ac",
+          "heading_text": "#292622",
+          "button": "#2C5F2D",
+          "button_label": "#FFFFFF",
+          "outline_button_label": "#60605c",
+          "button_hover": "#3a7d3b",
+          "button_text_hover": "#FFFFFF",
+          "price_sale": "#cf7a26",
+          "price_regular": "#60605c",
+          "form_field": "#eee4d3",
+          "form_field_label": "#60605c",
+          "tooltip": "#2D2A26",
+          "tooltip_label": "#f2eadd",
+          "border": "#ccc2ac"
+        }
+      },
+      "badge-hot": {
+        "name": "Badge Hot",
+        "settings": {
+          "background": "#9C27B0",
+          "text": "#FFFFFF",
+          "button": "#FFFFFF",
+          "button_label": "#9C27B0"
+        }
+      },
+      "badge-sale": {
+        "name": "Badge Sale",
+        "settings": {
+          "background": "#304FFE",
+          "text": "#FFFFFF",
+          "button": "#FFFFFF",
+          "button_label": "#304FFE"
+        }
+      }
+    },
+    "heading_contrast": 5.8,
+    "palette_name": "02 自然有机",
+    "palette_num": "02"
+  },
+  "03-blackgold": {
+    "name": "03 BlackGold",
+    "schemes": {
+      "default": {
+        "name": "Default",
+        "settings": {
+          "background": "#0A0A0A",
+          "background_secondary": "#1e1e1e",
+          "background_gradient": "",
+          "text": "#C0C0C0",
+          "subtext": "#3A3A3A",
+          "heading_text": "#FFFFFF",
+          "button": "#B8860B",
+          "button_label": "#FFFFFF",
+          "outline_button_label": "#C0C0C0",
+          "button_hover": "#dca00d",
+          "button_text_hover": "#FFFFFF",
+          "price_sale": "#C0C0C0",
+          "price_regular": "#C0C0C0",
+          "form_field": "#1e1e1e",
+          "form_field_label": "#C0C0C0",
+          "tooltip": "#FFFFFF",
+          "tooltip_label": "#0A0A0A",
+          "border": "#3A3A3A"
+        }
+      },
+      "footer": {
+        "name": "Footer",
+        "settings": {
+          "background": "#060606",
+          "background_secondary": "#151515",
+          "background_gradient": "",
+          "text": "#909090",
+          "subtext": "#313131",
+          "heading_text": "#fafafa",
+          "button": "#B8860B",
+          "button_label": "#FFFFFF",
+          "outline_button_label": "#909090",
+          "button_hover": "#dca00d",
+          "button_text_hover": "#FFFFFF",
+          "price_sale": "#C0C0C0",
+          "price_regular": "#909090",
+          "form_field": "#151515",
+          "form_field_label": "#909090",
+          "tooltip": "#FFFFFF",
+          "tooltip_label": "#060606",
+          "border": "#313131"
+        }
+      },
+      "badge-hot": {
+        "name": "Badge Hot",
+        "settings": {
+          "background": "#FFD600",
+          "text": "#0A0A0A",
+          "button": "#0A0A0A",
+          "button_label": "#FFD600"
+        }
+      },
+      "badge-sale": {
+        "name": "Badge Sale",
+        "settings": {
+          "background": "#FBC02D",
+          "text": "#0A0A0A",
+          "button": "#0A0A0A",
+          "button_label": "#FBC02D"
+        }
+      }
+    },
+    "heading_contrast": 25.4,
+    "palette_name": "03 奢华白金",
+    "palette_num": "03"
+  },
+  "04-tiffany": {
+    "name": "04 Tiffany",
+    "schemes": {
+      "default": {
+        "name": "Default",
+        "settings": {
+          "background": "#FFFFFF",
+          "background_secondary": "#f5f5f5",
+          "background_gradient": "",
+          "text": "#8A8A8A",
+          "subtext": "#F0F0F0",
+          "heading_text": "#1A1A1A",
+          "button": "#D4AF37",
+          "button_label": "#0A0A0A",
+          "outline_button_label": "#8A8A8A",
+          "button_hover": "#d9b94f",
+          "button_text_hover": "#0A0A0A",
+          "price_sale": "#2bd7c8",
+          "price_regular": "#8A8A8A",
+          "form_field": "#f5f5f5",
+          "form_field_label": "#8A8A8A",
+          "tooltip": "#1A1A1A",
+          "tooltip_label": "#FFFFFF",
+          "border": "#F0F0F0"
+        }
+      },
+      "footer": {
+        "name": "Footer",
+        "settings": {
+          "background": "#f0f0f0",
+          "background_secondary": "#e9e9e9",
+          "background_gradient": "",
+          "text": "#7c7c7c",
+          "subtext": "#cccccc",
+          "heading_text": "#171717",
+          "button": "#D4AF37",
+          "button_label": "#0A0A0A",
+          "outline_button_label": "#7c7c7c",
+          "button_hover": "#d9b94f",
+          "button_text_hover": "#0A0A0A",
+          "price_sale": "#2bd7c8",
+          "price_regular": "#7c7c7c",
+          "form_field": "#e9e9e9",
+          "form_field_label": "#7c7c7c",
+          "tooltip": "#1A1A1A",
+          "tooltip_label": "#f0f0f0",
+          "border": "#cccccc"
+        }
+      },
+      "badge-hot": {
+        "name": "Badge Hot",
+        "settings": {
+          "background": "#9C27B0",
+          "text": "#FFFFFF",
+          "button": "#FFFFFF",
+          "button_label": "#9C27B0"
+        }
+      },
+      "badge-sale": {
+        "name": "Badge Sale",
+        "settings": {
+          "background": "#304FFE",
+          "text": "#FFFFFF",
+          "button": "#FFFFFF",
+          "button_label": "#304FFE"
+        }
+      }
+    },
+    "heading_contrast": 9.8,
+    "palette_name": "04 活力红白",
+    "palette_num": "04"
+  },
+  "05-nike": {
+    "name": "05 Nike",
+    "schemes": {
+      "default": {
+        "name": "Default",
+        "settings": {
+          "background": "#FFFFFF",
+          "background_secondary": "#f5f5f5",
+          "background_gradient": "",
+          "text": "#666666",
+          "subtext": "#E0E0E0",
+          "heading_text": "#2A2A2A",
+          "button": "#FF4B4B",
+          "button_label": "#FFFFFF",
+          "outline_button_label": "#666666",
+          "button_hover": "#ff6161",
+          "button_text_hover": "#FFFFFF",
+          "price_sale": "#bfa100",
+          "price_regular": "#666666",
+          "form_field": "#f5f5f5",
+          "form_field_label": "#666666",
+          "tooltip": "#2A2A2A",
+          "tooltip_label": "#FFFFFF",
+          "border": "#E0E0E0"
+        }
+      },
+      "footer": {
+        "name": "Footer",
+        "settings": {
+          "background": "#f0f0f0",
+          "background_secondary": "#e9e9e9",
+          "background_gradient": "",
+          "text": "#5c5c5c",
+          "subtext": "#bebebe",
+          "heading_text": "#262626",
+          "button": "#FF4B4B",
+          "button_label": "#FFFFFF",
+          "outline_button_label": "#5c5c5c",
+          "button_hover": "#ff6161",
+          "button_text_hover": "#FFFFFF",
+          "price_sale": "#bfa100",
+          "price_regular": "#5c5c5c",
+          "form_field": "#e9e9e9",
+          "form_field_label": "#5c5c5c",
+          "tooltip": "#2A2A2A",
+          "tooltip_label": "#f0f0f0",
+          "border": "#bebebe"
+        }
+      },
+      "badge-hot": {
+        "name": "Badge Hot",
+        "settings": {
+          "background": "#9C27B0",
+          "text": "#FFFFFF",
+          "button": "#FFFFFF",
+          "button_label": "#9C27B0"
+        }
+      },
+      "badge-sale": {
+        "name": "Badge Sale",
+        "settings": {
+          "background": "#304FFE",
+          "text": "#FFFFFF",
+          "button": "#FFFFFF",
+          "button_label": "#304FFE"
+        }
+      }
+    },
+    "heading_contrast": 6.1,
+    "palette_name": "05 复古暖调",
+    "palette_num": "05"
+  },
+  "06-coffee": {
+    "name": "06 Coffee",
+    "schemes": {
+      "default": {
+        "name": "Default",
+        "settings": {
+          "background": "#FDF4E3",
+          "background_secondary": "#fcedd1",
+          "background_gradient": "",
+          "text": "#8B6B58",
+          "subtext": "#E0D5BE",
+          "heading_text": "#3A2A28",
+          "button": "#C4452C",
+          "button_label": "#FFFFFF",
+          "outline_button_label": "#8B6B58",
+          "button_hover": "#d3563d",
+          "button_text_hover": "#FFFFFF",
+          "price_sale": "#c2820d",
+          "price_regular": "#8B6B58",
+          "form_field": "#fcedd1",
+          "form_field_label": "#8B6B58",
+          "tooltip": "#3A2A28",
+          "tooltip_label": "#FDF4E3",
+          "border": "#E0D5BE"
+        }
+      },
+      "footer": {
+        "name": "Footer",
+        "settings": {
+          "background": "#fbe9c8",
+          "background_secondary": "#fae4bb",
+          "background_gradient": "",
+          "text": "#7d604f",
+          "subtext": "#ccba94",
+          "heading_text": "#342624",
+          "button": "#C4452C",
+          "button_label": "#FFFFFF",
+          "outline_button_label": "#7d604f",
+          "button_hover": "#d3563d",
+          "button_text_hover": "#FFFFFF",
+          "price_sale": "#c2820d",
+          "price_regular": "#7d604f",
+          "form_field": "#fae4bb",
+          "form_field_label": "#7d604f",
+          "tooltip": "#3A2A28",
+          "tooltip_label": "#fbe9c8",
+          "border": "#ccba94"
+        }
+      },
+      "badge-hot": {
+        "name": "Badge Hot",
+        "settings": {
+          "background": "#9C27B0",
+          "text": "#FFFFFF",
+          "button": "#FFFFFF",
+          "button_label": "#9C27B0"
+        }
+      },
+      "badge-sale": {
+        "name": "Badge Sale",
+        "settings": {
+          "background": "#304FFE",
+          "text": "#FFFFFF",
+          "button": "#FFFFFF",
+          "button_label": "#304FFE"
+        }
+      }
+    },
+    "heading_contrast": 5.3,
+    "palette_name": "06 工业冷灰",
+    "palette_num": "06"
+  },
+  "07-pinkglossier": {
+    "name": "07 PinkGlossier",
+    "schemes": {
+      "default": {
+        "name": "Default",
+        "settings": {
+          "background": "#FFF5F5",
+          "background_secondary": "#ffe1e1",
+          "background_gradient": "",
+          "text": "#9A7A8B",
+          "subtext": "#F0E0E5",
+          "heading_text": "#3A1A2B",
+          "button": "#E870A0",
+          "button_label": "#0A0A0A",
+          "outline_button_label": "#9A7A8B",
+          "button_hover": "#eb81ab",
+          "button_text_hover": "#0A0A0A",
+          "price_sale": "#ff3220",
+          "price_regular": "#9A7A8B",
+          "form_field": "#ffe1e1",
+          "form_field_label": "#9A7A8B",
+          "tooltip": "#3A1A2B",
+          "tooltip_label": "#FFF5F5",
+          "border": "#F0E0E5"
+        }
+      },
+      "footer": {
+        "name": "Footer",
+        "settings": {
+          "background": "#ffd7d7",
+          "background_secondary": "#ffc9c9",
+          "background_gradient": "",
+          "text": "#8d6b7d",
+          "subtext": "#d9b1be",
+          "heading_text": "#341727",
+          "button": "#E870A0",
+          "button_label": "#0A0A0A",
+          "outline_button_label": "#8d6b7d",
+          "button_hover": "#eb81ab",
+          "button_text_hover": "#0A0A0A",
+          "price_sale": "#ff3220",
+          "price_regular": "#8d6b7d",
+          "form_field": "#ffc9c9",
+          "form_field_label": "#8d6b7d",
+          "tooltip": "#3A1A2B",
+          "tooltip_label": "#ffd7d7",
+          "border": "#d9b1be"
+        }
+      },
+      "badge-hot": {
+        "name": "Badge Hot",
+        "settings": {
+          "background": "#9C27B0",
+          "text": "#FFFFFF",
+          "button": "#FFFFFF",
+          "button_label": "#9C27B0"
+        }
+      },
+      "badge-sale": {
+        "name": "Badge Sale",
+        "settings": {
+          "background": "#304FFE",
+          "text": "#FFFFFF",
+          "button": "#FFFFFF",
+          "button_label": "#304FFE"
+        }
+      }
+    },
+    "heading_contrast": 6.6,
+    "palette_name": "07 少女柔粉",
+    "palette_num": "07"
+  },
+  "08-nordic": {
+    "name": "08 Nordic",
+    "schemes": {
+      "default": {
+        "name": "Default",
+        "settings": {
+          "background": "#F2F2F2",
+          "background_secondary": "#e8e8e8",
+          "background_gradient": "",
+          "text": "#7A8A8A",
+          "subtext": "#D8D8D8",
+          "heading_text": "#1E2D3A",
+          "button": "#E67E22",
+          "button_label": "#FFFFFF",
+          "outline_button_label": "#7A8A8A",
+          "button_hover": "#e98d3d",
+          "button_text_hover": "#FFFFFF",
+          "price_sale": "#c65d00",
+          "price_regular": "#7A8A8A",
+          "form_field": "#e8e8e8",
+          "form_field_label": "#7A8A8A",
+          "tooltip": "#1E2D3A",
+          "tooltip_label": "#F2F2F2",
+          "border": "#D8D8D8"
+        }
+      },
+      "footer": {
+        "name": "Footer",
+        "settings": {
+          "background": "#e3e3e3",
+          "background_secondary": "#dcdcdc",
+          "background_gradient": "",
+          "text": "#6e7c7c",
+          "subtext": "#b8b8b8",
+          "heading_text": "#1b2834",
+          "button": "#E67E22",
+          "button_label": "#FFFFFF",
+          "outline_button_label": "#6e7c7c",
+          "button_hover": "#e98d3d",
+          "button_text_hover": "#FFFFFF",
+          "price_sale": "#c65d00",
+          "price_regular": "#6e7c7c",
+          "form_field": "#dcdcdc",
+          "form_field_label": "#6e7c7c",
+          "tooltip": "#1E2D3A",
+          "tooltip_label": "#e3e3e3",
+          "border": "#b8b8b8"
+        }
+      },
+      "badge-hot": {
+        "name": "Badge Hot",
+        "settings": {
+          "background": "#9C27B0",
+          "text": "#FFFFFF",
+          "button": "#FFFFFF",
+          "button_label": "#9C27B0"
+        }
+      },
+      "badge-sale": {
+        "name": "Badge Sale",
+        "settings": {
+          "background": "#304FFE",
+          "text": "#FFFFFF",
+          "button": "#FFFFFF",
+          "button_label": "#304FFE"
+        }
+      }
+    },
+    "heading_contrast": 5.8,
+    "palette_name": "08 波西米亚",
+    "palette_num": "08"
+  },
+  "09-boho": {
+    "name": "09 Boho",
+    "schemes": {
+      "default": {
+        "name": "Default",
+        "settings": {
+          "background": "#FCF7F0",
+          "background_secondary": "#f9eee0",
+          "background_gradient": "",
+          "text": "#8B6B48",
+          "subtext": "#E8DCC6",
+          "heading_text": "#3A2518",
+          "button": "#C85C17",
+          "button_label": "#FFFFFF",
+          "outline_button_label": "#8B6B48",
+          "button_hover": "#e56b1c",
+          "button_text_hover": "#FFFFFF",
+          "price_sale": "#2E5A4F",
+          "price_regular": "#8B6B48",
+          "form_field": "#f9eee0",
+          "form_field_label": "#8B6B48",
+          "tooltip": "#3A2518",
+          "tooltip_label": "#FCF7F0",
+          "border": "#E8DCC6"
+        }
+      },
+      "footer": {
+        "name": "Footer",
+        "settings": {
+          "background": "#f7ead7",
+          "background_secondary": "#f5e4cb",
+          "background_gradient": "",
+          "text": "#7d6041",
+          "subtext": "#d5c098",
+          "heading_text": "#342116",
+          "button": "#C85C17",
+          "button_label": "#FFFFFF",
+          "outline_button_label": "#7d6041",
+          "button_hover": "#e56b1c",
+          "button_text_hover": "#FFFFFF",
+          "price_sale": "#2E5A4F",
+          "price_regular": "#7d6041",
+          "form_field": "#f5e4cb",
+          "form_field_label": "#7d6041",
+          "tooltip": "#3A2518",
+          "tooltip_label": "#f7ead7",
+          "border": "#d5c098"
+        }
+      },
+      "badge-hot": {
+        "name": "Badge Hot",
+        "settings": {
+          "background": "#9C27B0",
+          "text": "#FFFFFF",
+          "button": "#FFFFFF",
+          "button_label": "#9C27B0"
+        }
+      },
+      "badge-sale": {
+        "name": "Badge Sale",
+        "settings": {
+          "background": "#304FFE",
+          "text": "#FFFFFF",
+          "button": "#FFFFFF",
+          "button_label": "#304FFE"
+        }
+      }
+    },
+    "heading_contrast": 5.9,
+    "palette_name": "09 地中海蓝白",
+    "palette_num": "09"
+  },
+  "10-medblue": {
+    "name": "10 MedBlue",
+    "schemes": {
+      "default": {
+        "name": "Default",
+        "settings": {
+          "background": "#FFFFFF",
+          "background_secondary": "#f5f5f5",
+          "background_gradient": "",
+          "text": "#6A8A9A",
+          "subtext": "#E0EDF0",
+          "heading_text": "#1A3A4A",
+          "button": "#1A6D8F",
+          "button_label": "#FFFFFF",
+          "outline_button_label": "#6A8A9A",
+          "button_hover": "#2087b2",
+          "button_text_hover": "#FFFFFF",
+          "price_sale": "#ff7101",
+          "price_regular": "#6A8A9A",
+          "form_field": "#f5f5f5",
+          "form_field_label": "#6A8A9A",
+          "tooltip": "#1A3A4A",
+          "tooltip_label": "#FFFFFF",
+          "border": "#E0EDF0"
+        }
+      },
+      "footer": {
+        "name": "Footer",
+        "settings": {
+          "background": "#f0f0f0",
+          "background_secondary": "#e9e9e9",
+          "background_gradient": "",
+          "text": "#5f7c8b",
+          "subtext": "#b1d2d9",
+          "heading_text": "#173443",
+          "button": "#1A6D8F",
+          "button_label": "#FFFFFF",
+          "outline_button_label": "#5f7c8b",
+          "button_hover": "#2087b2",
+          "button_text_hover": "#FFFFFF",
+          "price_sale": "#ff7101",
+          "price_regular": "#5f7c8b",
+          "form_field": "#e9e9e9",
+          "form_field_label": "#5f7c8b",
+          "tooltip": "#1A3A4A",
+          "tooltip_label": "#f0f0f0",
+          "border": "#b1d2d9"
+        }
+      },
+      "badge-hot": {
+        "name": "Badge Hot",
+        "settings": {
+          "background": "#9C27B0",
+          "text": "#FFFFFF",
+          "button": "#FFFFFF",
+          "button_label": "#9C27B0"
+        }
+      },
+      "badge-sale": {
+        "name": "Badge Sale",
+        "settings": {
+          "background": "#304FFE",
+          "text": "#FFFFFF",
+          "button": "#FFFFFF",
+          "button_label": "#304FFE"
+        }
+      }
+    },
+    "heading_contrast": 5.1,
+    "palette_name": "10 日式侘寂",
+    "palette_num": "10"
+  },
+  "11-muji": {
+    "name": "11 MUJI",
+    "schemes": {
+      "default": {
+        "name": "Default",
+        "settings": {
+          "background": "#F2ECE4",
+          "background_secondary": "#ece3d7",
+          "background_gradient": "",
+          "text": "#7A7068",
+          "subtext": "#E0D8CE",
+          "heading_text": "#2E2A25",
+          "button": "#8B7D6B",
+          "button_label": "#FFFFFF",
+          "outline_button_label": "#7A7068",
+          "button_hover": "#9a8d7c",
+          "button_text_hover": "#FFFFFF",
+          "price_sale": "#1E3A4D",
+          "price_regular": "#7A7068",
+          "form_field": "#ece3d7",
+          "form_field_label": "#7A7068",
+          "tooltip": "#2E2A25",
+          "tooltip_label": "#F2ECE4",
+          "border": "#E0D8CE"
+        }
+      },
+      "footer": {
+        "name": "Footer",
+        "settings": {
+          "background": "#e9dfd1",
+          "background_secondary": "#e5d9c8",
+          "background_gradient": "",
+          "text": "#6e655e",
+          "subtext": "#c7b9a6",
+          "heading_text": "#292621",
+          "button": "#8B7D6B",
+          "button_label": "#FFFFFF",
+          "outline_button_label": "#6e655e",
+          "button_hover": "#9a8d7c",
+          "button_text_hover": "#FFFFFF",
+          "price_sale": "#1E3A4D",
+          "price_regular": "#6e655e",
+          "form_field": "#e5d9c8",
+          "form_field_label": "#6e655e",
+          "tooltip": "#2E2A25",
+          "tooltip_label": "#e9dfd1",
+          "border": "#c7b9a6"
+        }
+      },
+      "badge-hot": {
+        "name": "Badge Hot",
+        "settings": {
+          "background": "#9C27B0",
+          "text": "#FFFFFF",
+          "button": "#FFFFFF",
+          "button_label": "#9C27B0"
+        }
+      },
+      "badge-sale": {
+        "name": "Badge Sale",
+        "settings": {
+          "background": "#304FFE",
+          "text": "#FFFFFF",
+          "button": "#FFFFFF",
+          "button_label": "#304FFE"
+        }
+      }
+    },
+    "heading_contrast": 5.6,
+    "palette_name": "11 沙漠日落",
+    "palette_num": "11"
+  },
+  "12-desert": {
+    "name": "12 Desert",
+    "schemes": {
+      "default": {
+        "name": "Default",
+        "settings": {
+          "background": "#F5E6D3",
+          "background_secondary": "#f2dec4",
+          "background_gradient": "",
+          "text": "#8B6B4A",
+          "subtext": "#E5D0BA",
+          "heading_text": "#3D2B1F",
+          "button": "#D87C4A",
+          "button_label": "#FFFFFF",
+          "outline_button_label": "#8B6B4A",
+          "button_hover": "#dd8c60",
+          "button_text_hover": "#FFFFFF",
+          "price_sale": "#345446",
+          "price_regular": "#8B6B4A",
+          "form_field": "#f2dec4",
+          "form_field_label": "#8B6B4A",
+          "tooltip": "#3D2B1F",
+          "tooltip_label": "#F5E6D3",
+          "border": "#E5D0BA"
+        }
+      },
+      "footer": {
+        "name": "Footer",
+        "settings": {
+          "background": "#f0d9bd",
+          "background_secondary": "#eed3b3",
+          "background_gradient": "",
+          "text": "#7d6043",
+          "subtext": "#d4b18d",
+          "heading_text": "#37271c",
+          "button": "#D87C4A",
+          "button_label": "#FFFFFF",
+          "outline_button_label": "#7d6043",
+          "button_hover": "#dd8c60",
+          "button_text_hover": "#FFFFFF",
+          "price_sale": "#345446",
+          "price_regular": "#7d6043",
+          "form_field": "#eed3b3",
+          "form_field_label": "#7d6043",
+          "tooltip": "#3D2B1F",
+          "tooltip_label": "#f0d9bd",
+          "border": "#d4b18d"
+        }
+      },
+      "badge-hot": {
+        "name": "Badge Hot",
+        "settings": {
+          "background": "#9C27B0",
+          "text": "#FFFFFF",
+          "button": "#FFFFFF",
+          "button_label": "#9C27B0"
+        }
+      },
+      "badge-sale": {
+        "name": "Badge Sale",
+        "settings": {
+          "background": "#304FFE",
+          "text": "#FFFFFF",
+          "button": "#FFFFFF",
+          "button_label": "#304FFE"
+        }
+      }
+    },
+    "heading_contrast": 4.9,
+    "palette_name": "12 冰岛极光",
+    "palette_num": "12"
+  },
+  "13-iceland": {
+    "name": "13 Iceland",
+    "schemes": {
+      "default": {
+        "name": "Default",
+        "settings": {
+          "background": "#E8F0F2",
+          "background_secondary": "#dce8eb",
+          "background_gradient": "",
+          "text": "#6B8A92",
+          "subtext": "#D0E0E5",
+          "heading_text": "#1E3A42",
+          "button": "#3B6E8B",
+          "button_label": "#FFFFFF",
+          "outline_button_label": "#6B8A92",
+          "button_hover": "#4683a5",
+          "button_text_hover": "#FFFFFF",
+          "price_sale": "#4c6f5b",
+          "price_regular": "#6B8A92",
+          "form_field": "#dce8eb",
+          "form_field_label": "#6B8A92",
+          "tooltip": "#1E3A42",
+          "tooltip_label": "#E8F0F2",
+          "border": "#D0E0E5"
+        }
+      },
+      "footer": {
+        "name": "Footer",
+        "settings": {
+          "background": "#d6e4e8",
+          "background_secondary": "#cddee3",
+          "background_gradient": "",
+          "text": "#607c83",
+          "subtext": "#a6c4ce",
+          "heading_text": "#1b343b",
+          "button": "#3B6E8B",
+          "button_label": "#FFFFFF",
+          "outline_button_label": "#607c83",
+          "button_hover": "#4683a5",
+          "button_text_hover": "#FFFFFF",
+          "price_sale": "#4c6f5b",
+          "price_regular": "#607c83",
+          "form_field": "#cddee3",
+          "form_field_label": "#607c83",
+          "tooltip": "#1E3A42",
+          "tooltip_label": "#d6e4e8",
+          "border": "#a6c4ce"
+        }
+      },
+      "badge-hot": {
+        "name": "Badge Hot",
+        "settings": {
+          "background": "#9C27B0",
+          "text": "#FFFFFF",
+          "button": "#FFFFFF",
+          "button_label": "#9C27B0"
+        }
+      },
+      "badge-sale": {
+        "name": "Badge Sale",
+        "settings": {
+          "background": "#304FFE",
+          "text": "#FFFFFF",
+          "button": "#FFFFFF",
+          "button_label": "#304FFE"
+        }
+      }
+    },
+    "heading_contrast": 4.7,
+    "palette_name": "13 孟菲斯",
+    "palette_num": "13"
+  },
+  "14-memphis": {
+    "name": "14 Memphis",
+    "schemes": {
+      "default": {
+        "name": "Default",
+        "settings": {
+          "background": "#FFFFFF",
+          "background_secondary": "#f5f5f5",
+          "background_gradient": "",
+          "text": "#666666",
+          "subtext": "#F0F0F0",
+          "heading_text": "#1A1A1A",
+          "button": "#FF69B4",
+          "button_label": "#0A0A0A",
+          "outline_button_label": "#666666",
+          "button_hover": "#ff7bbd",
+          "button_text_hover": "#0A0A0A",
+          "price_sale": "#d6a700",
+          "price_regular": "#666666",
+          "form_field": "#f5f5f5",
+          "form_field_label": "#666666",
+          "tooltip": "#1A1A1A",
+          "tooltip_label": "#FFFFFF",
+          "border": "#F0F0F0"
+        }
+      },
+      "footer": {
+        "name": "Footer",
+        "settings": {
+          "background": "#f0f0f0",
+          "background_secondary": "#e9e9e9",
+          "background_gradient": "",
+          "text": "#5c5c5c",
+          "subtext": "#cccccc",
+          "heading_text": "#171717",
+          "button": "#FF69B4",
+          "button_label": "#0A0A0A",
+          "outline_button_label": "#5c5c5c",
+          "button_hover": "#ff7bbd",
+          "button_text_hover": "#0A0A0A",
+          "price_sale": "#d6a700",
+          "price_regular": "#5c5c5c",
+          "form_field": "#e9e9e9",
+          "form_field_label": "#5c5c5c",
+          "tooltip": "#1A1A1A",
+          "tooltip_label": "#f0f0f0",
+          "border": "#cccccc"
+        }
+      },
+      "badge-hot": {
+        "name": "Badge Hot",
+        "settings": {
+          "background": "#9C27B0",
+          "text": "#FFFFFF",
+          "button": "#FFFFFF",
+          "button_label": "#9C27B0"
+        }
+      },
+      "badge-sale": {
+        "name": "Badge Sale",
+        "settings": {
+          "background": "#304FFE",
+          "text": "#FFFFFF",
+          "button": "#FFFFFF",
+          "button_label": "#304FFE"
+        }
+      }
+    },
+    "heading_contrast": 9.8,
+    "palette_name": "14 马卡龙甜点",
+    "palette_num": "14"
+  },
+  "15-macaron": {
+    "name": "15 Macaron",
+    "schemes": {
+      "default": {
+        "name": "Default",
+        "settings": {
+          "background": "#FFF9F9",
+          "background_secondary": "#ffe5e5",
+          "background_gradient": "",
+          "text": "#9A8A93",
+          "subtext": "#F0E5EA",
+          "heading_text": "#4A2E3B",
+          "button": "#B5EAD7",
+          "button_label": "#0A0A0A",
+          "outline_button_label": "#9A8A93",
+          "button_hover": "#beeddc",
+          "button_text_hover": "#0A0A0A",
+          "price_sale": "#ff5246",
+          "price_regular": "#9A8A93",
+          "form_field": "#ffe5e5",
+          "form_field_label": "#9A8A93",
+          "tooltip": "#4A2E3B",
+          "tooltip_label": "#FFF9F9",
+          "border": "#F0E5EA"
+        }
+      },
+      "footer": {
+        "name": "Footer",
+        "settings": {
+          "background": "#ffdbdb",
+          "background_secondary": "#ffcdcd",
+          "background_gradient": "",
+          "text": "#8c7a85",
+          "subtext": "#d6b8c6",
+          "heading_text": "#432935",
+          "button": "#B5EAD7",
+          "button_label": "#0A0A0A",
+          "outline_button_label": "#8c7a85",
+          "button_hover": "#beeddc",
+          "button_text_hover": "#0A0A0A",
+          "price_sale": "#ff5246",
+          "price_regular": "#8c7a85",
+          "form_field": "#ffcdcd",
+          "form_field_label": "#8c7a85",
+          "tooltip": "#4A2E3B",
+          "tooltip_label": "#ffdbdb",
+          "border": "#d6b8c6"
+        }
+      },
+      "badge-hot": {
+        "name": "Badge Hot",
+        "settings": {
+          "background": "#9C27B0",
+          "text": "#FFFFFF",
+          "button": "#FFFFFF",
+          "button_label": "#9C27B0"
+        }
+      },
+      "badge-sale": {
+        "name": "Badge Sale",
+        "settings": {
+          "background": "#304FFE",
+          "text": "#FFFFFF",
+          "button": "#FFFFFF",
+          "button_label": "#304FFE"
+        }
+      }
+    },
+    "heading_contrast": 4.5,
+    "palette_name": "15 游牧民族",
+    "palette_num": "15"
+  },
+  "16-nomad": {
+    "name": "16 Nomad",
+    "schemes": {
+      "default": {
+        "name": "Default",
+        "settings": {
+          "background": "#E8DCC6",
+          "background_secondary": "#e3d4ba",
+          "background_gradient": "",
+          "text": "#7A5A3A",
+          "subtext": "#D8C8B0",
+          "heading_text": "#3A2218",
+          "button": "#B85C38",
+          "button_label": "#FFFFFF",
+          "outline_button_label": "#7A5A3A",
+          "button_hover": "#c86c49",
+          "button_text_hover": "#FFFFFF",
+          "price_sale": "#b89110",
+          "price_regular": "#7A5A3A",
+          "form_field": "#e3d4ba",
+          "form_field_label": "#7A5A3A",
+          "tooltip": "#3A2218",
+          "tooltip_label": "#E8DCC6",
+          "border": "#D8C8B0"
+        }
+      },
+      "footer": {
+        "name": "Footer",
+        "settings": {
+          "background": "#e1d1b4",
+          "background_secondary": "#deccab",
+          "background_gradient": "",
+          "text": "#6e5134",
+          "subtext": "#c5ad89",
+          "heading_text": "#341f16",
+          "button": "#B85C38",
+          "button_label": "#FFFFFF",
+          "outline_button_label": "#6e5134",
+          "button_hover": "#c86c49",
+          "button_text_hover": "#FFFFFF",
+          "price_sale": "#b89110",
+          "price_regular": "#6e5134",
+          "form_field": "#deccab",
+          "form_field_label": "#6e5134",
+          "tooltip": "#3A2218",
+          "tooltip_label": "#e1d1b4",
+          "border": "#c5ad89"
+        }
+      },
+      "badge-hot": {
+        "name": "Badge Hot",
+        "settings": {
+          "background": "#9C27B0",
+          "text": "#FFFFFF",
+          "button": "#FFFFFF",
+          "button_label": "#9C27B0"
+        }
+      },
+      "badge-sale": {
+        "name": "Badge Sale",
+        "settings": {
+          "background": "#304FFE",
+          "text": "#FFFFFF",
+          "button": "#FFFFFF",
+          "button_label": "#304FFE"
+        }
+      }
+    },
+    "heading_contrast": 5.5,
+    "palette_name": "16 极地冻原",
+    "palette_num": "16"
+  },
+  "17-razer": {
+    "name": "17 Razer",
+    "schemes": {
+      "default": {
+        "name": "Default",
+        "settings": {
+          "background": "#0D0D0D",
+          "background_secondary": "#202020",
+          "background_gradient": "",
+          "text": "#A0A0C0",
+          "subtext": "#2A2A2A",
+          "heading_text": "#E0E0E0",
+          "button": "#7B2F9D",
+          "button_label": "#FFFFFF",
+          "outline_button_label": "#A0A0C0",
+          "button_hover": "#9137b9",
+          "button_text_hover": "#FFFFFF",
+          "price_sale": "#FF3366",
+          "price_regular": "#A0A0C0",
+          "form_field": "#202020",
+          "form_field_label": "#A0A0C0",
+          "tooltip": "#E0E0E0",
+          "tooltip_label": "#0D0D0D",
+          "border": "#2A2A2A"
+        }
+      },
+      "footer": {
+        "name": "Footer",
+        "settings": {
+          "background": "#080808",
+          "background_secondary": "#171717",
+          "background_gradient": "",
+          "text": "#6b6b9d",
+          "subtext": "#242424",
+          "heading_text": "#e2e2e2",
+          "button": "#7B2F9D",
+          "button_label": "#FFFFFF",
+          "outline_button_label": "#6b6b9d",
+          "button_hover": "#9137b9",
+          "button_text_hover": "#FFFFFF",
+          "price_sale": "#FF3366",
+          "price_regular": "#6b6b9d",
+          "form_field": "#171717",
+          "form_field_label": "#6b6b9d",
+          "tooltip": "#E0E0E0",
+          "tooltip_label": "#080808",
+          "border": "#242424"
+        }
+      },
+      "badge-hot": {
+        "name": "Badge Hot",
+        "settings": {
+          "background": "#FFD600",
+          "text": "#0A0A0A",
+          "button": "#0A0A0A",
+          "button_label": "#FFD600"
+        }
+      },
+      "badge-sale": {
+        "name": "Badge Sale",
+        "settings": {
+          "background": "#FBC02D",
+          "text": "#0A0A0A",
+          "button": "#0A0A0A",
+          "button_label": "#FBC02D"
+        }
+      }
+    },
+    "heading_contrast": 17.2,
+    "palette_name": "17 南法薰衣草",
+    "palette_num": "17"
+  },
+  "18-cyberpunk": {
+    "name": "18 Cyberpunk",
+    "schemes": {
+      "default": {
+        "name": "Default",
+        "settings": {
+          "background": "#0B0E14",
+          "background_secondary": "#191f2d",
+          "background_gradient": "",
+          "text": "#A0A0A0",
+          "subtext": "#1A1D24",
+          "heading_text": "#E0E0E0",
+          "button": "#FF007F",
+          "button_label": "#FFFFFF",
+          "outline_button_label": "#A0A0A0",
+          "button_hover": "#ff1f8e",
+          "button_text_hover": "#FFFFFF",
+          "price_sale": "#00F0FF",
+          "price_regular": "#A0A0A0",
+          "form_field": "#191f2d",
+          "form_field_label": "#A0A0A0",
+          "tooltip": "#E0E0E0",
+          "tooltip_label": "#0B0E14",
+          "border": "#1A1D24"
+        }
+      },
+      "footer": {
+        "name": "Footer",
+        "settings": {
+          "background": "#07080c",
+          "background_secondary": "#12141f",
+          "background_gradient": "",
+          "text": "#787878",
+          "subtext": "#16191f",
+          "heading_text": "#e2e2e2",
+          "button": "#FF007F",
+          "button_label": "#FFFFFF",
+          "outline_button_label": "#787878",
+          "button_hover": "#ff1f8e",
+          "button_text_hover": "#FFFFFF",
+          "price_sale": "#00F0FF",
+          "price_regular": "#787878",
+          "form_field": "#12141f",
+          "form_field_label": "#787878",
+          "tooltip": "#E0E0E0",
+          "tooltip_label": "#07080c",
+          "border": "#16191f"
+        }
+      },
+      "badge-hot": {
+        "name": "Badge Hot",
+        "settings": {
+          "background": "#FFD600",
+          "text": "#0A0A0A",
+          "button": "#0A0A0A",
+          "button_label": "#FFD600"
+        }
+      },
+      "badge-sale": {
+        "name": "Badge Sale",
+        "settings": {
+          "background": "#FBC02D",
+          "text": "#0A0A0A",
+          "button": "#0A0A0A",
+          "button_label": "#FBC02D"
+        }
+      }
+    },
+    "heading_contrast": 16.2,
+    "palette_name": "18 海盐柠檬",
+    "palette_num": "18"
+  },
+  "19-forest": {
+    "name": "19 Forest",
+    "schemes": {
+      "default": {
+        "name": "Default",
+        "settings": {
+          "background": "#1A3B2E",
+          "background_secondary": "#245340",
+          "background_gradient": "",
+          "text": "#8DAE8A",
+          "subtext": "#2A4B3E",
+          "heading_text": "#F0EDE4",
+          "button": "#D4C4A8",
+          "button_label": "#0A0A0A",
+          "outline_button_label": "#8DAE8A",
+          "button_hover": "#d9cbb2",
+          "button_text_hover": "#0A0A0A",
+          "price_sale": "#C69C6D",
+          "price_regular": "#8DAE8A",
+          "form_field": "#245340",
+          "form_field_label": "#8DAE8A",
+          "tooltip": "#F0EDE4",
+          "tooltip_label": "#1A3B2E",
+          "border": "#2A4B3E"
+        }
+      },
+      "footer": {
+        "name": "Footer",
+        "settings": {
+          "background": "#10231c",
+          "background_secondary": "#19362b",
+          "background_gradient": "",
+          "text": "#638a60",
+          "subtext": "#244035",
+          "heading_text": "#f1eee6",
+          "button": "#D4C4A8",
+          "button_label": "#0A0A0A",
+          "outline_button_label": "#638a60",
+          "button_hover": "#d9cbb2",
+          "button_text_hover": "#0A0A0A",
+          "price_sale": "#C69C6D",
+          "price_regular": "#638a60",
+          "form_field": "#19362b",
+          "form_field_label": "#638a60",
+          "tooltip": "#F0EDE4",
+          "tooltip_label": "#10231c",
+          "border": "#244035"
+        }
+      },
+      "badge-hot": {
+        "name": "Badge Hot",
+        "settings": {
+          "background": "#FFD600",
+          "text": "#0A0A0A",
+          "button": "#0A0A0A",
+          "button_label": "#FFD600"
+        }
+      },
+      "badge-sale": {
+        "name": "Badge Sale",
+        "settings": {
+          "background": "#FBC02D",
+          "text": "#0A0A0A",
+          "button": "#0A0A0A",
+          "button_label": "#FBC02D"
+        }
+      }
+    },
+    "heading_contrast": 5,
+    "palette_name": "19 日暮珊瑚",
+    "palette_num": "19"
+  },
+  "20-wajima": {
+    "name": "20 Wajima",
+    "schemes": {
+      "default": {
+        "name": "Default",
+        "settings": {
+          "background": "#2A1B1A",
+          "background_secondary": "#402928",
+          "background_gradient": "",
+          "text": "#C4A46C",
+          "subtext": "#3A2B2A",
+          "heading_text": "#E6D6B8",
+          "button": "#8B3A3A",
+          "button_label": "#FFFFFF",
+          "outline_button_label": "#C4A46C",
+          "button_hover": "#a64545",
+          "button_text_hover": "#FFFFFF",
+          "price_sale": "#B84C2C",
+          "price_regular": "#C4A46C",
+          "form_field": "#402928",
+          "form_field_label": "#C4A46C",
+          "tooltip": "#E6D6B8",
+          "tooltip_label": "#2A1B1A",
+          "border": "#3A2B2A"
+        }
+      },
+      "footer": {
+        "name": "Footer",
+        "settings": {
+          "background": "#191010",
+          "background_secondary": "#2a1b1b",
+          "background_gradient": "",
+          "text": "#a37f41",
+          "subtext": "#312524",
+          "heading_text": "#e8d9be",
+          "button": "#8B3A3A",
+          "button_label": "#FFFFFF",
+          "outline_button_label": "#a37f41",
+          "button_hover": "#a64545",
+          "button_text_hover": "#FFFFFF",
+          "price_sale": "#B84C2C",
+          "price_regular": "#a37f41",
+          "form_field": "#2a1b1b",
+          "form_field_label": "#a37f41",
+          "tooltip": "#E6D6B8",
+          "tooltip_label": "#191010",
+          "border": "#312524"
+        }
+      },
+      "badge-hot": {
+        "name": "Badge Hot",
+        "settings": {
+          "background": "#FFD600",
+          "text": "#0A0A0A",
+          "button": "#0A0A0A",
+          "button_label": "#FFD600"
+        }
+      },
+      "badge-sale": {
+        "name": "Badge Sale",
+        "settings": {
+          "background": "#FBC02D",
+          "text": "#0A0A0A",
+          "button": "#0A0A0A",
+          "button_label": "#FBC02D"
+        }
+      }
+    },
+    "heading_contrast": 6.9,
+    "palette_name": "20 樱花清酒",
+    "palette_num": "20"
+  },
+  "21-polar": {
+    "name": "21 Polar",
+    "schemes": {
+      "default": {
+        "name": "Default",
+        "settings": {
+          "background": "#F4F7FB",
+          "background_secondary": "#e5ecf6",
+          "background_gradient": "",
+          "text": "#6A7A8A",
+          "subtext": "#D8E2EB",
+          "heading_text": "#1E2D3A",
+          "button": "#2E5A88",
+          "button_label": "#FFFFFF",
+          "outline_button_label": "#6A7A8A",
+          "button_hover": "#386da5",
+          "button_text_hover": "#FFFFFF",
+          "price_sale": "#397e8e",
+          "price_regular": "#6A7A8A",
+          "form_field": "#e5ecf6",
+          "form_field_label": "#6A7A8A",
+          "tooltip": "#1E2D3A",
+          "tooltip_label": "#F4F7FB",
+          "border": "#D8E2EB"
+        }
+      },
+      "footer": {
+        "name": "Footer",
+        "settings": {
+          "background": "#dee7f3",
+          "background_secondary": "#d4e0ef",
+          "background_gradient": "",
+          "text": "#5f6e7c",
+          "subtext": "#abc1d4",
+          "heading_text": "#1b2834",
+          "button": "#2E5A88",
+          "button_label": "#FFFFFF",
+          "outline_button_label": "#5f6e7c",
+          "button_hover": "#386da5",
+          "button_text_hover": "#FFFFFF",
+          "price_sale": "#397e8e",
+          "price_regular": "#5f6e7c",
+          "form_field": "#d4e0ef",
+          "form_field_label": "#5f6e7c",
+          "tooltip": "#1E2D3A",
+          "tooltip_label": "#dee7f3",
+          "border": "#abc1d4"
+        }
+      },
+      "badge-hot": {
+        "name": "Badge Hot",
+        "settings": {
+          "background": "#9C27B0",
+          "text": "#FFFFFF",
+          "button": "#FFFFFF",
+          "button_label": "#9C27B0"
+        }
+      },
+      "badge-sale": {
+        "name": "Badge Sale",
+        "settings": {
+          "background": "#304FFE",
+          "text": "#FFFFFF",
+          "button": "#FFFFFF",
+          "button_label": "#304FFE"
+        }
+      }
+    },
+    "heading_contrast": 5.9,
+    "palette_name": "21 莫奈睡莲",
+    "palette_num": "21"
+  },
+  "22-lavender": {
+    "name": "22 Lavender",
+    "schemes": {
+      "default": {
+        "name": "Default",
+        "settings": {
+          "background": "#FDF8F0",
+          "background_secondary": "#fbf0df",
+          "background_gradient": "",
+          "text": "#8A7A6B",
+          "subtext": "#E8DED0",
+          "heading_text": "#3a2d22",
+          "button": "#7A6D9E",
+          "button_label": "#FFFFFF",
+          "outline_button_label": "#8A7A6B",
+          "button_hover": "#8a7faa",
+          "button_text_hover": "#FFFFFF",
+          "price_sale": "#f89b06",
+          "price_regular": "#8A7A6B",
+          "form_field": "#fbf0df",
+          "form_field_label": "#8A7A6B",
+          "tooltip": "#3a2d22",
+          "tooltip_label": "#FDF8F0",
+          "border": "#E8DED0"
+        }
+      },
+      "footer": {
+        "name": "Footer",
+        "settings": {
+          "background": "#faecd6",
+          "background_secondary": "#f8e6ca",
+          "background_gradient": "",
+          "text": "#7c6e60",
+          "subtext": "#d2bfa4",
+          "heading_text": "#34291f",
+          "button": "#7A6D9E",
+          "button_label": "#FFFFFF",
+          "outline_button_label": "#7c6e60",
+          "button_hover": "#8a7faa",
+          "button_text_hover": "#FFFFFF",
+          "price_sale": "#f89b06",
+          "price_regular": "#7c6e60",
+          "form_field": "#f8e6ca",
+          "form_field_label": "#7c6e60",
+          "tooltip": "#3a2d22",
+          "tooltip_label": "#faecd6",
+          "border": "#d2bfa4"
+        }
+      },
+      "badge-hot": {
+        "name": "Badge Hot",
+        "settings": {
+          "background": "#9C27B0",
+          "text": "#FFFFFF",
+          "button": "#FFFFFF",
+          "button_label": "#9C27B0"
+        }
+      },
+      "badge-sale": {
+        "name": "Badge Sale",
+        "settings": {
+          "background": "#304FFE",
+          "text": "#FFFFFF",
+          "button": "#FFFFFF",
+          "button_label": "#304FFE"
+        }
+      }
+    },
+    "heading_contrast": 4.1,
+    "palette_name": "22 南瓜香料",
+    "palette_num": "22"
+  },
+  "23-lemonsea": {
+    "name": "23 LemonSea",
+    "schemes": {
+      "default": {
+        "name": "Default",
+        "settings": {
+          "background": "#FFFFFF",
+          "background_secondary": "#f5f5f5",
+          "background_gradient": "",
+          "text": "#6A8A8A",
+          "subtext": "#E0F0F0",
+          "heading_text": "#1f3838",
+          "button": "#6DC4D1",
+          "button_label": "#0A0A0A",
+          "outline_button_label": "#6A8A8A",
+          "button_hover": "#7fcbd7",
+          "button_text_hover": "#0A0A0A",
+          "price_sale": "#ff6313",
+          "price_regular": "#6A8A8A",
+          "form_field": "#f5f5f5",
+          "form_field_label": "#6A8A8A",
+          "tooltip": "#1f3838",
+          "tooltip_label": "#FFFFFF",
+          "border": "#E0F0F0"
+        }
+      },
+      "footer": {
+        "name": "Footer",
+        "settings": {
+          "background": "#f0f0f0",
+          "background_secondary": "#e9e9e9",
+          "background_gradient": "",
+          "text": "#5f7c7c",
+          "subtext": "#b1d9d9",
+          "heading_text": "#1c3232",
+          "button": "#6DC4D1",
+          "button_label": "#0A0A0A",
+          "outline_button_label": "#5f7c7c",
+          "button_hover": "#7fcbd7",
+          "button_text_hover": "#0A0A0A",
+          "price_sale": "#ff6313",
+          "price_regular": "#5f7c7c",
+          "form_field": "#e9e9e9",
+          "form_field_label": "#5f7c7c",
+          "tooltip": "#1f3838",
+          "tooltip_label": "#f0f0f0",
+          "border": "#b1d9d9"
+        }
+      },
+      "badge-hot": {
+        "name": "Badge Hot",
+        "settings": {
+          "background": "#9C27B0",
+          "text": "#FFFFFF",
+          "button": "#FFFFFF",
+          "button_label": "#9C27B0"
+        }
+      },
+      "badge-sale": {
+        "name": "Badge Sale",
+        "settings": {
+          "background": "#304FFE",
+          "text": "#FFFFFF",
+          "button": "#FFFFFF",
+          "button_label": "#304FFE"
+        }
+      }
+    },
+    "heading_contrast": 4,
+    "palette_name": "23 薄荷莫吉托",
+    "palette_num": "23"
+  },
+  "24-coral": {
+    "name": "24 Coral",
+    "schemes": {
+      "default": {
+        "name": "Default",
+        "settings": {
+          "background": "#FFF5EB",
+          "background_secondary": "#ffebd7",
+          "background_gradient": "",
+          "text": "#9A7A6A",
+          "subtext": "#F0E0D5",
+          "heading_text": "#3E2C2A",
+          "button": "#E88070",
+          "button_label": "#0A0A0A",
+          "outline_button_label": "#9A7A6A",
+          "button_hover": "#eb8f81",
+          "button_text_hover": "#0A0A0A",
+          "price_sale": "#854836",
+          "price_regular": "#9A7A6A",
+          "form_field": "#ffebd7",
+          "form_field_label": "#9A7A6A",
+          "tooltip": "#3E2C2A",
+          "tooltip_label": "#FFF5EB",
+          "border": "#F0E0D5"
+        }
+      },
+      "footer": {
+        "name": "Footer",
+        "settings": {
+          "background": "#ffe6ce",
+          "background_secondary": "#ffdfc0",
+          "background_gradient": "",
+          "text": "#8b6e5f",
+          "subtext": "#debba3",
+          "heading_text": "#382826",
+          "button": "#E88070",
+          "button_label": "#0A0A0A",
+          "outline_button_label": "#8b6e5f",
+          "button_hover": "#eb8f81",
+          "button_text_hover": "#0A0A0A",
+          "price_sale": "#854836",
+          "price_regular": "#8b6e5f",
+          "form_field": "#ffdfc0",
+          "form_field_label": "#8b6e5f",
+          "tooltip": "#3E2C2A",
+          "tooltip_label": "#ffe6ce",
+          "border": "#debba3"
+        }
+      },
+      "badge-hot": {
+        "name": "Badge Hot",
+        "settings": {
+          "background": "#9C27B0",
+          "text": "#FFFFFF",
+          "button": "#FFFFFF",
+          "button_label": "#9C27B0"
+        }
+      },
+      "badge-sale": {
+        "name": "Badge Sale",
+        "settings": {
+          "background": "#304FFE",
+          "text": "#FFFFFF",
+          "button": "#FFFFFF",
+          "button_label": "#304FFE"
+        }
+      }
+    },
+    "heading_contrast": 5,
+    "palette_name": "24 蜜桃乌龙",
+    "palette_num": "24"
+  },
+  "25-sakura": {
+    "name": "25 Sakura",
+    "schemes": {
+      "default": {
+        "name": "Default",
+        "settings": {
+          "background": "#FDF7F5",
+          "background_secondary": "#faeae4",
+          "background_gradient": "",
+          "text": "#9A8A80",
+          "subtext": "#F0E5E0",
+          "heading_text": "#3a2925",
+          "button": "#E8A8B8",
+          "button_label": "#0A0A0A",
+          "outline_button_label": "#9A8A80",
+          "button_hover": "#ebb2c1",
+          "button_text_hover": "#0A0A0A",
+          "price_sale": "#d18c2a",
+          "price_regular": "#9A8A80",
+          "form_field": "#faeae4",
+          "form_field_label": "#9A8A80",
+          "tooltip": "#3a2925",
+          "tooltip_label": "#FDF7F5",
+          "border": "#F0E5E0"
+        }
+      },
+      "footer": {
+        "name": "Footer",
+        "settings": {
+          "background": "#f8e3dc",
+          "background_secondary": "#f6dad0",
+          "background_gradient": "",
+          "text": "#8d7c70",
+          "subtext": "#d9beb1",
+          "heading_text": "#342521",
+          "button": "#E8A8B8",
+          "button_label": "#0A0A0A",
+          "outline_button_label": "#8d7c70",
+          "button_hover": "#ebb2c1",
+          "button_text_hover": "#0A0A0A",
+          "price_sale": "#d18c2a",
+          "price_regular": "#8d7c70",
+          "form_field": "#f6dad0",
+          "form_field_label": "#8d7c70",
+          "tooltip": "#3a2925",
+          "tooltip_label": "#f8e3dc",
+          "border": "#d9beb1"
+        }
+      },
+      "badge-hot": {
+        "name": "Badge Hot",
+        "settings": {
+          "background": "#9C27B0",
+          "text": "#FFFFFF",
+          "button": "#FFFFFF",
+          "button_label": "#9C27B0"
+        }
+      },
+      "badge-sale": {
+        "name": "Badge Sale",
+        "settings": {
+          "background": "#304FFE",
+          "text": "#FFFFFF",
+          "button": "#FFFFFF",
+          "button_label": "#304FFE"
+        }
+      }
+    },
+    "heading_contrast": 4.2,
+    "palette_name": "25 钴蓝耀斑",
+    "palette_num": "25"
+  },
+  "26-monet": {
+    "name": "26 Monet",
+    "schemes": {
+      "default": {
+        "name": "Default",
+        "settings": {
+          "background": "#F2F0EA",
+          "background_secondary": "#ebe8de",
+          "background_gradient": "",
+          "text": "#7A8A82",
+          "subtext": "#E0DED8",
+          "heading_text": "#2b3632",
+          "button": "#6B8A7A",
+          "button_label": "#FFFFFF",
+          "outline_button_label": "#7A8A82",
+          "button_hover": "#7c998a",
+          "button_text_hover": "#FFFFFF",
+          "price_sale": "#a37a81",
+          "price_regular": "#7A8A82",
+          "form_field": "#ebe8de",
+          "form_field_label": "#7A8A82",
+          "tooltip": "#2b3632",
+          "tooltip_label": "#F2F0EA",
+          "border": "#E0DED8"
+        }
+      },
+      "footer": {
+        "name": "Footer",
+        "settings": {
+          "background": "#e7e3d8",
+          "background_secondary": "#e2ddd0",
+          "background_gradient": "",
+          "text": "#6e7c75",
+          "subtext": "#c3bfb3",
+          "heading_text": "#27312d",
+          "button": "#6B8A7A",
+          "button_label": "#FFFFFF",
+          "outline_button_label": "#6e7c75",
+          "button_hover": "#7c998a",
+          "button_text_hover": "#FFFFFF",
+          "price_sale": "#a37a81",
+          "price_regular": "#6e7c75",
+          "form_field": "#e2ddd0",
+          "form_field_label": "#6e7c75",
+          "tooltip": "#2b3632",
+          "tooltip_label": "#e7e3d8",
+          "border": "#c3bfb3"
+        }
+      },
+      "badge-hot": {
+        "name": "Badge Hot",
+        "settings": {
+          "background": "#9C27B0",
+          "text": "#FFFFFF",
+          "button": "#FFFFFF",
+          "button_label": "#9C27B0"
+        }
+      },
+      "badge-sale": {
+        "name": "Badge Sale",
+        "settings": {
+          "background": "#304FFE",
+          "text": "#FFFFFF",
+          "button": "#FFFFFF",
+          "button_label": "#304FFE"
+        }
+      }
+    },
+    "heading_contrast": 3.6,
+    "palette_name": "26 翡翠绿洲",
+    "palette_num": "26"
+  },
+  "27-pumpkin": {
+    "name": "27 Pumpkin",
+    "schemes": {
+      "default": {
+        "name": "Default",
+        "settings": {
+          "background": "#FFF8F0",
+          "background_secondary": "#ffefdc",
+          "background_gradient": "",
+          "text": "#9A7A5A",
+          "subtext": "#F0E0D0",
+          "heading_text": "#4A2E1B",
+          "button": "#E87A2E",
+          "button_label": "#FFFFFF",
+          "outline_button_label": "#9A7A5A",
+          "button_hover": "#eb8a47",
+          "button_text_hover": "#FFFFFF",
+          "price_sale": "#cd7a22",
+          "price_regular": "#9A7A5A",
+          "form_field": "#ffefdc",
+          "form_field_label": "#9A7A5A",
+          "tooltip": "#4A2E1B",
+          "tooltip_label": "#FFF8F0",
+          "border": "#F0E0D0"
+        }
+      },
+      "footer": {
+        "name": "Footer",
+        "settings": {
+          "background": "#ffead2",
+          "background_secondary": "#ffe3c4",
+          "background_gradient": "",
+          "text": "#8b6e51",
+          "subtext": "#e0be9d",
+          "heading_text": "#432918",
+          "button": "#E87A2E",
+          "button_label": "#FFFFFF",
+          "outline_button_label": "#8b6e51",
+          "button_hover": "#eb8a47",
+          "button_text_hover": "#FFFFFF",
+          "price_sale": "#cd7a22",
+          "price_regular": "#8b6e51",
+          "form_field": "#ffe3c4",
+          "form_field_label": "#8b6e51",
+          "tooltip": "#4A2E1B",
+          "tooltip_label": "#ffead2",
+          "border": "#e0be9d"
+        }
+      },
+      "badge-hot": {
+        "name": "Badge Hot",
+        "settings": {
+          "background": "#9C27B0",
+          "text": "#FFFFFF",
+          "button": "#FFFFFF",
+          "button_label": "#9C27B0"
+        }
+      },
+      "badge-sale": {
+        "name": "Badge Sale",
+        "settings": {
+          "background": "#304FFE",
+          "text": "#FFFFFF",
+          "button": "#FFFFFF",
+          "button_label": "#304FFE"
+        }
+      }
+    },
+    "heading_contrast": 4.8,
+    "palette_name": "27 紫薯芋泥",
+    "palette_num": "27"
+  },
+  "28-mojito": {
+    "name": "28 Mojito",
+    "schemes": {
+      "default": {
+        "name": "Default",
+        "settings": {
+          "background": "#F2FCF9",
+          "background_secondary": "#e2f8f2",
+          "background_gradient": "",
+          "text": "#5A8A8A",
+          "subtext": "#D8E8E5",
+          "heading_text": "#143a3a",
+          "button": "#2DAA9E",
+          "button_label": "#FFFFFF",
+          "outline_button_label": "#5A8A8A",
+          "button_hover": "#34c6b8",
+          "button_text_hover": "#FFFFFF",
+          "price_sale": "#99ed36",
+          "price_regular": "#5A8A8A",
+          "form_field": "#e2f8f2",
+          "form_field_label": "#5A8A8A",
+          "tooltip": "#143a3a",
+          "tooltip_label": "#F2FCF9",
+          "border": "#D8E8E5"
+        }
+      },
+      "footer": {
+        "name": "Footer",
+        "settings": {
+          "background": "#daf6ee",
+          "background_secondary": "#cff3e9",
+          "background_gradient": "",
+          "text": "#517c7c",
+          "subtext": "#aecfc9",
+          "heading_text": "#123434",
+          "button": "#2DAA9E",
+          "button_label": "#FFFFFF",
+          "outline_button_label": "#517c7c",
+          "button_hover": "#34c6b8",
+          "button_text_hover": "#FFFFFF",
+          "price_sale": "#99ed36",
+          "price_regular": "#517c7c",
+          "form_field": "#cff3e9",
+          "form_field_label": "#517c7c",
+          "tooltip": "#143a3a",
+          "tooltip_label": "#daf6ee",
+          "border": "#aecfc9"
+        }
+      },
+      "badge-hot": {
+        "name": "Badge Hot",
+        "settings": {
+          "background": "#9C27B0",
+          "text": "#FFFFFF",
+          "button": "#FFFFFF",
+          "button_label": "#9C27B0"
+        }
+      },
+      "badge-sale": {
+        "name": "Badge Sale",
+        "settings": {
+          "background": "#304FFE",
+          "text": "#FFFFFF",
+          "button": "#FFFFFF",
+          "button_label": "#304FFE"
+        }
+      }
+    },
+    "heading_contrast": 4.2,
+    "palette_name": "28 奢华黑金",
+    "palette_num": "28"
+  },
+  "29-peachoolong": {
+    "name": "29 PeachOolong",
+    "schemes": {
+      "default": {
+        "name": "Default",
+        "settings": {
+          "background": "#FFF8F0",
+          "background_secondary": "#ffefdc",
+          "background_gradient": "",
+          "text": "#9A7A5A",
+          "subtext": "#F0E0D0",
+          "heading_text": "#463220",
+          "button": "#F9A98E",
+          "button_label": "#0A0A0A",
+          "outline_button_label": "#9A7A5A",
+          "button_hover": "#fab39c",
+          "button_text_hover": "#0A0A0A",
+          "price_sale": "#bc7337",
+          "price_regular": "#9A7A5A",
+          "form_field": "#ffefdc",
+          "form_field_label": "#9A7A5A",
+          "tooltip": "#463220",
+          "tooltip_label": "#FFF8F0",
+          "border": "#F0E0D0"
+        }
+      },
+      "footer": {
+        "name": "Footer",
+        "settings": {
+          "background": "#ffead2",
+          "background_secondary": "#ffe3c4",
+          "background_gradient": "",
+          "text": "#8b6e51",
+          "subtext": "#e0be9d",
+          "heading_text": "#43301f",
+          "button": "#F9A98E",
+          "button_label": "#0A0A0A",
+          "outline_button_label": "#8b6e51",
+          "button_hover": "#fab39c",
+          "button_text_hover": "#0A0A0A",
+          "price_sale": "#bc7337",
+          "price_regular": "#8b6e51",
+          "form_field": "#ffe3c4",
+          "form_field_label": "#8b6e51",
+          "tooltip": "#463220",
+          "tooltip_label": "#ffead2",
+          "border": "#e0be9d"
+        }
+      },
+      "badge-hot": {
+        "name": "Badge Hot",
+        "settings": {
+          "background": "#9C27B0",
+          "text": "#FFFFFF",
+          "button": "#FFFFFF",
+          "button_label": "#9C27B0"
+        }
+      },
+      "badge-sale": {
+        "name": "Badge Sale",
+        "settings": {
+          "background": "#304FFE",
+          "text": "#FFFFFF",
+          "button": "#FFFFFF",
+          "button_label": "#304FFE"
+        }
+      }
+    },
+    "heading_contrast": 4.4,
+    "palette_name": "29 暗黑科技",
+    "palette_num": "29"
+  },
+  "30-cobalt": {
+    "name": "30 Cobalt",
+    "schemes": {
+      "default": {
+        "name": "Default",
+        "settings": {
+          "background": "#FFFFFF",
+          "background_secondary": "#f5f5f5",
+          "background_gradient": "",
+          "text": "#666666",
+          "subtext": "#E0E0E0",
+          "heading_text": "#1A1A1A",
+          "button": "#0055A4",
+          "button_label": "#FFFFFF",
+          "outline_button_label": "#666666",
+          "button_hover": "#006bce",
+          "button_text_hover": "#FFFFFF",
+          "price_sale": "#e73e00",
+          "price_regular": "#666666",
+          "form_field": "#f5f5f5",
+          "form_field_label": "#666666",
+          "tooltip": "#1A1A1A",
+          "tooltip_label": "#FFFFFF",
+          "border": "#E0E0E0"
+        }
+      },
+      "footer": {
+        "name": "Footer",
+        "settings": {
+          "background": "#f0f0f0",
+          "background_secondary": "#e9e9e9",
+          "background_gradient": "",
+          "text": "#5c5c5c",
+          "subtext": "#bebebe",
+          "heading_text": "#171717",
+          "button": "#0055A4",
+          "button_label": "#FFFFFF",
+          "outline_button_label": "#5c5c5c",
+          "button_hover": "#006bce",
+          "button_text_hover": "#FFFFFF",
+          "price_sale": "#e73e00",
+          "price_regular": "#5c5c5c",
+          "form_field": "#e9e9e9",
+          "form_field_label": "#5c5c5c",
+          "tooltip": "#1A1A1A",
+          "tooltip_label": "#f0f0f0",
+          "border": "#bebebe"
+        }
+      },
+      "badge-hot": {
+        "name": "Badge Hot",
+        "settings": {
+          "background": "#9C27B0",
+          "text": "#FFFFFF",
+          "button": "#FFFFFF",
+          "button_label": "#9C27B0"
+        }
+      },
+      "badge-sale": {
+        "name": "Badge Sale",
+        "settings": {
+          "background": "#304FFE",
+          "text": "#FFFFFF",
+          "button": "#FFFFFF",
+          "button_label": "#304FFE"
+        }
+      }
+    },
+    "heading_contrast": 9.8,
+    "palette_name": "30 赛博朋克",
+    "palette_num": "30"
+  },
+  "31-jade": {
+    "name": "31 Jade",
+    "schemes": {
+      "default": {
+        "name": "Default",
+        "settings": {
+          "background": "#F5F0E6",
+          "background_secondary": "#f0e8d8",
+          "background_gradient": "",
+          "text": "#6A8A7A",
+          "subtext": "#E0D8C8",
+          "heading_text": "#1E362C",
+          "button": "#006D5B",
+          "button_label": "#FFFFFF",
+          "outline_button_label": "#6A8A7A",
+          "button_hover": "#009d83",
+          "button_text_hover": "#FFFFFF",
+          "price_sale": "#b89110",
+          "price_regular": "#6A8A7A",
+          "form_field": "#f0e8d8",
+          "form_field_label": "#6A8A7A",
+          "tooltip": "#1E362C",
+          "tooltip_label": "#F5F0E6",
+          "border": "#E0D8C8"
+        }
+      },
+      "footer": {
+        "name": "Footer",
+        "settings": {
+          "background": "#ede4d2",
+          "background_secondary": "#e9dec8",
+          "background_gradient": "",
+          "text": "#5f7c6e",
+          "subtext": "#c9bb9f",
+          "heading_text": "#1b3128",
+          "button": "#006D5B",
+          "button_label": "#FFFFFF",
+          "outline_button_label": "#5f7c6e",
+          "button_hover": "#009d83",
+          "button_text_hover": "#FFFFFF",
+          "price_sale": "#b89110",
+          "price_regular": "#5f7c6e",
+          "form_field": "#e9dec8",
+          "form_field_label": "#5f7c6e",
+          "tooltip": "#1E362C",
+          "tooltip_label": "#ede4d2",
+          "border": "#c9bb9f"
+        }
+      },
+      "badge-hot": {
+        "name": "Badge Hot",
+        "settings": {
+          "background": "#9C27B0",
+          "text": "#FFFFFF",
+          "button": "#FFFFFF",
+          "button_label": "#9C27B0"
+        }
+      },
+      "badge-sale": {
+        "name": "Badge Sale",
+        "settings": {
+          "background": "#304FFE",
+          "text": "#FFFFFF",
+          "button": "#FFFFFF",
+          "button_label": "#304FFE"
+        }
+      }
+    },
+    "heading_contrast": 5.3,
+    "palette_name": "31 森林浴",
+    "palette_num": "31"
+  },
+  "32-taro": {
+    "name": "32 Taro",
+    "schemes": {
+      "default": {
+        "name": "Default",
+        "settings": {
+          "background": "#FDF8FC",
+          "background_secondary": "#f9e8f5",
+          "background_gradient": "",
+          "text": "#8A7A8A",
+          "subtext": "#EDE0EA",
+          "heading_text": "#3A2B3A",
+          "button": "#A881AF",
+          "button_label": "#FFFFFF",
+          "outline_button_label": "#8A7A8A",
+          "button_hover": "#b290b9",
+          "button_text_hover": "#FFFFFF",
+          "price_sale": "#f45e6d",
+          "price_regular": "#8A7A8A",
+          "form_field": "#f9e8f5",
+          "form_field_label": "#8A7A8A",
+          "tooltip": "#3A2B3A",
+          "tooltip_label": "#FDF8FC",
+          "border": "#EDE0EA"
+        }
+      },
+      "footer": {
+        "name": "Footer",
+        "settings": {
+          "background": "#f6e1f2",
+          "background_secondary": "#f3d6ed",
+          "background_gradient": "",
+          "text": "#7c6e7c",
+          "subtext": "#d4b4cc",
+          "heading_text": "#342734",
+          "button": "#A881AF",
+          "button_label": "#FFFFFF",
+          "outline_button_label": "#7c6e7c",
+          "button_hover": "#b290b9",
+          "button_text_hover": "#FFFFFF",
+          "price_sale": "#f45e6d",
+          "price_regular": "#7c6e7c",
+          "form_field": "#f3d6ed",
+          "form_field_label": "#7c6e7c",
+          "tooltip": "#3A2B3A",
+          "tooltip_label": "#f6e1f2",
+          "border": "#d4b4cc"
+        }
+      },
+      "badge-hot": {
+        "name": "Badge Hot",
+        "settings": {
+          "background": "#9C27B0",
+          "text": "#FFFFFF",
+          "button": "#FFFFFF",
+          "button_label": "#9C27B0"
+        }
+      },
+      "badge-sale": {
+        "name": "Badge Sale",
+        "settings": {
+          "background": "#304FFE",
+          "text": "#FFFFFF",
+          "button": "#FFFFFF",
+          "button_label": "#304FFE"
+        }
+      }
+    },
+    "heading_contrast": 5.1,
+    "palette_name": "32 和风传统",
+    "palette_num": "32"
+  },
+  "33-lava": {
+    "name": "33 Lava",
+    "schemes": {
+      "default": {
+        "name": "Default",
+        "settings": {
+          "background": "#1A1A1A",
+          "background_secondary": "#2c2c2c",
+          "background_gradient": "",
+          "text": "#A0A0A0",
+          "subtext": "#3A2A2A",
+          "heading_text": "#F2F2F2",
+          "button": "#FF3A00",
+          "button_label": "#FFFFFF",
+          "outline_button_label": "#A0A0A0",
+          "button_hover": "#ff521f",
+          "button_text_hover": "#FFFFFF",
+          "price_sale": "#FF8C42",
+          "price_regular": "#A0A0A0",
+          "form_field": "#2c2c2c",
+          "form_field_label": "#A0A0A0",
+          "tooltip": "#F2F2F2",
+          "tooltip_label": "#1A1A1A",
+          "border": "#3A2A2A"
+        }
+      },
+      "footer": {
+        "name": "Footer",
+        "settings": {
+          "background": "#101010",
+          "background_secondary": "#1e1e1e",
+          "background_gradient": "",
+          "text": "#787878",
+          "subtext": "#312424",
+          "heading_text": "#f3f3f3",
+          "button": "#FF3A00",
+          "button_label": "#FFFFFF",
+          "outline_button_label": "#787878",
+          "button_hover": "#ff521f",
+          "button_text_hover": "#FFFFFF",
+          "price_sale": "#FF8C42",
+          "price_regular": "#787878",
+          "form_field": "#1e1e1e",
+          "form_field_label": "#787878",
+          "tooltip": "#F2F2F2",
+          "tooltip_label": "#101010",
+          "border": "#312424"
+        }
+      },
+      "badge-hot": {
+        "name": "Badge Hot",
+        "settings": {
+          "background": "#FFD600",
+          "text": "#0A0A0A",
+          "button": "#0A0A0A",
+          "button_label": "#FFD600"
+        }
+      },
+      "badge-sale": {
+        "name": "Badge Sale",
+        "settings": {
+          "background": "#FBC02D",
+          "text": "#0A0A0A",
+          "button": "#0A0A0A",
+          "button_label": "#FBC02D"
+        }
+      }
+    },
+    "heading_contrast": 9.3,
+    "palette_name": "33 熔岩流",
+    "palette_num": "33"
+  },
+  "34-violet": {
+    "name": "34 Violet",
+    "schemes": {
+      "default": {
+        "name": "Default",
+        "settings": {
+          "background": "#1A0B2E",
+          "background_secondary": "#2b124b",
+          "background_gradient": "",
+          "text": "#B0A0C8",
+          "subtext": "#3A2A4A",
+          "heading_text": "#E8DFF5",
+          "button": "#9B59B6",
+          "button_label": "#FFFFFF",
+          "outline_button_label": "#B0A0C8",
+          "button_hover": "#a76dbf",
+          "button_text_hover": "#FFFFFF",
+          "price_sale": "#E8A2AF",
+          "price_regular": "#B0A0C8",
+          "form_field": "#2b124b",
+          "form_field_label": "#B0A0C8",
+          "tooltip": "#E8DFF5",
+          "tooltip_label": "#1A0B2E",
+          "border": "#3A2A4A"
+        }
+      },
+      "footer": {
+        "name": "Footer",
+        "settings": {
+          "background": "#10071c",
+          "background_secondary": "#1d0d33",
+          "background_gradient": "",
+          "text": "#8167a7",
+          "subtext": "#31243f",
+          "heading_text": "#eae2f6",
+          "button": "#9B59B6",
+          "button_label": "#FFFFFF",
+          "outline_button_label": "#8167a7",
+          "button_hover": "#a76dbf",
+          "button_text_hover": "#FFFFFF",
+          "price_sale": "#E8A2AF",
+          "price_regular": "#8167a7",
+          "form_field": "#1d0d33",
+          "form_field_label": "#8167a7",
+          "tooltip": "#E8DFF5",
+          "tooltip_label": "#10071c",
+          "border": "#31243f"
+        }
+      },
+      "badge-hot": {
+        "name": "Badge Hot",
+        "settings": {
+          "background": "#FFD600",
+          "text": "#0A0A0A",
+          "button": "#0A0A0A",
+          "button_label": "#FFD600"
+        }
+      },
+      "badge-sale": {
+        "name": "Badge Sale",
+        "settings": {
+          "background": "#FBC02D",
+          "text": "#0A0A0A",
+          "button": "#0A0A0A",
+          "button_label": "#FBC02D"
+        }
+      }
+    },
+    "heading_contrast": 11.7,
+    "palette_name": "34 午夜紫罗兰",
+    "palette_num": "34"
+  },
+  "35-bluedigital": {
+    "name": "35 BlueDigital",
+    "schemes": {
+      "default": {
+        "name": "Default",
+        "settings": {
+          "background": "#0A1929",
+          "background_secondary": "#112b47",
+          "background_gradient": "",
+          "text": "#80B0D0",
+          "subtext": "#1A2A3A",
+          "heading_text": "#E3F2FD",
+          "button": "#1E88E5",
+          "button_label": "#FFFFFF",
+          "outline_button_label": "#80B0D0",
+          "button_hover": "#3996e8",
+          "button_text_hover": "#FFFFFF",
+          "price_sale": "#00ACC1",
+          "price_regular": "#80B0D0",
+          "form_field": "#112b47",
+          "form_field_label": "#80B0D0",
+          "tooltip": "#E3F2FD",
+          "tooltip_label": "#0A1929",
+          "border": "#1A2A3A"
+        }
+      },
+      "footer": {
+        "name": "Footer",
+        "settings": {
+          "background": "#060f19",
+          "background_secondary": "#0c1d30",
+          "background_gradient": "",
+          "text": "#448ab8",
+          "subtext": "#162431",
+          "heading_text": "#e5f3fd",
+          "button": "#1E88E5",
+          "button_label": "#FFFFFF",
+          "outline_button_label": "#448ab8",
+          "button_hover": "#3996e8",
+          "button_text_hover": "#FFFFFF",
+          "price_sale": "#00ACC1",
+          "price_regular": "#448ab8",
+          "form_field": "#0c1d30",
+          "form_field_label": "#448ab8",
+          "tooltip": "#E3F2FD",
+          "tooltip_label": "#060f19",
+          "border": "#162431"
+        }
+      },
+      "badge-hot": {
+        "name": "Badge Hot",
+        "settings": {
+          "background": "#FFD600",
+          "text": "#0A0A0A",
+          "button": "#0A0A0A",
+          "button_label": "#FFD600"
+        }
+      },
+      "badge-sale": {
+        "name": "Badge Sale",
+        "settings": {
+          "background": "#FBC02D",
+          "text": "#0A0A0A",
+          "button": "#0A0A0A",
+          "button_label": "#FBC02D"
+        }
+      }
+    },
+    "heading_contrast": 10.7,
+    "palette_name": "35 电子蓝调",
+    "palette_num": "35"
+  },
+  "36-jungle": {
+    "name": "36 Jungle",
+    "schemes": {
+      "default": {
+        "name": "Default",
+        "settings": {
+          "background": "#2E3B2C",
+          "background_secondary": "#3d4e3a",
+          "background_gradient": "",
+          "text": "#B0A890",
+          "subtext": "#3E4B3C",
+          "heading_text": "#f2eee5",
+          "button": "#5C6B4A",
+          "button_label": "#FFFFFF",
+          "outline_button_label": "#B0A890",
+          "button_hover": "#70825a",
+          "button_text_hover": "#FFFFFF",
+          "price_sale": "#995a1d",
+          "price_regular": "#B0A890",
+          "form_field": "#3d4e3a",
+          "form_field_label": "#B0A890",
+          "tooltip": "#f2eee5",
+          "tooltip_label": "#2E3B2C",
+          "border": "#3E4B3C"
+        }
+      },
+      "footer": {
+        "name": "Footer",
+        "settings": {
+          "background": "#1c231a",
+          "background_secondary": "#283225",
+          "background_gradient": "",
+          "text": "#8c8264",
+          "subtext": "#354033",
+          "heading_text": "#f3efe7",
+          "button": "#5C6B4A",
+          "button_label": "#FFFFFF",
+          "outline_button_label": "#8c8264",
+          "button_hover": "#70825a",
+          "button_text_hover": "#FFFFFF",
+          "price_sale": "#995a1d",
+          "price_regular": "#8c8264",
+          "form_field": "#283225",
+          "form_field_label": "#8c8264",
+          "tooltip": "#f2eee5",
+          "tooltip_label": "#1c231a",
+          "border": "#354033"
+        }
+      },
+      "badge-hot": {
+        "name": "Badge Hot",
+        "settings": {
+          "background": "#FFD600",
+          "text": "#0A0A0A",
+          "button": "#0A0A0A",
+          "button_label": "#FFD600"
+        }
+      },
+      "badge-sale": {
+        "name": "Badge Sale",
+        "settings": {
+          "background": "#FBC02D",
+          "text": "#0A0A0A",
+          "button": "#0A0A0A",
+          "button_label": "#FBC02D"
+        }
+      }
+    },
+    "heading_contrast": 4.2,
+    "palette_name": "36 丛林迷彩",
+    "palette_num": "36"
+  },
+  "37-rust": {
+    "name": "37 Rust",
+    "schemes": {
+      "default": {
+        "name": "Default",
+        "settings": {
+          "background": "#2A2928",
+          "background_secondary": "#3c3a39",
+          "background_gradient": "",
+          "text": "#B0A898",
+          "subtext": "#4A4038",
+          "heading_text": "#DFD6C9",
+          "button": "#B65F2E",
+          "button_label": "#FFFFFF",
+          "outline_button_label": "#B0A898",
+          "button_hover": "#cd6e39",
+          "button_text_hover": "#FFFFFF",
+          "price_sale": "#9E7B5C",
+          "price_regular": "#B0A898",
+          "form_field": "#3c3a39",
+          "form_field_label": "#B0A898",
+          "tooltip": "#DFD6C9",
+          "tooltip_label": "#2A2928",
+          "border": "#4A4038"
+        }
+      },
+      "footer": {
+        "name": "Footer",
+        "settings": {
+          "background": "#191918",
+          "background_secondary": "#272726",
+          "background_gradient": "",
+          "text": "#8b806b",
+          "subtext": "#3f3630",
+          "heading_text": "#e2d9cd",
+          "button": "#B65F2E",
+          "button_label": "#FFFFFF",
+          "outline_button_label": "#8b806b",
+          "button_hover": "#cd6e39",
+          "button_text_hover": "#FFFFFF",
+          "price_sale": "#9E7B5C",
+          "price_regular": "#8b806b",
+          "form_field": "#272726",
+          "form_field_label": "#8b806b",
+          "tooltip": "#DFD6C9",
+          "tooltip_label": "#191918",
+          "border": "#3f3630"
+        }
+      },
+      "badge-hot": {
+        "name": "Badge Hot",
+        "settings": {
+          "background": "#FFD600",
+          "text": "#0A0A0A",
+          "button": "#0A0A0A",
+          "button_label": "#FFD600"
+        }
+      },
+      "badge-sale": {
+        "name": "Badge Sale",
+        "settings": {
+          "background": "#FBC02D",
+          "text": "#0A0A0A",
+          "button": "#0A0A0A",
+          "button_label": "#FBC02D"
+        }
+      }
+    },
+    "heading_contrast": 5.2,
+    "palette_name": "37 锈蚀金属",
+    "palette_num": "37"
+  },
+  "38-pearl": {
+    "name": "38 Pearl",
+    "schemes": {
+      "default": {
+        "name": "Default",
+        "settings": {
+          "background": "#0E1C1F",
+          "background_secondary": "#1a3339",
+          "background_gradient": "",
+          "text": "#9A9890",
+          "subtext": "#2E3C3F",
+          "heading_text": "#D5CFC4",
+          "button": "#C6B89A",
+          "button_label": "#0A0A0A",
+          "outline_button_label": "#9A9890",
+          "button_hover": "#cdc1a6",
+          "button_text_hover": "#0A0A0A",
+          "price_sale": "#E8E0D5",
+          "price_regular": "#9A9890",
+          "form_field": "#1a3339",
+          "form_field_label": "#9A9890",
+          "tooltip": "#D5CFC4",
+          "tooltip_label": "#0E1C1F",
+          "border": "#2E3C3F"
+        }
+      },
+      "footer": {
+        "name": "Footer",
+        "settings": {
+          "background": "#081113",
+          "background_secondary": "#112327",
+          "background_gradient": "",
+          "text": "#75736a",
+          "subtext": "#273336",
+          "heading_text": "#d8d3c9",
+          "button": "#C6B89A",
+          "button_label": "#0A0A0A",
+          "outline_button_label": "#75736a",
+          "button_hover": "#cdc1a6",
+          "button_text_hover": "#0A0A0A",
+          "price_sale": "#E8E0D5",
+          "price_regular": "#75736a",
+          "form_field": "#112327",
+          "form_field_label": "#75736a",
+          "tooltip": "#D5CFC4",
+          "tooltip_label": "#081113",
+          "border": "#273336"
+        }
+      },
+      "badge-hot": {
+        "name": "Badge Hot",
+        "settings": {
+          "background": "#FFD600",
+          "text": "#0A0A0A",
+          "button": "#0A0A0A",
+          "button_label": "#FFD600"
+        }
+      },
+      "badge-sale": {
+        "name": "Badge Sale",
+        "settings": {
+          "background": "#FBC02D",
+          "text": "#0A0A0A",
+          "button": "#0A0A0A",
+          "button_label": "#FBC02D"
+        }
+      }
+    },
+    "heading_contrast": 8.6,
+    "palette_name": "38 深海珍珠",
+    "palette_num": "38"
+  },
+  "39-bordeaux": {
+    "name": "39 Bordeaux",
+    "schemes": {
+      "default": {
+        "name": "Default",
+        "settings": {
+          "background": "#21141C",
+          "background_secondary": "#38222f",
+          "background_gradient": "",
+          "text": "#A09080",
+          "subtext": "#3A2A32",
+          "heading_text": "#D4BCA8",
+          "button": "#722F37",
+          "button_label": "#FFFFFF",
+          "outline_button_label": "#A09080",
+          "button_hover": "#903b45",
+          "button_text_hover": "#FFFFFF",
+          "price_sale": "#8B6043",
+          "price_regular": "#A09080",
+          "form_field": "#38222f",
+          "form_field_label": "#A09080",
+          "tooltip": "#D4BCA8",
+          "tooltip_label": "#21141C",
+          "border": "#3A2A32"
+        }
+      },
+      "footer": {
+        "name": "Footer",
+        "settings": {
+          "background": "#140c11",
+          "background_secondary": "#261720",
+          "background_gradient": "",
+          "text": "#7c6c5c",
+          "subtext": "#31242b",
+          "heading_text": "#d7c1af",
+          "button": "#722F37",
+          "button_label": "#FFFFFF",
+          "outline_button_label": "#7c6c5c",
+          "button_hover": "#903b45",
+          "button_text_hover": "#FFFFFF",
+          "price_sale": "#8B6043",
+          "price_regular": "#7c6c5c",
+          "form_field": "#261720",
+          "form_field_label": "#7c6c5c",
+          "tooltip": "#D4BCA8",
+          "tooltip_label": "#140c11",
+          "border": "#31242b"
+        }
+      },
+      "badge-hot": {
+        "name": "Badge Hot",
+        "settings": {
+          "background": "#FFD600",
+          "text": "#0A0A0A",
+          "button": "#0A0A0A",
+          "button_label": "#FFD600"
+        }
+      },
+      "badge-sale": {
+        "name": "Badge Sale",
+        "settings": {
+          "background": "#FBC02D",
+          "text": "#0A0A0A",
+          "button": "#0A0A0A",
+          "button_label": "#FBC02D"
+        }
+      }
+    },
+    "heading_contrast": 7.8,
+    "palette_name": "39 波尔多红酒",
+    "palette_num": "39"
+  },
+  "40-gothic": {
+    "name": "40 Gothic",
+    "schemes": {
+      "default": {
+        "name": "Default",
+        "settings": {
+          "background": "#0F0F0F",
+          "background_secondary": "#222222",
+          "background_gradient": "",
+          "text": "#909090",
+          "subtext": "#2A2A2A",
+          "heading_text": "#D1D1D1",
+          "button": "#8B1A1A",
+          "button_label": "#FFFFFF",
+          "outline_button_label": "#909090",
+          "button_hover": "#ae2121",
+          "button_text_hover": "#FFFFFF",
+          "price_sale": "#A0A0A0",
+          "price_regular": "#909090",
+          "form_field": "#222222",
+          "form_field_label": "#909090",
+          "tooltip": "#D1D1D1",
+          "tooltip_label": "#0F0F0F",
+          "border": "#2A2A2A"
+        }
+      },
+      "footer": {
+        "name": "Footer",
+        "settings": {
+          "background": "#090909",
+          "background_secondary": "#181818",
+          "background_gradient": "",
+          "text": "#6c6c6c",
+          "subtext": "#242424",
+          "heading_text": "#d5d5d5",
+          "button": "#8B1A1A",
+          "button_label": "#FFFFFF",
+          "outline_button_label": "#6c6c6c",
+          "button_hover": "#ae2121",
+          "button_text_hover": "#FFFFFF",
+          "price_sale": "#A0A0A0",
+          "price_regular": "#6c6c6c",
+          "form_field": "#181818",
+          "form_field_label": "#6c6c6c",
+          "tooltip": "#D1D1D1",
+          "tooltip_label": "#090909",
+          "border": "#242424"
+        }
+      },
+      "badge-hot": {
+        "name": "Badge Hot",
+        "settings": {
+          "background": "#FFD600",
+          "text": "#0A0A0A",
+          "button": "#0A0A0A",
+          "button_label": "#FFD600"
+        }
+      },
+      "badge-sale": {
+        "name": "Badge Sale",
+        "settings": {
+          "background": "#FBC02D",
+          "text": "#0A0A0A",
+          "button": "#0A0A0A",
+          "button_label": "#FBC02D"
+        }
+      }
+    },
+    "heading_contrast": 13.9,
+    "palette_name": "40 哥特玫瑰",
+    "palette_num": "40"
+  }
+}

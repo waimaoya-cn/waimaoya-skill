@@ -1,0 +1,1012 @@
+{
+  "sections": {
+    "custom-code-zbePtrTYrw": {
+      "type": "custom-code",
+      "blocks": [],
+      "block_order": [],
+      "settings": {
+        "cardID": "custom-code-zbePtrTYrw",
+        "visibility": true,
+        "custom_css": ".f-header__menu .f-menu__item--parent .f-menu__link--main {  font-size: 14px;}\n.f-custom-content-section .f-product-option--content div {  width: 100%;}\n\n.f-custom-content-section select {  border-radius: 0;}\n\n.f-section__heading {  letter-spacing: 1.5px;}.f-product-card__title \n\n.f-product-card__name {  text-transform: uppercase;  letter-spacing: 1px;  font-size: 14px;}\n\n.f-custom-hero .f-hero__subtitle {  font-size: 16px;  letter-spacing: 1.5px;}\n\n.f-custom-hero .f-hero__title {  letter-spacing: 6px;  font-family: \"Futura\";}\n.f-richtext__subtitle,.f-hero__subtitle {  font-size: 16px;  letter-spacing: 1.5px;}.f-custom-hero-1 .f-hero__title {  letter-spacing: 4px;}.f-footer .f-footer--block-our_store .social-media-links {  margin: 40px -25px 0;}.f-footer .f-footer--block-our_store .social-media-links a {  padding: 0 15px;}.f-footer .f-footer--block-our_store .social-media-links svg path {  color: #000;}.f-footer--block-newsletter {  --color-border: 0,0,0;  border-radius: 0;}.f-custom-image-with-text .f-richtext__subtitle {  font-size: 12px;  line-height: 16px;}.f-custom-content__block .f-product-title {  text-transform: uppercase;  font-size: 30px;  line-height: 50px;  letter-spacing: 1.5px;}.f-custom-content__block .main-product__block-vendor {  font-size: 12px;  text-transform: uppercase;  letter-spacing: 0.5px;  color: #000;}.f-custom-content__block .f-product-option--label {  display: none;}.f-custom-hero-1 .f-hero__title {  font-family: \"Futura\";}@media (min-width: 768px) {  .f-custom-content-section  .f-custom-content__block-image {    flex: 1 1 0%;  }  .f-custom-content-section  .f-custom-content__block-product_form {    width: 40%;    max-width: 550px;  }}@media (min-width: 1024px) {  .f-custom-image-with-text .f-content-box__heading h3 {    font-size: 30px;    line-height: 50px;    letter-spacing: 1.5px;  }  .f-custom-hero-1 .f-hero__title {    font-size: 70px;  }  .f-custom-hero .f-hero__title {    margin-bottom: 40px;  }}@media (min-width: 1536px) {  .f-custom-hero .f-hero__title {    font-size: 70px;    line-height: 1.17;  }}@media (min-width: 1661px) {  .f-custom-hero .f-hero__title {    font-size: 100px;    line-height: 1.17;  }}@media (max-width: 767px) {  .f-custom-content__block .f-product-title {    font-size: 24px;  }  .f-custom-content-section .f-custom-content__wrapper {    flex-direction: column-reverse;  }  .f-custom-hero .f-hero__inner,  .f-custom-hero-1 .f-hero__inner {    justify-content: center;  }  .f-custom-hero .f-hero__inner .f-hero__content,  .f-custom-hero-1 .f-hero__inner .f-hero__content {    text-align: center;  }  .f-custom-hero    .f-hero__inner    .f-hero__content    .f-hero__subtitle,  .f-custom-hero-1    .f-hero__inner    .f-hero__content    .f-hero__subtitle {    font-size: 14px;  }  .f-custom-hero    .f-hero__inner    .f-hero__content    .f-hero__title,  .f-custom-hero-1    .f-hero__inner    .f-hero__content    .f-hero__title {    font-size: 36px;    line-height: 42px;  }  .f-custom-image-with-text .f-content-box__heading h3 {    font-size: 24px;    line-height: 42px;  }}"
+      },
+      "name": {
+        "text": "自定义CSS代码",
+        "lang_params": {
+          "en": "Custom css code",
+          "tw": "自定義CSS代碼"
+        }
+      }
+    },
+    "slider-GaSMg0nxAV": {
+      "type": "slider",
+      "blocks": {
+        "slider_item_1": {
+          "name": {
+            "text": "图片幻灯片",
+            "lang_params": {
+              "en": "Image slide",
+              "tw": "圖片幻燈片"
+            }
+          },
+          "type": "slider_item",
+          "settings": {
+            "background": {
+              "src": "https://demo.minimog.co/cdn/shop/files/1_dc58004c-fda0-4c0c-aa92-de61373b1928.jpg?v=1628328726&width=2000",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 2000,
+              "height": 938,
+              "ratio": "2.13",
+              "type": ""
+            },
+            "mb_background": {
+              "src": "https://demo.minimog.co/cdn/shop/files/mb1_29c875c6-0d81-46b6-9756-6812a0467e59.jpg?v=1628328907&width=1000",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 1000,
+              "height": 800,
+              "ratio": "1.25",
+              "type": ""
+            },
+            "content_in_container": false,
+            "content_position": "left middle",
+            "text_alignment": "left",
+            "text_size": "large",
+            "text_color": "black",
+            "subheading": {
+              "text": "New Arrivals",
+              "lang_params": []
+            },
+            "title": {
+              "text": "SHINE BRIGHT",
+              "lang_params": []
+            },
+            "description": {
+              "text": "",
+              "lang_params": []
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_text": {
+              "text": "Shop now",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--secondary",
+            "button_size": " ",
+            "second_button_text": {
+              "text": "",
+              "lang_params": []
+            },
+            "second_button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "second_button_style": "f-button--primary",
+            "second_button_size": " ",
+            "show_footer": false,
+            "footer_alignment": "end",
+            "footer_text": {
+              "text": "New Collection",
+              "lang_params": []
+            },
+            "footer_button": {
+              "text": "Shop Now",
+              "lang_params": []
+            },
+            "footer_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "enable_preload_image": null
+          }
+        }
+      },
+      "block_order": [
+        "slider_item_1"
+      ],
+      "settings": {
+        "cardID": "slider-GaSMg0nxAV",
+        "visibility": true,
+        "container": "w-full",
+        "slideshow_height": "adapt",
+        "show_overlay": false,
+        "dots_position": "right",
+        "dots_color": "dark",
+        "show_dots": true,
+        "show_arrows": false,
+        "autorotate": true,
+        "autorotate_speed": 5,
+        "use_content_above": false,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": "@media (min-width: 900px) {\n    h2.f-richtext__title {\n        font-size: 100px;\n        line-height: 1.17;\n    }\n}"
+      },
+      "name": {
+        "text": "幻灯片",
+        "lang_params": {
+          "en": "Slideshow",
+          "tw": "幻燈片"
+        }
+      }
+    },
+    "image-with-text-7RR0esx4PO": {
+      "type": "image-with-text",
+      "blocks": [],
+      "block_order": [],
+      "settings": {
+        "cardID": "image-with-text-7RR0esx4PO",
+        "visibility": true,
+        "heading": {
+          "text": "",
+          "lang_params": []
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "container": "container-fluid",
+        "color_scheme": null,
+        "item_gap": 100,
+        "item_gap_mobile": 30,
+        "layout": "left",
+        "image_column_size": "6",
+        "image_overlap": null,
+        "show_image_reverse": null,
+        "hover_effect": false,
+        "image_animation": "none",
+        "image": {
+          "src": "https://demo.minimog.co/cdn/shop/files/2_c110d9b7-6d21-4b12-8f8d-f9d6e7d74f81.jpg?v=1628328727&width=533",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": 533,
+          "height": 500,
+          "ratio": "1.07",
+          "type": ""
+        },
+        "link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "image_2": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "link_2": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "second_image_offset_top": 10,
+        "title": {
+          "text": "COME & EXPERIENCE THE MAGIC",
+          "lang_params": []
+        },
+        "sub_title": {
+          "text": "ABOUT POLKALITA",
+          "lang_params": []
+        },
+        "text": {
+          "text": "Polkalita, The Jewelry Store, has been committed to\nproviding our guests with stylish diamond, gemstone\nand fashion jewelry along with extensive industry expertise\nand exceptional customer service.",
+          "lang_params": []
+        },
+        "text_size": "medium",
+        "content_alignment": "left",
+        "button_label": {
+          "text": "Shop Collection",
+          "lang_params": { }
+        },
+        "button_link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "button_style": "f-button--primary",
+        "button_size": " ",
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "图文模块",
+        "lang_params": {
+          "en": "Image with text",
+          "tw": "圖文模塊"
+        }
+      }
+    },
+    "featured-collection-uPOUgVN3PB": {
+      "type": "featured-collection",
+      "blocks": [],
+      "block_order": [],
+      "settings": {
+        "cardID": "featured-collection-uPOUgVN3PB",
+        "visibility": true,
+        "heading": {
+          "text": "BLOOM FLORALS",
+          "lang_params": []
+        },
+        "heading_size": "h2",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "description": {
+          "text": "",
+          "lang_params": []
+        },
+        "header_alignment": "center",
+        "color_scheme": null,
+        "container": "container",
+        "collection": {
+          "section_item_type": "product_collection_products",
+          "section_item_param": {
+            "id": "",
+            "title": "",
+            "handle": ""
+          },
+          "section_item_data": ""
+        },
+        "show_countdown": false,
+        "countdown_end_date": null,
+        "product_to_show": 8,
+        "items_per_row": 4,
+        "item_gap": 30,
+        "pcard_layout": " ",
+        "pcard_image_ratio": " ",
+        "hide_title": false,
+        "enable_slider": false,
+        "show_pagination": false,
+        "show_navigation": false,
+        "show_button_on_header": null,
+        "show_button_on_bottom": null,
+        "button_text": {
+          "text": "Shop more",
+          "lang_params": []
+        },
+        "button_style": "f-button--primary",
+        "button_size": " ",
+        "mobile_disable_slider": false,
+        "use_scroll_mobile": true,
+        "item_gap_mobile": 16,
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "精选商品系列",
+        "lang_params": {
+          "en": "Featured collection",
+          "tw": "精選商品系列"
+        }
+      }
+    },
+    "image-with-text-2-YcYiYsGBVT": {
+      "type": "image-with-text-2",
+      "blocks": [],
+      "block_order": [],
+      "settings": {
+        "cardID": "image-with-text-2-YcYiYsGBVT",
+        "visibility": true,
+        "color_scheme": "default",
+        "container": "w-full",
+        "hero_size": "medium",
+        "show_overlay": false,
+        "image": {
+          "src": "https://cdn.shopify.com/s/files/1/0591/1350/4958/files/3_973e67f6-41fe-4cfe-884b-0d023e867aeb.jpg?v=1628328727&width=2000",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": 2000,
+          "height": 543,
+          "ratio": "3.68",
+          "type": ""
+        },
+        "image_link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "parallax": false,
+        "parallax_direction": "vertical",
+        "content_in_container": false,
+        "content_position": "right middle",
+        "text_alignment": "left",
+        "text_size": "medium",
+        "text_color": "black",
+        "title": {
+          "text": "CHAIN CHOKER",
+          "lang_params": []
+        },
+        "subtitle": {
+          "text": "THE ORIGINAL",
+          "lang_params": []
+        },
+        "text": {
+          "text": "",
+          "lang_params": []
+        },
+        "button_label": {
+          "text": "Shop now",
+          "lang_params": []
+        },
+        "button_link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "button_style": "f-button--secondary",
+        "button_size": " ",
+        "text_alignment_mobile": "center",
+        "mb_image": {
+          "src": "https://cdn.shopify.com/s/files/1/0591/1350/4958/files/mb2_78d81b46-9e0c-44a6-9033-c8f712959f7d.jpg?v=1628329052&width=1000",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": 1000,
+          "height": 667,
+          "ratio": "1.50",
+          "type": ""
+        },
+        "use_content_above": false,
+        "animations": "inherit",
+        "enable_bg_zoom_effect": true,
+        "custom_class": null,
+        "custom_css": "@media (min-width: 1024px) {\n    .f-hero__title {\n        font-size: 70px;\n    }\n}"
+      },
+      "name": {
+        "text": "图文叠加",
+        "lang_params": {
+          "en": "Image with text overlay",
+          "tw": "圖文疊加"
+        }
+      }
+    },
+    "featured-collection-8euzdherMe": {
+      "type": "featured-collection",
+      "blocks": [],
+      "block_order": [],
+      "settings": {
+        "cardID": "featured-collection-8euzdherMe",
+        "visibility": true,
+        "heading": {
+          "text": "BLOOM FLORALS",
+          "lang_params": []
+        },
+        "heading_size": "h2",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "description": {
+          "text": "",
+          "lang_params": []
+        },
+        "header_alignment": "center",
+        "color_scheme": null,
+        "container": "container",
+        "collection": {
+          "section_item_type": "product_collection_products",
+          "section_item_param": {
+            "id": "",
+            "title": "",
+            "handle": ""
+          },
+          "section_item_data": ""
+        },
+        "show_countdown": false,
+        "countdown_end_date": null,
+        "product_to_show": 8,
+        "items_per_row": 4,
+        "item_gap": 30,
+        "pcard_layout": " ",
+        "pcard_image_ratio": " ",
+        "hide_title": false,
+        "enable_slider": false,
+        "show_pagination": false,
+        "show_navigation": false,
+        "show_button_on_header": null,
+        "show_button_on_bottom": null,
+        "button_text": {
+          "text": "Shop more",
+          "lang_params": []
+        },
+        "button_style": "f-button--primary",
+        "button_size": " ",
+        "mobile_disable_slider": false,
+        "use_scroll_mobile": true,
+        "item_gap_mobile": 16,
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "精选商品系列",
+        "lang_params": {
+          "en": "Featured collection",
+          "tw": "精選商品系列"
+        }
+      }
+    },
+    "favorite-product-slider-ZAcA2duhVD": {
+      "type": "favorite-product-slider",
+      "blocks": [],
+      "block_order": [],
+      "settings": {
+        "cardID": "favorite-product-slider-ZAcA2duhVD",
+        "visibility": true,
+        "container": "container-fluid",
+        "color_scheme": null,
+        "featured_product": {
+          "section_item_type": "product",
+          "section_item_param": {
+            "id": "",
+            "title": "",
+            "img_url": ""
+          },
+          "section_item_data": ""
+        },
+        "heading": {
+          "text": "",
+          "lang_params": []
+        },
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "description": {
+          "text": "Use this text to share information about your brand with your customers. Describe a product, share announcements, or welcome customers to your store.",
+          "lang_params": []
+        },
+        "header_alignment": "center",
+        "text_color": "inherit",
+        "button_label": {
+          "text": "Shop now",
+          "lang_params": []
+        },
+        "button_link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "button_style": "f-button--secondary",
+        "button_size": " ",
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "推荐商品轮播",
+        "category": "",
+        "lang_params": {
+          "en": "Favorite product slider",
+          "tw": "推薦商品輪播"
+        }
+      }
+    },
+    "gallery-FrXjSB10sy": {
+      "type": "gallery",
+      "blocks": {
+        "image_1": {
+          "name": {
+            "text": "图片",
+            "lang_params": {
+              "en": "Image",
+              "tw": "圖片"
+            }
+          },
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "https://cdn.shopify.com/s/files/1/0591/1350/4958/files/ins-jewelry-1-min.jpg?v=1739257136&width=533",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 533,
+              "height": 533,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "link": {
+              "url_type": 2,
+              "url_value": "/collections/grid-4-columns",
+              "object_id": 58,
+              "object_title": "Grid 4 columns"
+            }
+          }
+        },
+        "image_2": {
+          "name": {
+            "text": "图片",
+            "lang_params": {
+              "en": "Image",
+              "tw": "圖片"
+            }
+          },
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "https://cdn.shopify.com/s/files/1/0591/1350/4958/files/ins-jewelry-2-min.jpg?v=1739257136&width=533",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 533,
+              "height": 533,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "link": {
+              "url_type": 3,
+              "url_value": "/products/wool-blend-coat",
+              "object_id": 2327,
+              "object_title": "Wool Blend Coat"
+            }
+          }
+        },
+        "image_3": {
+          "name": {
+            "text": "图片",
+            "lang_params": {
+              "en": "Image",
+              "tw": "圖片"
+            }
+          },
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "https://cdn.shopify.com/s/files/1/0591/1350/4958/files/ins-jewelry-3-min.jpg?v=1739257136&width=533",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 533,
+              "height": 532,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "link": {
+              "url_type": 3,
+              "url_value": "/products/the-utility-backpack-6srwmb5w",
+              "object_id": 2302,
+              "object_title": "The Utility Backpack"
+            }
+          }
+        },
+        "image_4": {
+          "name": {
+            "text": "图片",
+            "lang_params": {
+              "en": "Image",
+              "tw": "圖片"
+            }
+          },
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "https://cdn.shopify.com/s/files/1/0591/1350/4958/files/ins-jewelry-4-min.jpg?v=1739257136&width=533",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 533,
+              "height": 532,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "link": {
+              "url_type": 2,
+              "url_value": "/collections/filter-right-sidebar",
+              "object_id": 53,
+              "object_title": "Filter right sidebar"
+            }
+          }
+        },
+        "image_5": {
+          "name": {
+            "text": "图片",
+            "lang_params": {
+              "en": "Image",
+              "tw": "圖片"
+            }
+          },
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "https://cdn.shopify.com/s/files/1/0591/1350/4958/files/ins-jewelry-5-min.jpg?v=1739257136&width=533",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 533,
+              "height": 533,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "link": {
+              "url_type": 3,
+              "url_value": "/products/the-navy-short-bgj5mm3m",
+              "object_id": 2279,
+              "object_title": "The Navy Short"
+            }
+          }
+        }
+      },
+      "block_order": [
+        "image_1",
+        "image_2",
+        "image_3",
+        "image_4",
+        "image_5"
+      ],
+      "settings": {
+        "cardID": "gallery-FrXjSB10sy",
+        "visibility": true,
+        "heading": {
+          "text": "Follow us Instagram",
+          "lang_params": []
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "description": {
+          "text": "Tag  in your Instagram photos for a chance to be featured here.<br>\nFind more inspiration on <a href=\"#\">our Instagram.</a>",
+          "lang_params": []
+        },
+        "button_label": {
+          "text": "",
+          "lang_params": []
+        },
+        "button_link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "button_style": "f-button--primary",
+        "header_alignment": "center",
+        "container": "container-full",
+        "color_scheme": "default",
+        "color_scheme_content": "default",
+        "icon": "none",
+        "layout": "grid",
+        "grid_columns": 5,
+        "column_gap": 0,
+        "row_gap": 0,
+        "columns_mobile": "2",
+        "mobile_gap": 10,
+        "use_scroll_mobile": true,
+        "padding_top": 50,
+        "padding_bottom": 0,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "图库图片",
+        "lang_params": {
+          "en": "Gallery images",
+          "tw": "圖庫圖片"
+        }
+      }
+    },
+    "icon-box-JdFEwdn5GF": {
+      "type": "icon-box",
+      "blocks": {
+        "iconbox_1": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": "default",
+            "image": {
+              "src": "https://cdn.shopify.com/s/files/1/2348/0105/files/icon-collection-1.png?v=1708597061&width=165",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 180,
+              "height": 180,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "image_by_url": null,
+            "title": {
+              "text": "Free Shipping",
+              "lang_params": []
+            },
+            "description": {
+              "text": "Free Shipping for orders over £130",
+              "lang_params": []
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--primary",
+            "button_size": " "
+          }
+        },
+        "iconbox_2": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": "default",
+            "image": {
+              "src": "https://cdn.shopify.com/s/files/1/2348/0105/files/icon-collection-2.png?v=1708597115&width=165",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 240,
+              "height": 240,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "image_by_url": null,
+            "title": {
+              "text": "Money Guarantee",
+              "lang_params": []
+            },
+            "description": {
+              "text": "Within 30 days for an exchange.",
+              "lang_params": []
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        },
+        "iconbox_3": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": "default",
+            "image": {
+              "src": "https://cdn.shopify.com/s/files/1/2348/0105/files/icon-collection-3.png?v=1708597187&width=165",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 180,
+              "height": 180,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "image_by_url": null,
+            "title": {
+              "text": "Online Support",
+              "lang_params": []
+            },
+            "description": {
+              "text": "24 hours a day, 7 days a week",
+              "lang_params": []
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        },
+        "iconbox_qzQSlx": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": null,
+            "image": {
+              "src": "https://cdn.shopify.com/s/files/1/2348/0105/files/icon-collection-4.png?v=1708597782&width=165",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 240,
+              "height": 240,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "image_by_url": null,
+            "title": {
+              "text": "Flexible Payment",
+              "lang_params": []
+            },
+            "description": {
+              "text": "Pay with Multiple Credit Cards",
+              "lang_params": []
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        }
+      },
+      "block_order": [
+        "iconbox_1",
+        "iconbox_2",
+        "iconbox_3",
+        "iconbox_qzQSlx"
+      ],
+      "settings": {
+        "cardID": "icon-box-JdFEwdn5GF",
+        "visibility": true,
+        "container": "container-fluid",
+        "color_scheme": "default",
+        "heading": {
+          "text": "",
+          "lang_params": []
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "description": {
+          "text": "",
+          "lang_params": []
+        },
+        "header_alignment": "center",
+        "item_per_row": 4,
+        "item_gap": 30,
+        "item_gap_mobile": 10,
+        "pcard_image_ratio": "1/1",
+        "card_style": "horizontal",
+        "image_max_width": "60px",
+        "content_alignment": "start",
+        "hover_effect": "scaling-up",
+        "enable_slider": false,
+        "show_pagination": true,
+        "show_navigation": true,
+        "use_scroll_mobile": false,
+        "use_grid_column_mb": false,
+        "padding_top": 0,
+        "padding_bottom": 72,
+        "animations": "inherit",
+        "custom_class": "f-icon-box--small",
+        "custom_css": ".f-icon-box__icon {\n  margin-right: 12px;\n}\n.f-icon-box--small {\n  border-top-width: 0;\n}"
+      },
+      "name": {
+        "text": "特色促销",
+        "lang_params": {
+          "en": "Featured promotion",
+          "tw": "特色促銷"
+        }
+      }
+    }
+  },
+  "order": [
+    "custom-code-zbePtrTYrw",
+    "slider-GaSMg0nxAV",
+    "image-with-text-7RR0esx4PO",
+    "featured-collection-uPOUgVN3PB",
+    "image-with-text-2-YcYiYsGBVT",
+    "featured-collection-8euzdherMe",
+    "favorite-product-slider-ZAcA2duhVD",
+    "gallery-FrXjSB10sy",
+    "icon-box-JdFEwdn5GF"
+  ]
+}

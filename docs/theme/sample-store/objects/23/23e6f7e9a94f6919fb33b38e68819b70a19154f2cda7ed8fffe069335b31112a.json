@@ -1,0 +1,87 @@
+{
+  "sections": {
+    "page-header-RGjEQ9HIt1": {
+      "type": "page-header",
+      "blocks": [],
+      "block_order": [],
+      "settings": {
+        "cardID": "page-header-RGjEQ9HIt1",
+        "visibility": true,
+        "color_scheme": null,
+        "container": "container",
+        "layout": "inside",
+        "bg_image": {
+          "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/blog/4.webp",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": 2000,
+          "height": 1333,
+          "ratio": "1.50",
+          "type": ""
+        },
+        "image_position": "background",
+        "enable_parallax": false,
+        "show_overlay": true,
+        "parallax_direction": "vertical",
+        "use_custom_title": false,
+        "heading": {
+          "text": "",
+          "lang_params": []
+        },
+        "subheading": {
+          "text": "<p class=\"f-primary-color\">Power Your Future with Clean Energy</p>",
+          "lang_params": []
+        },
+        "text_alignment": "left",
+        "text_color": "white",
+        "upper_title": true,
+        "division_line": true,
+        "padding_top": 200,
+        "padding_bottom": 50,
+        "enable_bg_zoom_effect": true,
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "面包屑导航横幅",
+        "lang_params": {
+          "en": "Breadcrumb banner",
+          "tw": "麵包屑導航橫幅"
+        }
+      }
+    },
+    "main": {
+      "type": "main-blog-collection",
+      "blocks": [],
+      "block_order": [],
+      "settings": {
+        "container": "container-fluid",
+        "show_sidebar": false,
+        "layout": "right_column",
+        "view": "grid",
+        "blog_list": 12,
+        "show_item_per_row": 2,
+        "cardID": "main",
+        "visibility": true,
+        "show_item_num_per_page": 12,
+        "image_cropping": true,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "博客专辑",
+        "lang_params": {
+          "en": "Blog pages",
+          "tw": "部落格專輯"
+        }
+      }
+    }
+  },
+  "order": [
+    "page-header-RGjEQ9HIt1",
+    "main"
+  ]
+}

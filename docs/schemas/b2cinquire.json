@@ -1,0 +1,203 @@
+{
+  "module": "b2cinquire",
+  "label": "B2C商品询盘",
+  "apis": [
+    {
+      "id": "config-get",
+      "label": "B2C商品询盘-获取配置",
+      "method": "GET",
+      "path": "/api/skill/addons-b2cinquire/get",
+      "params": {},
+      "note": "获取B2C商品询盘配置(电话字段/详情页按钮显示)。B2C专属插件。先get再set。B2B返回10000025,未购插件返回10000014。",
+      "returns": "{ inquire_phone_status, is_show_add_to_cart, is_show_buy_it_now, is_show_inquire_now }；返回字段: code, message",
+      "params_query": {}
+    },
+    {
+      "id": "config-set",
+      "label": "B2C商品询盘-保存配置",
+      "method": "POST",
+      "path": "/api/skill/addons-b2cinquire/set",
+      "params": {
+        "inquire_phone_status": {
+          "type": "int",
+          "required": true,
+          "note": "询盘表单电话显示类型：`1` 必填，`2` 选填，`3` 隐藏（表单不显示电话输入框）"
+        },
+        "is_show_add_to_cart": {
+          "type": "int",
+          "required": true,
+          "note": "是否显示\"加入购物车\"按钮：`1` 显示，`2` 隐藏"
+        },
+        "is_show_buy_it_now": {
+          "type": "int",
+          "required": true,
+          "note": "是否显示\"立即购买\"按钮：`1` 显示，`2` 隐藏"
+        },
+        "is_show_inquire_now": {
+          "type": "int",
+          "required": true,
+          "note": "是否显示\"询价\"按钮：`1` 显示，`2` 隐藏"
+        }
+      },
+      "note": "4字段均必填；按字段更新，未提交字段保持原值（实测确认）。纯询盘模式:加购+立即购买设为2。",
+      "returns": "[object Object]；返回字段: code, message, data",
+      "params_query": {}
+    },
+    {
+      "id": "list",
+      "label": "B2C商品询盘-列表",
+      "method": "GET",
+      "path": "/api/skill/addons-b2cinquire/list",
+      "params": {},
+      "note": "is_deleted选填缺省2。remark为商家备注非顾客提交。多参数用--query。",
+      "returns": "{ list:[], total, pageSize, totalPage }；返回字段: code, message",
+      "params_query": {
+        "pageNum": {
+          "type": "int",
+          "required": false,
+          "note": "页码，从 1 开始"
+        },
+        "pageSize": {
+          "type": "int",
+          "required": false,
+          "note": "每页条数"
+        },
+        "status": {
+          "type": "int",
+          "required": false,
+          "note": "处理状态：`1` 未处理，`2` 已处理"
+        },
+        "is_deleted": {
+          "type": "int",
+          "required": false,
+          "note": "软删除筛选：`2` 获取正常询盘列表，`1` 获取回收站列表；缺省为 `2；选填，缺省2（官方/实测确认）；2=正常列表 1=回收站"
+        }
+      }
+    },
+    {
+      "id": "info",
+      "label": "B2C商品询盘-详细",
+      "method": "GET",
+      "path": "/api/skill/addons-b2cinquire/info",
+      "params": {},
+      "note": "单条详情含info(基础+products关联商品)与client_details(浏览器/IP/地域来源)。",
+      "returns": "{ info:{...,products:[]}, client_details:{...} }",
+      "params_query": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "询盘记录 ID，通过 [B2C商品询盘-列表](docs/b2cinquire/list.md) 获取"
+        }
+      }
+    },
+    {
+      "id": "save",
+      "label": "B2C商品询盘-保存",
+      "method": "POST",
+      "path": "/api/skill/addons-b2cinquire/save",
+      "params": {
+        "id": {
+          "type": "int",
+          "required": false,
+          "note": "询盘记录 ID。更新时传入，创建时不传或传空；更新时必填；创建不传或传空"
+        },
+        "product_ids": {
+          "type": "array",
+          "required": true,
+          "note": "询盘商品 ID 列表"
+        },
+        "customer_id": {
+          "type": "int",
+          "required": true,
+          "note": "顾客 ID"
+        },
+        "name": {
+          "type": "string",
+          "required": true,
+          "note": "顾客姓名"
+        },
+        "email": {
+          "type": "string",
+          "required": true,
+          "note": "顾客邮箱"
+        },
+        "phone": {
+          "type": "string",
+          "required": true,
+          "note": "顾客电话"
+        },
+        "message": {
+          "type": "string",
+          "required": true,
+          "note": "顾客留言信息"
+        },
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "处理状态：`1` 未处理，`2` 已处理"
+        },
+        "remark": {
+          "type": "string",
+          "required": false,
+          "note": "商家备注信息"
+        }
+      },
+      "note": "整条新增/编辑。传id更新，不传id新增。仅改状态用change-status(批量)。",
+      "returns": "保存后的最新询盘记录对象；返回字段: code, message",
+      "params_query": {}
+    },
+    {
+      "id": "change-status",
+      "label": "B2C商品询盘-更改状态",
+      "method": "POST",
+      "path": "/api/skill/addons-b2cinquire/change-status",
+      "params": {
+        "ids": {
+          "type": "array[int]",
+          "required": true,
+          "note": "询盘记录 ID 数组，通过 [B2C商品询盘-列表](docs/b2cinquire/list.md) 获取，支持批量"
+        },
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "处理状态：`1` 未处理，`2` 已处理"
+        }
+      },
+      "note": "批量更新处理状态。仅改状态用本接口,编辑其他字段用save。",
+      "returns": "[object Object]；返回字段: code, message, data",
+      "params_query": {}
+    },
+    {
+      "id": "soft-delete",
+      "label": "B2C商品询盘-软删除",
+      "method": "POST",
+      "path": "/api/skill/addons-b2cinquire/soft-delete",
+      "params": {
+        "ids": {
+          "type": "array[int]",
+          "required": true,
+          "note": "询盘记录 ID 数组，支持批量操作"
+        }
+      },
+      "note": "软删除=移入回收站(is_deleted 2->1),可恢复,非物理删除。回收站列表list传is_deleted=1。",
+      "returns": "[object Object]；返回字段: code, message, data",
+      "params_query": {}
+    },
+    {
+      "id": "recover",
+      "label": "B2C商品询盘-软删除-恢复",
+      "method": "POST",
+      "path": "/api/skill/addons-b2cinquire/recover",
+      "params": {
+        "ids": {
+          "type": "array[int]",
+          "required": true,
+          "note": "询盘记录 ID 数组，支持批量操作。通过 [B2C商品询盘-列表](docs/b2cinquire/list.md) 传 `is_deleted=1` 从回收站获取"
+        }
+      },
+      "note": "恢复=移出回收站(is_deleted 1->2)。仅回收站询盘可恢复。与soft-delete配对。",
+      "returns": "[object Object]；返回字段: code, message, data",
+      "params_query": {}
+    }
+  ]
+}

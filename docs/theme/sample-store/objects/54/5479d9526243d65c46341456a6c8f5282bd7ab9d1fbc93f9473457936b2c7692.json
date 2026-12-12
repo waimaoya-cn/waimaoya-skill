@@ -1,0 +1,2174 @@
+{
+  "sections": {
+    "slider-GaSMg0nxAV": {
+      "type": "slider",
+      "blocks": {
+        "video_slide_B60ndV": {
+          "name": {
+            "text": "视频幻灯片",
+            "lang_params": {
+              "en": "Video slide",
+              "tw": "視頻幻燈片"
+            }
+          },
+          "type": "video_slide",
+          "settings": {
+            "video": "https://cdn.shopify.com/videos/c/vp/db04a6993359402c894c0c72f917d378/db04a6993359402c894c0c72f917d378.HD-720p-3.0Mbps-24861637.mp4",
+            "mb_background": {
+              "src": "https://fashion.minimog.co/cdn/shop/files/preview_images/db04a6993359402c894c0c72f917d378.thumbnail.0000000000_800x.jpg?v=1708508900",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 800,
+              "height": 450,
+              "ratio": "1.78",
+              "type": ""
+            },
+            "content_in_container": false,
+            "content_position": "center middle",
+            "text_alignment": "center",
+            "text_size": "large",
+            "text_color": "white",
+            "subheading": {
+              "text": "video section",
+              "lang_params": []
+            },
+            "title": {
+              "text": "NEW CHAPTER",
+              "lang_params": []
+            },
+            "description": {
+              "text": "<p>Purposefully Designed. Consciously Crafted.</p>",
+              "lang_params": []
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_text": {
+              "text": "Shop now",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--white",
+            "button_size": "f-button--small",
+            "show_footer": false,
+            "footer_alignment": "end",
+            "footer_text": {
+              "text": "New Collection",
+              "lang_params": []
+            },
+            "footer_button": {
+              "text": "Shop Now",
+              "lang_params": []
+            },
+            "footer_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            }
+          }
+        }
+      },
+      "block_order": [
+        "video_slide_B60ndV"
+      ],
+      "settings": {
+        "cardID": "slider-GaSMg0nxAV",
+        "visibility": true,
+        "container": "w-full",
+        "slideshow_height": "fullscreen",
+        "show_overlay": false,
+        "dots_position": "right",
+        "dots_color": "dark",
+        "show_dots": true,
+        "show_arrows": false,
+        "autorotate": true,
+        "autorotate_speed": 5,
+        "use_content_above": true,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "幻灯片",
+        "lang_params": {
+          "en": "Slideshow",
+          "tw": "幻燈片"
+        }
+      }
+    },
+    "promotion-countdown-timer-aXKvdezzNg": {
+      "type": "promotion-countdown-timer",
+      "blocks": {
+        "text_1": {
+          "name": "Text",
+          "type": "text",
+          "settings": {
+            "text_alignment": "left",
+            "subheading": {
+              "text": "",
+              "lang_params": []
+            },
+            "heading": {
+              "text": "Annual Sale Event",
+              "lang_params": []
+            },
+            "heading_size": "h3",
+            "text": {
+              "text": "Get 20% OFF selected items. Limited time only.",
+              "lang_params": []
+            }
+          }
+        },
+        "countdown_2": {
+          "name": "Countdown timer",
+          "type": "countdown",
+          "settings": {
+            "text_alignment": "center",
+            "time": "2026-12-26 23:00:00"
+          }
+        },
+        "button_3": {
+          "name": "Button",
+          "type": "button",
+          "settings": {
+            "text_alignment": "right",
+            "button_label": "Shop The Sale",
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--secondary",
+            "button_size": " "
+          }
+        }
+      },
+      "block_order": [
+        "text_1",
+        "countdown_2",
+        "button_3"
+      ],
+      "settings": {
+        "cardID": "promotion-countdown-timer-aXKvdezzNg",
+        "visibility": true,
+        "container": "container-fluid",
+        "color_scheme": "badge-sale",
+        "background_in_container": false,
+        "padding_top": 50,
+        "padding_bottom": 60,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "促销倒计时器",
+        "lang_params": {
+          "en": "Promotion countdown timer",
+          "tw": "促銷倒數計時器"
+        }
+      }
+    },
+    "rich-text-MgVWWbAECO": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_1": {
+          "name": {
+            "text": "标题",
+            "lang_params": {
+              "en": "Heading",
+              "tw": "標題"
+            }
+          },
+          "type": "heading",
+          "settings": {
+            "heading": {
+              "text": "Fashion with a focus on green\nmaterials, ethical manufacturing\nand less-waste.",
+              "lang_params": []
+            },
+            "heading_size": "h2"
+          }
+        },
+        "text_2": {
+          "name": {
+            "text": "文本",
+            "lang_params": {
+              "en": "Text",
+              "tw": "文本"
+            }
+          },
+          "type": "text",
+          "settings": {
+            "text": {
+              "text": "The product idea",
+              "lang_params": []
+            }
+          }
+        },
+        "button_3": {
+          "name": {
+            "text": "按钮",
+            "lang_params": {
+              "en": "Button",
+              "tw": "按鈕"
+            }
+          },
+          "type": "button",
+          "settings": {
+            "button_label": {
+              "text": "View All Collection",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": 12,
+              "url_value": "/collections",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        }
+      },
+      "block_order": [
+        "text_2",
+        "heading_1",
+        "button_3"
+      ],
+      "settings": {
+        "cardID": "rich-text-MgVWWbAECO",
+        "visibility": true,
+        "container": "container",
+        "color_scheme": "default",
+        "content_alignment": "center",
+        "image_1": {
+          "src": "https://fashion.minimog.co/cdn/shop/files/richtext-1.webp?v=1708511779&width=360",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": 360,
+          "height": 416,
+          "ratio": "0.87",
+          "type": ""
+        },
+        "image_2": {
+          "src": "https://fashion.minimog.co/cdn/shop/files/richtext-2.webp?v=1708511779",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": 359,
+          "height": 415,
+          "ratio": "0.87",
+          "type": ""
+        },
+        "image_3": {
+          "src": "https://fashion.minimog.co/cdn/shop/files/richtext-3.webp?v=1708511779&width=360",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": 360,
+          "height": 413,
+          "ratio": "0.87",
+          "type": ""
+        },
+        "padding_top": 200,
+        "padding_bottom": 72,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ".f-section__subheading, .f-richtext__subtitle {\n  font-weight: 500;\n  font-size: 18px;\n}\n\n@media (max-width: 767px) {\n  .f-section-py {\n    --section-padding-top-mobile: 110px;\n    --section-padding-bottom-mobile: 100px;\n    margin: 48px 0;\n  }\n}\n\n@media (min-width: 1280px) {\n  .f-rich-text__image-2 {\n    bottom: 58%;\n  }\n}"
+      },
+      "name": {
+        "text": "富文本",
+        "lang_params": {
+          "en": "Rich text",
+          "tw": "富文本"
+        }
+      }
+    },
+    "lookbook-fLiPWd1j3q": {
+      "type": "lookbook",
+      "blocks": {
+        "shop-this-look_k2mWtn": {
+          "name": {
+            "text": "选购同款",
+            "lang_params": {
+              "en": "Shop this look",
+              "tw": "選購同款"
+            }
+          },
+          "type": "shop-this-look",
+          "settings": {
+            "color_scheme": "default",
+            "image": {
+              "src": "https://fashion.minimog.co/cdn/shop/files/47871727_3de7dbad-dc86-4fbc-b422-efdf30d6ff3a.webp?v=1708657827&width=2000&width=384&height=480&scale=2",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 360,
+              "height": 480,
+              "ratio": 0.75,
+              "type": "image/jpeg"
+            },
+            "title_text": {
+              "text": "",
+              "lang_params": { }
+            },
+            "title_size": "m:text-base",
+            "text_alignment": "center",
+            "title_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "Shop this look",
+              "lang_params": { }
+            },
+            "product_item_1": {
+              "section_item_type": "product",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            },
+            "product_item_2": {
+              "section_item_type": "product",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            },
+            "product_item_3": {
+              "section_item_type": "product",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            }
+          }
+        },
+        "shop-this-look_lCE3io": {
+          "name": {
+            "text": "选购同款",
+            "lang_params": {
+              "en": "Shop this look",
+              "tw": "選購同款"
+            }
+          },
+          "type": "shop-this-look",
+          "settings": {
+            "color_scheme": "default",
+            "image": {
+              "src": "https://fashion.minimog.co/cdn/shop/files/women-bomber-min.jpg?v=1709281981&width=2000&width=907&height=1200&scale=2",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 907,
+              "height": 1200,
+              "ratio": 0.7558,
+              "type": "image/jpeg"
+            },
+            "title_text": {
+              "text": "",
+              "lang_params": {}
+            },
+            "title_size": "m:text-base",
+            "text_alignment": "center",
+            "title_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "Shop this look",
+              "lang_params": { }
+            },
+            "product_item_1": {
+              "section_item_type": "product",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            },
+            "product_item_2": {
+              "section_item_type": "product",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            },
+            "product_item_3": {
+              "section_item_type": "product",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            }
+          }
+        },
+        "shop-this-look_loV6Ty": {
+          "name": {
+            "text": "选购同款",
+            "lang_params": {
+              "en": "Shop this look",
+              "tw": "選購同款"
+            }
+          },
+          "type": "shop-this-look",
+          "settings": {
+            "color_scheme": null,
+            "image": {
+              "src": "https://fashion.minimog.co/cdn/shop/files/image-card-3.webp?v=1708584187&width=2000&width=908&height=1200&scale=2",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 908,
+              "height": 1200,
+              "ratio": 0.7567,
+              "type": "image/jpeg"
+            },
+            "title_text": {
+              "text": "",
+              "lang_params": {}
+            },
+            "title_size": "m:text-base",
+            "text_alignment": "center",
+            "title_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "Shop this look",
+              "lang_params": { }
+            },
+            "product_item_1": {
+              "section_item_type": "product",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            },
+            "product_item_2": {
+              "section_item_type": "product",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            },
+            "product_item_3": {
+              "section_item_type": "product",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            }
+          }
+        }
+      },
+      "block_order": [
+        "shop-this-look_k2mWtn",
+        "shop-this-look_lCE3io",
+        "shop-this-look_loV6Ty"
+      ],
+      "settings": {
+        "cardID": "lookbook-fLiPWd1j3q",
+        "visibility": true,
+        "heading": {
+          "text": "Hand-picked",
+          "lang_params": []
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "description": {
+          "text": "",
+          "lang_params": []
+        },
+        "header_alignment": "center",
+        "container": "container-fluid",
+        "color_scheme": null,
+        "image_aspect_ratio": "3/4",
+        "use_scroll_mobile": true,
+        "padding_top": 50,
+        "padding_bottom": 48,
+        "animations": "inherit",
+        "enable_bg_zoom_effect": true,
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "产品画册",
+        "lang_params": {
+          "en": "Lookbook",
+          "tw": "產品畫冊"
+        }
+      }
+    },
+    "featured-collection-GEUpuXvGlj": {
+      "type": "featured-collection",
+      "blocks": [],
+      "block_order": [],
+      "settings": {
+        "cardID": "featured-collection-GEUpuXvGlj",
+        "visibility": true,
+        "heading": {
+          "text": "This week’s highlights",
+          "lang_params": {}
+        },
+        "heading_size": "h2",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "description": {
+          "text": "",
+          "lang_params": []
+        },
+        "header_alignment": "center",
+        "color_scheme": null,
+        "container": "container-fluid",
+        "collection": {
+          "section_item_type": "product_collection_products",
+          "section_item_param": {
+            "id": ""
+          },
+          "section_item_data": ""
+        },
+        "show_countdown": false,
+        "countdown_end_date": null,
+        "product_to_show": 8,
+        "items_per_row": 4,
+        "item_gap": 30,
+        "pcard_layout": " ",
+        "pcard_image_ratio": " ",
+        "hide_title": false,
+        "enable_slider": true,
+        "show_pagination": false,
+        "show_navigation": true,
+        "show_button_on_header": true,
+        "show_button_on_bottom": null,
+        "button_text": {
+          "text": "Shop All Items",
+          "lang_params": {}
+        },
+        "button_style": "f-button--link",
+        "button_size": " ",
+        "mobile_disable_slider": false,
+        "use_scroll_mobile": true,
+        "item_gap_mobile": 16,
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "精选商品系列",
+        "lang_params": {
+          "en": "Featured collection",
+          "tw": "精選商品系列"
+        }
+      }
+    },
+    "favorite-product-slider-1EB8GGVe2G": {
+      "type": "favorite-product-slider",
+      "blocks": [],
+      "block_order": [],
+      "settings": {
+        "cardID": "favorite-product-slider-1EB8GGVe2G",
+        "visibility": true,
+        "container": "container-fluid",
+        "color_scheme": null,
+        "featured_product": {
+          "section_item_type": "product",
+          "section_item_param": {
+            "id": ""
+          },
+          "section_item_data": ""
+        },
+        "heading": {
+          "text": "",
+          "lang_params": []
+        },
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "description": {
+          "text": "Use this text to share information about your brand with your customers. Describe a product, share announcements, or welcome customers to your store.",
+          "lang_params": []
+        },
+        "header_alignment": "center",
+        "text_color": "inherit",
+        "button_label": {
+          "text": "Shop now",
+          "lang_params": []
+        },
+        "button_link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "button_style": "f-button--secondary",
+        "button_size": " ",
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "推荐商品轮播",
+        "category": "",
+        "lang_params": {
+          "en": "Favorite product slider",
+          "tw": "推薦商品輪播"
+        }
+      }
+    },
+    "collection-image-showcase-Qa113e3lv8": {
+      "type": "collection-image-showcase",
+      "blocks": {
+        "collection_1": {
+          "name": {
+            "text": "商品专辑",
+            "lang_params": {
+              "en": "Collection",
+              "tw": "商品專輯"
+            }
+          },
+          "type": "collection",
+          "settings": {
+            "collection": {
+              "section_item_type": "product_collection",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            },
+            "title": {
+              "text": "Basic Style",
+              "lang_params": { }
+            },
+            "image_1": {
+              "src": "https://fashion.minimog.co/cdn/shop/files/collection-show-case-1.webp?v=1708662824&width=360",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 360,
+              "height": 441,
+              "ratio": "0.82",
+              "type": ""
+            },
+            "image_2": {
+              "src": "https://fashion.minimog.co/cdn/shop/files/collection-show-case-3.webp?v=1708662824&width=360",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 331,
+              "height": 397,
+              "ratio": "0.83",
+              "type": ""
+            },
+            "image_3": {
+              "src": "https://fashion.minimog.co/cdn/shop/files/collection-show-case-2.webp?v=1708662823&width=165",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 533,
+              "height": 533,
+              "ratio": "1.00",
+              "type": ""
+            }
+          }
+        },
+        "collection_2": {
+          "name": {
+            "text": "商品专辑",
+            "lang_params": {
+              "en": "Collection",
+              "tw": "商品專輯"
+            }
+          },
+          "type": "collection",
+          "settings": {
+            "collection": {
+              "section_item_type": "product_collection",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            },
+            "title": {
+              "text": "Essential Outfit",
+              "lang_params": { }
+            },
+            "image_1": {
+              "src": "https://fashion.minimog.co/cdn/shop/files/collection-show-case-4.webp?v=1708662824&width=360",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 360,
+              "height": 441,
+              "ratio": "0.82",
+              "type": ""
+            },
+            "image_2": {
+              "src": "https://fashion.minimog.co/cdn/shop/files/collection-show-case-6.webp?v=1708662824&width=360",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 360,
+              "height": 413,
+              "ratio": "0.87",
+              "type": ""
+            },
+            "image_3": {
+              "src": "https://fashion.minimog.co/cdn/shop/files/collection-show-case-5.webp?v=1708662823&width=165",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 360,
+              "height": 455,
+              "ratio": "0.79",
+              "type": ""
+            }
+          }
+        },
+        "collection_3": {
+          "name": {
+            "text": "商品专辑",
+            "lang_params": {
+              "en": "Collection",
+              "tw": "商品專輯"
+            }
+          },
+          "type": "collection",
+          "settings": {
+            "collection": {
+              "section_item_type": "product_collection",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            },
+            "title": {
+              "text": "Heavyweight",
+              "lang_params": {}
+            },
+            "image_1": {
+              "src": "https://fashion.minimog.co/cdn/shop/files/collection-show-case-7.webp?v=1708662825&width=360",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 520,
+              "height": 760,
+              "ratio": "0.68",
+              "type": ""
+            },
+            "image_2": {
+              "src": "https://fashion.minimog.co/cdn/shop/files/collection-show-case-9.webp?v=1708662824&width=360",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 359,
+              "height": 415,
+              "ratio": "0.87",
+              "type": ""
+            },
+            "image_3": {
+              "src": "https://fashion.minimog.co/cdn/shop/files/collection-show-case-8.webp?v=1708662824&width=165",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 360,
+              "height": 455,
+              "ratio": "0.79",
+              "type": ""
+            }
+          }
+        }
+      },
+      "block_order": [
+        "collection_1",
+        "collection_2",
+        "collection_3"
+      ],
+      "settings": {
+        "cardID": "collection-image-showcase-Qa113e3lv8",
+        "visibility": true,
+        "container": "container-fluid",
+        "color_scheme": "dark",
+        "heading": {
+          "text": "Shop by Collection",
+          "lang_params": []
+        },
+        "heading_size": "h5",
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "专辑图片展示",
+        "lang_params": {
+          "en": "Collection image showcase",
+          "tw": "專輯圖片展示"
+        }
+      }
+    },
+    "featured-collection-rNEhigvIlZ": {
+      "type": "featured-collection",
+      "blocks": [],
+      "block_order": [],
+      "settings": {
+        "cardID": "featured-collection-rNEhigvIlZ",
+        "visibility": true,
+        "heading": {
+          "text": "This week’s highlights",
+          "lang_params": { }
+        },
+        "heading_size": "h2",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "description": {
+          "text": "",
+          "lang_params": []
+        },
+        "header_alignment": "center",
+        "color_scheme": null,
+        "container": "container-fluid",
+        "collection": {
+          "section_item_type": "product_collection_products",
+          "section_item_param": {
+            "id": ""
+          },
+          "section_item_data": ""
+        },
+        "show_countdown": false,
+        "countdown_end_date": null,
+        "product_to_show": 8,
+        "items_per_row": 4,
+        "item_gap": 30,
+        "pcard_layout": " ",
+        "pcard_image_ratio": " ",
+        "hide_title": false,
+        "enable_slider": true,
+        "show_pagination": false,
+        "show_navigation": true,
+        "show_button_on_header": true,
+        "show_button_on_bottom": null,
+        "button_text": {
+          "text": "Shop All Items",
+          "lang_params": {}
+        },
+        "button_style": "f-button--link",
+        "button_size": " ",
+        "mobile_disable_slider": false,
+        "use_scroll_mobile": true,
+        "item_gap_mobile": 16,
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "精选商品系列",
+        "lang_params": {
+          "en": "Featured collection",
+          "tw": "精選商品系列"
+        }
+      }
+    },
+    "image-with-text-BagRiIwuyU": {
+      "type": "image-with-text",
+      "blocks": [],
+      "block_order": [],
+      "settings": {
+        "cardID": "image-with-text-BagRiIwuyU",
+        "visibility": true,
+        "heading": {
+          "text": "",
+          "lang_params": []
+        },
+        "heading_size": "h2",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "container": "container-fluid",
+        "color_scheme": "default",
+        "item_gap": 100,
+        "item_gap_mobile": 30,
+        "layout": "right",
+        "image_column_size": "8",
+        "image_overlap": true,
+        "show_image_reverse": true,
+        "hover_effect": true,
+        "image_animation": "parallax",
+        "image": {
+          "src": "https://fashion.minimog.co/cdn/shop/files/img-2-min_0c715c69-1709-4b8e-b70c-86c089e96891.jpg?v=1709633519&width=720",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": 720,
+          "height": 947,
+          "ratio": "0.76",
+          "type": ""
+        },
+        "link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "image_2": {
+          "src": "https://fashion.minimog.co/cdn/shop/files/img-1-min_33120e16-a9c0-41e6-8749-d80a43212d68.jpg?v=1709633523&width=360",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": 360,
+          "height": 469,
+          "ratio": "0.77",
+          "type": ""
+        },
+        "link_2": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "second_image_offset_top": 10,
+        "title": {
+          "text": "Dresses you’ll turn\nto again and again.",
+          "lang_params": {}
+        },
+        "sub_title": {
+          "text": "The Dress Edit",
+          "lang_params": []
+        },
+        "text": {
+          "text": "Here is your chance to upgrade your wardrobe\nwith a variation of styles and fits that are both.",
+          "lang_params": {}
+        },
+        "text_size": "large",
+        "content_alignment": "left",
+        "button_label": {
+          "text": "Shop Collection",
+          "lang_params": { }
+        },
+        "button_link": {
+          "url_type": 12,
+          "url_value": "/collections",
+          "object_id": "",
+          "object_title": ""
+        },
+        "button_style": "f-button--primary",
+        "button_size": " ",
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "图文模块",
+        "lang_params": {
+          "en": "Image with text",
+          "tw": "圖文模塊"
+        }
+      }
+    },
+    "brand-list-U6g6PsK68i": {
+      "type": "brand-list",
+      "blocks": {
+        "image_1": {
+          "name": {
+            "text": "图片",
+            "lang_params": {
+              "en": "Image",
+              "tw": "圖片"
+            }
+          },
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "https://fashion.minimog.co/cdn/shop/files/logo-1.webp?v=1708485695",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 320,
+              "height": 162,
+              "ratio": "1.98",
+              "type": ""
+            },
+            "image_by_url": null,
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "max_width": "150px"
+          }
+        },
+        "image_2": {
+          "name": {
+            "text": "图片",
+            "lang_params": {
+              "en": "Image",
+              "tw": "圖片"
+            }
+          },
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "https://fashion.minimog.co/cdn/shop/files/logo-2.webp?v=1708485695",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 320,
+              "height": 162,
+              "ratio": "1.98",
+              "type": ""
+            },
+            "image_by_url": null,
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "max_width": "150px"
+          }
+        },
+        "image_3": {
+          "name": {
+            "text": "图片",
+            "lang_params": {
+              "en": "Image",
+              "tw": "圖片"
+            }
+          },
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "https://fashion.minimog.co/cdn/shop/files/logo-3.webp?v=1708485694",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 315,
+              "height": 157,
+              "ratio": "2.01",
+              "type": ""
+            },
+            "image_by_url": null,
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "max_width": "150px"
+          }
+        },
+        "image_4": {
+          "name": {
+            "text": "图片",
+            "lang_params": {
+              "en": "Image",
+              "tw": "圖片"
+            }
+          },
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "https://fashion.minimog.co/cdn/shop/files/logo-5.webp?v=1708485695",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 320,
+              "height": 162,
+              "ratio": "1.98",
+              "type": ""
+            },
+            "image_by_url": null,
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "max_width": "150px"
+          }
+        },
+        "image_F6grFq": {
+          "name": {
+            "text": "图片",
+            "lang_params": {
+              "en": "Image",
+              "tw": "圖片"
+            }
+          },
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "https://fashion.minimog.co/cdn/shop/files/logo-4.webp?v=1708485695",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 320,
+              "height": 162,
+              "ratio": "1.98",
+              "type": ""
+            },
+            "image_by_url": null,
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "max_width": "150px"
+          }
+        },
+        "image_BWUV5d": {
+          "name": {
+            "text": "图片",
+            "lang_params": {
+              "en": "Image",
+              "tw": "圖片"
+            }
+          },
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "https://fashion.minimog.co/cdn/shop/files/logo-6.webp?v=1708485695",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 320,
+              "height": 162,
+              "ratio": "1.98",
+              "type": ""
+            },
+            "image_by_url": null,
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "max_width": "150px"
+          }
+        }
+      },
+      "block_order": [
+        "image_1",
+        "image_2",
+        "image_3",
+        "image_4",
+        "image_F6grFq",
+        "image_BWUV5d"
+      ],
+      "settings": {
+        "cardID": "brand-list-U6g6PsK68i",
+        "visibility": true,
+        "heading": {
+          "text": "Featured in Press",
+          "lang_params": []
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "header_alignment": "center",
+        "container": "container-fluid",
+        "color_scheme": "default",
+        "item_per_row": 6,
+        "column_gap": 0,
+        "row_gap": 30,
+        "column_gap_mobile": 10,
+        "row_gap_mobile": 10,
+        "enable_slider": false,
+        "show_nav": false,
+        "show_pagination": false,
+        "autorotate": false,
+        "autorotate_speed": 3,
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": " .f-section__heading {\n    font-size: 18px;\n    font-weight: 500;\n}"
+      },
+      "name": {
+        "text": "品牌列表",
+        "lang_params": {
+          "en": "Brands list",
+          "tw": "品牌列表"
+        }
+      }
+    },
+    "lookbook-7M9TB7yLBi": {
+      "type": "lookbook",
+      "blocks": {
+        "lookbook-hero_Ec86Lq": {
+          "name": {
+            "text": "风尚焦点",
+            "lang_params": {
+              "en": "Lookbook hero",
+              "tw": "風尚焦點"
+            }
+          },
+          "type": "lookbook-hero",
+          "settings": {
+            "image": {
+              "src": "https://fashion.minimog.co/cdn/shop/files/lookbook-hero.webp?v=1708938442&width=2000",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 2000,
+              "height": 926,
+              "ratio": 2.1598,
+              "type": "image/jpeg"
+            },
+            "mobile_image": {
+              "src": "https://fashion.minimog.co/cdn/shop/files/lookbook-hero-min.jpg?v=1709375581&width=1000",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 750,
+              "height": 600,
+              "ratio": 1.25,
+              "type": "image/jpeg"
+            },
+            "button_style": "dark",
+            "color_scheme_hovered": "default",
+            "slider_offset_x": 32,
+            "top_1": 64,
+            "left_1": 68,
+            "m_top_1": 74,
+            "m_left_1": 66,
+            "product_1": {
+              "section_item_type": "product",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            },
+            "top_2": 26,
+            "left_2": 50,
+            "m_top_2": 26,
+            "m_left_2": 50,
+            "product_2": {
+              "section_item_type": "product",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            },
+            "top_3": 61,
+            "left_3": 48,
+            "m_top_3": 61,
+            "m_left_3": 48,
+            "product_3": {
+              "section_item_type": "product",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            },
+            "top_4": 0,
+            "left_4": 0,
+            "m_top_4": 0,
+            "m_left_4": 0,
+            "product_4": {
+              "section_item_type": "product",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            },
+            "top_5": 20,
+            "left_5": 0,
+            "m_top_5": 20,
+            "m_left_5": 0,
+            "product_5": {
+              "section_item_type": "product",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            },
+            "show_pagination": false,
+            "show_navigation": true,
+            "pcard_layout": " ",
+            "pcard_image_ratio": " ",
+            "hide_title": false
+          }
+        }
+      },
+      "block_order": [
+        "lookbook-hero_Ec86Lq"
+      ],
+      "settings": {
+        "cardID": "lookbook-7M9TB7yLBi",
+        "visibility": true,
+        "heading": {
+          "text": "Hand-picked",
+          "lang_params": { }
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "description": {
+          "text": "",
+          "lang_params": []
+        },
+        "header_alignment": "center",
+        "container": "w-full",
+        "color_scheme": "default",
+        "image_aspect_ratio": "original",
+        "use_scroll_mobile": true,
+        "padding_top": 50,
+        "padding_bottom": 32,
+        "animations": "inherit",
+        "enable_bg_zoom_effect": true,
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "产品画册",
+        "lang_params": {
+          "en": "Lookbook",
+          "tw": "產品畫冊"
+        }
+      }
+    },
+    "testimonials-3NvENPCqYf": {
+      "type": "testimonials",
+      "blocks": {
+        "testimonial_1": {
+          "name": {
+            "text": "客户评价",
+            "lang_params": {
+              "en": "Testimonial",
+              "tw": "客戶評價"
+            }
+          },
+          "type": "testimonial",
+          "settings": {
+            "title": {
+              "text": "Love it so much",
+              "lang_params": { }
+            },
+            "description": {
+              "text": "Was I in Hawaii?! No. Did I feel like I was in Hawaii?! No, because it’s snowing outside. But, would I wear this in Hawaii ❤️",
+              "lang_params": []
+            },
+            "footer": {
+              "text": "Jared S.",
+              "lang_params": []
+            },
+            "image": {
+              "src": "https://fashion.minimog.co/cdn/shop/files/testimonial-1.webp?v=1708662159&width=720",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 720,
+              "height": 642,
+              "ratio": "1.12",
+              "type": ""
+            },
+            "image_text": {
+              "text": "",
+              "lang_params": []
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "product": {
+              "section_item_type": "product",
+              "section_item_param": [],
+              "section_item_data": ""
+            }
+          }
+        },
+        "testimonial_2": {
+          "name": {
+            "text": "客户评价",
+            "lang_params": {
+              "en": "Testimonial",
+              "tw": "客戶評價"
+            }
+          },
+          "type": "testimonial",
+          "settings": {
+            "title": {
+              "text": "Love it so much",
+              "lang_params": []
+            },
+            "description": {
+              "text": "Always getting compliments from family, friends, and strangers. 🤗 🙌",
+              "lang_params": []
+            },
+            "footer": {
+              "text": "Alyssa A.",
+              "lang_params": []
+            },
+            "image": {
+              "src": "https://fashion.minimog.co/cdn/shop/files/testimonial-2.webp?v=1708662160&width=720",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 720,
+              "height": 642,
+              "ratio": "1.12",
+              "type": ""
+            },
+            "image_text": {
+              "text": "",
+              "lang_params": []
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "product": {
+              "section_item_type": "product",
+              "section_item_param": [],
+              "section_item_data": ""
+            }
+          }
+        },
+        "testimonial_3": {
+          "name": {
+            "text": "客户评价",
+            "lang_params": {
+              "en": "Testimonial",
+              "tw": "客戶評價"
+            }
+          },
+          "type": "testimonial",
+          "settings": {
+            "title": {
+              "text": "Love it so much",
+              "lang_params": []
+            },
+            "description": {
+              "text": "Hands down one of the best shirts I’ve ever owned.  Fits great, feels amazing, seems to stay cool and is somewhat water resistant. ",
+              "lang_params": []
+            },
+            "footer": {
+              "text": "Ben B.",
+              "lang_params": []
+            },
+            "image": {
+              "src": "https://fashion.minimog.co/cdn/shop/files/testimonial-3.webp?v=1708662160&width=720",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 720,
+              "height": 642,
+              "ratio": "1.12",
+              "type": ""
+            },
+            "image_text": {
+              "text": "",
+              "lang_params": []
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "product": {
+              "section_item_type": "product",
+              "section_item_param": [],
+              "section_item_data": ""
+            }
+          }
+        }
+      },
+      "block_order": [
+        "testimonial_1",
+        "testimonial_2",
+        "testimonial_3"
+      ],
+      "settings": {
+        "cardID": "testimonials-3NvENPCqYf",
+        "visibility": true,
+        "heading": {
+          "text": "What People Are Saying",
+          "lang_params": {}
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "description": {
+          "text": "",
+          "lang_params": []
+        },
+        "header_alignment": "left",
+        "container": "container-fluid",
+        "color_scheme": "default",
+        "design": "testimonials-8",
+        "show_stars": true,
+        "autorotate": false,
+        "show_navigation": true,
+        "show_pagination": true,
+        "star_color": "#000",
+        "item_color_scheme": "default",
+        "padding_top": 36,
+        "padding_bottom": 34,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ".f-svg-icon {\n  width: 12px;\n  height: 12px;\n}\n.f-stars {\n  column-gap: 2px;\n}\n@media (min-width: 1280px) {\n  .f-testimonials__header {\n    margin-bottom: 40px;\n  }\n}\n@media (max-width: 767px) {\n  .f-testimonials__header {\n    margin-bottom: 24px;\n  }\n  .f-section__header {\n    text-align: center;\n  }\n}"
+      },
+      "name": {
+        "text": "客户评价",
+        "lang_params": {
+          "en": "Testimonials",
+          "tw": "客戶評價"
+        }
+      }
+    },
+    "collection-list-qjEcv1iqKH": {
+      "type": "collection-list",
+      "blocks": {
+        "collection_block_1": {
+          "name": {
+            "text": "专辑",
+            "lang_params": {
+              "en": "Collection",
+              "tw": "專輯"
+            }
+          },
+          "type": "collection_block",
+          "settings": {
+            "collection": {
+              "section_item_type": "product_collection",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            },
+            "title": {
+              "text": "Glasses",
+              "lang_params": []
+            },
+            "item_image": {
+              "src": "https://fashion.minimog.co/cdn/shop/articles/blog-post-4.webp?v=1708677585&width=600",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 360,
+              "height": 487,
+              "ratio": "0.74",
+              "type": ""
+            }
+          }
+        },
+        "collection_block_2": {
+          "name": {
+            "text": "专辑",
+            "lang_params": {
+              "en": "Collection",
+              "tw": "專輯"
+            }
+          },
+          "type": "collection_block",
+          "settings": {
+            "collection": {
+              "section_item_type": "product_collection",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            },
+            "title": {
+              "text": "Knit Wears",
+              "lang_params": []
+            },
+            "item_image": {
+              "src": "https://fashion.minimog.co/cdn/shop/articles/blog-post-3.webp?v=1708676393&width=600",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 360,
+              "height": 487,
+              "ratio": "0.74",
+              "type": ""
+            }
+          }
+        },
+        "collection_block_3": {
+          "name": {
+            "text": "专辑",
+            "lang_params": {
+              "en": "Collection",
+              "tw": "專輯"
+            }
+          },
+          "type": "collection_block",
+          "settings": {
+            "collection": {
+              "section_item_type": "product_collection",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            },
+            "title": {
+              "text": "Summer Bags",
+              "lang_params": []
+            },
+            "item_image": {
+              "src": "https://fashion.minimog.co/cdn/shop/articles/blog-post-2.webp?v=1708676333&width=600",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 533,
+              "height": 721,
+              "ratio": "0.74",
+              "type": ""
+            }
+          }
+        },
+        "collection_block_4": {
+          "name": {
+            "text": "专辑",
+            "lang_params": {
+              "en": "Collection",
+              "tw": "專輯"
+            }
+          },
+          "type": "collection_block",
+          "settings": {
+            "collection": {
+              "section_item_type": "product_collection",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            },
+            "title": {
+              "text": "Sneakers",
+              "lang_params": []
+            },
+            "item_image": {
+              "src": "https://fashion.minimog.co/cdn/shop/articles/blog-post-1.webp?v=1708676276&width=600",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 533,
+              "height": 721,
+              "ratio": "0.74",
+              "type": ""
+            }
+          }
+        },
+        "collection_block_7Q94bL": {
+          "name": {
+            "text": "专辑",
+            "lang_params": {
+              "en": "Collection",
+              "tw": "專輯"
+            }
+          },
+          "type": "collection_block",
+          "settings": {
+            "collection": {
+              "section_item_type": "product_collection",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            },
+            "title": {
+              "text": "Accessories",
+              "lang_params": []
+            },
+            "item_image": {
+              "src": "https://fashion.minimog.co/cdn/shop/articles/blog-post-4.webp?v=1708677585&width=600",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 533,
+              "height": 721,
+              "ratio": "0.74",
+              "type": ""
+            }
+          }
+        }
+      },
+      "block_order": [
+        "collection_block_1",
+        "collection_block_2",
+        "collection_block_3",
+        "collection_block_4",
+        "collection_block_7Q94bL"
+      ],
+      "settings": {
+        "cardID": "collection-list-qjEcv1iqKH",
+        "visibility": true,
+        "heading": {
+          "text": "Shop by Categories",
+          "lang_params": []
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "description": {
+          "text": "",
+          "lang_params": []
+        },
+        "button_label": {
+          "text": "",
+          "lang_params": []
+        },
+        "button_link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "button_style": "f-button--primary",
+        "header_alignment": "left",
+        "color_scheme": "default",
+        "container": "container-fluid",
+        "layout": "grid",
+        "expanded": true,
+        "card_style": "inside",
+        "text_alignment": "left",
+        "hover_effect": "scaling-up",
+        "article_image_aspect_ratio": "3/4",
+        "image_cropping": true,
+        "image_rounded": false,
+        "items_per_row": 3,
+        "item_gap": 41,
+        "enable_slider": true,
+        "show_pagination": true,
+        "show_navigation": true,
+        "autorotate": false,
+        "autorotate_speed": 5,
+        "mobile_disable_slider": false,
+        "use_scroll_mobile": true,
+        "mobile_gap": 10,
+        "hidden_slide_control_mobile": false,
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "专辑列表",
+        "lang_params": {
+          "en": "Collection list",
+          "tw": "專輯列表"
+        }
+      }
+    },
+    "newsletter-PGWS8pzerM": {
+      "type": "newsletter",
+      "blocks": [],
+      "block_order": [],
+      "settings": {
+        "cardID": "newsletter-PGWS8pzerM",
+        "visibility": true,
+        "container": "w-full",
+        "color_scheme": null,
+        "form_layout": "vertical",
+        "form_design": "1",
+        "heading": {
+          "text": "Stay up to date with <br> All fashion news and exclusive offers",
+          "lang_params": []
+        },
+        "description": {
+          "text": "",
+          "lang_params": []
+        },
+        "text_size": "h2",
+        "email_placeholder": {
+          "text": "Enter your email",
+          "lang_params": []
+        },
+        "submit_button": {
+          "text": "Subscribe",
+          "lang_params": []
+        },
+        "text_color": "inherit",
+        "show_icon": true,
+        "icon_img": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "icon_img_width": "30",
+        "show_agreement": false,
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "邮件订阅",
+        "lang_params": {
+          "en": "Newsletter",
+          "tw": "郵件訂閱"
+        }
+      }
+    },
+    "icon-box-JdFEwdn5GF": {
+      "type": "icon-box",
+      "blocks": {
+        "iconbox_1": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": "default",
+            "image": {
+              "src": "https://fashion.minimog.co/cdn/shop/files/icon-collection-1.png?v=1708597061",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 180,
+              "height": 180,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "image_by_url": null,
+            "title": {
+              "text": "Free Shipping",
+              "lang_params": []
+            },
+            "description": {
+              "text": "Free Shipping for orders over £130",
+              "lang_params": []
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--primary",
+            "button_size": " "
+          }
+        },
+        "iconbox_2": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": "default",
+            "image": {
+              "src": "https://fashion.minimog.co/cdn/shop/files/icon-collection-2.png?v=1708597115",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 240,
+              "height": 240,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "image_by_url": null,
+            "title": {
+              "text": "Money Guarantee",
+              "lang_params": []
+            },
+            "description": {
+              "text": "Within 30 days for an exchange.",
+              "lang_params": []
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        },
+        "iconbox_3": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": "default",
+            "image": {
+              "src": "https://fashion.minimog.co/cdn/shop/files/icon-collection-3.png?v=1708597187",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 180,
+              "height": 180,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "image_by_url": null,
+            "title": {
+              "text": "Online Support",
+              "lang_params": []
+            },
+            "description": {
+              "text": "24 hours a day, 7 days a week",
+              "lang_params": []
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        },
+        "iconbox_qzQSlx": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": null,
+            "image": {
+              "src": "https://fashion.minimog.co/cdn/shop/files/icon-collection-4.png?v=1708597782",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 240,
+              "height": 240,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "image_by_url": null,
+            "title": {
+              "text": "Flexible Payment",
+              "lang_params": []
+            },
+            "description": {
+              "text": "Pay with Multiple Credit Cards",
+              "lang_params": []
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        }
+      },
+      "block_order": [
+        "iconbox_1",
+        "iconbox_2",
+        "iconbox_3",
+        "iconbox_qzQSlx"
+      ],
+      "settings": {
+        "cardID": "icon-box-JdFEwdn5GF",
+        "visibility": true,
+        "container": "container-fluid",
+        "color_scheme": "default",
+        "heading": {
+          "text": "",
+          "lang_params": []
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "description": {
+          "text": "",
+          "lang_params": []
+        },
+        "header_alignment": "center",
+        "item_per_row": 4,
+        "item_gap": 30,
+        "item_gap_mobile": 10,
+        "pcard_image_ratio": "1/1",
+        "card_style": "horizontal",
+        "image_max_width": "60px",
+        "content_alignment": "start",
+        "hover_effect": "scaling-up",
+        "enable_slider": false,
+        "show_pagination": true,
+        "show_navigation": true,
+        "use_scroll_mobile": false,
+        "use_grid_column_mb": false,
+        "padding_top": 0,
+        "padding_bottom": 72,
+        "animations": "inherit",
+        "custom_class": "f-icon-box--small",
+        "custom_css": ".f-icon-box__icon {\n  margin-right: 12px;\n}\n.f-icon-box--small {\n  border-top-width: 0;\n}"
+      },
+      "name": {
+        "text": "特色促销",
+        "lang_params": {
+          "en": "Featured promotion",
+          "tw": "特色促銷"
+        }
+      }
+    }
+  },
+  "order": [
+    "slider-GaSMg0nxAV",
+    "promotion-countdown-timer-aXKvdezzNg",
+    "rich-text-MgVWWbAECO",
+    "lookbook-fLiPWd1j3q",
+    "featured-collection-GEUpuXvGlj",
+    "favorite-product-slider-1EB8GGVe2G",
+    "collection-image-showcase-Qa113e3lv8",
+    "featured-collection-rNEhigvIlZ",
+    "image-with-text-BagRiIwuyU",
+    "brand-list-U6g6PsK68i",
+    "lookbook-7M9TB7yLBi",
+    "testimonials-3NvENPCqYf",
+    "collection-list-qjEcv1iqKH",
+    "newsletter-PGWS8pzerM",
+    "icon-box-JdFEwdn5GF"
+  ]
+}

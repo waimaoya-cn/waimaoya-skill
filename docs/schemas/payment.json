@@ -1,0 +1,95 @@
+{
+  "module": "payment",
+  "label": "系统支付",
+  "apis": [
+    {
+      "id": "list",
+      "label": "系统支付-所有列表",
+      "method": "GET",
+      "path": "/api/skill/payment/list",
+      "note": "无参数。返回全部支付方式（含激活与未激活），每项含 code/id/label/status/position/refund_online/need_billing_address/logo 等。",
+      "returns": "[object Object]；返回字段: code, data, message",
+      "params_query": {},
+      "params": {}
+    },
+    {
+      "id": "active-list",
+      "label": "系统支付-已激活列表",
+      "method": "GET",
+      "path": "/api/skill/payment/active-payment-list",
+      "note": "无参数。返回已激活的支付方式列表。",
+      "returns": "[object Object]；返回字段: code, data, message",
+      "params_query": {},
+      "params": {}
+    },
+    {
+      "id": "update-status",
+      "label": "系统支付-更新状态",
+      "method": "POST",
+      "path": "/api/skill/payment/update-payment-status",
+      "params": {
+        "payment_method": {
+          "type": "string",
+          "required": true,
+          "note": "支付方式 code（如 cod、stripe、airwallex）；支付方式 code（如 cod/stripe/airwallex）"
+        },
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "状态：1开启（激活），2关闭；1开启(激活)/2关闭"
+        }
+      },
+      "note": "激活/停用支付方式。payment_method 为 code（非 ID），从 list 获取。",
+      "returns": "[object Object]；返回字段: code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "set-top",
+      "label": "系统支付-置顶",
+      "method": "POST",
+      "path": "/api/skill/payment/set-payment-top",
+      "params": {
+        "payment_id": {
+          "type": "int",
+          "required": true,
+          "note": "支付方式 ID，从 list 获取"
+        }
+      },
+      "note": "置顶后前台结账页排前。",
+      "returns": "[object Object]；返回字段: code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "cancel-top",
+      "label": "系统支付-取消置顶",
+      "method": "POST",
+      "path": "/api/skill/payment/cancel-payment-top",
+      "params": {
+        "payment_id": {
+          "type": "int",
+          "required": true,
+          "note": "支付方式 ID，从 list 获取"
+        }
+      },
+      "note": "取消置顶。",
+      "returns": "[object Object]；返回字段: code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "info",
+      "label": "系统支付-详情",
+      "method": "GET",
+      "path": "/api/skill/payment/get-payment-setting",
+      "params_query": {
+        "payment_method": {
+          "type": "string",
+          "required": true,
+          "note": "支付方式 code（如 cod、stripe）；支付方式 code（如 cod/stripe）"
+        }
+      },
+      "note": "按 payment_method（code）获取支付方式详细配置。不同支付方式返回字段不同（COD 含 pay_name/pay_description/pay_success_note/country 等）。",
+      "returns": "[object Object]；返回字段: code, data, message",
+      "params": {}
+    }
+  ]
+}

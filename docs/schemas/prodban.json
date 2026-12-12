@@ -1,0 +1,210 @@
+{
+  "module": "prodban",
+  "label": "商品禁售",
+  "apis": [
+    {
+      "id": "change-status",
+      "label": "商品禁售-更改状态",
+      "method": "POST",
+      "path": "/api/skill/addons-prodban/change-status",
+      "note": "启用或停用禁售方案",
+      "returns": "code, message, data",
+      "params": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "禁售方案 ID"
+        },
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "目标状态：1 = 开启，2 = 关闭；传 0 或其他非 1/2 值会报错（code 110002007）"
+        }
+      }
+    },
+    {
+      "id": "delete",
+      "label": "商品禁售-删除",
+      "method": "POST",
+      "path": "/api/skill/addons-prodban/delete",
+      "note": "批量删除禁售方案",
+      "returns": "code, message, data",
+      "params": {
+        "ids": {
+          "type": "Array[int]",
+          "required": true,
+          "note": "禁售方案 ID 数组，如 `[11]`"
+        }
+      }
+    },
+    {
+      "id": "get",
+      "label": "商品禁售-获取配置",
+      "method": "GET",
+      "path": "/api/skill/addons-prodban/get",
+      "note": "获取商品禁售插件的开关状态",
+      "returns": "code, message, data",
+      "params_query": {}
+    },
+    {
+      "id": "info",
+      "label": "商品禁售-详细",
+      "method": "GET",
+      "path": "/api/skill/addons-prodban/info",
+      "note": "获取单个禁售方案的详细信息",
+      "returns": "code, message, data, country, province",
+      "params_query": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "禁售方案 ID"
+        }
+      }
+    },
+    {
+      "id": "list",
+      "label": "商品禁售-列表",
+      "method": "GET",
+      "path": "/api/skill/addons-prodban/list",
+      "note": "分页获取禁售方案列表，支持按标题和创建时间筛选",
+      "returns": "code, message, data, id, shop_id, title, status, payment_method, country, shipping_method",
+      "params_query": {
+        "pageNum": {
+          "type": "int",
+          "required": false,
+          "note": "页码，从 1 开始，缺省为 1"
+        },
+        "pageSize": {
+          "type": "int",
+          "required": false,
+          "note": "每页条数，缺省为 20"
+        },
+        "title": {
+          "type": "string",
+          "required": false,
+          "note": "方案标题，模糊搜索"
+        },
+        "created_at_begin": {
+          "type": "string",
+          "required": false,
+          "note": "创建时间起始，格式：YYYY-MM-DD HH:MM:SS。需与 created_at_end 同时传入才生效，仅传其一不进行时间过滤"
+        },
+        "created_at_end": {
+          "type": "string",
+          "required": false,
+          "note": "创建时间结束，格式：YYYY-MM-DD HH:MM:SS。需与 created_at_begin 同时传入才生效，仅传其一不进行时间过滤"
+        }
+      }
+    },
+    {
+      "id": "product-list",
+      "label": "商品禁售-商品列表",
+      "method": "GET",
+      "path": "/api/skill/addons-prodban/get-prodban-product-list",
+      "note": "分页获取指定禁售方案关联的商品列表",
+      "returns": "code, message, data, id, shop_id, product_id, product, id, title, handle",
+      "params_query": {
+        "pageNum": {
+          "type": "int",
+          "required": false,
+          "note": "页码，从 1 开始，缺省为 1"
+        },
+        "pageSize": {
+          "type": "int",
+          "required": false,
+          "note": "每页条数，缺省为 20"
+        },
+        "prodban_id": {
+          "type": "int",
+          "required": true,
+          "note": "禁售方案 ID"
+        }
+      }
+    },
+    {
+      "id": "save",
+      "label": "商品禁售-保存",
+      "method": "POST",
+      "path": "/api/skill/addons-prodban/save",
+      "note": "新增或更新禁售方案。带 id 为更新已有方案，不带 id 为新增方案",
+      "returns": "code, message, data",
+      "params": {
+        "id": {
+          "type": "int",
+          "required": false,
+          "note": "方案 ID；存在则更新该方案，不存在（不带 id）则新增方案"
+        },
+        "title": {
+          "type": "string",
+          "required": true,
+          "note": "方案标题"
+        },
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "方案状态：1 = 开启，2 = 关闭"
+        },
+        "payment_method": {
+          "type": "Array",
+          "required": false,
+          "note": "禁售的支付方式代码数组，如 `[\"new_paypal\"]`，取值见[系统支付-已激活列表](docs/payment/active-list.md)"
+        },
+        "country": {
+          "type": "string",
+          "required": true,
+          "note": "国家代码（如 AL），取值见[得到国家和省列表](docs/shop-info/country_list.md)"
+        },
+        "shipping_method": {
+          "type": "Array[int]",
+          "required": false,
+          "note": "禁售的货运方式 ID 数组，如 `[53]`，取值见[系统物流-列表](docs/shipping/shipping-list.md)"
+        },
+        "province": {
+          "type": "Array",
+          "required": false,
+          "note": "省/州代码数组；为空数组表示禁止整个国家，填写了则仅禁止这些省/州"
+        }
+      }
+    },
+    {
+      "id": "set",
+      "label": "商品禁售-保存配置",
+      "method": "POST",
+      "path": "/api/skill/addons-prodban/set",
+      "note": "保存商品禁售插件的开关状态",
+      "returns": "code, message, data",
+      "params": {
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "插件开关状态：1 = 开启，2 = 关闭"
+        }
+      }
+    },
+    {
+      "id": "update-product",
+      "label": "商品禁售-更新商品",
+      "method": "POST",
+      "path": "/api/skill/addons-prodban/update-prodban-products",
+      "note": "批量添加/移除禁售方案关联的商品",
+      "returns": "code, message, data",
+      "params": {
+        "prodban_id": {
+          "type": "int",
+          "required": true,
+          "note": "禁售方案 ID，如 `15`"
+        },
+        "add_product_ids": {
+          "type": "Array[int]",
+          "required": false,
+          "note": "需要添加到方案的商品 ID 数组，如 `[7148, 7147, 7146]`；不需要添加时传空数组 `[]`"
+        },
+        "del_product_ids": {
+          "type": "Array[int]",
+          "required": false,
+          "note": "需要从方案移除的商品 ID 数组；不需要移除时传空数组 `[]`"
+        }
+      }
+    }
+  ]
+}

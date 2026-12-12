@@ -1,0 +1,35 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-blog-collection",
+      "blocks": [],
+      "block_order": [],
+      "settings": {
+        "container": "container-fluid",
+        "show_sidebar": false,
+        "layout": "right_column",
+        "view": "grid",
+        "blog_list": 12,
+        "show_item_per_row": 2,
+        "cardID": "main",
+        "visibility": true,
+        "show_item_num_per_page": 12,
+        "image_cropping": true,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": "",
+        "show_title": true
+      },
+      "name": {
+        "text": "博客专辑",
+        "lang_params": {
+          "en": "Blog pages",
+          "tw": "部落格專輯"
+        }
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

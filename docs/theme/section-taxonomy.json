@@ -1,0 +1,666 @@
+{
+  "_meta": {
+    "description": "WaiMaoYa section 三级分类（Core/Commerce/Business/Marketing）。新组件开发（component-development.md）须声明所属分类。",
+    "generatedAt": "2026-08-25T13:18:33.422Z"
+  },
+  "categories": {
+    "core": {
+      "name": "Core Components",
+      "description": "核心组件：跨类型通用的布局/展示基础",
+      "sections": {
+        "annoucement": {
+          "identities": [
+            "new_default_theme",
+            "new_default_theme_b2b"
+          ]
+        },
+        "background-slider": {
+          "identities": [
+            "new_default_theme_b2b"
+          ]
+        },
+        "banner-with-slider": {
+          "identities": [
+            "new_default_theme",
+            "new_default_theme_b2b"
+          ]
+        },
+        "breadcrumb": {
+          "identities": [
+            "new_default_theme",
+            "new_default_theme_b2b"
+          ]
+        },
+        "collage-tabs": {
+          "identities": [
+            "new_default_theme",
+            "new_default_theme_b2b"
+          ]
+        },
+        "collapsible-tabs": {
+          "identities": [
+            "new_default_theme",
+            "new_default_theme_b2b"
+          ]
+        },
+        "custom-code": {
+          "identities": [
+            "new_default_theme",
+            "new_default_theme_b2b"
+          ]
+        },
+        "custom-content": {
+          "identities": [
+            "new_default_theme",
+            "new_default_theme_b2b"
+          ]
+        },
+        "empty-space": {
+          "identities": [
+            "new_default_theme",
+            "new_default_theme_b2b"
+          ]
+        },
+        "footer": {
+          "identities": [
+            "new_default_theme",
+            "new_default_theme_b2b"
+          ]
+        },
+        "gallery": {
+          "identities": [
+            "new_default_theme",
+            "new_default_theme_b2b"
+          ]
+        },
+        "header": {
+          "identities": [
+            "new_default_theme",
+            "new_default_theme_b2b"
+          ]
+        },
+        "header-2": {
+          "identities": [
+            "new_default_theme_b2b"
+          ]
+        },
+        "icon-box": {
+          "identities": [
+            "new_default_theme",
+            "new_default_theme_b2b"
+          ]
+        },
+        "image-and-text-tab": {
+          "identities": [
+            "new_default_theme",
+            "new_default_theme_b2b"
+          ]
+        },
+        "image-comparison": {
+          "identities": [
+            "new_default_theme",
+            "new_default_theme_b2b"
+          ]
+        },
+        "image-overlay-content-1": {
+          "identities": [
+            "new_default_theme_b2b"
+          ]
+        },
+        "image-overlay-content-2": {
+          "identities": [
+            "new_default_theme_b2b"
+          ]
+        },
+        "image-with-text": {
+          "identities": [
+            "new_default_theme",
+            "new_default_theme_b2b"
+          ]
+        },
+        "image-with-text-1": {
+          "identities": [
+            "new_default_theme",
+            "new_default_theme_b2b"
+          ]
+        },
+        "image-with-text-2": {
+          "identities": [
+            "new_default_theme",
+            "new_default_theme_b2b"
+          ]
+        },
+        "image-with-text-tab": {
+          "identities": [
+            "new_default_theme",
+            "new_default_theme_b2b"
+          ]
+        },
+        "lookbook": {
+          "identities": [
+            "new_default_theme",
+            "new_default_theme_b2b"
+          ]
+        },
+        "maps": {
+          "identities": [
+            "new_default_theme",
+            "new_default_theme_b2b"
+          ]
+        },
+        "multiple-image-with-text": {
+          "identities": [
+            "new_default_theme",
+            "new_default_theme_b2b"
+          ]
+        },
+        "multiple-image-with-text-list": {
+          "identities": [
+            "new_default_theme",
+            "new_default_theme_b2b"
+          ]
+        },
+        "not-found": {
+          "identities": [
+            "new_default_theme",
+            "new_default_theme_b2b"
+          ]
+        },
+        "rich-text": {
+          "identities": [
+            "new_default_theme",
+            "new_default_theme_b2b"
+          ]
+        },
+        "short-video-list": {
+          "identities": [
+            "new_default_theme",
+            "new_default_theme_b2b"
+          ]
+        },
+        "side-collage-tabs": {
+          "identities": [
+            "new_default_theme_b2b"
+          ]
+        },
+        "slider": {
+          "identities": [
+            "new_default_theme",
+            "new_default_theme_b2b"
+          ]
+        },
+        "slider-video": {
+          "identities": [
+            "new_default_theme",
+            "new_default_theme_b2b"
+          ]
+        },
+        "specifications": {
+          "identities": [
+            "new_default_theme",
+            "new_default_theme_b2b"
+          ]
+        },
+        "specifications_image": {
+          "identities": [
+            "new_default_theme",
+            "new_default_theme_b2b"
+          ]
+        },
+        "video": {
+          "identities": [
+            "new_default_theme",
+            "new_default_theme_b2b"
+          ]
+        },
+        "video-and-text-tab": {
+          "identities": [
+            "new_default_theme",
+            "new_default_theme_b2b"
+          ]
+        },
+        "video-hero": {
+          "identities": [
+            "new_default_theme",
+            "new_default_theme_b2b"
+          ]
+        },
+        "gallery-lightbox": {
+          "identities": [
+            "new_default_theme",
+            "new_default_theme_b2b"
+          ]
+        },
+        "hover-image-slider": {
+          "identities": [
+            "new_default_theme",
+            "new_default_theme_b2b"
+          ]
+        },
+        "popup-video": {
+          "identities": [
+            "new_default_theme",
+            "new_default_theme_b2b"
+          ]
+        },
+        "portfolio-grid": {
+          "identities": [
+            "new_default_theme",
+            "new_default_theme_b2b"
+          ]
+        },
+        "text-image-swiper": {
+          "identities": [
+            "new_default_theme"
+          ]
+        },
+        "video-feature-list": {
+          "identities": [
+            "new_default_theme"
+          ]
+        },
+        "feature-showcase": {
+          "identities": [
+            "new_default_theme"
+          ]
+        }
+      }
+    },
+    "commerce": {
+      "name": "Commerce Components",
+      "description": "电商组件：商品/专辑/购物车/搜索/营销交易闭环",
+      "sections": {
+        "brand-list": {
+          "identities": [
+            "new_default_theme",
+            "new_default_theme_b2b"
+          ]
+        },
+        "cascading-collection": {
+          "identities": [
+            "new_default_theme",
+            "new_default_theme_b2b"
+          ]
+        },
+        "cascading-product": {
+          "identities": [
+            "new_default_theme",
+            "new_default_theme_b2b"
+          ]
+        },
+        "collection-image-showcase": {
+          "identities": [
+            "new_default_theme",
+            "new_default_theme_b2b"
+          ]
+        },
+        "collection-list": {
+          "identities": [
+            "new_default_theme",
+            "new_default_theme_b2b"
+          ]
+        },
+        "collection-list-template": {
+          "identities": [
+            "new_default_theme",
+            "new_default_theme_b2b"
+          ]
+        },
+        "collection-showcase": {
+          "identities": [
+            "new_default_theme",
+            "new_default_theme_b2b"
+          ]
+        },
+        "collection-tabs": {
+          "identities": [
+            "new_default_theme",
+            "new_default_theme_b2b"
+          ]
+        },
+        "compare-highlight": {
+          "identities": [
+            "new_default_theme",
+            "new_default_theme_b2b"
+          ]
+        },
+        "countdown-timer": {
+          "identities": [
+            "new_default_theme",
+            "new_default_theme_b2b"
+          ]
+        },
+        "favorite-product-slider": {
+          "identities": [
+            "new_default_theme",
+            "new_default_theme_b2b"
+          ]
+        },
+        "featured-collection": {
+          "identities": [
+            "new_default_theme",
+            "new_default_theme_b2b"
+          ]
+        },
+        "featured-collection-banner": {
+          "identities": [
+            "new_default_theme",
+            "new_default_theme_b2b"
+          ]
+        },
+        "featured-product-slider": {
+          "identities": [
+            "new_default_theme",
+            "new_default_theme_b2b"
+          ]
+        },
+        "main-blog-article": {
+          "identities": [
+            "new_default_theme",
+            "new_default_theme_b2b"
+          ]
+        },
+        "main-blog-collection": {
+          "identities": [
+            "new_default_theme",
+            "new_default_theme_b2b"
+          ]
+        },
+        "main-cart": {
+          "identities": [
+            "new_default_theme"
+          ]
+        },
+        "main-collection-product-grid": {
+          "identities": [
+            "new_default_theme",
+            "new_default_theme_b2b"
+          ]
+        },
+        "main-product": {
+          "identities": [
+            "new_default_theme",
+            "new_default_theme_b2b"
+          ]
+        },
+        "main-product-details-tabs": {
+          "identities": [
+            "new_default_theme",
+            "new_default_theme_b2b"
+          ]
+        },
+        "main-search": {
+          "identities": [
+            "new_default_theme",
+            "new_default_theme_b2b"
+          ]
+        },
+        "new-featured-product": {
+          "identities": [
+            "new_default_theme",
+            "new_default_theme_b2b"
+          ]
+        },
+        "newsletter": {
+          "identities": [
+            "new_default_theme",
+            "new_default_theme_b2b"
+          ]
+        },
+        "product-bundles": {
+          "identities": [
+            "new_default_theme"
+          ]
+        },
+        "product-recommendations": {
+          "identities": [
+            "new_default_theme",
+            "new_default_theme_b2b"
+          ]
+        },
+        "product-reviews": {
+          "identities": [
+            "new_default_theme"
+          ]
+        },
+        "product-tabs": {
+          "identities": [
+            "new_default_theme",
+            "new_default_theme_b2b"
+          ]
+        },
+        "promotion-banner": {
+          "identities": [
+            "new_default_theme",
+            "new_default_theme_b2b"
+          ]
+        },
+        "promotion-countdown-timer": {
+          "identities": [
+            "new_default_theme",
+            "new_default_theme_b2b"
+          ]
+        },
+        "brand-grid-list": {
+          "identities": [
+            "new_default_theme",
+            "new_default_theme_b2b"
+          ]
+        }
+      }
+    },
+    "business": {
+      "name": "Business Components",
+      "description": "业务组件：B2B/企业（工厂/认证/询价/联系/团队）",
+      "sections": {
+        "about-counter": {
+          "identities": [
+            "new_default_theme",
+            "new_default_theme_b2b"
+          ]
+        },
+        "contact-form": {
+          "identities": [
+            "new_default_theme",
+            "new_default_theme_b2b"
+          ]
+        },
+        "contact-form-2": {
+          "identities": [
+            "new_default_theme_b2b"
+          ]
+        },
+        "elements-pricing-card": {
+          "identities": [
+            "new_default_theme",
+            "new_default_theme_b2b"
+          ]
+        },
+        "feature-hero": {
+          "identities": [
+            "new_default_theme_b2b"
+          ]
+        },
+        "info-card-list": {
+          "identities": [
+            "new_default_theme_b2b"
+          ]
+        },
+        "main-collection-page-header": {
+          "identities": [
+            "new_default_theme",
+            "new_default_theme_b2b"
+          ]
+        },
+        "main-contact": {
+          "identities": [
+            "new_default_theme",
+            "new_default_theme_b2b"
+          ]
+        },
+        "page-about-us": {
+          "identities": [
+            "new_default_theme",
+            "new_default_theme_b2b"
+          ]
+        },
+        "page-faqs": {
+          "identities": [
+            "new_default_theme",
+            "new_default_theme_b2b"
+          ]
+        },
+        "page-find-a-store": {
+          "identities": [
+            "new_default_theme",
+            "new_default_theme_b2b"
+          ]
+        },
+        "page-header": {
+          "identities": [
+            "new_default_theme_b2b"
+          ]
+        },
+        "press": {
+          "identities": [
+            "new_default_theme",
+            "new_default_theme_b2b"
+          ]
+        },
+        "service-swiper": {
+          "identities": [
+            "new_default_theme_b2b"
+          ]
+        },
+        "services-style": {
+          "identities": [
+            "new_default_theme",
+            "new_default_theme_b2b"
+          ]
+        },
+        "team-members": {
+          "identities": [
+            "new_default_theme_b2b"
+          ]
+        },
+        "accordion-reviews": {
+          "identities": [
+            "new_default_theme",
+            "new_default_theme_b2b"
+          ]
+        },
+        "numbered-services": {
+          "identities": [
+            "new_default_theme",
+            "new_default_theme_b2b"
+          ]
+        },
+        "work-process-grid": {
+          "identities": [
+            "new_default_theme",
+            "new_default_theme_b2b"
+          ]
+        }
+      }
+    },
+    "marketing": {
+      "name": "Marketing Components",
+      "description": "营销组件：品牌故事/社交证明/博客/活动",
+      "sections": {
+        "affiliate-banner-card": {
+          "identities": [
+            "new_default_theme"
+          ]
+        },
+        "affiliate-login-2-card": {
+          "identities": [
+            "new_default_theme"
+          ]
+        },
+        "affiliate-login-card": {
+          "identities": [
+            "new_default_theme"
+          ]
+        },
+        "affiliate-questions-card": {
+          "identities": [
+            "new_default_theme"
+          ]
+        },
+        "affiliate-step-icon-card": {
+          "identities": [
+            "new_default_theme"
+          ]
+        },
+        "affiliate-text-content-card": {
+          "identities": [
+            "new_default_theme"
+          ]
+        },
+        "aliylbb-recommend-collections": {
+          "identities": [
+            "new_default_theme",
+            "new_default_theme_b2b"
+          ]
+        },
+        "aliylbb-recommend-common": {
+          "identities": [
+            "new_default_theme",
+            "new_default_theme_b2b"
+          ]
+        },
+        "aliylbb-recommend-product": {
+          "identities": [
+            "new_default_theme",
+            "new_default_theme_b2b"
+          ]
+        },
+        "blog-posts": {
+          "identities": [
+            "new_default_theme",
+            "new_default_theme_b2b"
+          ]
+        },
+        "bundle-kits": {
+          "identities": [
+            "new_default_theme"
+          ]
+        },
+        "custom-review": {
+          "identities": [
+            "new_default_theme"
+          ]
+        },
+        "hotspots-image": {
+          "identities": [
+            "new_default_theme",
+            "new_default_theme_b2b"
+          ]
+        },
+        "main-page": {
+          "identities": [
+            "new_default_theme",
+            "new_default_theme_b2b"
+          ]
+        },
+        "scrolling-promotion": {
+          "identities": [
+            "new_default_theme",
+            "new_default_theme_b2b"
+          ]
+        },
+        "testimonials": {
+          "identities": [
+            "new_default_theme",
+            "new_default_theme_b2b"
+          ]
+        },
+        "testimonials-2": {
+          "identities": [
+            "new_default_theme_b2b"
+          ]
+        }
+      }
+    }
+  }
+}

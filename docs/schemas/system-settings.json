@@ -1,0 +1,596 @@
+{
+  "module": "system-settings",
+  "label": "系统设置",
+  "apis": [
+    {
+      "id": "product_get",
+      "label": "商品配置-获取",
+      "method": "GET",
+      "path": "/api/skill/product/get-product",
+      "note": "无参数",
+      "returns": "[object Object]；返回字段: code, message, data, out_stock_show_price, no_handle_redirect_home, product_out_visit_status, description_show_image_type, description_show_merge_image_type, delete_also_remove_image, is_show_product_id, also_like_is_random",
+      "params_query": {},
+      "params": {}
+    },
+    {
+      "id": "product_set",
+      "label": "商品配置-保存",
+      "method": "POST",
+      "path": "/api/skill/product/set-product",
+      "param_style": "json",
+      "warning": "全量保存，先get获取→修改→set，所有字段必填",
+      "params": {
+        "out_stock_show_price": {
+          "type": "int",
+          "required": true,
+          "note": "售罄商品价格显示。`1` = 售罄商品显示价格（默认），`2` = 售罄商品不显示价格"
+        },
+        "no_handle_redirect_home": {
+          "type": "int",
+          "required": true,
+          "note": "不存在商品处理。`1` = 跳转到首页，`2` = 不跳转，显示 Not found 信息"
+        },
+        "product_out_visit_status": {
+          "type": "int",
+          "required": true,
+          "note": "下架商品访问。`1` = 前台可以访问，显示 Sold Out，`2` = 判定为不存在商品"
+        },
+        "description_show_image_type": {
+          "type": "int",
+          "required": true,
+          "note": "商品描述显示橱窗图。`1` = 不显示，`2` = 显示到商品描述顶部，`3` = 显示到商品描述底部"
+        },
+        "description_show_merge_image_type": {
+          "type": "int",
+          "required": true,
+          "note": "商品描述显示拼图。`1` = 不展示，`2` = 显示到商品描述顶部，`3` = 显示到商品描述底部"
+        },
+        "delete_also_remove_image": {
+          "type": "int",
+          "required": true,
+          "note": "商品删除时同时删除图片文件。`1` = 删除图片文件，`2` = 不删除图片文件"
+        },
+        "is_show_product_id": {
+          "type": "int",
+          "required": true,
+          "note": "商品管理是否显示 ID。`1` = 显示，`2` = 隐藏"
+        },
+        "also_like_is_random": {
+          "type": "int",
+          "required": true,
+          "note": "商品详情页商品推荐。`1` = 专辑内商品随机推荐，`2` = 专辑 top 推荐"
+        }
+      },
+      "params_query": {},
+      "returns": "返回字段: code, message, data"
+    },
+    {
+      "id": "review_get",
+      "label": "商品评论配置-获取",
+      "method": "GET",
+      "path": "/api/skill/product-review/get",
+      "note": "无参数",
+      "returns": "[object Object]；返回字段: code, message, data, status, auto_publish, more_than_x_auto_publish, review_condition, verified_purchase, front_note, front_note_url, show_as_percent, less_than_x_show_percent",
+      "params_query": {},
+      "params": {}
+    },
+    {
+      "id": "review_set",
+      "label": "商品评论配置-保存",
+      "method": "POST",
+      "path": "/api/skill/product-review/set",
+      "param_style": "json",
+      "warning": "全量保存，先get获取→修改→set，所有字段必填",
+      "params": {
+        "status": {
+          "type": "int",
+          "required": false,
+          "note": "开启评论功能。`1` = 开启，`2` = 关闭"
+        },
+        "auto_publish": {
+          "type": "int",
+          "required": false,
+          "note": "开启评论自动发布功能。`1` = 开启，`2` = 关闭"
+        },
+        "more_than_x_auto_publish": {
+          "type": "int",
+          "required": false,
+          "note": "自动发布的星级门槛。如 `4` 表示自动发布 4 星及以上的评论"
+        },
+        "review_condition": {
+          "type": "int",
+          "required": false,
+          "note": "评论门槛。`1` = 成功下单后可评论，`2` = 无门槛"
+        },
+        "verified_purchase": {
+          "type": "int",
+          "required": false,
+          "note": "强制显示 Verified Purchase 标志。`1` = 开启（所有评论都显示），`2` = 按默认逻辑（购买后评论才显示）"
+        },
+        "front_note": {
+          "type": "string",
+          "required": false,
+          "note": "评论区域补充说明或免责声明文案"
+        },
+        "front_note_url": {
+          "type": "string",
+          "required": false,
+          "note": "说明文案的跳转链接，点击文案即跳转"
+        },
+        "show_as_percent": {
+          "type": "int",
+          "required": false,
+          "note": "评论数按百分比展示。`1` = 开启，`2` = 关闭"
+        },
+        "less_than_x_show_percent": {
+          "type": "int",
+          "required": false,
+          "note": "评论数低于 x 个时启用百分比展示。如 `100` 表示评论数 < 100 时显示百分比"
+        },
+        "front_num_per_page": {
+          "type": "int",
+          "required": false,
+          "note": "商品评论列表每页显示评论个数"
+        },
+        "product_show_type": {
+          "type": "int",
+          "required": false,
+          "note": "商品详情页显示评论星标。`1` = 商品标题下方显示，`2` = 不展示"
+        },
+        "collection_show_type": {
+          "type": "int",
+          "required": false,
+          "note": "首页、专辑详情页等商品列表显示评论星标。`1` = 商品标题下方显示，`2` = 不展示"
+        }
+      },
+      "params_query": {},
+      "returns": "返回字段: code, message, data"
+    },
+    {
+      "id": "basic_get",
+      "label": "系统基本设置-获取",
+      "method": "GET",
+      "path": "/api/skill/system-setting/basic-get",
+      "note": "无参数",
+      "returns": "[object Object]；返回字段: code, message, data, site_status, site_name, site_logo, site_ico, site_email, timezone, order_guest_query, order_number_prefix, order_number_suffix",
+      "params_query": {},
+      "params": {}
+    },
+    {
+      "id": "basic_set",
+      "label": "系统基本设置-保存",
+      "method": "POST",
+      "path": "/api/skill/system-setting/basic-set",
+      "param_style": "json",
+      "warning": "全量保存，先get获取→修改→set，所有字段必填",
+      "params": {
+        "site_status": {
+          "type": "int",
+          "required": true,
+          "note": "网站状态。`1` = 开启，`2` = 关闭"
+        },
+        "site_name": {
+          "type": "string",
+          "required": true,
+          "note": "网站名称"
+        },
+        "site_logo": {
+          "type": "string",
+          "required": true,
+          "note": "网站 Logo 图片路径。可使用已有路径，或通过 [图片-上传图片](docs/base-images/upload.md) 上传后获取 `data.path` 作为值"
+        },
+        "site_ico": {
+          "type": "string",
+          "required": true,
+          "note": "网站 ICO 图标路径，可为空字符串 `\"\"`。可通过 [图片-上传图片](docs/base-images/upload.md) 上传后获取 `data.path` 作为值"
+        },
+        "site_email": {
+          "type": "string",
+          "required": true,
+          "note": "网站邮箱"
+        },
+        "language": {
+          "type": "string",
+          "required": true,
+          "note": "网站语言代码。该值必须从 [店铺支持的多语言列表](docs/shop-info/languages.md)  返回的 `data.shop_language_list` 数组子项中的 `code` 中获取，不可随意填写"
+        },
+        "timezone": {
+          "type": "string",
+          "required": true,
+          "note": "时区，取值需从 [得到网站时区列表](shop-info/timezone_list.md)  返回的 `key` 中获取，不可使用其他值；时区，取值需从 [得到网站时区列表](../shop-info/timezone_list.md)  返回的 `key` 中获取，不可使用其他值；时区，取值需从 [得到网站时区列表](docs/shop-info/timezone_list.md)  返回的 `key` 中获取，不可使用其他值"
+        },
+        "order_guest_query": {
+          "type": "int",
+          "required": true,
+          "note": "游客订单查询。`1` = 开启，`2` = 关闭"
+        },
+        "order_number_prefix": {
+          "type": "string",
+          "required": true,
+          "note": "订单编号前缀，可为空字符串 `\"\"`；订单编号前缀，可为空字符串 `\"\""
+        },
+        "order_number_suffix": {
+          "type": "string",
+          "required": true,
+          "note": "订单编号后缀，可为空字符串 `\"\"`；订单编号后缀，可为空字符串 `\"\""
+        },
+        "handle_type": {
+          "type": "int",
+          "required": true,
+          "note": "Handle 生成模式。`1` = 仅字母数字下划线连接符（类似 Shopify），`2` = 更广泛匹配（支持中文、俄文等非字母字符），适合非英语网站"
+        }
+      },
+      "params_query": {},
+      "returns": "返回字段: code, message, data"
+    },
+    {
+      "id": "advance_get",
+      "label": "系统高级设置-获取",
+      "method": "GET",
+      "path": "/api/skill/system-setting/advance-get",
+      "note": "无参数",
+      "returns": "[object Object]；返回字段: code, message, data, product_search_type, product_search_like_type, download_file_type, referrerpolicy, liquid_debug",
+      "params_query": {},
+      "params": {}
+    },
+    {
+      "id": "advance_set",
+      "label": "系统高级设置-保存",
+      "method": "POST",
+      "path": "/api/skill/system-setting/advance-set",
+      "param_style": "json",
+      "warning": "全量保存，先get获取→修改→set，所有字段必填。liquid_debug仅二次开发时开启",
+      "params": {
+        "product_search_type": {
+          "type": "int",
+          "required": true,
+          "note": "商品搜索模式。`1` = Mysql 模糊搜索（Mysql 的 %like% 模糊匹配，没有语意分析，只是单纯的字符串匹配，搜索的范围为商品的标题），`2` = Mysql 全文搜索（默认搜索方式，利用数据库的全文搜索，速度较快，会进行语意分析，搜索的范围为商品的标题和描述）"
+        },
+        "product_search_like_type": {
+          "type": "int",
+          "required": true,
+          "note": "商品搜索匹配。`1` = 全部匹配，`2` = 包含匹配"
+        },
+        "download_file_type": {
+          "type": "int",
+          "required": true,
+          "note": "文件下载类型。`1` = 直接下载，`2` = 通过 email 附件发送文件"
+        },
+        "referrerpolicy": {
+          "type": "int",
+          "required": true,
+          "note": "盗链设置。图片盗链指的是独立站使用第三方的图片（譬如：1688 的图片 URL），1688 的图片加入了防盗链机制进而导致无法访问图片，开启该选项可以绕过 1688 的防盗链。如果使用的都是本地图片，则关闭即可。`1` = 开启，`2` = 关闭"
+        },
+        "liquid_debug": {
+          "type": "int",
+          "required": true,
+          "note": "Liquid 模版开发模式。仅针对 Liquid 模版，线上运行请关闭该配置项，否则将耗费系统性能。只有进行模版二次开发的时候才会开启，开启后使用 Chrome 浏览器访问前台商城，F12 打开开发者窗口，console 部分可以看到系统变量的值，具体使用请参看开发文档，线上运营后一定要记得关闭。`1` = 开启，`2` = 关闭"
+        }
+      },
+      "params_query": {},
+      "returns": "返回字段: code, message, data"
+    },
+    {
+      "id": "task_get",
+      "label": "任务设置-获取",
+      "method": "GET",
+      "path": "/api/skill/system-setting/task-get",
+      "note": "无参数。获取缓存刷新方式配置。",
+      "returns": "[object Object]；返回字段: code, message",
+      "params_query": {},
+      "params": {}
+    },
+    {
+      "id": "task_set",
+      "label": "任务设置-保存",
+      "method": "POST",
+      "path": "/api/skill/system-setting/task-set",
+      "param_style": "json",
+      "note": "推荐值为2。reflush_cache_type=3需手动刷新缓存。",
+      "params": {
+        "reflush_cache_type": {
+          "type": "int",
+          "required": true,
+          "note": "缓存刷新方式。`1` = 自刷新 cache（不推荐，非常耗费 Redis 资源），`2` = task 执行完成后自动刷新店铺缓存（推荐），`3` = task 执行完成后手动刷新店铺缓存"
+        }
+      },
+      "params_query": {},
+      "returns": "返回字段: code, message, data"
+    },
+    {
+      "id": "basic_set_currency",
+      "label": "系统基本设置-保存货币",
+      "method": "POST",
+      "path": "/api/skill/system-setting/basic-set-currency-code",
+      "note": "设置网站默认货币。currency 为有效货币代码（USD/EUR/CNY 等），可从店铺货币列表获取。 SaaS单货币切换替换旧货币；多货币切换到新代码会新增名额。100407012超额、100407011额度异常时停止写入。详见docs/currency/saas-limits.md。",
+      "params": {
+        "currency": {
+          "type": "string",
+          "required": true,
+          "note": "货币编码，如 `USD`、`EUR`、`CNY"
+        }
+      },
+      "params_query": {},
+      "returns": "返回字段: code, message, data"
+    },
+    {
+      "id": "captcha_get",
+      "label": "验证码设置-获取",
+      "method": "GET",
+      "path": "/api/skill/system-setting/captcha-get",
+      "note": "无参数。获取验证码各场景开关与样式配置。",
+      "returns": "[object Object]；返回字段: code, message, data, manager_login, front_register_account, front_contacts, product_review, b2b_inquire, b2b_inquire_sheet, b2c_inquire, length, str_type",
+      "params": {},
+      "params_query": {}
+    },
+    {
+      "id": "captcha_set",
+      "label": "验证码设置-保存",
+      "method": "POST",
+      "path": "/api/skill/system-setting/captcha-set",
+      "note": "全量覆盖。先 get 获取当前值再 set 回传完整 JSON。length 仅支持 4/5/6，str_type 1数字/2字母/3混合。",
+      "params": {
+        "manager_login": {
+          "type": "int",
+          "required": true,
+          "note": "商家端后台登录验证码。`1` = 开启，`2` = 关闭；1开/2关"
+        },
+        "front_register_account": {
+          "type": "int",
+          "required": true,
+          "note": "前台商城注册账户验证码。`1` = 开启，`2` = 关闭；1开/2关"
+        },
+        "front_contacts": {
+          "type": "int",
+          "required": true,
+          "note": "前台商城 Contacts 验证码。`1` = 开启，`2` = 关闭；1开/2关"
+        },
+        "product_review": {
+          "type": "int",
+          "required": true,
+          "note": "前台商城商品评论验证码。`1` = 开启，`2` = 关闭；1开/2关"
+        },
+        "b2b_inquire": {
+          "type": "int",
+          "required": true,
+          "note": "B2B 店铺前台商城询盘验证码。`1` = 开启，`2` = 关闭；1开/2关"
+        },
+        "b2b_inquire_sheet": {
+          "type": "int",
+          "required": true,
+          "note": "B2B 店铺前台商城询盘表验证码。`1` = 开启，`2` = 关闭；1开/2关"
+        },
+        "b2c_inquire": {
+          "type": "int",
+          "required": true,
+          "note": "B2C 店铺前台商城询盘验证码。`1` = 开启，`2` = 关闭；1开/2关"
+        },
+        "length": {
+          "type": "int",
+          "required": true,
+          "note": "验证码长度，仅支持 `4`、`5`、`6；仅支持4/5/6"
+        },
+        "str_type": {
+          "type": "int",
+          "required": true,
+          "note": "验证码类型。`1` = 仅数字，`2` = 仅字母，`3` = 数字和字母；1数字/2字母/3混合"
+        },
+        "expire": {
+          "type": "int",
+          "required": true,
+          "note": "验证码过期时间，单位：秒；有效期秒"
+        },
+        "bg_color": {
+          "type": "string",
+          "required": true,
+          "note": "验证码背景色。`random` 代表随机，或填写固定颜色值如 `#F7F4F4；验证码样式（全量覆盖必传，先 get 再 set）"
+        },
+        "font_color": {
+          "type": "string",
+          "required": true,
+          "note": "验证码字体颜色。`random` 代表随机，或填写固定颜色值如 `#F7F4F4；验证码样式（全量覆盖必传，先 get 再 set）"
+        },
+        "vert_color": {
+          "type": "string",
+          "required": true,
+          "note": "验证码干扰线颜色。`random` 代表随机，或填写固定颜色值如 `#F7F4F4；验证码样式（全量覆盖必传，先 get 再 set）"
+        },
+        "text_position": {
+          "type": "string",
+          "required": true,
+          "note": "验证码文本位置。`random` = 随机，`center` = 居中；验证码样式（全量覆盖必传，先 get 再 set）"
+        },
+        "text_angle": {
+          "type": "string",
+          "required": true,
+          "note": "验证码旋转角度。`rotate` = 旋转，`center` = 常规；验证码样式（全量覆盖必传，先 get 再 set）"
+        }
+      },
+      "params_query": {},
+      "returns": "返回字段: code, message, data"
+    },
+    {
+      "id": "checkout_get",
+      "label": "交易设置-获取",
+      "method": "GET",
+      "path": "/api/skill/system-setting/order-get",
+      "note": "无参数。获取结账/交易相关配置。",
+      "params": {},
+      "params_query": {},
+      "returns": "返回字段: code, message, data, login_account, deduct_stock, product_status_check, checkout_page_type, coupon_show_type, pending_order_cancel_datetime, customer_can_cancel_order, contact_type, name_type"
+    },
+    {
+      "id": "checkout_set",
+      "label": "交易设置-保存",
+      "method": "POST",
+      "path": "/api/skill/system-setting/order-set",
+      "note": "全量覆盖。先 get 再 set 回传完整 JSON。checkout_page_type/coupon_show_type 仅对 Vue 模版有效，Liquid 模版无效。",
+      "params": {
+        "login_account": {
+          "type": "int",
+          "required": true,
+          "note": "登录要求。`1` = 注册会员与非注册会员均可购买，`2` = 只支持会员购买；1会员非会员均可购买/2只支持会员"
+        },
+        "deduct_stock": {
+          "type": "int",
+          "required": true,
+          "note": "扣减库存。`1` = 发起结账时扣减库存（有效保证商品不会被超卖），`2` = 成功下单时扣减库存（可避免产品库存被占用）；1发起结账扣减/2成功下单扣减"
+        },
+        "product_status_check": {
+          "type": "int",
+          "required": true,
+          "note": "商品状态检验。`1` = 不校验（创建订单后即使商品下架也可完成下单），`2` = 强校验（只要存在商品下架就会取消订单，提示重新下单）；1不校验/2强校验"
+        },
+        "checkout_page_type": {
+          "type": "int",
+          "required": true,
+          "note": "结账页形式（仅对 Vue 模版有效，Liquid 模版默认一页支付，此配置项无效）。`1` = 快速结账页（单页，注重转化率，适用于 COD，仅用 PayPal 不收款的商家不推荐），`2` = 标准结账页（细化流程，获取更精准的用户流失数据）；1快速结账/2标准结账（仅Vue）"
+        },
+        "coupon_show_type": {
+          "type": "int",
+          "required": true,
+          "note": "优惠码应用框显示位置（仅对 Vue 模版有效，Liquid 模版无效）。`1` = 正常显示，`2` = 仅在支付页面显示，`3` = 支付页不显示，`4` = 所有结账页不显示；1-4（仅Vue）"
+        },
+        "pending_order_cancel_datetime": {
+          "type": "int",
+          "required": true,
+          "note": "待付款订单取消时间，单位：秒。`0` = 不限时长，`1800` = 30 分钟，`3600` = 1 小时，可自定义；待付款取消秒数，0不限"
+        },
+        "address_company": {
+          "type": "int",
+          "required": true,
+          "note": "结账页公司字段。`1` = 必填，`2` = 选填，`3` = 隐藏；地址公司字段"
+        },
+        "contact_type": {
+          "type": "int",
+          "required": true,
+          "note": "结账页联系方式类型。`1` = 仅收集邮箱，`2` = 仅收集手机号，`3` = 仅收集手机号或邮箱，`4` = 邮箱必填手机号选填，`5` = 邮箱必填手机号必填，`6` = 邮箱选填手机号必填；联系方式字段"
+        },
+        "name_type": {
+          "type": "int",
+          "required": true,
+          "note": "结账页姓名类型。`1` = 姓名一起填写，`2` = 姓名分开填写；姓名字段"
+        },
+        "name_require_type": {
+          "type": "int",
+          "required": true,
+          "note": "结账页姓名要求。`1` = 姓必填，`2` = 姓名都必填；姓名必填"
+        },
+        "address_zip": {
+          "type": "int",
+          "required": true,
+          "note": "结账页邮编字段。`1` = 必填，`2` = 选填，`3` = 隐藏；邮编字段"
+        },
+        "customer_can_cancel_order": {
+          "type": "int",
+          "required": true,
+          "note": "是否允许顾客取消订单。`1` = 允许（默认），`2` = 不允许；顾客可取消订单 1开/2关"
+        },
+        "address_street_2": {
+          "type": "int",
+          "required": true,
+          "note": "结账页第二行地址字段。`1` = 必填，`2` = 选填，`3` = 隐藏"
+        }
+      },
+      "params_query": {},
+      "returns": "返回字段: code, message, data"
+    },
+    {
+      "id": "country_get",
+      "label": "国家设置-获取",
+      "method": "GET",
+      "path": "/api/skill/system-setting/country-get",
+      "note": "无参数。获取展示国家配置。",
+      "params": {},
+      "params_query": {},
+      "returns": "返回字段: code, message, data, status, countrys, sorts"
+    },
+    {
+      "id": "country_set",
+      "label": "国家设置-保存",
+      "method": "POST",
+      "path": "/api/skill/system-setting/country-set",
+      "note": "全量覆盖。status=1 所有国家 / 2 选中国家；countrys 国家简码数组（从 get-country-list 获取）；sorts 优先显示排序。",
+      "params": {
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "展示国家类型。`1` = 所有国家/地区，`2` = 选中的国家/地区；1所有国家/2选中国家"
+        },
+        "countrys": {
+          "type": "Array[string]",
+          "required": true,
+          "note": "选中的国家简码数组。当 `status` 为 `2` 时有效，可传空数组。国家简码从[得到国家和省列表](docs/shop-info/country_list.md) 返回数据中 `code` 字段获取；选中国家简码，status=2 时有效"
+        },
+        "sorts": {
+          "type": "Array[string]",
+          "required": true,
+          "note": "国家优先级排序。数组中的国家简码将优先显示到国家下拉列表的最顶部，可传空数组。国家简码从基础 - 获取国家列表 API 返回数据中 `code` 字段获取；优先显示排序，可空"
+        }
+      },
+      "params_query": {},
+      "returns": "返回字段: code, message, data"
+    },
+    {
+      "id": "cache_get",
+      "label": "缓存设置-获取",
+      "method": "GET",
+      "path": "/api/skill/system-setting/cache-get",
+      "note": "无参数。获取缓存配置。",
+      "params": {},
+      "params_query": {},
+      "returns": "返回字段: code, message, data, search_cache_time, coupon_product_cache_time, short_review_cache_time, cache_mode, page_full_cache, page_full_cache_time, page_sections_cache, page_sections_cache_time"
+    },
+    {
+      "id": "cache_set",
+      "label": "缓存设置-保存",
+      "method": "POST",
+      "path": "/api/skill/system-setting/cache-set",
+      "note": "全量覆盖。先 get 再 set 回传完整 JSON。cache_mode 1自刷新/2手动刷新。",
+      "params": {
+        "search_cache_time": {
+          "type": "int",
+          "required": true,
+          "note": "搜索页面缓存过期时间，单位秒。如 `3600` 代表 1 小时；搜索页缓存秒"
+        },
+        "coupon_product_cache_time": {
+          "type": "int",
+          "required": true,
+          "note": "优惠券页缓存过期时间，单位秒。如 `3600` 代表 1 小时；优惠券页缓存秒"
+        },
+        "short_review_cache_time": {
+          "type": "int",
+          "required": true,
+          "note": "评论信息缓存过期时间，单位秒。如 `3600` 代表 1 小时；评论缓存秒"
+        },
+        "cache_mode": {
+          "type": "int",
+          "required": true,
+          "note": "缓存刷新模式。`1` = 自刷新模式，`2` = 手动刷新缓存模式；1自刷新/2手动刷新"
+        },
+        "page_full_cache": {
+          "type": "int",
+          "required": true,
+          "note": "整页缓存状态。`1` = 开启，`2` = 关闭；整页缓存 1开/2关"
+        },
+        "page_full_cache_time": {
+          "type": "int",
+          "required": true,
+          "note": "整页缓存过期时间，单位秒。如 `604800` 代表 7 天；整页缓存秒"
+        },
+        "page_sections_cache": {
+          "type": "int",
+          "required": true,
+          "note": "sections 局部缓存状态。`1` = 开启，`2` = 关闭；sections局部缓存 1开/2关"
+        },
+        "page_sections_cache_time": {
+          "type": "int",
+          "required": true,
+          "note": "sections 局部缓存过期时间，单位秒。如 `604800` 代表 7 天；sections缓存秒"
+        }
+      },
+      "params_query": {},
+      "returns": "返回字段: code, message, data"
+    }
+  ]
+}

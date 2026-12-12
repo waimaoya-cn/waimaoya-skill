@@ -1,0 +1,155 @@
+{
+  "name": {
+    "text": "页头",
+    "lang_params": {
+      "tw": "Header",
+      "en": "頁頭"
+    }
+  },
+  "type": "header",
+  "order": [
+    "header-oPWcuGAeRu"
+  ],
+  "sections": {
+    "header-oPWcuGAeRu": {
+      "type": "header",
+      "blocks": {
+        "topbar_q5FpBP": {
+          "name": {
+            "text": "顶部栏",
+            "lang_params": {
+              "en": "Top Bar",
+              "tw": "頂部欄"
+            }
+          },
+          "type": "topbar",
+          "settings": {
+            "color_scheme": "badge-hot",
+            "show_divider": true,
+            "transparent_on_top": false,
+            "show_phone_numb": true,
+            "show_email": true,
+            "show_social_links": false,
+            "show_stores_page": true,
+            "show_currency_switcher": true,
+            "show_language_switcher": true,
+            "alert_message": {
+              "text": "",
+              "lang_params": []
+            }
+          }
+        }
+      },
+      "block_order": [
+        "topbar_q5FpBP"
+      ],
+      "settings": {
+        "cardID": "header-oPWcuGAeRu",
+        "visibility": true,
+        "color_scheme": "default",
+        "color_scheme_menu": "default",
+        "header_design": "logo-left-menu-center",
+        "container": "container-fluid",
+        "sticky_header": "on_scroll_up",
+        "transparent_on_top": true,
+        "transparent_text_color": "rgba(31, 31, 31, 1)",
+        "logo_text": "SHOP NAME",
+        "logo": {
+          "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/multipage/logo/logo-green.webp",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": 364,
+          "height": 64,
+          "ratio": "5.69",
+          "type": ""
+        },
+        "logo_mobile": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": 207,
+          "height": 58,
+          "ratio": "3.57",
+          "type": "image/png"
+        },
+        "logo_transparent": {
+          "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/multipage/logo/logo-green.webp",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": 364,
+          "height": 64,
+          "ratio": "5.69",
+          "type": ""
+        },
+        "logo_max_width": 180,
+        "sticky_logo_max_width": 180,
+        "mobile_logo_max_width": 125,
+        "main_menu": {
+          "section_item_type": "menu",
+          "section_item_param": {
+            "id": 1,
+            "editId": 734,
+            "title": "Header menu",
+            "handle": ""
+          },
+          "section_item_data": ""
+        },
+        "secondary_menu": {
+          "section_item_type": "menu",
+          "section_item_param": {
+            "id": "",
+            "editId": "",
+            "title": "",
+            "handle": ""
+          },
+          "section_item_data": ""
+        },
+        "mobile_menu": {
+          "section_item_type": "menu",
+          "section_item_param": {
+            "id": "",
+            "editId": "",
+            "title": "",
+            "handle": ""
+          },
+          "section_item_data": ""
+        },
+        "uppercase_parent_level": false,
+        "show_menu_column_divider": false,
+        "search": "show_icon",
+        "show_account_icon": true,
+        "show_cart_icon": true,
+        "show_wishlist_icon": false,
+        "show_currency_switcher": false,
+        "show_language_switcher": false,
+        "mb_show_currency_switcher": true,
+        "mb_show_language_switcher": true,
+        "custom_css": ".f-header__inner{\ngap:8px;\n}\n.f-header__left{\nheight:81px;\nbackground:#F7F7F7;\nborder-radius:8px;\n}\n.f-header__center{\nheight:81px;\nbackground:#F7F7F7;\nborder-radius:8px;\n}\n.f-header__right{\nheight:81px;\nbackground:#F7F7F7;\nborder-radius:8px;\n}\n.f-menu{\nfont-weight:600\n}\n.f-menu__link--main{\n --main-link-py: 26px;\n line-height:1.8;\n}",
+        "wap_language": {
+          "section_item_type": "language",
+          "section_item_param": "",
+          "section_item_data": ""
+        },
+        "wap_currency": {
+          "section_item_type": "currency",
+          "section_item_param": "",
+          "section_item_data": ""
+        },
+        "custom_class": null
+      },
+      "name": {
+        "text": "页头",
+        "lang_params": {
+          "en": "Header",
+          "tw": "頁首"
+        }
+      }
+    }
+  }
+}

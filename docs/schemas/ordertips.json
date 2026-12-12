@@ -1,0 +1,54 @@
+{
+  "module": "ordertips",
+  "label": "订单小费",
+  "apis": [
+    {
+      "id": "get",
+      "label": "订单小费-获取配置",
+      "method": "GET",
+      "path": "/api/skill/addons-ordertips/get",
+      "params": {},
+      "note": "获取订单小费配置（状态/小费比例数组/前台文案）。仅B2C。",
+      "returns": "{ status, rates: [{rate, is_default}], diy: {title, checkbox_name, placeholder_text, thank_text} }；返回字段: code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "set",
+      "label": "订单小费-保存配置",
+      "method": "POST",
+      "path": "/api/skill/addons-ordertips/set",
+      "params": {
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "插件状态：1开启，2关闭；1开启 2关闭"
+        },
+        "rates": {
+          "type": "Array",
+          "required": true,
+          "note": "小费比例数组（建议仅一个is_default=true）",
+          "items": {
+            "rate": {
+              "type": "int",
+              "required": true,
+              "note": "小费比例值，代表订单商品金额的百分比（如 10 代表 10%作为小费）"
+            },
+            "is_default": {
+              "type": "boolean",
+              "required": true,
+              "note": "是否默认选择：true代表是，false代表否"
+            }
+          }
+        },
+        "diy": {
+          "type": "Object",
+          "required": true,
+          "note": "前台商城订单小费文案配置；{title, checkbox_name, placeholder_text, thank_text}，均为{name, lang_params}多语言"
+        }
+      },
+      "note": "保存订单小费配置。按字段更新（实测）：未提交字段保留原值；空请求体返回成功但不修改任何配置。仅B2C。",
+      "returns": "[object Object]；返回字段: code, data, message",
+      "params_query": {}
+    }
+  ]
+}

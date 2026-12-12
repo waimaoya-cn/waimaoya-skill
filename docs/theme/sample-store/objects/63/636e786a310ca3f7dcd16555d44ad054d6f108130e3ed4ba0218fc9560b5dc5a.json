@@ -1,0 +1,81 @@
+{
+  "name": "Page",
+  "sections": {
+    "page-header-6MA5jFwi4f": {
+      "type": "page-header",
+      "blocks": [],
+      "block_order": [],
+      "settings": {
+        "cardID": "page-header-6MA5jFwi4f",
+        "visibility": true,
+        "color_scheme": null,
+        "container": "container",
+        "layout": "inside",
+        "bg_image": {
+          "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/banner/6.webp",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": 1933,
+          "height": 870,
+          "ratio": "2.22",
+          "type": ""
+        },
+        "image_position": "background",
+        "enable_parallax": false,
+        "show_overlay": true,
+        "parallax_direction": "vertical",
+        "use_custom_title": false,
+        "heading": {
+          "text": "",
+          "lang_params": []
+        },
+        "subheading": {
+          "text": "<p class=\"f-primary-color\">Power Your Future with Clean Energy</p>",
+          "lang_params": []
+        },
+        "text_alignment": "left",
+        "text_color": "white",
+        "upper_title": true,
+        "division_line": true,
+        "padding_top": 200,
+        "padding_bottom": 50,
+        "enable_bg_zoom_effect": true,
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "面包屑导航横幅",
+        "lang_params": {
+          "en": "Breadcrumb banner",
+          "tw": "麵包屑導航橫幅"
+        }
+      }
+    },
+    "main": {
+      "type": "main-page",
+      "blocks": [],
+      "block_order": [],
+      "settings": {
+        "cardID": "main",
+        "visibility": true,
+        "container": "container",
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "自定义页面",
+        "lang_params": {
+          "en": "Page information",
+          "tw": "自訂頁面"
+        }
+      }
+    }
+  },
+  "order": [
+    "page-header-6MA5jFwi4f",
+    "main"
+  ]
+}

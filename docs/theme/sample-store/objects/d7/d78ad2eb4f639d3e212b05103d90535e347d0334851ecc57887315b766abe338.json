@@ -1,0 +1,1176 @@
+{
+  "sections": {
+    "custom-code-na14u4B8oc": {
+      "type": "custom-code",
+      "blocks": [],
+      "block_order": [],
+      "settings": {
+        "cardID": "custom-code-na14u4B8oc",
+        "visibility": true,
+        "custom_css": ".f-product-card__price {\n  font-style: italic;\n}\n.f-custom-newsletters {\n\tbackground-image: url('https://cdn.shopify.com/s/files/1/0147/0962/0800/files/newsletter_bg.jpg?v=1659683642');\n\tbackground-size: cover;\n\tbackground-repeat: no-repeat;\n\tbackground-position: center;\n}\n\n.f-custom-newsletters .f-newsletter-section__form {\n  width: 570px;\n  max-width: 100%;\n}\n\n.f-custom-newsletters .f-newsletter-form__input {\n  color: #000 !important;\n}\n\n.f-custom-newsletters .f-newsletter-form__input::placeholder {\n  color: #666;\n}\n.sf-home__icon-box .f-icon-box__heading {\n  font-size: 20px;\n}\n.sf-home__icon-box {\n  border-top: 1px solid #eee;\n}\n.sf-home__product-tabs .f-tab-header { \n  letter-spacing: 1px;\n}\n\n.f-scrolling-promotion .sf-icon-box__icon {\n\toverflow: visible !important;\n}\n\n@media (min-width: 1536px) {\n  .sf-home__hero .f-hero__content {\n    padding-top: 80px;\n  }\n}"
+      },
+      "name": {
+        "text": "自定义CSS代码",
+        "lang_params": {
+          "en": "Custom css code",
+          "tw": "自定義CSS代碼"
+        }
+      }
+    },
+    "image-with-text-2-QyA7Jp7DEi": {
+      "type": "image-with-text-2",
+      "blocks": [],
+      "block_order": [],
+      "settings": {
+        "cardID": "image-with-text-2-QyA7Jp7DEi",
+        "visibility": true,
+        "color_scheme": "default",
+        "container": "w-full",
+        "hero_size": "adapt",
+        "show_overlay": false,
+        "image": {
+          "src": "https://skins.minimog.co/cdn/shop/files/bike_hero.png?v=1659670032&width=2000",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": 1920,
+          "height": 882,
+          "ratio": "2.18",
+          "type": ""
+        },
+        "image_link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "parallax": false,
+        "parallax_direction": "vertical",
+        "content_in_container": false,
+        "content_position": "center top",
+        "text_alignment": "center",
+        "text_size": "large",
+        "text_color": "black",
+        "title": {
+          "text": "Part bicycle. <br>\nPart philosophy.",
+          "lang_params": []
+        },
+        "subtitle": {
+          "text": "",
+          "lang_params": []
+        },
+        "text": {
+          "text": "",
+          "lang_params": []
+        },
+        "button_label": {
+          "text": "SHOP NOW",
+          "lang_params": []
+        },
+        "button_link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "button_style": "f-button--primary",
+        "button_size": " ",
+        "text_alignment_mobile": "center",
+        "mb_image": {
+          "src": "https://skins.minimog.co/cdn/shop/files/bike_hero_m.png?v=1659670373&width=1000",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": 800,
+          "height": 690,
+          "ratio": "1.16",
+          "type": ""
+        },
+        "use_content_above": false,
+        "animations": "inherit",
+        "enable_bg_zoom_effect": true,
+        "custom_class": "sf-home__hero",
+        "custom_css": ""
+      },
+      "name": {
+        "text": "图文叠加",
+        "lang_params": {
+          "en": "Image with text overlay",
+          "tw": "圖文疊加"
+        }
+      }
+    },
+    "icon-box-JdFEwdn5GF": {
+      "type": "icon-box",
+      "blocks": {
+        "iconbox_10at4V": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": "default",
+            "image": {
+              "src": "https://skins.minimog.co/cdn/shop/files/bike_post_1.png?v=1659670510&width=533",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 533,
+              "height": 399,
+              "ratio": "1.34",
+              "type": ""
+            },
+            "image_by_url": null,
+            "title": {
+              "text": "Heritage Bikes",
+              "lang_params": []
+            },
+            "description": {
+              "text": "Reliable and low-maintenance 3-speed internal gears for easy shifting",
+              "lang_params": []
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--primary",
+            "button_size": " "
+          }
+        },
+        "iconbox_YBEHSL": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": "default",
+            "image": {
+              "src": "https://skins.minimog.co/cdn/shop/files/bike_post_2.png?v=1659670510&width=533",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 533,
+              "height": 399,
+              "ratio": "1.34",
+              "type": ""
+            },
+            "image_by_url": null,
+            "title": {
+              "text": "Comfort Bikes",
+              "lang_params": []
+            },
+            "description": {
+              "text": "Reliable and low-maintenance 3-speed internal gears for easy shifting",
+              "lang_params": []
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        },
+        "iconbox_Ax2kUG": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": null,
+            "image": {
+              "src": "https://skins.minimog.co/cdn/shop/files/bike_post_3.png?v=1659670511&width=720",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 720,
+              "height": 540,
+              "ratio": "1.33",
+              "type": ""
+            },
+            "image_by_url": null,
+            "title": {
+              "text": "Transit Bikes",
+              "lang_params": []
+            },
+            "description": {
+              "text": "Reliable and low-maintenance 3-speed internal gears for easy shifting",
+              "lang_params": []
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        }
+      },
+      "block_order": [
+        "iconbox_10at4V",
+        "iconbox_YBEHSL",
+        "iconbox_Ax2kUG"
+      ],
+      "settings": {
+        "cardID": "icon-box-JdFEwdn5GF",
+        "visibility": true,
+        "container": "container",
+        "color_scheme": "default",
+        "heading": {
+          "text": "Cyling Bike Series",
+          "lang_params": []
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "description": {
+          "text": "",
+          "lang_params": []
+        },
+        "header_alignment": "left",
+        "item_per_row": 3,
+        "item_gap": 30,
+        "item_gap_mobile": 10,
+        "pcard_image_ratio": "1/1",
+        "card_style": "vertical",
+        "image_max_width": "427px",
+        "content_alignment": "center",
+        "hover_effect": "scaling-up",
+        "enable_slider": false,
+        "show_pagination": false,
+        "show_navigation": false,
+        "use_scroll_mobile": true,
+        "use_grid_column_mb": false,
+        "padding_top": 100,
+        "padding_bottom": 0,
+        "animations": "inherit",
+        "custom_class": "f-scrolling-promotion",
+        "custom_css": ""
+      },
+      "name": {
+        "text": "特色促销",
+        "lang_params": {
+          "en": "Featured promotion",
+          "tw": "特色促銷"
+        }
+      }
+    },
+    "product-tabs-j7cwTGOSOd": {
+      "type": "product-tabs",
+      "blocks": {
+        "tab_1": {
+          "name": {
+            "text": "标签页",
+            "lang_params": {
+              "en": "Tab",
+              "tw": "標籤頁"
+            }
+          },
+          "type": "tab",
+          "settings": {
+            "title": {
+              "text": "HOT ITEMS",
+              "lang_params": []
+            },
+            "collection": {
+              "section_item_type": "product_collection_products",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            }
+          }
+        },
+        "tab_2": {
+          "name": {
+            "text": "标签页",
+            "lang_params": {
+              "en": "Tab",
+              "tw": "標籤頁"
+            }
+          },
+          "type": "tab",
+          "settings": {
+            "title": {
+              "text": "BEST SELLERS",
+              "lang_params": []
+            },
+            "collection": {
+              "section_item_type": "product_collection_products",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            }
+          }
+        },
+        "tab_VpHE5Q": {
+          "name": {
+            "text": "标签页",
+            "lang_params": {
+              "en": "Tab",
+              "tw": "標籤頁"
+            }
+          },
+          "type": "tab",
+          "settings": {
+            "title": {
+              "text": "ON SALE",
+              "lang_params": []
+            },
+            "collection": {
+              "section_item_type": "product_collection_products",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            }
+          }
+        }
+      },
+      "block_order": [
+        "tab_1",
+        "tab_2",
+        "tab_VpHE5Q"
+      ],
+      "settings": {
+        "cardID": "product-tabs-j7cwTGOSOd",
+        "visibility": true,
+        "heading": {
+          "text": "Cyling bike",
+          "lang_params": []
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "description": {
+          "text": "",
+          "lang_params": []
+        },
+        "header_alignment": "center",
+        "container": "container",
+        "color_scheme": "default",
+        "tab_header": "horizontal",
+        "limit": 6,
+        "show_button": false,
+        "button_label": {
+          "text": "Shop All Products",
+          "lang_params": []
+        },
+        "button_style": "f-button--secondary",
+        "button_size": " ",
+        "pcard_layout": "1",
+        "pcard_image_ratio": "1/1",
+        "items_per_row": 3,
+        "item_gap": 26,
+        "enable_slider": false,
+        "show_navigation": true,
+        "show_pagination": false,
+        "mobile_disable_slider": false,
+        "use_scroll_mobile": true,
+        "item_gap_mobile": 16,
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "animations": "inherit",
+        "custom_class": "sf-home__product-tabs",
+        "custom_css": ""
+      },
+      "name": {
+        "text": "产品Tab",
+        "lang_params": {
+          "en": "Product tabs",
+          "tw": "產品Tab"
+        }
+      }
+    },
+    "testimonials-3NvENPCqYf": {
+      "type": "testimonials",
+      "blocks": {
+        "testimonial_1": {
+          "name": {
+            "text": "客户评价",
+            "lang_params": {
+              "en": "Testimonial",
+              "tw": "客戶評價"
+            }
+          },
+          "type": "testimonial",
+          "settings": {
+            "title": {
+              "text": "",
+              "lang_params": []
+            },
+            "description": {
+              "text": "“Super class, cute, comfortable. You can wear them with just about anything.”",
+              "lang_params": []
+            },
+            "footer": {
+              "text": "Jared S.",
+              "lang_params": []
+            },
+            "image": [],
+            "image_text": {
+              "text": "",
+              "lang_params": []
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "product": {
+              "section_item_type": "product",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            }
+          }
+        },
+        "testimonial_2": {
+          "name": {
+            "text": "客户评价",
+            "lang_params": {
+              "en": "Testimonial",
+              "tw": "客戶評價"
+            }
+          },
+          "type": "testimonial",
+          "settings": {
+            "title": {
+              "text": "Love it so much",
+              "lang_params": []
+            },
+            "description": {
+              "text": "\"Clothes are addictive! Love this brand and shoe. The narrow heel is wonderfully !\"",
+              "lang_params": []
+            },
+            "footer": {
+              "text": "Alyssa A.",
+              "lang_params": []
+            },
+            "image": [],
+            "image_text": {
+              "text": "",
+              "lang_params": []
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "product": {
+              "section_item_type": "product",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            }
+          }
+        },
+        "testimonial_3": {
+          "name": {
+            "text": "客户评价",
+            "lang_params": {
+              "en": "Testimonial",
+              "tw": "客戶評價"
+            }
+          },
+          "type": "testimonial",
+          "settings": {
+            "title": {
+              "text": "Love it so much",
+              "lang_params": []
+            },
+            "description": {
+              "text": "\"Thanks for the lovely time shopping and all the good work you do.\"",
+              "lang_params": []
+            },
+            "footer": {
+              "text": "Ben B.",
+              "lang_params": []
+            },
+            "image": [],
+            "image_text": {
+              "text": "",
+              "lang_params": []
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "product": {
+              "section_item_type": "product",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            }
+          }
+        },
+        "testimonial_4": {
+          "name": {
+            "text": "客户评价",
+            "lang_params": {
+              "en": "Testimonial",
+              "tw": "客戶評價"
+            }
+          },
+          "type": "testimonial",
+          "settings": {
+            "title": {
+              "text": "Love it so much",
+              "lang_params": []
+            },
+            "description": {
+              "text": "“Super class, cute, comfortable. You can wear them with just about anything.”",
+              "lang_params": []
+            },
+            "footer": {
+              "text": "Dean D. US",
+              "lang_params": []
+            },
+            "image": [],
+            "image_text": {
+              "text": "",
+              "lang_params": []
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "product": {
+              "section_item_type": "product",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            }
+          }
+        },
+        "testimonial_5": {
+          "name": {
+            "text": "客户评价",
+            "lang_params": {
+              "en": "Testimonial",
+              "tw": "客戶評價"
+            }
+          },
+          "type": "testimonial",
+          "settings": {
+            "title": {
+              "text": "Love it so much",
+              "lang_params": []
+            },
+            "description": {
+              "text": "\"Clothes are addictive! Love this brand and shoe. The narrow heel is wonderfully !\"",
+              "lang_params": []
+            },
+            "footer": {
+              "text": "Dean D. US",
+              "lang_params": []
+            },
+            "image": [],
+            "image_text": {
+              "text": "",
+              "lang_params": []
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "product": {
+              "section_item_type": "product",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            }
+          }
+        },
+        "testimonial_6": {
+          "name": {
+            "text": "客户评价",
+            "lang_params": {
+              "en": "Testimonial",
+              "tw": "客戶評價"
+            }
+          },
+          "type": "testimonial",
+          "settings": {
+            "title": {
+              "text": "Love it so much",
+              "lang_params": []
+            },
+            "description": {
+              "text": "\"Thanks for the lovely time shopping and all the good work you do.\"",
+              "lang_params": []
+            },
+            "footer": {
+              "text": "John D.",
+              "lang_params": []
+            },
+            "image": [],
+            "image_text": {
+              "text": "",
+              "lang_params": []
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "product": {
+              "section_item_type": "product",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            }
+          }
+        }
+      },
+      "block_order": [
+        "testimonial_1",
+        "testimonial_2",
+        "testimonial_3",
+        "testimonial_4",
+        "testimonial_5",
+        "testimonial_6"
+      ],
+      "settings": {
+        "cardID": "testimonials-3NvENPCqYf",
+        "visibility": true,
+        "heading": {
+          "text": "Happy customers",
+          "lang_params": []
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "THE REVIEW ARE IN",
+          "lang_params": []
+        },
+        "description": {
+          "text": "",
+          "lang_params": []
+        },
+        "header_alignment": "center",
+        "container": "w-full",
+        "color_scheme": "scheme-hDFnO9bPUW5z",
+        "design": "testimonials-4",
+        "show_stars": true,
+        "autorotate": false,
+        "show_navigation": true,
+        "show_pagination": false,
+        "star_color": "rgba(178, 59, 33, 1)",
+        "item_color_scheme": "default",
+        "padding_top": 100,
+        "padding_bottom": 100,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "客户评价",
+        "lang_params": {
+          "en": "Testimonials",
+          "tw": "客戶評價"
+        }
+      }
+    },
+    "image-with-text-fd3y3X0P1S": {
+      "type": "image-with-text",
+      "blocks": [],
+      "block_order": [],
+      "settings": {
+        "cardID": "image-with-text-fd3y3X0P1S",
+        "visibility": true,
+        "heading": {
+          "text": "",
+          "lang_params": []
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "container": "container",
+        "color_scheme": "default",
+        "item_gap": 100,
+        "item_gap_mobile": 30,
+        "layout": "left",
+        "image_column_size": "6",
+        "image_overlap": null,
+        "show_image_reverse": null,
+        "hover_effect": false,
+        "image_animation": "none",
+        "image": {
+          "src": "https://skins.minimog.co/cdn/shop/files/bike_image_card.png?v=1659673512&width=720",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": 720,
+          "height": 503,
+          "ratio": "1.43",
+          "type": ""
+        },
+        "link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "image_2": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "link_2": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "second_image_offset_top": 10,
+        "title": {
+          "text": "Inspiration for\nEvery Age.",
+          "lang_params": []
+        },
+        "sub_title": {
+          "text": "",
+          "lang_params": []
+        },
+        "text": {
+          "text": "After a lifetime on bicycles, we are still in awe of the small\nmiracle of physics that enables you to balance on two\nwheels and silently zip along.",
+          "lang_params": []
+        },
+        "text_size": "medium",
+        "content_alignment": "left",
+        "button_label": {
+          "text": "ABOUT US",
+          "lang_params": []
+        },
+        "button_link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "button_style": "f-button--primary",
+        "button_size": " ",
+        "padding_top": 96,
+        "padding_bottom": 100,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "图文模块",
+        "lang_params": {
+          "en": "Image with text",
+          "tw": "圖文模塊"
+        }
+      }
+    },
+    "icon-box-DKyh5pH5kD": {
+      "type": "icon-box",
+      "blocks": {
+        "iconbox_1": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": "default",
+            "image": {
+              "src": "https://skins.minimog.co/cdn/shop/files/bike_image_box_1b.png?v=1659683327",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 76,
+              "height": 50,
+              "ratio": "1.52",
+              "type": ""
+            },
+            "image_by_url": null,
+            "title": {
+              "text": "Touring saddle",
+              "lang_params": []
+            },
+            "description": {
+              "text": "Reliable and low-maintenance 3-speed internal gears for easy shifting",
+              "lang_params": []
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        },
+        "iconbox_2": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": "default",
+            "image": {
+              "src": "https://skins.minimog.co/cdn/shop/files/bike_image_box_2b.png?v=1659683327",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 76,
+              "height": 50,
+              "ratio": "1.52",
+              "type": ""
+            },
+            "image_by_url": null,
+            "title": {
+              "text": "Touring saddle",
+              "lang_params": []
+            },
+            "description": {
+              "text": "Reliable and low-maintenance 3-speed internal gears for easy shifting",
+              "lang_params": []
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        },
+        "iconbox_3": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": null,
+            "image": {
+              "src": "https://skins.minimog.co/cdn/shop/files/bike_image_box_3b.png?v=1659683327",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 76,
+              "height": 50,
+              "ratio": "1.52",
+              "type": ""
+            },
+            "image_by_url": null,
+            "title": {
+              "text": "Low-maintenance",
+              "lang_params": []
+            },
+            "description": {
+              "text": "Reliable and low-maintenance 3-speed\ninternal gears for easy shifting",
+              "lang_params": []
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        },
+        "iconbox_dtvSk8": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": null,
+            "image": {
+              "src": "https://skins.minimog.co/cdn/shop/files/bike_image_box_4b.png?v=1659683327",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 76,
+              "height": 50,
+              "ratio": "1.52",
+              "type": ""
+            },
+            "image_by_url": null,
+            "title": {
+              "text": "Painted steel",
+              "lang_params": []
+            },
+            "description": {
+              "text": "Reliable and low-maintenance 3-speed\ninternal gears for easy shifting",
+              "lang_params": []
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        }
+      },
+      "block_order": [
+        "iconbox_1",
+        "iconbox_2",
+        "iconbox_3",
+        "iconbox_dtvSk8"
+      ],
+      "settings": {
+        "cardID": "icon-box-DKyh5pH5kD",
+        "visibility": true,
+        "container": "container",
+        "color_scheme": "default",
+        "heading": {
+          "text": "Why shop with Cyling?",
+          "lang_params": []
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "description": {
+          "text": "",
+          "lang_params": []
+        },
+        "header_alignment": "center",
+        "item_per_row": 4,
+        "item_gap": 30,
+        "item_gap_mobile": 10,
+        "pcard_image_ratio": "original",
+        "card_style": "vertical",
+        "image_max_width": "76px",
+        "content_alignment": "center",
+        "hover_effect": "scaling-up",
+        "enable_slider": false,
+        "show_pagination": false,
+        "show_navigation": false,
+        "use_scroll_mobile": true,
+        "use_grid_column_mb": false,
+        "padding_top": 100,
+        "padding_bottom": 100,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "特色促销",
+        "lang_params": {
+          "en": "Featured promotion",
+          "tw": "特色促銷"
+        }
+      }
+    },
+    "newsletter-JKLCQClKJh": {
+      "type": "newsletter",
+      "blocks": [],
+      "block_order": [],
+      "settings": {
+        "cardID": "newsletter-JKLCQClKJh",
+        "visibility": true,
+        "container": "w-full",
+        "color_scheme": "scheme-6mko1udVLwuf",
+        "form_layout": "vertical",
+        "form_design": "1",
+        "heading": {
+          "text": "10% off & the best indie art ever!",
+          "lang_params": []
+        },
+        "description": {
+          "text": "",
+          "lang_params": []
+        },
+        "text_size": "h2",
+        "email_placeholder": {
+          "text": "Enter your email",
+          "lang_params": []
+        },
+        "submit_button": {
+          "text": "",
+          "lang_params": []
+        },
+        "text_color": "white",
+        "show_icon": false,
+        "icon_img": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "icon_img_width": "30",
+        "show_agreement": true,
+        "padding_top": 100,
+        "padding_bottom": 100,
+        "animations": "inherit",
+        "custom_class": "f-custom-newsletters",
+        "custom_css": ""
+      },
+      "name": {
+        "text": "邮件订阅",
+        "lang_params": {
+          "en": "Newsletter",
+          "tw": "郵件訂閱"
+        }
+      }
+    }
+  },
+  "order": [
+    "custom-code-na14u4B8oc",
+    "image-with-text-2-QyA7Jp7DEi",
+    "icon-box-JdFEwdn5GF",
+    "product-tabs-j7cwTGOSOd",
+    "testimonials-3NvENPCqYf",
+    "image-with-text-fd3y3X0P1S",
+    "icon-box-DKyh5pH5kD",
+    "newsletter-JKLCQClKJh"
+  ]
+}

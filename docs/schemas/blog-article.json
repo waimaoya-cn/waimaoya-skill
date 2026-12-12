@@ -1,0 +1,386 @@
+{
+  "module": "blog-article",
+  "label": "博客文章",
+  "apis": [
+    {
+      "id": "list",
+      "label": "文章列表",
+      "method": "POST",
+      "path": "/api/skill/blog-article/list",
+      "param_style": "query",
+      "params": {
+        "pageNum": {
+          "type": "int",
+          "required": false,
+          "note": "第几页，不填写则默认第 1 页"
+        },
+        "pageSize": {
+          "type": "int",
+          "required": false,
+          "note": "每页的数据个数，不填写则使用系统默认值"
+        },
+        "title": {
+          "type": "string",
+          "required": false,
+          "note": "通过文章标题进行模糊搜索"
+        },
+        "is_published": {
+          "type": "int",
+          "required": false,
+          "note": "发布状态。`1` 已发布，`2` 未发布"
+        }
+      },
+      "params_query": {
+        "pageNum": {
+          "type": "int",
+          "required": false
+        },
+        "pageSize": {
+          "type": "int",
+          "required": false
+        },
+        "title": {
+          "type": "string",
+          "required": false
+        },
+        "is_published": {
+          "type": "int",
+          "required": false
+        }
+      },
+      "returns": "返回字段: code, message, data, total, pageSize, totalPage, list, id, shop_id, user_id, author, handle"
+    },
+    {
+      "id": "info",
+      "label": "文章详情",
+      "method": "POST",
+      "path": "/api/skill/blog-article/info",
+      "param_style": "query",
+      "params": {},
+      "params_query": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "文章 ID"
+        }
+      },
+      "returns": "返回字段: code, message"
+    },
+    {
+      "id": "create",
+      "label": "创建文章",
+      "method": "POST",
+      "path": "/api/skill/blog-article/create",
+      "param_style": "json",
+      "params": {
+        "title": {
+          "type": "string",
+          "required": true,
+          "note": "文章标题"
+        },
+        "handle": {
+          "type": "string",
+          "required": false,
+          "note": "文章 URL handle。如果与已有 handle 冲突，会自动追加随机后缀"
+        },
+        "author": {
+          "type": "string",
+          "required": false,
+          "note": "作者名称"
+        },
+        "body_html": {
+          "type": "string",
+          "required": false,
+          "note": "文章正文（HTML）"
+        },
+        "summary_html": {
+          "type": "string",
+          "required": false,
+          "note": "文章简短描述（摘要）"
+        },
+        "image": {
+          "type": "string",
+          "required": false,
+          "note": "文章封面图 URL"
+        },
+        "width": {
+          "type": "int",
+          "required": false,
+          "note": "封面图宽度（像素）"
+        },
+        "height": {
+          "type": "int",
+          "required": false,
+          "note": "封面图高度（像素）"
+        },
+        "ratio": {
+          "type": "number",
+          "required": false,
+          "note": "封面图宽高比"
+        },
+        "image_show_type": {
+          "type": "int",
+          "required": false,
+          "note": "封面图展示方式。`1` 显示在顶部，`2` 显示在底部，`3` 不显示"
+        },
+        "is_published": {
+          "type": "int",
+          "required": false,
+          "note": "是否发布。`1` 已发布，`2` 未发布。默认 `1"
+        },
+        "published_at": {
+          "type": "string",
+          "required": false,
+          "note": "发布时间，格式 `Y-m-d H:i:s`（如 `2026-02-08 22:19:08`）"
+        },
+        "meta_title": {
+          "type": "string",
+          "required": false,
+          "note": "SEO 标题"
+        },
+        "meta_keywords": {
+          "type": "string",
+          "required": false,
+          "note": "SEO 关键字"
+        },
+        "meta_description": {
+          "type": "string",
+          "required": false,
+          "note": "SEO 描述"
+        },
+        "meta_is_edit": {
+          "type": "int",
+          "required": false,
+          "note": "SEO 是否独立编辑。`1` 非独立编辑，`2` 独立编辑"
+        },
+        "product_ids": {
+          "type": "Array[int]",
+          "required": false,
+          "note": "关联商品 ID 数组。绑定后在前台文章详情页底部显示商品内容"
+        },
+        "collection_ids": {
+          "type": "Array[int]",
+          "required": false,
+          "note": "关联专辑 ID 数组"
+        },
+        "translate_type": {
+          "type": "int",
+          "required": false,
+          "note": "翻译方式。`1` 强制翻译，`2` 只翻译多语言为空的部分，`3` 不翻译"
+        },
+        "template_type": {
+          "type": "string",
+          "required": false,
+          "note": "模板布局样式（通过 `get-template-types` 接口获取，`page_type=blog_article`）"
+        },
+        "description_json": {
+          "type": "Array",
+          "required": false,
+          "note": "JSON 描述内容"
+        },
+        "description_json_status": {
+          "type": "int",
+          "required": false,
+          "note": "描述是否使用 JSON 字段。`1` 开启，`2` 关闭"
+        }
+      },
+      "returns": "[object Object]；返回字段: code, message",
+      "params_query": {}
+    },
+    {
+      "id": "update",
+      "label": "更新文章（全量）",
+      "method": "POST",
+      "path": "/api/skill/blog-article/update",
+      "param_style": "json",
+      "params": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "文章 ID"
+        },
+        "title": {
+          "type": "string",
+          "required": true,
+          "note": "文章标题"
+        },
+        "handle": {
+          "type": "string",
+          "required": false,
+          "note": "文章 URL handle。如果与已有 handle 冲突，会自动追加随机后缀"
+        },
+        "author": {
+          "type": "string",
+          "required": false,
+          "note": "作者名称"
+        },
+        "body_html": {
+          "type": "string",
+          "required": false,
+          "note": "文章正文（HTML）"
+        },
+        "summary_html": {
+          "type": "string",
+          "required": false,
+          "note": "文章简短描述（摘要）"
+        },
+        "image": {
+          "type": "string",
+          "required": false,
+          "note": "文章封面图 URL"
+        },
+        "width": {
+          "type": "int",
+          "required": false,
+          "note": "封面图宽度（像素）"
+        },
+        "height": {
+          "type": "int",
+          "required": false,
+          "note": "封面图高度（像素）"
+        },
+        "ratio": {
+          "type": "number",
+          "required": false,
+          "note": "封面图宽高比"
+        },
+        "image_show_type": {
+          "type": "int",
+          "required": false,
+          "note": "封面图展示方式。`1` 显示在顶部，`2` 显示在底部，`3` 不显示"
+        },
+        "is_published": {
+          "type": "int",
+          "required": false,
+          "note": "是否发布。`1` 已发布，`2` 未发布。默认 `1"
+        },
+        "published_at": {
+          "type": "string",
+          "required": false,
+          "note": "发布时间，格式 `Y-m-d H:i:s`（如 `2026-02-08 22:19:08`）"
+        },
+        "meta_title": {
+          "type": "string",
+          "required": false,
+          "note": "SEO 标题"
+        },
+        "meta_keywords": {
+          "type": "string",
+          "required": false,
+          "note": "SEO 关键字"
+        },
+        "meta_description": {
+          "type": "string",
+          "required": false,
+          "note": "SEO 描述"
+        },
+        "meta_is_edit": {
+          "type": "int",
+          "required": false,
+          "note": "SEO 是否独立编辑。`1` 非独立编辑，`2` 独立编辑"
+        },
+        "product_ids": {
+          "type": "Array[int]",
+          "required": false,
+          "note": "关联商品 ID 数组。绑定后在前台文章详情页底部显示商品内容"
+        },
+        "collection_ids": {
+          "type": "Array[int]",
+          "required": false,
+          "note": "关联专辑 ID 数组"
+        },
+        "translate_type": {
+          "type": "int",
+          "required": false,
+          "note": "翻译方式。`1` 强制翻译，`2` 只翻译多语言为空的部分，`3` 不翻译"
+        },
+        "template_type": {
+          "type": "string",
+          "required": false,
+          "note": "模板布局样式（通过 `get-template-types` 接口获取，`page_type=blog_article`）"
+        },
+        "description_json": {
+          "type": "Array",
+          "required": false,
+          "note": "JSON 描述内容"
+        },
+        "description_json_status": {
+          "type": "int",
+          "required": false,
+          "note": "描述是否使用 JSON 字段。`1` 开启，`2` 关闭"
+        }
+      },
+      "note": "title必传，其他字段同create。全量覆盖，先info获取→修改→提交。禁止delete+create替代update。",
+      "params_query": {},
+      "returns": "返回字段: code, message"
+    },
+    {
+      "id": "publish",
+      "label": "批量更新发布状态",
+      "method": "POST",
+      "path": "/api/skill/blog-article/change-publish-status",
+      "param_style": "json",
+      "params": {
+        "ids": {
+          "type": "Array[int]",
+          "required": true,
+          "note": "文章 ID 数组，支持批量操作"
+        },
+        "publish_status": {
+          "type": "int",
+          "required": true,
+          "note": "发布状态。`1` 发布（已发布），`2` 取消发布（未发布）"
+        }
+      },
+      "params_query": {},
+      "returns": "返回字段: code, message, data"
+    },
+    {
+      "id": "delete",
+      "label": "删除文章",
+      "method": "POST",
+      "path": "/api/skill/blog-article/delete",
+      "param_style": "json",
+      "params": {
+        "ids": {
+          "type": "Array[int]",
+          "required": true,
+          "note": "文章 ID 数组，支持批量删除"
+        }
+      },
+      "params_query": {},
+      "returns": "返回字段: code, message, data"
+    },
+    {
+      "id": "get_settings",
+      "label": "获取显示配置",
+      "method": "POST",
+      "path": "/api/skill/blog-article/get",
+      "note": "无参数",
+      "returns": "[object Object]；返回字段: code, message",
+      "params_query": {},
+      "params": {}
+    },
+    {
+      "id": "set_settings",
+      "label": "保存显示配置",
+      "method": "POST",
+      "path": "/api/skill/blog-article/set",
+      "param_style": "json",
+      "params": {
+        "show_author": {
+          "type": "int",
+          "required": true,
+          "note": "前台商城博客部分是否显示作者。`1` 显示作者，`2` 隐藏作者"
+        },
+        "show_date": {
+          "type": "int",
+          "required": true,
+          "note": "前台商城博客部分是否显示日期。`1` 显示日期，`2` 隐藏日期"
+        }
+      },
+      "params_query": {},
+      "returns": "返回字段: code, message, data"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "module": "prodfavorite",
+  "label": "商品收藏",
+  "apis": [
+    {
+      "id": "get",
+      "label": "商品收藏-获取配置",
+      "method": "GET",
+      "path": "/api/skill/addons-prodfavorite/get",
+      "params": {},
+      "note": "获取收藏功能配置(开关/图标显示/默认名称多语言)。先get再set。",
+      "returns": "{ status, is_show_top, is_show_sidebar, default_name }；返回字段: code, message",
+      "params_query": {}
+    },
+    {
+      "id": "set",
+      "label": "商品收藏-保存配置",
+      "method": "POST",
+      "path": "/api/skill/addons-prodfavorite/set",
+      "params": {
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "插件开关：`1` 开启，`2` 关闭"
+        },
+        "is_show_top": {
+          "type": "int",
+          "required": true,
+          "note": "顶部 Header 是否显示收藏图标：`1` 显示，`2` 不显示"
+        },
+        "is_show_sidebar": {
+          "type": "int",
+          "required": true,
+          "note": "侧栏是否显示收藏图标：`1` 显示，`2` 不显示"
+        },
+        "default_name": {
+          "type": "object",
+          "required": true,
+          "note": "默认收藏夹名称。`name` 为默认语言文本，`lang_params` 为各语言版本"
+        }
+      },
+      "note": "按字段更新，未提交字段保持原值（实测确认）。先get再set，建议完整提交4字段。",
+      "returns": "[object Object]；返回字段: code, message, data",
+      "params_query": {}
+    },
+    {
+      "id": "customer-favorite-list",
+      "label": "顾客-商品收藏列表",
+      "method": "GET",
+      "path": "/api/skill/addons-prodfavorite/get-customer-favorite-products",
+      "params": {},
+      "note": "指定顾客收藏列表，按收藏夹分组。customer_id必填（官方不传返回空；本地校验先拦截）。官方不支持分页。",
+      "returns": "{ products: { favorites: [{ id, name, products: [{ favorite_id, product_id, info }] }], favorite_count } }；返回字段: code, message",
+      "params_query": {
+        "customer_id": {
+          "type": "int",
+          "required": true,
+          "note": "顾客 ID"
+        }
+      }
+    },
+    {
+      "id": "top-100",
+      "label": "商品收藏个数-top100",
+      "method": "GET",
+      "path": "/api/skill/addons-prodfavorite/product-top100",
+      "params": {},
+      "note": "被收藏次数Top100，降序。必须传begin_at+end_at，否则返回空列表。多参数用--query。返回包在products里。",
+      "returns": "{ products: [{ product_id, favorite_count, product }] }；返回字段: code, message",
+      "params_query": {
+        "begin_at": {
+          "type": "string",
+          "required": false,
+          "note": "统计起始时间，格式：`YYYY-MM-DD HH:MM:SS`（不传时返回空列表）；必传，否则返回空列表；格式YYYY-MM-DD HH:MM:SS",
+          "format": "datetime"
+        },
+        "end_at": {
+          "type": "string",
+          "required": false,
+          "note": "统计截止时间，格式：`YYYY-MM-DD HH:MM:SS`（不传时返回空列表）；必传，否则返回空列表；格式YYYY-MM-DD HH:MM:SS",
+          "format": "datetime"
+        }
+      }
+    }
+  ]
+}

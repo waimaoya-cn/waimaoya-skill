@@ -1,0 +1,35 @@
+{
+  "module": "fblogin",
+  "label": "facebook登录",
+  "apis": [
+    {
+      "id": "get",
+      "label": "facebook登录-获取配置",
+      "method": "GET",
+      "path": "/api/skill/addons-fblogin/get",
+      "note": "获取 Facebook 登录插件的配置信息（开启状态、Facebook App ID）。",
+      "returns": "code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "set",
+      "label": "facebook登录-保存配置",
+      "method": "POST",
+      "path": "/api/skill/addons-fblogin/set",
+      "note": "保存 Facebook 登录插件的配置信息（开启状态、Facebook App ID）。",
+      "returns": "code, data, message",
+      "params": {
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "开启状态：1开启，2关闭"
+        },
+        "app_id": {
+          "type": "string",
+          "required": true,
+          "note": "Facebook 应用的 App ID"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "module": "bing",
+  "label": "bing插件",
+  "apis": [
+    {
+      "id": "ads-get",
+      "label": "bing-获取配置",
+      "method": "GET",
+      "path": "/api/skill/addons-bing/ads-get",
+      "params": {},
+      "note": "获取bing广告配置（开启状态/UET Tag ID）。未配置默认status=2、uet_tag_id空。",
+      "returns": "{ status, uet_tag_id }；返回字段: code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "ads-set",
+      "label": "bing-保存配置",
+      "method": "POST",
+      "path": "/api/skill/addons-bing/ads-set",
+      "params": {
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "bing 开启状态：1开启，2关闭；1开启 2关闭（缺省提交时置2）"
+        },
+        "uet_tag_id": {
+          "type": "string",
+          "required": true,
+          "note": "bing UET Tag ID；Bing UET Tag ID"
+        }
+      },
+      "note": "保存bing广告配置。status缺省置2；uet_tag_id缺省（空值）保留原配置不覆盖。开启后自动js打点。",
+      "returns": "[object Object]；返回字段: code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "clarity-get",
+      "label": "bing-Clarity-获取配置",
+      "method": "GET",
+      "path": "/api/skill/addons-bing/clarity-get",
+      "params": {},
+      "note": "获取Clarity配置（开启状态/完整JS代码）。",
+      "returns": "{ clarity_status, clarity_code }；返回字段: code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "clarity-set",
+      "label": "bing-Clarity-保存配置",
+      "method": "POST",
+      "path": "/api/skill/addons-bing/clarity-set",
+      "params": {
+        "clarity_status": {
+          "type": "int",
+          "required": true,
+          "note": "开启状态：1开启，2关闭；1开启 2关闭"
+        },
+        "clarity_code": {
+          "type": "string",
+          "required": true,
+          "note": "Clarity JS 代码；Clarity完整JS代码（从Clarity后台获取的script）"
+        }
+      },
+      "note": "保存Clarity配置。clarity_code为完整script代码。先clarity-get再改再set。",
+      "returns": "[object Object]；返回字段: code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "feed-list",
+      "label": "bing-feed-列表",
+      "method": "GET",
+      "path": "/api/skill/addons-bing/get-feed-list",
+      "params": {},
+      "note": "分页获取bing feed列表（feed_type=4）。shipping_cost/feed_title_add_date在sub_attr（JSON串）内。feed_url相对路径需拼接public_url。",
+      "returns": "{ list: [{id,title,feed_type,feed_lang_code,feed_currency_code,product_type,collection_ids(JSON串),feed_url,auto_update,sub_attr}], total, pageSize, totalPage }；返回字段: code, data, message",
+      "params_query": {
+        "pageNum": {
+          "type": "int",
+          "required": false,
+          "note": "页码，从 1 开始，缺省 1；页码，默认1"
+        },
+        "pageSize": {
+          "type": "int",
+          "required": false,
+          "note": "每页数量，缺省 20；每页数量，默认20"
+        }
+      }
+    },
+    {
+      "id": "feed-info",
+      "label": "bing-feed-详细",
+      "method": "GET",
+      "path": "/api/skill/addons-bing/get-feed-info",
+      "params": {},
+      "note": "获取单个bing feed详情（shipping_cost/feed_title_add_date直接返回，sub_attr展开）。id空报102201001。",
+      "returns": "{id,title,feed_type,feed_title,feed_lang_code,feed_currency_code,product_type,collection_ids(JSON串),feed_url,auto_update,shipping_cost,feed_title_add_date}；返回字段: code, data, message",
+      "params_query": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "feed ID"
+        }
+      }
+    },
+    {
+      "id": "feed-save",
+      "label": "bing-feed-保存",
+      "method": "POST",
+      "path": "/api/skill/addons-bing/save-feed",
+      "params": {
+        "id": {
+          "type": "int",
+          "required": false,
+          "note": "feed ID，更新时必填，创建时不填；更新时必传；新增省略"
+        },
+        "title": {
+          "type": "string",
+          "required": true,
+          "note": "标题"
+        },
+        "feed_title": {
+          "type": "string",
+          "required": true,
+          "note": "feed xml 标题；feed xml标题（必填，缺失报102401002）"
+        },
+        "feed_title_add_date": {
+          "type": "int",
+          "required": true,
+          "note": "feed xml 标题中是否加入当前日期：1加入，2不加入。勾选后，feed title 后面将加入 feed 生成的日期（格式：2024-08-15 12:01:09）；标题加日期：1是 2否"
+        },
+        "feed_lang_code": {
+          "type": "string",
+          "required": true,
+          "note": "语言简码"
+        },
+        "feed_currency_code": {
+          "type": "string",
+          "required": true,
+          "note": "货币简码"
+        },
+        "default_brand_name": {
+          "type": "string",
+          "required": true,
+          "note": "品牌"
+        },
+        "product_type": {
+          "type": "int",
+          "required": true,
+          "note": "商品类型：1代表全部商品，2代表指定商品专辑；1全部商品 2指定专辑"
+        },
+        "collection_ids": {
+          "type": "json",
+          "required": false,
+          "note": "商品专辑 id 数组，代表已选的商品专辑，当 product_type=2 时有效；product_type=2时传专辑id数组；返回为JSON字符串"
+        },
+        "auto_update": {
+          "type": "int",
+          "required": true,
+          "note": "自动更新：1开启，2关闭。开启后，任务脚本每天将会自动更新一次 feed 文件；1每天自动更新 2关闭"
+        },
+        "shipping_cost": {
+          "type": "number",
+          "required": true,
+          "note": "运费金额（可为小数，如 `5.5`）；运费金额（可为小数，如5.5）"
+        }
+      },
+      "note": "新增（不带id）/更新（带id）bing feed。⚠️ 更新必须全量提交（缺feed_title等报102401002，实测）；shipping_cost API不强制（缺省存null）但建议提交。feed_type固定4；保存后需生成xml。",
+      "returns": "保存后的feed完整数据（含id）；返回字段: code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "feed-delete",
+      "label": "bing-feed-删除",
+      "method": "POST",
+      "path": "/api/skill/addons-bing/delete-feed",
+      "params": {
+        "ids": {
+          "type": "Array[int]",
+          "required": true,
+          "note": "feed ID 数组，如 `[173]`；feed ID 数组，如 `[173]；feed ID数组"
+        }
+      },
+      "note": "批量删除bing feed。ids非法报102401003；不存在id报102401004。",
+      "returns": "[object Object]；返回字段: code, data, message",
+      "danger": true,
+      "warning": "删除不可恢复",
+      "params_query": {}
+    }
+  ]
+}

@@ -1,0 +1,1041 @@
+{
+  "sections": {
+    "icon-box-FFw5FNUi51": {
+      "type": "icon-box",
+      "blocks": {
+        "iconbox_2": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": "dark",
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/multipage/icon/feature-1-factory-building.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 510,
+              "height": 480,
+              "ratio": "1.06",
+              "type": ""
+            },
+            "image_by_url": "",
+            "title": {
+              "text": "Best Quality <br> Service",
+              "lang_params": []
+            },
+            "description": {
+              "text": "The point of using Lorem Ipsum is that it has a more-or less normal distribution of letters\n\n",
+              "lang_params": []
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        },
+        "iconbox_3": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": "dark",
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/multipage/icon/feature-2-factory-smoke.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 510,
+              "height": 480,
+              "ratio": "1.06",
+              "type": ""
+            },
+            "image_by_url": "",
+            "title": {
+              "text": "Experienced <br> Workers",
+              "lang_params": []
+            },
+            "description": {
+              "text": "Literature from 45 BC, making it over 2000 years old. Latin professor at Hampden-Sydney College in Virginia\n\n",
+              "lang_params": []
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        },
+        "iconbox_W4CN3J": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": null,
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/multipage/icon/feature-3-work-lamp.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 510,
+              "height": 480,
+              "ratio": "1.06",
+              "type": ""
+            },
+            "image_by_url": null,
+            "title": {
+              "text": "Worldwide Manufacturing",
+              "lang_params": []
+            },
+            "description": {
+              "text": "Industry's standard dummy text ever since the when an printer took a galley of type and scrambled\n\n",
+              "lang_params": []
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        }
+      },
+      "block_order": [
+        "iconbox_2",
+        "iconbox_3",
+        "iconbox_W4CN3J"
+      ],
+      "settings": {
+        "cardID": "icon-box-FFw5FNUi51",
+        "visibility": true,
+        "container": "container-fluid",
+        "color_scheme": "default",
+        "heading": {
+          "text": "",
+          "lang_params": []
+        },
+        "heading_size": "h2",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "description": {
+          "text": "",
+          "lang_params": []
+        },
+        "header_alignment": "center",
+        "button_label": {
+          "text": "",
+          "lang_params": []
+        },
+        "button_link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "button_style": "f-button--primary",
+        "button_size": "f-button--small",
+        "item_per_row": 3,
+        "item_gap": 30,
+        "item_gap_mobile": 0,
+        "pcard_image_ratio": "1/1",
+        "card_style": "horizontal",
+        "image_max_width": "70",
+        "content_alignment": "start",
+        "hover_effect": "scaling-up",
+        "enable_slider": false,
+        "show_pagination": false,
+        "show_navigation": false,
+        "use_scroll_mobile": false,
+        "use_grid_column_mb": false,
+        "padding_top": 75,
+        "padding_bottom": 75,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": "\n.f-icon-box{\nmin-height:200px;\n    transition: all 0.5s;\nbackground:#F7F7F7;\n    background-size: 100%;\n    background-image: url(\"__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/multipage/bg/features-bg-02.webp\");\n    background-repeat: no-repeat;\n    background-position: right bottom;\npadding: 20px;\nborder-radius:6px;\n}\n\n.f-icon-box--vertical .f-icon-box__content:hover .f-icon-box__heading{\ncolor:#FFFFFF;\n}\n\n.f-icon-box--vertical .f-icon-box__content:hover .f-icon-box__description{\ncolor:#FFFFFF;\n}"
+      },
+      "name": {
+        "text": "特色卡片",
+        "lang_params": {
+          "en": "Featured  card",
+          "tw": "特色卡片"
+        }
+      }
+    },
+    "info-card-list-4G9Fxw4d9I": {
+      "type": "info-card-list",
+      "blocks": {
+        "info_card_1": {
+          "name": {
+            "text": "信息卡片",
+            "lang_params": {
+              "en": "Info card",
+              "tw": "資訊卡片"
+            }
+          },
+          "type": "info_card",
+          "settings": {
+            "color_scheme": null,
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/multipage/icon/service-1-handshake-brick.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 480,
+              "height": 480,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "image_width": "55",
+            "title": {
+              "text": "Construction",
+              "lang_params": []
+            },
+            "sub_title": {
+              "text": "",
+              "lang_params": []
+            },
+            "text": {
+              "text": "Orci varius natoque penatibus et magnis dis parturient montes, nascetur ridiculus must professional service that involves providing expert advice and guidance to organizations.",
+              "lang_params": []
+            },
+            "tags": {
+              "text": "",
+              "lang_params": []
+            },
+            "text_size": "medium",
+            "button_text": {
+              "text": "Apply Now",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--primary",
+            "button_size": " "
+          }
+        },
+        "info_card_2": {
+          "name": {
+            "text": "信息卡片",
+            "lang_params": {
+              "en": "Info card",
+              "tw": "資訊卡片"
+            }
+          },
+          "type": "info_card",
+          "settings": {
+            "color_scheme": null,
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/multipage/icon/service-2-worker.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 480,
+              "height": 480,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "image_width": "55",
+            "title": {
+              "text": "Commercial Construction",
+              "lang_params": []
+            },
+            "sub_title": {
+              "text": "",
+              "lang_params": []
+            },
+            "text": {
+              "text": "Orci varius natoque penatibus et magnis dis parturient montes, nascetur ridiculus must professional service that involves providing expert advice and guidance to organizations.",
+              "lang_params": []
+            },
+            "tags": {
+              "text": "",
+              "lang_params": []
+            },
+            "text_size": "medium",
+            "button_text": {
+              "text": "Apply Now",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--primary",
+            "button_size": " "
+          }
+        },
+        "info_card_3": {
+          "name": {
+            "text": "信息卡片",
+            "lang_params": {
+              "en": "Info card",
+              "tw": "資訊卡片"
+            }
+          },
+          "type": "info_card",
+          "settings": {
+            "color_scheme": null,
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/multipage/icon/service-3-factory.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 480,
+              "height": 480,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "image_width": "55",
+            "title": {
+              "text": "Renovation Remodeling",
+              "lang_params": []
+            },
+            "sub_title": {
+              "text": "",
+              "lang_params": []
+            },
+            "text": {
+              "text": "Orci varius natoque penatibus et magnis dis parturient montes, nascetur ridiculus must professional service that involves providing expert advice and guidance to organizations.",
+              "lang_params": []
+            },
+            "tags": {
+              "text": "",
+              "lang_params": []
+            },
+            "text_size": "medium",
+            "button_text": {
+              "text": "Apply Now",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--primary",
+            "button_size": " "
+          }
+        },
+        "info_card_C83H3e": {
+          "name": {
+            "text": "信息卡片",
+            "lang_params": {
+              "en": "Info card",
+              "tw": "資訊卡片"
+            }
+          },
+          "type": "info_card",
+          "settings": {
+            "color_scheme": null,
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/multipage/icon/service-4-worker-gear.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 480,
+              "height": 480,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "image_width": "55",
+            "title": {
+              "text": "Pre-Construction Services",
+              "lang_params": []
+            },
+            "sub_title": {
+              "text": "",
+              "lang_params": []
+            },
+            "text": {
+              "text": "Orci varius natoque penatibus et magnis dis parturient montes, nascetur ridiculus must professional service that involves providing expert advice and guidance to organizations.",
+              "lang_params": []
+            },
+            "tags": {
+              "text": "",
+              "lang_params": []
+            },
+            "text_size": "medium",
+            "button_text": {
+              "text": "Apply Now",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--primary",
+            "button_size": " "
+          }
+        },
+        "info_card_1DiHqz": {
+          "name": {
+            "text": "信息卡片",
+            "lang_params": {
+              "en": "Info card",
+              "tw": "資訊卡片"
+            }
+          },
+          "type": "info_card",
+          "settings": {
+            "color_scheme": null,
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/multipage/icon/service-5-crane.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 480,
+              "height": 480,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "image_width": "55",
+            "title": {
+              "text": "Industrial construction",
+              "lang_params": []
+            },
+            "sub_title": {
+              "text": "",
+              "lang_params": []
+            },
+            "text": {
+              "text": "Orci varius natoque penatibus et magnis dis parturient montes, nascetur ridiculus must professional service that involves providing expert advice and guidance to organizations.",
+              "lang_params": []
+            },
+            "tags": {
+              "text": "",
+              "lang_params": []
+            },
+            "text_size": "medium",
+            "button_text": {
+              "text": "Apply Now",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--primary",
+            "button_size": " "
+          }
+        }
+      },
+      "block_order": [
+        "info_card_1",
+        "info_card_2",
+        "info_card_3",
+        "info_card_C83H3e",
+        "info_card_1DiHqz"
+      ],
+      "settings": {
+        "cardID": "info-card-list-4G9Fxw4d9I",
+        "visibility": true,
+        "heading": {
+          "text": "We Provide Our Services All Over The World",
+          "lang_params": []
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "<span style=\"color:rgb(var(--color-button));\">Our Services </span>",
+          "lang_params": []
+        },
+        "header_alignment": "center",
+        "card_layout": "layout-2",
+        "container": "container-fluid",
+        "color_scheme": "footer",
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "信息卡片",
+        "lang_params": {
+          "en": "Info card",
+          "tw": "資訊卡片"
+        }
+      }
+    },
+    "icon-box-WSdI0VYJ41": {
+      "type": "icon-box",
+      "blocks": {
+        "iconbox_2": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": "dark",
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/multipage/icon/service-1-handshake-brick.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 480,
+              "height": 480,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "image_by_url": "",
+            "title": {
+              "text": "Consultation Plan",
+              "lang_params": []
+            },
+            "description": {
+              "text": "The printing and typesetting industry. Lorem Ipsum has been the industry's standard.",
+              "lang_params": []
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        },
+        "iconbox_3": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": "dark",
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/multipage/icon/service-2-worker.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 480,
+              "height": 480,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "image_by_url": "",
+            "title": {
+              "text": "Design & Approval",
+              "lang_params": []
+            },
+            "description": {
+              "text": "All the Lorem Ipsum generators on the Internet tend to repeat predefined chunks.",
+              "lang_params": []
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        },
+        "iconbox_W4CN3J": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": null,
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/multipage/icon/service-3-factory.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 480,
+              "height": 480,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "image_by_url": null,
+            "title": {
+              "text": "Estimat Contracting",
+              "lang_params": []
+            },
+            "description": {
+              "text": "Many desktop publishing and web page editors now use Lorem Ipsum as their default.",
+              "lang_params": []
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        },
+        "iconbox_w4SYDu": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": null,
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/multipage/icon/service-4-worker-gear.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 480,
+              "height": 480,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "image_by_url": null,
+            "title": {
+              "text": "Inspection Handover",
+              "lang_params": []
+            },
+            "description": {
+              "text": "More-or-less normal letters as opposed to using 'Content here, content here.",
+              "lang_params": []
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        }
+      },
+      "block_order": [
+        "iconbox_2",
+        "iconbox_3",
+        "iconbox_W4CN3J",
+        "iconbox_w4SYDu"
+      ],
+      "settings": {
+        "cardID": "icon-box-WSdI0VYJ41",
+        "visibility": true,
+        "container": "container-fluid",
+        "color_scheme": "default",
+        "heading": {
+          "text": "Crafting Your Dream, One Step at a Time",
+          "lang_params": []
+        },
+        "heading_size": "h2",
+        "subheading": {
+          "text": "<span style=\"color:rgb(var(--color-button));\">Work Process </span>",
+          "lang_params": []
+        },
+        "description": {
+          "text": "",
+          "lang_params": []
+        },
+        "header_alignment": "center",
+        "button_label": {
+          "text": "",
+          "lang_params": []
+        },
+        "button_link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "button_style": "f-button--primary",
+        "button_size": "f-button--small",
+        "item_per_row": 4,
+        "item_gap": 30,
+        "item_gap_mobile": 0,
+        "pcard_image_ratio": "1/1",
+        "card_style": "vertical",
+        "image_max_width": "70",
+        "content_alignment": "start",
+        "hover_effect": "scaling-up",
+        "enable_slider": false,
+        "show_pagination": false,
+        "show_navigation": false,
+        "use_scroll_mobile": false,
+        "use_grid_column_mb": false,
+        "padding_top": 75,
+        "padding_bottom": 75,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ".f-icon-box{\n    transition: all 0.5s;\nbackground:#F7F7F7;\n\npadding: 35px 20px;\nborder-radius:6px;\n}\n\n.f-mixed-layout__wrapper {\n    counter-reset: count;  \n}\n.f-icon-box::before {\n    position: absolute;\n    color: rgba(31, 31, 31, 0.05);\n    counter-increment: count;\n    content: \"0\" counter(count);\n    z-index: 0;\n    inset-inline-end: -5px;\n    font-size: 120px;\n    font-weight: 700;\n    line-height: 0.75;\n    top: 0;\n}\n"
+      },
+      "name": {
+        "text": "特色卡片",
+        "lang_params": {
+          "en": "Featured  card",
+          "tw": "特色卡片"
+        }
+      }
+    },
+    "services-style-SXeIkye4uF": {
+      "type": "services-style",
+      "blocks": {
+        "image_with_text_1": {
+          "name": {
+            "text": "图文",
+            "lang_params": {
+              "en": "Image with text",
+              "tw": "圖文"
+            }
+          },
+          "type": "image_with_text",
+          "settings": {
+            "color_scheme": null,
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/multipage/blog/blog-thumb-01.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 700,
+              "height": 600,
+              "ratio": "1.17",
+              "type": ""
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "title": {
+              "text": "Talk about your brand",
+              "lang_params": []
+            },
+            "sub_title": {
+              "text": "",
+              "lang_params": []
+            },
+            "text": {
+              "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+              "lang_params": []
+            },
+            "text_size": "medium",
+            "text_alignment": "left",
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            }
+          }
+        },
+        "image_with_text_2": {
+          "name": {
+            "text": "图文",
+            "lang_params": {
+              "en": "Image with text",
+              "tw": "圖文"
+            }
+          },
+          "type": "image_with_text",
+          "settings": {
+            "color_scheme": null,
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/multipage/blog/blog-thumb-02.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 700,
+              "height": 600,
+              "ratio": "1.17",
+              "type": ""
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "title": {
+              "text": "Talk about your brand",
+              "lang_params": []
+            },
+            "sub_title": {
+              "text": "",
+              "lang_params": []
+            },
+            "text": {
+              "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+              "lang_params": []
+            },
+            "text_size": "medium",
+            "text_alignment": "left",
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            }
+          }
+        },
+        "image_with_text_4": {
+          "name": {
+            "text": "图文",
+            "lang_params": {
+              "en": "Image with text",
+              "tw": "圖文"
+            }
+          },
+          "type": "image_with_text",
+          "settings": {
+            "color_scheme": null,
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/multipage/blog/blog-thumb-03.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 700,
+              "height": 600,
+              "ratio": "1.17",
+              "type": ""
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "title": {
+              "text": "Talk about your brand",
+              "lang_params": []
+            },
+            "sub_title": {
+              "text": "",
+              "lang_params": []
+            },
+            "text": {
+              "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+              "lang_params": []
+            },
+            "text_size": "medium",
+            "text_alignment": "left",
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            }
+          }
+        }
+      },
+      "block_order": [
+        "image_with_text_1",
+        "image_with_text_2",
+        "image_with_text_4"
+      ],
+      "settings": {
+        "cardID": "services-style-SXeIkye4uF",
+        "visibility": true,
+        "heading": {
+          "text": "Articles & Blog Posts With Useful Information",
+          "lang_params": []
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "<span style=\"color:rgb(var(--color-button));\">FAQ'S </span>",
+          "lang_params": []
+        },
+        "header_alignment": "left",
+        "layout": "standard",
+        "description": {
+          "text": "",
+          "lang_params": []
+        },
+        "header_link_text": {
+          "text": "",
+          "lang_params": []
+        },
+        "header_link_url": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "container": "container-fluid",
+        "color_scheme": null,
+        "enable_sorting": false,
+        "card_layout": "layout_1",
+        "pcard_image_ratio": "original",
+        "image_max_width": "",
+        "item_per_row": 3,
+        "column_gap": 30,
+        "row_gap": 30,
+        "row_gap_mobile": 16,
+        "enable_slider": false,
+        "show_pagination": false,
+        "show_navigation": true,
+        "autorotate": true,
+        "autorotate_speed": 5,
+        "padding_top": 50,
+        "padding_bottom": 80,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "服务风格轮播",
+        "lang_params": {
+          "en": "Services Style Slider",
+          "tw": "服務風格轮播"
+        }
+      }
+    }
+  },
+  "order": [
+    "icon-box-FFw5FNUi51",
+    "info-card-list-4G9Fxw4d9I",
+    "icon-box-WSdI0VYJ41",
+    "services-style-SXeIkye4uF"
+  ]
+}

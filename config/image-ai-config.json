@@ -1,0 +1,28 @@
+{
+  "version": "1",
+  "defaultProvider": null,
+  "selectionMode": "manual",
+  "providers": {
+    "yunwu-gpt-image-2": {
+      "model": "gpt-image-2:floor",
+      "apiBase": "https://yunwu.ai",
+      "defaultQuality": "low",
+      "defaultFormat": "png",
+      "enabled": true
+    },
+    "gpt-image-2": {
+      "model": "gpt-image-2",
+      "apiBase": "https://duomiapi.com",
+      "defaultQuality": 80,
+      "defaultFormat": "webp",
+      "enabled": true
+    },
+    "doubao-seedream-5": {
+      "model": "doubao-seedream-5-0-260128",
+      "apiBase": "https://ark.cn-beijing.volces.com",
+      "defaultQuality": 80,
+      "defaultFormat": "webp",
+      "enabled": true
+    }
+  }
+}

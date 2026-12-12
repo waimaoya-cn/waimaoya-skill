@@ -1,0 +1,164 @@
+{
+  "name": {
+    "text": "数据统计条",
+    "lang_params": {
+      "en": "Stats bar",
+      "tw": "數據統計條"
+    }
+  },
+  "disabled_on": {
+    "groups": [
+      "header",
+      "footer"
+    ]
+  },
+  "settings": [
+    {
+      "type": "header",
+      "content": {
+        "text": "标题",
+        "lang_params": {
+          "en": "Header",
+          "tw": "標題"
+        }
+      }
+    },
+    {
+      "type": "language_input",
+      "id": "title",
+      "label": {
+        "text": "标题",
+        "lang_params": {
+          "en": "Title",
+          "tw": "標題"
+        }
+      },
+      "default": {
+        "text": "Powering a Cleaner Future",
+        "lang_params": {}
+      }
+    },
+    {
+      "type": "language_input",
+      "id": "subtitle",
+      "label": {
+        "text": "副标题",
+        "lang_params": {
+          "en": "Subtitle",
+          "tw": "副標題"
+        }
+      },
+      "default": {
+        "text": "A Global Leader in Clean Energy",
+        "lang_params": {}
+      }
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "高级",
+        "lang_params": {
+          "en": "Advanced",
+          "tw": "進階"
+        }
+      }
+    },
+    {
+      "type": "checkbox",
+      "id": "visibility",
+      "label": {
+        "text": "显示",
+        "lang_params": {
+          "en": "Visible",
+          "tw": "顯示"
+        }
+      },
+      "default": true
+    },
+    {
+      "type": "textarea",
+      "id": "custom_css",
+      "label": {
+        "text": "自定义CSS",
+        "lang_params": {
+          "en": "Custom CSS",
+          "tw": "自定義CSS"
+        }
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "type": "counter",
+      "name": {
+        "text": "统计项",
+        "lang_params": {
+          "en": "Counter",
+          "tw": "統計項"
+        }
+      },
+      "settings": [
+        {
+          "type": "language_input",
+          "id": "number",
+          "label": {
+            "text": "数字",
+            "lang_params": {
+              "en": "Number",
+              "tw": "數字"
+            }
+          },
+          "default": {
+            "text": "3.5M",
+            "lang_params": {}
+          }
+        },
+        {
+          "type": "language_input",
+          "id": "suffix",
+          "label": {
+            "text": "后缀",
+            "lang_params": {
+              "en": "Suffix",
+              "tw": "後綴"
+            }
+          }
+        },
+        {
+          "type": "language_input",
+          "id": "label",
+          "label": {
+            "text": "说明",
+            "lang_params": {
+              "en": "Label",
+              "tw": "說明"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "card_type": "static",
+      "category": "文字",
+      "blocks": [
+        {
+          "type": "counter"
+        },
+        {
+          "type": "counter"
+        },
+        {
+          "type": "counter"
+        },
+        {
+          "type": "counter"
+        },
+        {
+          "type": "counter"
+        }
+      ]
+    }
+  ]
+}

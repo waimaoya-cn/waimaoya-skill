@@ -1,0 +1,326 @@
+{
+  "module": "permission",
+  "label": "权限管理",
+  "apis": [
+    {
+      "id": "resource-tree",
+      "label": "资源树信息",
+      "method": "GET",
+      "path": "/api/skill/system-user/get-role-resource-tree",
+      "params": {},
+      "note": "无参数。返回系统全部可分配权限的层级树。创建/编辑角色时查看可选权限。",
+      "params_query": {},
+      "returns": "返回字段: code, message, data, all_resources, key, sort_order, label, child, resource"
+    },
+    {
+      "id": "role-create",
+      "label": "创建角色",
+      "method": "POST",
+      "path": "/api/skill/system-user/create-role",
+      "params": {
+        "name": {
+          "type": "string",
+          "required": true,
+          "note": "角色名称"
+        },
+        "resources": {
+          "type": "array",
+          "required": true,
+          "note": "分配给该角色的权限资源标识数组。资源标识从 [权限-资源树信息](docs/permission/resource-tree.md)  返回的资源树中叶子节点的 `resource` 字段获取，勾选哪些权限就将对应的 `resource` 值放入此数组"
+        }
+      },
+      "note": "resources为全量覆盖，建议先从resource-tree获取最新资源树再构建。",
+      "danger": true,
+      "params_query": {},
+      "returns": "返回字段: code, message, data, id, shop_id, name, resources, created_at, updated_at"
+    },
+    {
+      "id": "role-delete",
+      "label": "删除角色",
+      "method": "POST",
+      "path": "/api/skill/system-user/delete-role",
+      "params": {
+        "role_ids": {
+          "type": "array",
+          "required": true,
+          "note": "要删除的角色 ID 数组，支持批量删除"
+        }
+      },
+      "note": "⚠️ 支持批量删除，不可逆。删除前确认无操作员绑定该角色。",
+      "danger": true,
+      "params_query": {},
+      "returns": "返回字段: code, message, data"
+    },
+    {
+      "id": "role-info",
+      "label": "角色详情",
+      "method": "GET",
+      "path": "/api/skill/system-user/get-role-info",
+      "params": {},
+      "note": "含current_resources数组。更新角色前先调用此接口获取当前权限。",
+      "params_query": {
+        "role_id": {
+          "type": "int",
+          "required": true,
+          "note": "角色 ID"
+        }
+      },
+      "returns": "返回字段: code, message, data, role_id, name, current_resources"
+    },
+    {
+      "id": "role-list",
+      "label": "角色列表",
+      "method": "GET",
+      "path": "/api/skill/system-user/get-role-list",
+      "params": {},
+      "note": "不含resources，需调用role-info获取。也用作创建操作员时的角色下拉数据源。",
+      "params_query": {
+        "pageNum": {
+          "type": "int",
+          "required": false,
+          "note": "页码，不传默认为第 1 页"
+        },
+        "pageSize": {
+          "type": "int",
+          "required": false,
+          "note": "每页条数，不传默认为 20"
+        },
+        "name": {
+          "type": "string",
+          "required": false,
+          "note": "角色名称，模糊搜索（LIKE 模式）"
+        }
+      },
+      "returns": "返回字段: code, message, data, list, total, pageSize, totalPage, id, name, created_at, updated_at"
+    },
+    {
+      "id": "role-update",
+      "label": "更新角色",
+      "method": "POST",
+      "path": "/api/skill/system-user/update-role",
+      "params": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "角色 ID"
+        },
+        "name": {
+          "type": "string",
+          "required": true,
+          "note": "角色名称"
+        },
+        "resources": {
+          "type": "array",
+          "required": true,
+          "note": "分配给该角色的权限资源标识数组（完整列表，会覆盖原有资源）。资源标识从 [权限-资源树信息](docs/permission/resource-tree.md)  返回的资源树中叶子节点的 `resource` 字段获取"
+        }
+      },
+      "note": "⚠️ 全量更新：resources会完全覆盖原有权限。建议先info后修改。",
+      "danger": true,
+      "params_query": {},
+      "returns": "返回字段: code, message, data, id, shop_id, name, resources, created_at, updated_at"
+    },
+    {
+      "id": "user-create",
+      "label": "创建操作员",
+      "method": "POST",
+      "path": "/api/skill/system-user/create-user",
+      "params": {
+        "nickname": {
+          "type": "string",
+          "required": false,
+          "note": "可选昵称，建议提供；非null值必须为字符串"
+        },
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "必填，1启用、2禁用；拒绝空值和布尔值"
+        },
+        "role_id": {
+          "type": "int",
+          "required": false,
+          "note": "自定义权限必须使用本店有效角色；全部权限可省略，保存为0。显式提交permission_type=2时role_id必填且必须为本店有效角色；仅update-user同时省略范围与角色时保留旧权限。"
+        },
+        "username": {
+          "type": "string",
+          "required": true,
+          "note": "唯一登录账号，4至30个字符，不限定为邮箱"
+        },
+        "password": {
+          "type": "string",
+          "required": true,
+          "note": "必填字符串，至少6个字符，不得记录真实密码"
+        },
+        "permission_type": {
+          "type": "int",
+          "required": false,
+          "note": "1=店铺所有权限，无需角色；2=自定义权限。创建及专门更新权限接口省略时默认2；update-user省略时保留原范围。"
+        }
+      },
+      "note": "创建本店操作员，type始终为3。permission_type=1无需先创建角色；成功data为空，按username查列表取得ID。",
+      "danger": true,
+      "params_query": {},
+      "returns": "返回字段: code, message, data"
+    },
+    {
+      "id": "user-delete",
+      "label": "删除操作员",
+      "method": "POST",
+      "path": "/api/skill/system-user/delete-user",
+      "params": {
+        "ids": {
+          "type": "array",
+          "required": true,
+          "note": "要删除的操作员 ID 数组，支持批量删除"
+        }
+      },
+      "note": "POST，ids使用本店操作员正整数数组，禁止传普通后台的逗号分隔字符串；先核对账号并通过确认门禁，失败或超时先查询实际状态。",
+      "danger": true,
+      "params_query": {},
+      "returns": "返回字段: code, message, data"
+    },
+    {
+      "id": "user-info",
+      "label": "操作员详情",
+      "method": "GET",
+      "path": "/api/skill/system-user/get-user-info",
+      "params": {},
+      "note": "GET参数id；只返回本店子操作员公开资料，包括permission_type和role_id，不返回密码或Token。",
+      "params_query": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "操作员 ID"
+        }
+      },
+      "returns": "返回字段: code, message, data, id, username, nickname, type, status, avatar_img, remark, permission_type, role_id"
+    },
+    {
+      "id": "user-list",
+      "label": "操作员列表",
+      "method": "GET",
+      "path": "/api/skill/system-user/get-user-list",
+      "params": {},
+      "note": "本店操作员列表，新增permission_type；不能只凭role_id=0判断全权限。username为模糊搜索，创建后须精确匹配账号核对。",
+      "params_query": {
+        "pageNum": {
+          "type": "int",
+          "required": false,
+          "note": "页码，不传默认为第 1 页"
+        },
+        "pageSize": {
+          "type": "int",
+          "required": false,
+          "note": "每页条数，不传默认为 20"
+        },
+        "username": {
+          "type": "string",
+          "required": false,
+          "note": "用户账号，模糊搜索（LIKE 模式）"
+        }
+      },
+      "returns": "返回字段: code, message, data.list, data.total, data.pageSize, data.totalPage；list每项: id, username, nickname, type, status, permission_type, role_id, created_at, updated_at"
+    },
+    {
+      "id": "user-role",
+      "label": "更新操作员角色",
+      "method": "POST",
+      "path": "/api/skill/system-user/update-user-role",
+      "params": {
+        "manager_id": {
+          "type": "int",
+          "required": true,
+          "note": "操作员 ID"
+        },
+        "role_id": {
+          "type": "int",
+          "required": false,
+          "note": "自定义权限必须使用本店有效角色；全部权限可省略，保存为0。显式提交permission_type=2时role_id必填且必须为本店有效角色；仅update-user同时省略范围与角色时保留旧权限。"
+        },
+        "permission_type": {
+          "type": "int",
+          "required": false,
+          "note": "1=店铺所有权限，无需角色；2=自定义权限。创建及专门更新权限接口省略时默认2；update-user省略时保留原范围。"
+        }
+      },
+      "note": "仅修改本店权限，目标字段manager_id。选择1可传role_id=0；选择2必须本次提供本店有效角色，省略范围默认2。成功后按manager_id读取详情核对。",
+      "danger": true,
+      "params_query": {},
+      "returns": "返回字段: code, message, data"
+    },
+    {
+      "id": "user-status",
+      "label": "更新操作员状态",
+      "method": "POST",
+      "path": "/api/skill/system-user/update-user-status",
+      "params": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "操作员 ID"
+        },
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "操作员状态。`1` = 开启，`2` = 关闭"
+        }
+      },
+      "note": "POST，id为本店操作员；status仅1或2。禁用影响普通登录，不撤销独立店铺Skill Token。",
+      "danger": true,
+      "params_query": {},
+      "returns": "返回字段: code, message, data"
+    },
+    {
+      "id": "user-update",
+      "label": "更新操作员",
+      "method": "POST",
+      "path": "/api/skill/system-user/update-user",
+      "params": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "操作员 ID"
+        },
+        "nickname": {
+          "type": "string",
+          "required": false,
+          "note": "不传或null保留昵称"
+        },
+        "status": {
+          "type": "int",
+          "required": false,
+          "note": "1启用、2禁用；不传或null保留状态"
+        },
+        "password": {
+          "type": "string",
+          "required": false,
+          "note": "用户密码。不传或传空字符串表示不修改密码"
+        },
+        "role_id": {
+          "type": "int",
+          "required": false,
+          "note": "自定义权限必须使用本店有效角色；全部权限可省略，保存为0。显式提交permission_type=2时role_id必填且必须为本店有效角色；仅update-user同时省略范围与角色时保留旧权限。"
+        },
+        "permission_type": {
+          "type": "int",
+          "required": false,
+          "note": "1=店铺所有权限，无需角色；2=自定义权限。创建及专门更新权限接口省略时默认2；update-user省略时保留原范围。"
+        }
+      },
+      "note": "先读详情；显式提交permission_type=2必须提供本店有效role_id；1保存role_id=0。仅改资料时省略权限字段。失败或超时后回读详情，不假设全部回滚。",
+      "danger": true,
+      "params_query": {},
+      "returns": "返回字段: code, message, data"
+    },
+    {
+      "id": "role-select-list",
+      "label": "权限-角色下拉列表",
+      "method": "GET",
+      "path": "/api/skill/system-user/get-role-select-list",
+      "note": "无参数，不分页。返回全部角色 [{id,name}]，用于创建/编辑操作员时选择角色。与角色列表接口不同（列表支持分页+搜索）。",
+      "returns": "[object Object]；返回字段: code, message, data",
+      "params_query": {},
+      "params": {}
+    }
+  ]
+}

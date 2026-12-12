@@ -1,0 +1,123 @@
+{
+  "name": {
+    "text": "服务保障条",
+    "lang_params": {
+      "en": "Services bar",
+      "tw": "服務保障條"
+    }
+  },
+  "disabled_on": {
+    "groups": [
+      "header",
+      "footer"
+    ]
+  },
+  "settings": [
+    {
+      "type": "header",
+      "content": {
+        "text": "高级",
+        "lang_params": {
+          "en": "Advanced",
+          "tw": "進階"
+        }
+      }
+    },
+    {
+      "type": "checkbox",
+      "id": "visibility",
+      "label": {
+        "text": "显示",
+        "lang_params": {
+          "en": "Visible",
+          "tw": "顯示"
+        }
+      },
+      "default": true
+    },
+    {
+      "type": "textarea",
+      "id": "custom_css",
+      "label": {
+        "text": "自定义CSS",
+        "lang_params": {
+          "en": "Custom CSS",
+          "tw": "自定義CSS"
+        }
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "type": "service",
+      "name": {
+        "text": "服务项",
+        "lang_params": {
+          "en": "Service item",
+          "tw": "服務項"
+        }
+      },
+      "settings": [
+        {
+          "type": "language_input",
+          "id": "title",
+          "label": {
+            "text": "名称",
+            "lang_params": {
+              "en": "Title",
+              "tw": "名稱"
+            }
+          }
+        },
+        {
+          "type": "image_picker",
+          "id": "icon",
+          "label": {
+            "text": "图标",
+            "lang_params": {
+              "en": "Icon",
+              "tw": "圖標"
+            }
+          }
+        },
+        {
+          "type": "url",
+          "id": "link",
+          "label": {
+            "text": "链接",
+            "lang_params": {
+              "en": "Link",
+              "tw": "連結"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "card_type": "static",
+      "category": "图片",
+      "blocks": [
+        {
+          "type": "service"
+        },
+        {
+          "type": "service"
+        },
+        {
+          "type": "service"
+        },
+        {
+          "type": "service"
+        },
+        {
+          "type": "service"
+        },
+        {
+          "type": "service"
+        }
+      ]
+    }
+  ]
+}

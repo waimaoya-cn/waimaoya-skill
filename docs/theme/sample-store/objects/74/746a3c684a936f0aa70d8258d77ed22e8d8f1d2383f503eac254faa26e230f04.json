@@ -1,0 +1,1412 @@
+{
+  "sections": {
+    "custom-code-dikJrhxuKS": {
+      "type": "custom-code",
+      "blocks": [],
+      "block_order": [],
+      "settings": {
+        "cardID": "custom-code-dikJrhxuKS",
+        "visibility": true,
+        "custom_css": ".f-slider--home .f-slide__subtitle,\n.f-slider--home .f-slide__title {\n  font-weight: 500;\n}\n.f-slider--home .f-slide__subtitle,\nbody .f-richtext__description,\n.f-image-box--home .f-icon-box__heading {\n  font-family: 'F-Body-Font';\n}\nbody .f-section__header {\n  margin-bottom: 30px;\n}\n.f-collection-list--home .f-collection-card__image,\n.f-custom--banner .f-image-card {\n  border-radius: 10px;\n}\n.custom__html-block2 {\n  padding: 70px 80px;\n  background-image: url(https://cdn.shopify.com/s/files/1/0561/2742/2636/files/bg.jpg?v=1622194012);\n  background-size: no-repeat;\n  background-size: cover;\n  background-position: center;\n  border-radius: 8px;\n}\n.custom__html-block2 .block__content {\n  text-align: center;\n  display: inline-block;\n}\n.custom__html-block2 .block__content h2 {\n  color: #fff;\n  margin-bottom: 6px;\n  margin-top: 0;\n}\n.custom__html-block2 .block__content p {\n  color: rgba(255, 255, 255, 0.7);\n}\n.custom__html-block2 .block__social {\n  margin-top: 50px;\n  text-align: center;\n}\n.custom__html-block2 .block__social ul {\n  margin: 0 -20px;\n  padding-left: 0;\n}\n.custom__html-block2 .block__social ul li {\n  display: inline-block;\n  padding: 0 20px;\n}\n.custom__html-block2 .block__social ul li a {\n  display: flex;\n  align-items: center;\n  color: #fff;\n}\n.custom__html-block2 .block__social ul li a img {\n  height: 15px;\n  margin-right: 10px;\n  margin-top: 0;\n  margin-bottom: 0;\n}\n.custom__html-block1 {\n  padding: 0 70px;\n  position: relative;\n}\n.custom__html-block1::after {\n  position: absolute;\n  content: \"\";\n  top: 22px;\n  left: 0;\n  width: 100%;\n  height: calc(100% - 56px);\n  border-radius: 8px;\n  background: #e3ebec;\n}\n.custom__html-block1 img {\n  max-width: 300px;\n  margin-right: 70px;\n}\n.custom__html-block1 .block__content {\n  position: relative;\n  z-index: 1;\n}\n.custom__html-block1 .block__content-text {\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n  width: 100%;\n}\n.custom__html-block1 .block__content-text .block__heading h3 {\n  font-size: 40px;\n  line-height: 56px;\n  margin-bottom: 4px;\n}\n.custom__html-block1 .block__content-text .block__heading p {\n  color: #696969;\n}\n\n@media (min-width: 768px) {\n  .f-slider--home .f-slide__subtitle {\n    font-size: 24px;\n  }\n}\n@media(max-width: 767px) {\n  .sf-custom--3 .f-section-my {\n    margin-bottom: 40px;\n  }\n  .custom__html-block1 {\n    padding: 0 20px 20px;\n  }\n  .custom__html-block1 .block__content,\n  .custom__html-block1 .block__content-text {\n    flex-direction: column;\n    text-align: center;\n  }\n  .custom__html-block1 img {\n    margin-right: 0;\n  }\n  .custom__html-block1 .block__content-text .block__heading h3 {\n    font-size: 24px;\n    line-height: 30px;\n    margin-top: 20px;\n  }\n  .custom__html-block1 .block__content-text .block__heading p {\n    margin-bottom: 20px;\n  }\n  .custom__html-block1::after {\n    height: 100%;\n  }\n  .custom__html-block2 {\n    padding: 50px 20px;\n    background-position: left;\n  }\n  .custom__html-block2 .block__content h3 {\n    font-size: 24px;\n    line-height: 30px;\n  }\n  .custom__html-block2 .block__social ul li {\n    margin-bottom: 15px;\n  }\n}"
+      },
+      "name": {
+        "text": "自定义CSS代码",
+        "lang_params": {
+          "en": "Custom css code",
+          "tw": "自定義CSS代碼"
+        }
+      }
+    },
+    "slider-E2t3kzPl9f": {
+      "type": "slider",
+      "blocks": {
+        "slider_item_1": {
+          "name": {
+            "text": "图片幻灯片",
+            "lang_params": {
+              "en": "Image slide",
+              "tw": "圖片幻燈片"
+            }
+          },
+          "type": "slider_item",
+          "settings": {
+            "background": {
+              "src": "https://cdn.shopify.com/s/files/1/0147/0962/0800/files/Slide1_c25ca7f2-06e5-44e2-aeb5-0c0855fa3f66.jpg?v=1630470586&width=2000",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 2000,
+              "height": 802,
+              "ratio": "2.49",
+              "type": ""
+            },
+            "mb_background": {
+              "src": "https://cdn.shopify.com/s/files/1/0147/0962/0800/files/mb_slider1_bb047299-e8cf-422f-974d-f9df2f178120.jpg?v=1630470673&width=1000",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 750,
+              "height": 600,
+              "ratio": "1.25",
+              "type": ""
+            },
+            "content_in_container": true,
+            "content_position": "left middle",
+            "text_alignment": "center",
+            "text_size": "medium",
+            "text_color": "black",
+            "subheading": {
+              "text": "<span class=\"font__weight-medium\">For Booklovers</span>",
+              "lang_params": []
+            },
+            "title": {
+              "text": "<span class=\"font__weight-medium\">A World of Books for<br> Young and Old.</span>",
+              "lang_params": []
+            },
+            "description": {
+              "text": "",
+              "lang_params": []
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_text": {
+              "text": "Shop now",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--primary",
+            "button_size": " ",
+            "second_button_text": {
+              "text": "",
+              "lang_params": []
+            },
+            "second_button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "second_button_style": "f-button--primary",
+            "second_button_size": " ",
+            "show_footer": false,
+            "footer_alignment": "end",
+            "footer_text": {
+              "text": "New Collection",
+              "lang_params": []
+            },
+            "footer_button": {
+              "text": "Shop Now",
+              "lang_params": []
+            },
+            "footer_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "enable_preload_image": null
+          }
+        },
+        "slider_item_2": {
+          "name": {
+            "text": "图片幻灯片",
+            "lang_params": {
+              "en": "Image slide",
+              "tw": "圖片幻燈片"
+            }
+          },
+          "type": "slider_item",
+          "settings": {
+            "background": {
+              "src": "https://cdn.shopify.com/s/files/1/0147/0962/0800/files/Slide2_7e6636d6-bde0-4806-8fb8-e03b432ae8ce.jpg?v=1630470621&width=2000",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 2000,
+              "height": 802,
+              "ratio": "2.49",
+              "type": ""
+            },
+            "mb_background": {
+              "src": "https://cdn.shopify.com/s/files/1/0147/0962/0800/files/mb_slider2_0b5ed908-c717-47d7-9e15-44a7d6ec6ed0.jpg?v=1630470673&width=1000",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 750,
+              "height": 600,
+              "ratio": "1.25",
+              "type": ""
+            },
+            "content_in_container": true,
+            "content_position": "left middle",
+            "text_alignment": "center",
+            "text_size": "medium",
+            "text_color": "black",
+            "subheading": {
+              "text": "<span class=\"font__weight-medium\">For Booklovers.</span>",
+              "lang_params": []
+            },
+            "title": {
+              "text": "<span class=\"font__weight-medium\">A World of Books for<br> Young and Old.</span>",
+              "lang_params": []
+            },
+            "description": {
+              "text": "",
+              "lang_params": []
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_text": {
+              "text": "Shop now",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--primary",
+            "button_size": " ",
+            "second_button_text": {
+              "text": "",
+              "lang_params": []
+            },
+            "second_button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "second_button_style": "f-button--primary",
+            "second_button_size": " ",
+            "show_footer": false,
+            "footer_alignment": "end",
+            "footer_text": {
+              "text": "New Collection",
+              "lang_params": []
+            },
+            "footer_button": {
+              "text": "Shop Now",
+              "lang_params": []
+            },
+            "footer_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "enable_preload_image": null
+          }
+        },
+        "slider_item_3": {
+          "name": {
+            "text": "图片幻灯片",
+            "lang_params": {
+              "en": "Image slide",
+              "tw": "圖片幻燈片"
+            }
+          },
+          "type": "slider_item",
+          "settings": {
+            "background": {
+              "src": "https://cdn.shopify.com/s/files/1/0147/0962/0800/files/Slide3_fccc1a87-811d-4515-a5ad-68666c40e462.jpg?v=1630470648&width=2000",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 2000,
+              "height": 802,
+              "ratio": "2.49",
+              "type": ""
+            },
+            "mb_background": {
+              "src": "https://cdn.shopify.com/s/files/1/0147/0962/0800/files/mb_slider3_38e9b031-1aab-4ad0-9da7-88375bb61735.jpg?v=1630470673&width=1000",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 750,
+              "height": 600,
+              "ratio": "1.25",
+              "type": ""
+            },
+            "content_in_container": true,
+            "content_position": "left middle",
+            "text_alignment": "center",
+            "text_size": "medium",
+            "text_color": "black",
+            "subheading": {
+              "text": "<span class=\"font__weight-medium\">For Booklovers.</span>",
+              "lang_params": []
+            },
+            "title": {
+              "text": "<span class=\"font__weight-medium\">A World of Books for<br> Young and Old.</span>",
+              "lang_params": []
+            },
+            "description": {
+              "text": "",
+              "lang_params": []
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_text": {
+              "text": "Shop now",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--primary",
+            "button_size": " ",
+            "second_button_text": {
+              "text": "",
+              "lang_params": []
+            },
+            "second_button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "second_button_style": "f-button--primary",
+            "second_button_size": " ",
+            "show_footer": false,
+            "footer_alignment": "end",
+            "footer_text": {
+              "text": "New Collection",
+              "lang_params": []
+            },
+            "footer_button": {
+              "text": "Shop Now",
+              "lang_params": []
+            },
+            "footer_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "enable_preload_image": null
+          }
+        }
+      },
+      "block_order": [
+        "slider_item_1",
+        "slider_item_2",
+        "slider_item_3"
+      ],
+      "settings": {
+        "cardID": "slider-E2t3kzPl9f",
+        "visibility": true,
+        "container": "w-full",
+        "slideshow_height": "adapt",
+        "show_overlay": false,
+        "dots_position": "bottom",
+        "dots_color": "dark",
+        "show_dots": true,
+        "show_arrows": false,
+        "autorotate": true,
+        "autorotate_speed": 5,
+        "use_content_above": false,
+        "animations": "inherit",
+        "custom_class": "f-slider--home",
+        "custom_css": ""
+      },
+      "name": {
+        "text": "幻灯片",
+        "lang_params": {
+          "en": "Slideshow",
+          "tw": "幻燈片"
+        }
+      }
+    },
+    "icon-box-yldmNJ5PvX": {
+      "type": "icon-box",
+      "blocks": {
+        "iconbox_1": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": "default",
+            "image": {
+              "src": "https://cdn.shopify.com/s/files/1/0147/0962/0800/files/promotion1_3226e820-34fd-43c4-a4f3-be2e658bd88f.jpg?v=1627716182&width=533",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 533,
+              "height": 711,
+              "ratio": "0.75",
+              "type": ""
+            },
+            "image_by_url": null,
+            "title": {
+              "text": "recommended books",
+              "lang_params": []
+            },
+            "description": {
+              "text": "Turn organization into decor with a multi-use, three-tier rack that’s beautiful in any room",
+              "lang_params": []
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--primary",
+            "button_size": " "
+          }
+        },
+        "iconbox_2": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": "default",
+            "image": {
+              "src": "https://cdn.shopify.com/s/files/1/0147/0962/0800/files/promotion2_854e84ac-f587-44b7-9db9-2495a9c77589.jpg?v=1627716202&width=533",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 533,
+              "height": 711,
+              "ratio": "0.75",
+              "type": ""
+            },
+            "image_by_url": null,
+            "title": {
+              "text": "comming soon",
+              "lang_params": []
+            },
+            "description": {
+              "text": "Turn organization into decor with a multi-use, three-tier rack that’s beautiful in any room",
+              "lang_params": []
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--primary",
+            "button_size": " "
+          }
+        },
+        "iconbox_3": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": "default",
+            "image": {
+              "src": "https://cdn.shopify.com/s/files/1/0147/0962/0800/files/promotion3_2a386e70-39c5-4c9c-811e-cee10d9eb6bd.jpg?v=1627716223&width=533",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 533,
+              "height": 711,
+              "ratio": "0.75",
+              "type": ""
+            },
+            "image_by_url": null,
+            "title": {
+              "text": "Featured people",
+              "lang_params": []
+            },
+            "description": {
+              "text": "Turn organization into decor with a multi-use, three-tier rack that’s beautiful in any room",
+              "lang_params": []
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--primary",
+            "button_size": " "
+          }
+        }
+      },
+      "block_order": [
+        "iconbox_1",
+        "iconbox_2",
+        "iconbox_3"
+      ],
+      "settings": {
+        "cardID": "icon-box-yldmNJ5PvX",
+        "visibility": true,
+        "container": "container-fluid",
+        "color_scheme": "default",
+        "heading": {
+          "text": "Member Favorites",
+          "lang_params": []
+        },
+        "heading_size": "h2",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "description": {
+          "text": "",
+          "lang_params": []
+        },
+        "header_alignment": "left",
+        "item_per_row": 3,
+        "item_gap": 30,
+        "item_gap_mobile": 10,
+        "pcard_image_ratio": " ",
+        "card_style": "vertical",
+        "image_max_width": "",
+        "content_alignment": "center",
+        "hover_effect": "scaling-up",
+        "enable_slider": true,
+        "show_pagination": true,
+        "show_navigation": false,
+        "use_scroll_mobile": true,
+        "use_grid_column_mb": false,
+        "padding_top": 100,
+        "padding_bottom": 0,
+        "animations": "inherit",
+        "custom_class": "f-image-box--home",
+        "custom_css": ""
+      },
+      "name": {
+        "text": "特色促销",
+        "lang_params": {
+          "en": "Featured promotion",
+          "tw": "特色促銷"
+        }
+      }
+    },
+    "custom-content-EvwMhNIsGr": {
+      "type": "custom-content",
+      "blocks": {
+        "html_9PAZlQ": {
+          "name": {
+            "text": "自定义HTML",
+            "lang_params": {
+              "en": "Custom HTML",
+              "tw": "自定義HTML"
+            }
+          },
+          "type": "html",
+          "settings": {
+            "code": "<div class=\"custom__html-block1\">\n<div class=\"block__content flex items-center\">\n<img src=\"https://cdn.shopify.com/s/files/1/0561/2742/2636/files/12.png?v=1622195418\">\n<div class=\"block__content-text\">\n<div class=\"block__heading\">\n<h3>Summer’s Most Anticipated Reads</h3>\n<p>The biggist books oth the season!</p>\n</div>\n<div class=\"block__action\">\n<a href=\"#\" style=\"white-space: nowrap;\n    min-width: 120px;\" class=\"f-button f-button--primary\">Shop Now</a>\n</div>\n</div>\n</div>\n</div>",
+            "width": "100%",
+            "animations": "inherit"
+          }
+        }
+      },
+      "block_order": [
+        "html_9PAZlQ"
+      ],
+      "settings": {
+        "cardID": "custom-content-EvwMhNIsGr",
+        "visibility": true,
+        "heading": {
+          "text": "",
+          "lang_params": []
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "description": {
+          "text": "",
+          "lang_params": []
+        },
+        "header_alignment": "center",
+        "container": "container-fluid",
+        "color_scheme": "default",
+        "content_color_scheme": "default",
+        "background_image": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "background_image_mobile": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "enable_parallax": false,
+        "parallax_direction": "vertical",
+        "gap": 30,
+        "gap_mobile": 16,
+        "use_scroll_mobile": false,
+        "padding_top": 100,
+        "padding_bottom": 0,
+        "custom_class": "f-custom--html",
+        "custom_css": ""
+      },
+      "name": {
+        "text": "自定义版块",
+        "lang_params": {
+          "en": "Custom content",
+          "tw": "自定義板塊"
+        }
+      }
+    },
+    "featured-collection-zwKG0SbIuZ": {
+      "type": "featured-collection",
+      "blocks": [],
+      "block_order": [],
+      "settings": {
+        "cardID": "featured-collection-zwKG0SbIuZ",
+        "visibility": true,
+        "heading": {
+          "text": "Bestsellers",
+          "lang_params": []
+        },
+        "heading_size": "h2",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "description": {
+          "text": "",
+          "lang_params": []
+        },
+        "header_alignment": "left",
+        "color_scheme": "default",
+        "container": "container-fluid",
+        "collection": {
+          "section_item_type": "product_collection_products",
+          "section_item_param": {
+            "id": ""
+          },
+          "section_item_data": ""
+        },
+        "show_countdown": false,
+        "countdown_end_date": null,
+        "product_to_show": 4,
+        "items_per_row": 4,
+        "item_gap": 16,
+        "pcard_layout": " ",
+        "pcard_image_ratio": "1/1",
+        "hide_title": false,
+        "enable_slider": false,
+        "show_pagination": false,
+        "show_navigation": false,
+        "show_button_on_header": null,
+        "show_button_on_bottom": null,
+        "button_text": {
+          "text": "Shop more",
+          "lang_params": {}
+        },
+        "button_style": "f-button--primary",
+        "button_size": " ",
+        "mobile_disable_slider": false,
+        "use_scroll_mobile": true,
+        "item_gap_mobile": 8,
+        "padding_top": 100,
+        "padding_bottom": 0,
+        "animations": "inherit",
+        "custom_class": "f--featured-collection--home",
+        "custom_css": ""
+      },
+      "name": {
+        "text": "精选商品系列",
+        "lang_params": {
+          "en": "Featured collection",
+          "tw": "精選商品系列"
+        }
+      }
+    },
+    "image-with-text-RnvtyaQViK": {
+      "type": "image-with-text",
+      "blocks": [],
+      "block_order": [],
+      "settings": {
+        "cardID": "image-with-text-RnvtyaQViK",
+        "visibility": true,
+        "heading": {
+          "text": "",
+          "lang_params": []
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "container": "container-fluid",
+        "color_scheme": "default",
+        "item_gap": 100,
+        "item_gap_mobile": 30,
+        "layout": "left",
+        "image_column_size": "6",
+        "image_overlap": null,
+        "show_image_reverse": null,
+        "hover_effect": false,
+        "image_animation": "none",
+        "image": {
+          "src": "https://cdn.shopify.com/s/files/1/0147/0962/0800/files/imagewithtext.jpg?v=1627714796&width=720",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": 720,
+          "height": 543,
+          "ratio": "1.33",
+          "type": ""
+        },
+        "link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "image_2": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "link_2": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "second_image_offset_top": 10,
+        "title": {
+          "text": "Inspiration for<br> Every Age.",
+          "lang_params": { }
+        },
+        "sub_title": {
+          "text": "",
+          "lang_params": []
+        },
+        "text": {
+          "text": "81% of students whom traditionally used bound books to conduct research are now using digital devices.",
+          "lang_params": []
+        },
+        "text_size": "medium",
+        "content_alignment": "left",
+        "button_label": {
+          "text": "Shop Now",
+          "lang_params": []
+        },
+        "button_link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "button_style": "f-button--primary",
+        "button_size": " ",
+        "padding_top": 100,
+        "padding_bottom": 0,
+        "animations": "inherit",
+        "custom_class": "f-iwt--home",
+        "custom_css": ""
+      },
+      "name": {
+        "text": "图文模块",
+        "lang_params": {
+          "en": "Image with text",
+          "tw": "圖文模塊"
+        }
+      }
+    },
+    "featured-collection-YKHhasSNjf": {
+      "type": "featured-collection",
+      "blocks": [],
+      "block_order": [],
+      "settings": {
+        "cardID": "featured-collection-YKHhasSNjf",
+        "visibility": true,
+        "heading": {
+          "text": "Just Released",
+          "lang_params": []
+        },
+        "heading_size": "h2",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "description": {
+          "text": "",
+          "lang_params": []
+        },
+        "header_alignment": "left",
+        "color_scheme": "default",
+        "container": "container-fluid",
+        "collection": {
+          "section_item_type": "product_collection_products",
+          "section_item_param": {
+            "id": ""
+          },
+          "section_item_data": ""
+        },
+        "show_countdown": false,
+        "countdown_end_date": null,
+        "product_to_show": 5,
+        "items_per_row": 5,
+        "item_gap": 16,
+        "pcard_layout": " ",
+        "pcard_image_ratio": "1/1",
+        "hide_title": false,
+        "enable_slider": false,
+        "show_pagination": false,
+        "show_navigation": false,
+        "show_button_on_header": null,
+        "show_button_on_bottom": null,
+        "button_text": {
+          "text": "Shop more",
+          "lang_params": {}
+        },
+        "button_style": "f-button--primary",
+        "button_size": " ",
+        "mobile_disable_slider": false,
+        "use_scroll_mobile": true,
+        "item_gap_mobile": 8,
+        "padding_top": 100,
+        "padding_bottom": 0,
+        "animations": "inherit",
+        "custom_class": "f--featured-collection--home",
+        "custom_css": ""
+      },
+      "name": {
+        "text": "精选商品系列",
+        "lang_params": {
+          "en": "Featured collection",
+          "tw": "精選商品系列"
+        }
+      }
+    },
+    "custom-content-o3h1fJg3F4": {
+      "type": "custom-content",
+      "blocks": {
+        "image_card_ChscC1": {
+          "name": {
+            "text": "图片卡",
+            "lang_params": {
+              "en": "Image card",
+              "tw": "圖片卡"
+            }
+          },
+          "type": "image_card",
+          "settings": {
+            "width": "50%",
+            "color_scheme": "default",
+            "content_position": "center_left",
+            "content_alignment": "left",
+            "text_size": "small",
+            "text_color": "black",
+            "image": {
+              "src": "https://cdn.shopify.com/s/files/1/0147/0962/0800/files/customImage1_f4fd37f7-0317-49e7-beb0-7ddfc417aa6a.jpg?v=1627715107&width=2000",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 1380,
+              "height": 540,
+              "ratio": "2.56",
+              "type": ""
+            },
+            "mobile_image": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "title": {
+              "text": "Feature Book <br/> of The Month",
+              "lang_params": []
+            },
+            "subtitle": {
+              "text": "",
+              "lang_params": []
+            },
+            "description": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_label": {
+              "text": "Discover now",
+              "lang_params": []
+            },
+            "button_style": "f-button--link",
+            "button_size": "f-button--small",
+            "button_fixed": false,
+            "use_content_above": true,
+            "animations": "inherit"
+          }
+        },
+        "image_card_MqlbKi": {
+          "name": {
+            "text": "图片卡",
+            "lang_params": {
+              "en": "Image card",
+              "tw": "圖片卡"
+            }
+          },
+          "type": "image_card",
+          "settings": {
+            "width": "50%",
+            "color_scheme": "default",
+            "content_position": "center_left",
+            "content_alignment": "left",
+            "text_size": "small",
+            "text_color": "black",
+            "image": {
+              "src": "https://cdn.shopify.com/s/files/1/0147/0962/0800/files/customImage2_24eaa1a4-6b52-44bd-997f-dda128ad3f37.jpg?v=1627715247&width=2000",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 1380,
+              "height": 540,
+              "ratio": "2.56",
+              "type": ""
+            },
+            "mobile_image": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "title": {
+              "text": "Meat your next <br/> favorite book",
+              "lang_params": []
+            },
+            "subtitle": {
+              "text": "",
+              "lang_params": []
+            },
+            "description": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_label": {
+              "text": "Shop now",
+              "lang_params": []
+            },
+            "button_style": "f-button--link",
+            "button_size": "f-button--small",
+            "button_fixed": false,
+            "use_content_above": false,
+            "animations": "inherit"
+          }
+        }
+      },
+      "block_order": [
+        "image_card_ChscC1",
+        "image_card_MqlbKi"
+      ],
+      "settings": {
+        "cardID": "custom-content-o3h1fJg3F4",
+        "visibility": true,
+        "heading": {
+          "text": "",
+          "lang_params": []
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "description": {
+          "text": "",
+          "lang_params": []
+        },
+        "header_alignment": "center",
+        "container": "container-fluid",
+        "color_scheme": "default",
+        "content_color_scheme": "default",
+        "background_image": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "background_image_mobile": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "enable_parallax": false,
+        "parallax_direction": "vertical",
+        "gap": 30,
+        "gap_mobile": 16,
+        "use_scroll_mobile": false,
+        "padding_top": 100,
+        "padding_bottom": 0,
+        "custom_class": "f-custom--banner",
+        "custom_css": ""
+      },
+      "name": {
+        "text": "自定义版块",
+        "lang_params": {
+          "en": "Custom content",
+          "tw": "自定義板塊"
+        }
+      }
+    },
+    "collection-list-ZVWPaanslA": {
+      "type": "collection-list",
+      "blocks": {
+        "collection_block_1": {
+          "name": {
+            "text": "专辑",
+            "lang_params": {
+              "en": "Collection",
+              "tw": "專輯"
+            }
+          },
+          "type": "collection_block",
+          "settings": {
+            "collection": {
+              "section_item_type": "product_collection",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            },
+            "title": {
+              "text": "Livings book",
+              "lang_params": []
+            },
+            "item_image": {
+              "src": "https://cdn.shopify.com/s/files/1/0147/0962/0800/files/collection1.jpg?v=1627727019&width=360",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 360,
+              "height": 360,
+              "ratio": "1.00",
+              "type": ""
+            }
+          }
+        },
+        "collection_block_2": {
+          "name": {
+            "text": "专辑",
+            "lang_params": {
+              "en": "Collection",
+              "tw": "專輯"
+            }
+          },
+          "type": "collection_block",
+          "settings": {
+            "collection": {
+              "section_item_type": "product_collection",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            },
+            "title": {
+              "text": "For kids books",
+              "lang_params": []
+            },
+            "item_image": {
+              "src": "https://cdn.shopify.com/s/files/1/0147/0962/0800/files/collection2.jpg?v=1627727070&width=360",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 360,
+              "height": 360,
+              "ratio": "1.00",
+              "type": ""
+            }
+          }
+        },
+        "collection_block_3": {
+          "name": {
+            "text": "专辑",
+            "lang_params": {
+              "en": "Collection",
+              "tw": "專輯"
+            }
+          },
+          "type": "collection_block",
+          "settings": {
+            "collection": {
+              "section_item_type": "product_collection",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            },
+            "title": {
+              "text": "Life style book",
+              "lang_params": []
+            },
+            "item_image": {
+              "src": "https://cdn.shopify.com/s/files/1/0147/0962/0800/files/collection3.jpg?v=1627727107&width=360",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 360,
+              "height": 360,
+              "ratio": "1.00",
+              "type": ""
+            }
+          }
+        },
+        "collection_block_4": {
+          "name": {
+            "text": "专辑",
+            "lang_params": {
+              "en": "Collection",
+              "tw": "專輯"
+            }
+          },
+          "type": "collection_block",
+          "settings": {
+            "collection": {
+              "section_item_type": "product_collection",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            },
+            "title": {
+              "text": "Cooking book",
+              "lang_params": []
+            },
+            "item_image": {
+              "src": "https://cdn.shopify.com/s/files/1/0147/0962/0800/files/collection4.jpg?v=1627727147&width=360",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 360,
+              "height": 360,
+              "ratio": "1.00",
+              "type": ""
+            }
+          }
+        },
+        "collection_block_AKOemD": {
+          "name": {
+            "text": "专辑",
+            "lang_params": {
+              "en": "Collection",
+              "tw": "專輯"
+            }
+          },
+          "type": "collection_block",
+          "settings": {
+            "collection": {
+              "section_item_type": "product_collection",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            },
+            "title": {
+              "text": "Zodiac book",
+              "lang_params": []
+            },
+            "item_image": {
+              "src": "https://cdn.shopify.com/s/files/1/0147/0962/0800/files/collection5.jpg?v=1627727177&width=360",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 360,
+              "height": 360,
+              "ratio": "1.00",
+              "type": ""
+            }
+          }
+        }
+      },
+      "block_order": [
+        "collection_block_1",
+        "collection_block_2",
+        "collection_block_3",
+        "collection_block_4",
+        "collection_block_AKOemD"
+      ],
+      "settings": {
+        "cardID": "collection-list-ZVWPaanslA",
+        "visibility": true,
+        "heading": {
+          "text": "Shop by Categories",
+          "lang_params": {}
+        },
+        "heading_size": "h2",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "description": {
+          "text": "81% of students whom traditionally used bound books to conduct research<br> are now using digital devices.",
+          "lang_params": []
+        },
+        "button_label": {
+          "text": "",
+          "lang_params": []
+        },
+        "button_link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "button_style": "f-button--primary",
+        "header_alignment": "center",
+        "color_scheme": "default",
+        "container": "container-fluid",
+        "layout": "grid",
+        "expanded": true,
+        "card_style": "standard",
+        "text_alignment": "center",
+        "hover_effect": "scaling-down",
+        "article_image_aspect_ratio": "1/1",
+        "image_cropping": true,
+        "image_rounded": false,
+        "items_per_row": 5,
+        "item_gap": 30,
+        "enable_slider": false,
+        "show_pagination": false,
+        "show_navigation": false,
+        "autorotate": false,
+        "autorotate_speed": 5,
+        "mobile_disable_slider": false,
+        "use_scroll_mobile": true,
+        "mobile_gap": 10,
+        "hidden_slide_control_mobile": false,
+        "padding_top": 100,
+        "padding_bottom": 0,
+        "animations": "inherit",
+        "custom_class": "f-collection-list--home",
+        "custom_css": ""
+      },
+      "name": {
+        "text": "专辑列表",
+        "lang_params": {
+          "en": "Collection list",
+          "tw": "專輯列表"
+        }
+      }
+    },
+    "custom-content-IcaPrNMxwK": {
+      "type": "custom-content",
+      "blocks": {
+        "html_Iwiqop": {
+          "name": {
+            "text": "自定义HTML",
+            "lang_params": {
+              "en": "Custom HTML",
+              "tw": "自定義HTML"
+            }
+          },
+          "type": "html",
+          "settings": {
+            "code": "<div class=\"custom__html-block2\">\n<div class=\"block__content rte\">\n<h2>Join the Community</h2>\n<p>81% of students whom traditionally used bound books to<br> conduct research are now using digital devices.</p>\n<div class=\"block__social\">\n<ul>\n<li><a href=\"#\"><img src=\"https://cdn.shopify.com/s/files/1/0561/2742/2636/files/fb.png?v=1622194623\">137k Followers</a></li>\n<li><a href=\"#\"><img src=\"https://cdn.shopify.com/s/files/1/0561/2742/2636/files/ins.png?v=1622194623\">21k Followers</a></li>\n<li><a href=\"#\"><img src=\"https://cdn.shopify.com/s/files/1/0561/2742/2636/files/twt.png?v=1622194623\">21k Followers</a></li>\n</ul>\n</div>\n</div>\n</div>",
+            "width": "100%",
+            "animations": "inherit"
+          }
+        }
+      },
+      "block_order": [
+        "html_Iwiqop"
+      ],
+      "settings": {
+        "cardID": "custom-content-IcaPrNMxwK",
+        "visibility": true,
+        "heading": {
+          "text": "自定义内容",
+          "lang_params": { }
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "description": {
+          "text": "",
+          "lang_params": []
+        },
+        "header_alignment": "center",
+        "container": "container-fluid",
+        "color_scheme": null,
+        "content_color_scheme": null,
+        "background_image": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "background_image_mobile": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "enable_parallax": false,
+        "parallax_direction": "vertical",
+        "gap": 30,
+        "gap_mobile": 16,
+        "use_scroll_mobile": false,
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "自定义版块",
+        "lang_params": {
+          "en": "Custom content",
+          "tw": "自定義板塊"
+        }
+      }
+    }
+  },
+  "order": [
+    "custom-code-dikJrhxuKS",
+    "slider-E2t3kzPl9f",
+    "icon-box-yldmNJ5PvX",
+    "custom-content-EvwMhNIsGr",
+    "featured-collection-zwKG0SbIuZ",
+    "image-with-text-RnvtyaQViK",
+    "featured-collection-YKHhasSNjf",
+    "custom-content-o3h1fJg3F4",
+    "collection-list-ZVWPaanslA",
+    "custom-content-IcaPrNMxwK"
+  ]
+}

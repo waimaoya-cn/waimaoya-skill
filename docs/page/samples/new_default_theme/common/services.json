@@ -1,0 +1,876 @@
+{
+  "sections": {
+    "services-style-HkcWy6Lqzv": {
+      "type": "services-style",
+      "blocks": {
+        "image_with_text_1": {
+          "name": {
+            "text": "图文",
+            "lang_params": {
+              "en": "Image with text",
+              "tw": "圖文"
+            }
+          },
+          "type": "image_with_text",
+          "settings": {
+            "color_scheme": "default",
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/multipage/services/services-thumb-02.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 770,
+              "height": 610,
+              "ratio": "1.26",
+              "type": ""
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "title": {
+              "text": "Talk about your brand",
+              "lang_params": []
+            },
+            "sub_title": {
+              "text": "",
+              "lang_params": []
+            },
+            "text": {
+              "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+              "lang_params": []
+            },
+            "text_size": "medium",
+            "text_alignment": "left",
+            "button_label": {
+              "text": "View Details",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            }
+          }
+        },
+        "image_with_text_2": {
+          "name": {
+            "text": "图文",
+            "lang_params": {
+              "en": "Image with text",
+              "tw": "圖文"
+            }
+          },
+          "type": "image_with_text",
+          "settings": {
+            "color_scheme": "default",
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/multipage/services/services-thumb-03.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 770,
+              "height": 610,
+              "ratio": "1.26",
+              "type": ""
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "title": {
+              "text": "Talk about your brand",
+              "lang_params": []
+            },
+            "sub_title": {
+              "text": "",
+              "lang_params": []
+            },
+            "text": {
+              "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+              "lang_params": []
+            },
+            "text_size": "medium",
+            "text_alignment": "left",
+            "button_label": {
+              "text": "View Details",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            }
+          }
+        },
+        "image_with_text_3": {
+          "name": {
+            "text": "图文",
+            "lang_params": {
+              "en": "Image with text",
+              "tw": "圖文"
+            }
+          },
+          "type": "image_with_text",
+          "settings": {
+            "color_scheme": "default",
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/multipage/services/services-thumb-04.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 770,
+              "height": 610,
+              "ratio": "1.26",
+              "type": ""
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "title": {
+              "text": "Talk about your brand",
+              "lang_params": []
+            },
+            "sub_title": {
+              "text": "",
+              "lang_params": []
+            },
+            "text": {
+              "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+              "lang_params": []
+            },
+            "text_size": "medium",
+            "text_alignment": "left",
+            "button_label": {
+              "text": "View Details",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            }
+          }
+        },
+        "image_with_text_4": {
+          "name": {
+            "text": "图文",
+            "lang_params": {
+              "en": "Image with text",
+              "tw": "圖文"
+            }
+          },
+          "type": "image_with_text",
+          "settings": {
+            "color_scheme": "default",
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/multipage/services/services-thumb-01.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 770,
+              "height": 610,
+              "ratio": "1.26",
+              "type": ""
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "title": {
+              "text": "Talk about your brand",
+              "lang_params": []
+            },
+            "sub_title": {
+              "text": "",
+              "lang_params": []
+            },
+            "text": {
+              "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+              "lang_params": []
+            },
+            "text_size": "medium",
+            "text_alignment": "left",
+            "button_label": {
+              "text": "View Details",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            }
+          }
+        },
+        "image_with_text_s3jBcq": {
+          "name": {
+            "text": "图文",
+            "lang_params": {
+              "en": "Image with text",
+              "tw": "圖文"
+            }
+          },
+          "type": "image_with_text",
+          "settings": {
+            "color_scheme": "default",
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/multipage/services/services-thumb-03.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 770,
+              "height": 610,
+              "ratio": "1.26",
+              "type": ""
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "title": {
+              "text": "Talk about your brand",
+              "lang_params": []
+            },
+            "sub_title": {
+              "text": "",
+              "lang_params": []
+            },
+            "text": {
+              "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+              "lang_params": []
+            },
+            "text_size": "medium",
+            "text_alignment": "left",
+            "button_label": {
+              "text": "View Details",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            }
+          }
+        },
+        "image_with_text_LNPLoy": {
+          "name": {
+            "text": "图文",
+            "lang_params": {
+              "en": "Image with text",
+              "tw": "圖文"
+            }
+          },
+          "type": "image_with_text",
+          "settings": {
+            "color_scheme": "default",
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/multipage/services/services-thumb-03.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 770,
+              "height": 610,
+              "ratio": "1.26",
+              "type": ""
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "title": {
+              "text": "Talk about your brand",
+              "lang_params": []
+            },
+            "sub_title": {
+              "text": "",
+              "lang_params": []
+            },
+            "text": {
+              "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+              "lang_params": []
+            },
+            "text_size": "medium",
+            "text_alignment": "left",
+            "button_label": {
+              "text": "View Details",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            }
+          }
+        }
+      },
+      "block_order": [
+        "image_with_text_1",
+        "image_with_text_2",
+        "image_with_text_3",
+        "image_with_text_4",
+        "image_with_text_s3jBcq",
+        "image_with_text_LNPLoy"
+      ],
+      "settings": {
+        "cardID": "services-style-HkcWy6Lqzv",
+        "visibility": true,
+        "heading": {
+          "text": "Providing solutions of every kind",
+          "lang_params": []
+        },
+        "heading_size": "h2",
+        "subheading": {
+          "text": "<span style=\"color:rgb(var(--color-button));\">About industrie</span>",
+          "lang_params": []
+        },
+        "header_alignment": "left",
+        "layout": "title_left",
+        "description": {
+          "text": "Engines prime movers and exhaust gas turbochargers.",
+          "lang_params": []
+        },
+        "header_link_text": {
+          "text": "Start your next gain project",
+          "lang_params": []
+        },
+        "header_link_url": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "container": "container-fluid",
+        "color_scheme": "footer",
+        "enable_sorting": false,
+        "card_layout": "layout_1",
+        "pcard_image_ratio": "original",
+        "image_max_width": "",
+        "item_per_row": 3,
+        "column_gap": 30,
+        "row_gap": 30,
+        "row_gap_mobile": 16,
+        "enable_slider": true,
+        "show_pagination": false,
+        "show_navigation": true,
+        "autorotate": false,
+        "autorotate_speed": 5,
+        "padding_top": 100,
+        "padding_bottom": 100,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ".f-card__forloop{\ncolor:rgb(var(--color-background-secondary));\n    -webkit-text-stroke-width: 1px;\n    stroke-width: 1px;\n    -webkit-text-stroke-color: rgb(var(--color-heading));;\n    stroke:rgb(var(--color-heading));;\n}\n\n.f-services-style__wrapper:hover .f-card__forloop{\n    -webkit-text-stroke-color:  rgb(var(--color-button));\n    stroke: rgb(var(--color-button));\n}"
+      },
+      "name": {
+        "text": "服务风格轮播",
+        "lang_params": {
+          "en": "Services Style Slider",
+          "tw": "服務風格轮播"
+        }
+      }
+    },
+    "contact-form-2-YnsLytStum": {
+      "type": "contact-form-2",
+      "blocks": {
+        "textblock_1": {
+          "name": {
+            "text": "文本块",
+            "lang_params": {
+              "en": "Text block",
+              "tw": "文字區塊"
+            }
+          },
+          "type": "textblock",
+          "settings": {
+            "image": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            },
+            "title": {
+              "text": "How we complete work",
+              "lang_params": []
+            },
+            "content": {
+              "text": "The point of using Lorem Ipsum is that it has more-or-less normal.",
+              "lang_params": []
+            }
+          }
+        },
+        "textblock_2": {
+          "name": {
+            "text": "文本块",
+            "lang_params": {
+              "en": "Text block",
+              "tw": "文字區塊"
+            }
+          },
+          "type": "textblock",
+          "settings": {
+            "image": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            },
+            "title": {
+              "text": "Component Sourcing and Procurement",
+              "lang_params": []
+            },
+            "content": {
+              "text": "Reader will be distracted by the readable content of a page when looking.",
+              "lang_params": []
+            }
+          }
+        },
+        "textblock_4": {
+          "name": {
+            "text": "文本块",
+            "lang_params": {
+              "en": "Text block",
+              "tw": "文字區塊"
+            }
+          },
+          "type": "textblock",
+          "settings": {
+            "image": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            },
+            "title": {
+              "text": "Testing and Quality Control",
+              "lang_params": []
+            },
+            "content": {
+              "text": "Packages and web page editors now use as their default model.",
+              "lang_params": []
+            }
+          }
+        },
+        "textblock_znvbZT": {
+          "name": {
+            "text": "文本块",
+            "lang_params": {
+              "en": "Text block",
+              "tw": "文字區塊"
+            }
+          },
+          "type": "textblock",
+          "settings": {
+            "image": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            },
+            "title": {
+              "text": "Final Assembly and Integration",
+              "lang_params": []
+            },
+            "content": {
+              "text": "The standard chunk of Lorem Ipsum used since the 1500s is reproduced below.",
+              "lang_params": []
+            }
+          }
+        }
+      },
+      "block_order": [
+        "textblock_1",
+        "textblock_2",
+        "textblock_4",
+        "textblock_znvbZT"
+      ],
+      "settings": {
+        "cardID": "contact-form-2-YnsLytStum",
+        "wap_selector_contact_us": {
+          "section_item_type": "selector_contact_us",
+          "section_item_param": "",
+          "section_item_data": ""
+        },
+        "visibility": true,
+        "color_scheme": "default",
+        "container": "container-fluid",
+        "style": "style_2",
+        "info_title": {
+          "text": "Get In Touch",
+          "lang_params": []
+        },
+        "info_subtitle": {
+          "text": "<span style=\"color:rgb(var(--color-button));\">Contact Us </span>",
+          "lang_params": []
+        },
+        "info_description": {
+          "text": "Have questions or want to work with us? Reach out and we'll get back to you shortly.",
+          "lang_params": []
+        },
+        "text_size": "small",
+        "item_per_row": 2,
+        "item_gap": 30,
+        "item_gap_mobile": 10,
+        "pcard_image_ratio": " ",
+        "image_max_width": "70",
+        "pc_position": "right",
+        "desktop_form_width": 42,
+        "form_color_scheme": null,
+        "title": {
+          "text": "We would love to hear from you.",
+          "lang_params": []
+        },
+        "description": {
+          "text": "If you’ve got great products your making or looking to work with us then drop us a line.",
+          "lang_params": []
+        },
+        "show_name": true,
+        "show_phone": true,
+        "show_signup_email": true,
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ".f-section{\nmargin:0;\n}\n@media (min-width:769px){\n.f-section{\nbackground-image:url(\"__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/multipage/bg/work-process-03.webp\");\nbackground-position:center top;\nbackground-size:cover;\n}\n}\n"
+      },
+      "name": {
+        "text": "Contact表单-2",
+        "lang_params": {
+          "en": "Contact form-2",
+          "tw": "Contact表單-2"
+        }
+      }
+    },
+    "services-style-n73yLrWu8h": {
+      "type": "services-style",
+      "blocks": {
+        "image_with_text_1": {
+          "name": {
+            "text": "图文",
+            "lang_params": {
+              "en": "Image with text",
+              "tw": "圖文"
+            }
+          },
+          "type": "image_with_text",
+          "settings": {
+            "color_scheme": null,
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/multipage/blog/blog-thumb-01.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 700,
+              "height": 600,
+              "ratio": "1.17",
+              "type": ""
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "title": {
+              "text": "Talk about your brand",
+              "lang_params": []
+            },
+            "sub_title": {
+              "text": "",
+              "lang_params": []
+            },
+            "text": {
+              "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+              "lang_params": []
+            },
+            "text_size": "medium",
+            "text_alignment": "left",
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            }
+          }
+        },
+        "image_with_text_2": {
+          "name": {
+            "text": "图文",
+            "lang_params": {
+              "en": "Image with text",
+              "tw": "圖文"
+            }
+          },
+          "type": "image_with_text",
+          "settings": {
+            "color_scheme": null,
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/multipage/blog/blog-thumb-02.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 700,
+              "height": 600,
+              "ratio": "1.17",
+              "type": ""
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "title": {
+              "text": "Talk about your brand",
+              "lang_params": []
+            },
+            "sub_title": {
+              "text": "",
+              "lang_params": []
+            },
+            "text": {
+              "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+              "lang_params": []
+            },
+            "text_size": "medium",
+            "text_alignment": "left",
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            }
+          }
+        },
+        "image_with_text_3": {
+          "name": {
+            "text": "图文",
+            "lang_params": {
+              "en": "Image with text",
+              "tw": "圖文"
+            }
+          },
+          "type": "image_with_text",
+          "settings": {
+            "color_scheme": null,
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/multipage/blog/blog-thumb-03.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 700,
+              "height": 600,
+              "ratio": "1.17",
+              "type": ""
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "title": {
+              "text": "Talk about your brand",
+              "lang_params": []
+            },
+            "sub_title": {
+              "text": "",
+              "lang_params": []
+            },
+            "text": {
+              "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+              "lang_params": []
+            },
+            "text_size": "medium",
+            "text_alignment": "left",
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            }
+          }
+        },
+        "image_with_text_4": {
+          "name": {
+            "text": "图文",
+            "lang_params": {
+              "en": "Image with text",
+              "tw": "圖文"
+            }
+          },
+          "type": "image_with_text",
+          "settings": {
+            "color_scheme": null,
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/multipage/blog/blog-thumb-05.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 1200,
+              "height": 650,
+              "ratio": "1.85",
+              "type": ""
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "title": {
+              "text": "Talk about your brand",
+              "lang_params": []
+            },
+            "sub_title": {
+              "text": "",
+              "lang_params": []
+            },
+            "text": {
+              "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+              "lang_params": []
+            },
+            "text_size": "medium",
+            "text_alignment": "left",
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            }
+          }
+        }
+      },
+      "block_order": [
+        "image_with_text_1",
+        "image_with_text_2",
+        "image_with_text_3",
+        "image_with_text_4"
+      ],
+      "settings": {
+        "cardID": "services-style-n73yLrWu8h",
+        "visibility": true,
+        "heading": {
+          "text": "Article & blog posts wih useful information",
+          "lang_params": []
+        },
+        "heading_size": "h2",
+        "subheading": {
+          "text": "<span style=\"color:rgb(var(--color-button));\">News & Blog</span>",
+          "lang_params": []
+        },
+        "header_alignment": "center",
+        "layout": "standard",
+        "description": {
+          "text": "",
+          "lang_params": []
+        },
+        "header_link_text": {
+          "text": "",
+          "lang_params": []
+        },
+        "header_link_url": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "container": "container-fluid",
+        "color_scheme": null,
+        "enable_sorting": false,
+        "card_layout": "layout_1",
+        "pcard_image_ratio": "4/3",
+        "image_max_width": "",
+        "item_per_row": 3,
+        "column_gap": 30,
+        "row_gap": 30,
+        "row_gap_mobile": 16,
+        "enable_slider": true,
+        "show_pagination": false,
+        "show_navigation": false,
+        "autorotate": true,
+        "autorotate_speed": 5,
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "服务风格轮播",
+        "lang_params": {
+          "en": "Services Style Slider",
+          "tw": "服務風格轮播"
+        }
+      }
+    }
+  },
+  "order": [
+    "services-style-HkcWy6Lqzv",
+    "contact-form-2-YnsLytStum",
+    "services-style-n73yLrWu8h"
+  ]
+}

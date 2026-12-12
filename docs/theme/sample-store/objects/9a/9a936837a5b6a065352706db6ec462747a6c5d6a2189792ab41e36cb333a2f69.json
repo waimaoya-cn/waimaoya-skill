@@ -1,0 +1,1080 @@
+{
+  "sections": {
+    "custom-code-dikJrhxuKS": {
+      "type": "custom-code",
+      "blocks": [],
+      "block_order": [],
+      "settings": {
+        "cardID": "custom-code-dikJrhxuKS",
+        "visibility": true,
+        "custom_css": ".f-richtext__description {\n  font-family: var(--font-stack-body);\n  font-weight: var(--font-weight-body);\n  color: var(--color-body-text);\n}\n\n.sf-custom--01 .f-richtext__subtitle,\n.sf-custom--01 .f-richtext__title,\n.sf-custom--02 .f-richtext__title  {\n  color: var(--color-heading-text);\n}\n\n.sf-custom--01 .f-richtext__subtitle {\n  font-size: 20px;\n}\n\n.sf-icon-box--01 .f-icon-box__description {\n  color: var( --color-body-text );\n}\n.sf-icon-box--02 .f-icon-box__heading {\n\tfont-size: 20px;\n}\n\n.f-collection-list--home .f-collection-card__image {\n  border-radius: 8px;\n}\n\n@media (min-width: 1536px) {\n  .f-collection-list--home .f-collection-card__image {\n    border-radius: 20px;\n  }\n}\n\n@media (max-width: 767px) {\n  .sf-custom--01 .f-custom-content__wrapper {\n    flex-direction: column-reverse;\n  }\n}"
+      },
+      "name": {
+        "text": "自定义CSS代码",
+        "lang_params": {
+          "en": "Custom css code",
+          "tw": "自定義CSS代碼"
+        }
+      }
+    },
+    "custom-content-r6S4Zqik2h": {
+      "type": "custom-content",
+      "blocks": {
+        "text_1": {
+          "name": {
+            "text": "文本",
+            "lang_params": {
+              "en": "Text",
+              "tw": "文字"
+            }
+          },
+          "type": "text",
+          "settings": {
+            "title": {
+              "text": "Dreamier nights. Brighter mornings.",
+              "lang_params": []
+            },
+            "subheading": {
+              "text": "From sunset to sunrise",
+              "lang_params": []
+            },
+            "text": {
+              "text": "",
+              "lang_params": []
+            },
+            "width": "33%",
+            "alignment": "center",
+            "align_text": "left",
+            "text_size": "medium",
+            "text_color": "black",
+            "button_label": {
+              "text": "Shop Now",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--primary",
+            "button_size": " ",
+            "animations": "inherit"
+          }
+        },
+        "image_t1fBSQ": {
+          "name": {
+            "text": "图片",
+            "lang_params": {
+              "en": "Image",
+              "tw": "圖片"
+            }
+          },
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "https://cdn.shopify.com/s/files/1/0147/0962/0800/files/sl_image.png?v=1660119099",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 922,
+              "height": 580,
+              "ratio": "1.59",
+              "type": ""
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "width": "66%",
+            "alignment": "center",
+            "animations": "inherit",
+            "block_custom_class": null
+          }
+        }
+      },
+      "block_order": [
+        "text_1",
+        "image_t1fBSQ"
+      ],
+      "settings": {
+        "cardID": "custom-content-r6S4Zqik2h",
+        "visibility": true,
+        "heading": {
+          "text": "",
+          "lang_params": []
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "description": {
+          "text": "",
+          "lang_params": []
+        },
+        "header_alignment": "center",
+        "container": "container-fluid",
+        "color_scheme": "default",
+        "content_color_scheme": "default",
+        "background_image": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "background_image_mobile": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "enable_parallax": false,
+        "parallax_direction": "vertical",
+        "gap": 40,
+        "gap_mobile": 16,
+        "use_scroll_mobile": false,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "custom_class": "sf-custom--01 section__flush-bottom section__flush-top",
+        "custom_css": ""
+      },
+      "name": {
+        "text": "自定义版块",
+        "lang_params": {
+          "en": "Custom content",
+          "tw": "自定義板塊"
+        }
+      }
+    },
+    "collection-list-s97HzIsBPV": {
+      "type": "collection-list",
+      "blocks": {
+        "collection_block_1": {
+          "name": {
+            "text": "专辑",
+            "lang_params": {
+              "en": "Collection",
+              "tw": "專輯"
+            }
+          },
+          "type": "collection_block",
+          "settings": {
+            "collection": {
+              "section_item_type": "product_collection",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            },
+            "title": {
+              "text": "Adults",
+              "lang_params": []
+            },
+            "item_image": {
+              "src": "https://cdn.shopify.com/s/files/1/0147/0962/0800/files/sl_box_3.png?v=1660119599&width=533",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 533,
+              "height": 359,
+              "ratio": "1.48",
+              "type": ""
+            }
+          }
+        },
+        "collection_block_2": {
+          "name": {
+            "text": "专辑",
+            "lang_params": {
+              "en": "Collection",
+              "tw": "專輯"
+            }
+          },
+          "type": "collection_block",
+          "settings": {
+            "collection": {
+              "section_item_type": "product_collection",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            },
+            "title": {
+              "text": "Babies",
+              "lang_params": []
+            },
+            "item_image": {
+              "src": "https://cdn.shopify.com/s/files/1/0147/0962/0800/files/sl_box_2.png?v=1660119599&width=533",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 533,
+              "height": 359,
+              "ratio": "1.48",
+              "type": ""
+            }
+          }
+        },
+        "collection_block_3": {
+          "name": {
+            "text": "专辑",
+            "lang_params": {
+              "en": "Collection",
+              "tw": "專輯"
+            }
+          },
+          "type": "collection_block",
+          "settings": {
+            "collection": {
+              "section_item_type": "product_collection",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            },
+            "title": {
+              "text": "Accessories",
+              "lang_params": []
+            },
+            "item_image": {
+              "src": "https://cdn.shopify.com/s/files/1/0147/0962/0800/files/sl_box_1.png?v=1660119599&width=533",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 533,
+              "height": 359,
+              "ratio": "1.48",
+              "type": ""
+            }
+          }
+        }
+      },
+      "block_order": [
+        "collection_block_3",
+        "collection_block_2",
+        "collection_block_1"
+      ],
+      "settings": {
+        "cardID": "collection-list-s97HzIsBPV",
+        "visibility": true,
+        "heading": {
+          "text": "",
+          "lang_params": {  }
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "description": {
+          "text": "",
+          "lang_params": []
+        },
+        "button_label": {
+          "text": "",
+          "lang_params": []
+        },
+        "button_link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "button_style": "f-button--primary",
+        "header_alignment": "center",
+        "color_scheme": "default",
+        "container": "container-fluid",
+        "layout": "grid",
+        "expanded": true,
+        "card_style": "standard",
+        "text_alignment": "center",
+        "hover_effect": "scaling-down",
+        "article_image_aspect_ratio": "4/3",
+        "image_cropping": true,
+        "image_rounded": false,
+        "items_per_row": 3,
+        "item_gap": 30,
+        "enable_slider": false,
+        "show_pagination": false,
+        "show_navigation": false,
+        "autorotate": false,
+        "autorotate_speed": 5,
+        "mobile_disable_slider": false,
+        "use_scroll_mobile": true,
+        "mobile_gap": 10,
+        "hidden_slide_control_mobile": false,
+        "padding_top": 42,
+        "padding_bottom": 100,
+        "animations": "inherit",
+        "custom_class": "section__flush-top f-collection-list--home",
+        "custom_css": ""
+      },
+      "name": {
+        "text": "专辑列表",
+        "lang_params": {
+          "en": "Collection list",
+          "tw": "專輯列表"
+        }
+      }
+    },
+    "icon-box-LqCPztt71K": {
+      "type": "icon-box",
+      "blocks": {
+        "iconbox_1": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": "default",
+            "image": {
+              "src": "https://cdn.shopify.com/s/files/1/0147/0962/0800/files/sl_box_06.png?v=1660119745",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 120,
+              "height": 100,
+              "ratio": "1.20",
+              "type": ""
+            },
+            "image_by_url": null,
+            "title": {
+              "text": "Restore device",
+              "lang_params": []
+            },
+            "description": {
+              "text": "Routines for wind down, sleep, and wake up to leave you feeling refreshed",
+              "lang_params": []
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--primary",
+            "button_size": " "
+          }
+        },
+        "iconbox_2": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": "default",
+            "image": {
+              "src": "https://cdn.shopify.com/s/files/1/0147/0962/0800/files/sl_box_05.png?v=1660119744",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 120,
+              "height": 100,
+              "ratio": "1.20",
+              "type": ""
+            },
+            "image_by_url": null,
+            "title": {
+              "text": "Sunrise alarm",
+              "lang_params": []
+            },
+            "description": {
+              "text": "Wake gently with a sunrise alarm light that can double as a nighttime reading light",
+              "lang_params": []
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--primary",
+            "button_size": " "
+          }
+        },
+        "iconbox_3": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": null,
+            "image": {
+              "src": "https://cdn.shopify.com/s/files/1/0147/0962/0800/files/sl_box_04.png?v=1660119744",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 120,
+              "height": 100,
+              "ratio": "1.20",
+              "type": ""
+            },
+            "image_by_url": null,
+            "title": {
+              "text": "Soothing sleep sounds",
+              "lang_params": []
+            },
+            "description": {
+              "text": "Mask sounds and disruptions with music, white noise, and more",
+              "lang_params": []
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--primary",
+            "button_size": " "
+          }
+        }
+      },
+      "block_order": [
+        "iconbox_1",
+        "iconbox_2",
+        "iconbox_3"
+      ],
+      "settings": {
+        "cardID": "icon-box-LqCPztt71K",
+        "visibility": true,
+        "container": "container",
+        "color_scheme": "default",
+        "heading": {
+          "text": "What's included",
+          "lang_params": []
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "description": {
+          "text": "",
+          "lang_params": []
+        },
+        "header_alignment": "center",
+        "item_per_row": 3,
+        "item_gap": 30,
+        "item_gap_mobile": 10,
+        "pcard_image_ratio": "original",
+        "card_style": "vertical",
+        "image_max_width": "57px",
+        "content_alignment": "center",
+        "hover_effect": "scaling-up",
+        "enable_slider": false,
+        "show_pagination": false,
+        "show_navigation": false,
+        "use_scroll_mobile": true,
+        "use_grid_column_mb": false,
+        "padding_top": 70,
+        "padding_bottom": 100,
+        "animations": "inherit",
+        "custom_class": "f-custom-background-box sf-icon-box--01",
+        "custom_css": ".sf-icon-box--01 .f-icon-box{\npadding:20px 10px\n}"
+      },
+      "name": {
+        "text": "特色促销",
+        "lang_params": {
+          "en": "Featured promotion",
+          "tw": "特色促銷"
+        }
+      }
+    },
+    "product-tabs-loJFCL0swH": {
+      "type": "product-tabs",
+      "blocks": {
+        "tab_1": {
+          "name": {
+            "text": "标签页",
+            "lang_params": {
+              "en": "Tab",
+              "tw": "標籤頁"
+            }
+          },
+          "type": "tab",
+          "settings": {
+            "title": {
+              "text": "BEST SELLER",
+              "lang_params": []
+            },
+            "collection": {
+              "section_item_type": "product_collection_products",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            }
+          }
+        },
+        "tab_2": {
+          "name": {
+            "text": "标签页",
+            "lang_params": {
+              "en": "Tab",
+              "tw": "標籤頁"
+            }
+          },
+          "type": "tab",
+          "settings": {
+            "title": {
+              "text": "NEW ARRIVALS",
+              "lang_params": []
+            },
+            "collection": {
+              "section_item_type": "product_collection_products",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            }
+          }
+        }
+      },
+      "block_order": [
+        "tab_1",
+        "tab_2"
+      ],
+      "settings": {
+        "cardID": "product-tabs-loJFCL0swH",
+        "visibility": true,
+        "heading": {
+          "text": "Shop smart sleep devices",
+          "lang_params": []
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "description": {
+          "text": "",
+          "lang_params": []
+        },
+        "header_alignment": "center",
+        "container": "container-fluid",
+        "color_scheme": "default",
+        "tab_header": "horizontal",
+        "limit": 8,
+        "show_button": false,
+        "button_label": {
+          "text": "View all",
+          "lang_params": {  }
+        },
+        "button_style": "f-button--primary",
+        "button_size": " ",
+        "pcard_layout": " ",
+        "pcard_image_ratio": " ",
+        "items_per_row": 4,
+        "item_gap": 30,
+        "enable_slider": false,
+        "show_navigation": true,
+        "show_pagination": false,
+        "mobile_disable_slider": false,
+        "use_scroll_mobile": true,
+        "item_gap_mobile": 16,
+        "padding_top": 100,
+        "padding_bottom": 0,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "产品Tab",
+        "lang_params": {
+          "en": "Product tabs",
+          "tw": "產品Tab"
+        }
+      }
+    },
+    "custom-content-wROJbUxM4y": {
+      "type": "custom-content",
+      "blocks": {
+        "text_1": {
+          "name": {
+            "text": "文本",
+            "lang_params": {
+              "en": "Text",
+              "tw": "文字"
+            }
+          },
+          "type": "text",
+          "settings": {
+            "title": {
+              "text": "Teach them sleep <br>independence",
+              "lang_params": { }
+            },
+            "subheading": {
+              "text": "",
+              "lang_params": []
+            },
+            "text": {
+              "text": "With music, meditations, and more, Rest makes bedtime their favorite time.Help them ease anxiety with expert-approved meditations and exercises made just for them",
+              "lang_params": []
+            },
+            "width": "50%",
+            "alignment": "center",
+            "align_text": "left",
+            "text_size": "small",
+            "text_color": "black",
+            "button_label": {
+              "text": "Learn More",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--primary",
+            "button_size": " ",
+            "animations": "inherit"
+          }
+        },
+        "image_DGJN2G": {
+          "name": {
+            "text": "图片",
+            "lang_params": {
+              "en": "Image",
+              "tw": "圖片"
+            }
+          },
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "https://cdn.shopify.com/s/files/1/0147/0962/0800/files/sl_image_2.png?v=1660120146",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 700,
+              "height": 550,
+              "ratio": "1.27",
+              "type": ""
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "width": "50%",
+            "alignment": "center",
+            "animations": "inherit",
+            "block_custom_class": null
+          }
+        }
+      },
+      "block_order": [
+        "image_DGJN2G",
+        "text_1"
+      ],
+      "settings": {
+        "cardID": "custom-content-wROJbUxM4y",
+        "visibility": true,
+        "heading": {
+          "text": "",
+          "lang_params": []
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "description": {
+          "text": "",
+          "lang_params": []
+        },
+        "header_alignment": "center",
+        "container": "container-fluid",
+        "color_scheme": "default",
+        "content_color_scheme": "default",
+        "background_image": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "background_image_mobile": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "enable_parallax": false,
+        "parallax_direction": "vertical",
+        "gap": 100,
+        "gap_mobile": 16,
+        "use_scroll_mobile": false,
+        "padding_top": 100,
+        "padding_bottom": 100,
+        "custom_class": "sf-custom--02",
+        "custom_css": ""
+      },
+      "name": {
+        "text": "自定义版块",
+        "lang_params": {
+          "en": "Custom content",
+          "tw": "自定義板塊"
+        }
+      }
+    },
+    "icon-box-k7r8sEQvKt": {
+      "type": "icon-box",
+      "blocks": {
+        "iconbox_1": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": "default",
+            "image": {
+              "src": "https://cdn.shopify.com/s/files/1/0147/0962/0800/files/sl_box_07.png?v=1660120991",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 150,
+              "height": 82,
+              "ratio": "1.83",
+              "type": ""
+            },
+            "image_by_url": null,
+            "title": {
+              "text": "\"It's a total game-changer for restless nights and early morning anxiety.\"",
+              "lang_params": []
+            },
+            "description": {
+              "text": "",
+              "lang_params": []
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--primary",
+            "button_size": " "
+          }
+        },
+        "iconbox_2": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": "default",
+            "image": {
+              "src": "https://cdn.shopify.com/s/files/1/0147/0962/0800/files/sl_box_09.png?v=1660120991",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 150,
+              "height": 82,
+              "ratio": "1.83",
+              "type": ""
+            },
+            "image_by_url": null,
+            "title": {
+              "text": "\"Helps you doze off and rise justtttt the way you want.\"",
+              "lang_params": []
+            },
+            "description": {
+              "text": "",
+              "lang_params": []
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--primary",
+            "button_size": " "
+          }
+        },
+        "iconbox_3": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": "default",
+            "image": {
+              "src": "https://cdn.shopify.com/s/files/1/0147/0962/0800/files/sl_box_08.png?v=1660120991",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 150,
+              "height": 82,
+              "ratio": "1.83",
+              "type": ""
+            },
+            "image_by_url": null,
+            "title": {
+              "text": "\"...for parents who could really use a night of uninterrupted sleep sometime.”",
+              "lang_params": []
+            },
+            "description": {
+              "text": "",
+              "lang_params": []
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        }
+      },
+      "block_order": [
+        "iconbox_1",
+        "iconbox_2",
+        "iconbox_3"
+      ],
+      "settings": {
+        "cardID": "icon-box-k7r8sEQvKt",
+        "visibility": true,
+        "container": "container",
+        "color_scheme": "default",
+        "heading": {
+          "text": "As Seen in",
+          "lang_params": []
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "description": {
+          "text": "",
+          "lang_params": []
+        },
+        "header_alignment": "center",
+        "item_per_row": 3,
+        "item_gap": 50,
+        "item_gap_mobile": 10,
+        "pcard_image_ratio": "original",
+        "card_style": "vertical",
+        "image_max_width": "150px",
+        "content_alignment": "center",
+        "hover_effect": "scaling-up",
+        "enable_slider": false,
+        "show_pagination": false,
+        "show_navigation": false,
+        "use_scroll_mobile": true,
+        "use_grid_column_mb": false,
+        "padding_top": 70,
+        "padding_bottom": 100,
+        "animations": "inherit",
+        "custom_class": "f-custom-background-box sf-icon-box--02",
+        "custom_css": ".sf-icon-box--02 .f-icon-box{\npadding:20px 10px\n}"
+      },
+      "name": {
+        "text": "特色促销",
+        "lang_params": {
+          "en": "Featured promotion",
+          "tw": "特色促銷"
+        }
+      }
+    },
+    "blog-posts-CqXDzrCtAe": {
+      "type": "blog-posts",
+      "blocks": [],
+      "block_order": [],
+      "settings": {
+        "cardID": "blog-posts-CqXDzrCtAe",
+        "visibility": true,
+        "heading": {
+          "text": "The slumber party",
+          "lang_params": { }
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "description": {
+          "text": "",
+          "lang_params": []
+        },
+        "header_alignment": "center",
+        "container": "container-fluid",
+        "color_scheme": "default",
+        "blog": {
+          "section_item_type": "blog_collection_articles",
+          "section_item_param": {
+            "id": ""
+          },
+          "section_item_data": ""
+        },
+        "limit": 3,
+        "column": 3,
+        "column_gap": 30,
+        "mobile_gap": 16,
+        "article_image_aspect_ratio": "16/9",
+        "image_cropping": true,
+        "article_align_content": "text-center",
+        "article_show_date": true,
+        "article_show_button": false,
+        "show_button_on_header": null,
+        "button_link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "button_text": {
+          "text": "",
+          "lang_params": []
+        },
+        "button_style": "f-button--primary",
+        "button_size": " ",
+        "use_scroll_mobile": true,
+        "padding_top": 100,
+        "padding_bottom": 100,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "博客文章",
+        "lang_params": {
+          "en": "Blog posts",
+          "tw": "部落格文章"
+        }
+      }
+    }
+  },
+  "order": [
+    "custom-code-dikJrhxuKS",
+    "custom-content-r6S4Zqik2h",
+    "collection-list-s97HzIsBPV",
+    "icon-box-LqCPztt71K",
+    "product-tabs-loJFCL0swH",
+    "custom-content-wROJbUxM4y",
+    "icon-box-k7r8sEQvKt",
+    "blog-posts-CqXDzrCtAe"
+  ]
+}

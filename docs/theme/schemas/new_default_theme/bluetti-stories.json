@@ -1,0 +1,140 @@
+{
+  "name": {
+    "text": "用户故事轮播",
+    "lang_params": {
+      "en": "User stories",
+      "tw": "用戶故事輪播"
+    }
+  },
+  "disabled_on": {
+    "groups": [
+      "header",
+      "footer"
+    ]
+  },
+  "settings": [
+    {
+      "type": "language_input",
+      "id": "heading",
+      "label": {
+        "text": "标题",
+        "lang_params": {
+          "en": "Heading",
+          "tw": "標題"
+        }
+      },
+      "default": {
+        "text": "Hear from the Pro",
+        "lang_params": {}
+      }
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "高级",
+        "lang_params": {
+          "en": "Advanced",
+          "tw": "進階"
+        }
+      }
+    },
+    {
+      "type": "checkbox",
+      "id": "visibility",
+      "label": {
+        "text": "显示",
+        "lang_params": {
+          "en": "Visible",
+          "tw": "顯示"
+        }
+      },
+      "default": true
+    },
+    {
+      "type": "textarea",
+      "id": "custom_css",
+      "label": {
+        "text": "自定义CSS",
+        "lang_params": {
+          "en": "Custom CSS",
+          "tw": "自定義CSS"
+        }
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "type": "story",
+      "name": {
+        "text": "故事卡",
+        "lang_params": {
+          "en": "Story",
+          "tw": "故事卡"
+        }
+      },
+      "settings": [
+        {
+          "type": "language_input",
+          "id": "title",
+          "label": {
+            "text": "标题",
+            "lang_params": {
+              "en": "Title",
+              "tw": "標題"
+            }
+          }
+        },
+        {
+          "type": "language_input",
+          "id": "tag",
+          "label": {
+            "text": "分类标签",
+            "lang_params": {
+              "en": "Tag",
+              "tw": "分類標籤"
+            }
+          }
+        },
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": {
+            "text": "图片",
+            "lang_params": {
+              "en": "Image",
+              "tw": "圖片"
+            }
+          }
+        },
+        {
+          "type": "url",
+          "id": "link",
+          "label": {
+            "text": "链接",
+            "lang_params": {
+              "en": "Link",
+              "tw": "連結"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "card_type": "static",
+      "category": "图片",
+      "blocks": [
+        {
+          "type": "story"
+        },
+        {
+          "type": "story"
+        },
+        {
+          "type": "story"
+        }
+      ]
+    }
+  ]
+}

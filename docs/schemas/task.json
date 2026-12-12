@@ -1,0 +1,90 @@
+{
+  "module": "task",
+  "label": "系统任务",
+  "apis": [
+    {
+      "id": "list",
+      "label": "Task列表",
+      "method": "GET",
+      "path": "/api/skill/task/list",
+      "params": {},
+      "note": "分页查询Task记录。type和status筛选值从元数据API获取。progress可能为空数组。",
+      "returns": "[object Object]；返回字段: code, message, id, shop_id, user_id, name, status, type, plan_at, begin_at, end_at, created_at",
+      "params_query": {
+        "type": {
+          "type": "int",
+          "required": false,
+          "note": "Task 类型，code 值从  [Task-类型列表](docs/task/types-list.md) 获取"
+        },
+        "status": {
+          "type": "int",
+          "required": false,
+          "note": "Task 状态，code 值从 [Task-状态列表](docs/task/status-list.md) 获取"
+        },
+        "pageNum": {
+          "type": "int",
+          "required": false,
+          "note": "页码，默认 `1`；页码，默认 `1"
+        },
+        "pageSize": {
+          "type": "int",
+          "required": false,
+          "note": "每页条数，默认 `20`；每页条数，默认 `20"
+        }
+      }
+    },
+    {
+      "id": "info",
+      "label": "Task详情",
+      "method": "GET",
+      "path": "/api/skill/task/info",
+      "params": {},
+      "note": "返回完整详情，含data(输入参数)、progress(进度)、note(日志)。",
+      "returns": "[object Object]；返回字段: code, message, data, id, shop_id, name, user_id, type, status, data, progress, plan_at",
+      "params_query": {
+        "task_id": {
+          "type": "int",
+          "required": true,
+          "note": "Task 记录 ID"
+        }
+      }
+    },
+    {
+      "id": "end-task",
+      "label": "终止Task",
+      "method": "POST",
+      "path": "/api/skill/task/end-task",
+      "params": {
+        "task_id": {
+          "type": "int",
+          "required": true,
+          "note": "要终止的 Task 记录 ID"
+        }
+      },
+      "note": "仅可终止status=1(初始状态)的Task。终止后status→5。",
+      "returns": "[object Object]；返回字段: code, message, data",
+      "warning": "不可逆；已开始的Task无法终止",
+      "params_query": {}
+    },
+    {
+      "id": "status-list",
+      "label": "Task状态列表",
+      "method": "GET",
+      "path": "/api/skill/task/task-status",
+      "params": {},
+      "note": "无参数。返回5种状态的多语言文本+code值。用于列表筛选下拉框。",
+      "returns": "数组[{code,text,cn,tw,en}]；返回字段: code, message, data, code, text, cn, tw, en",
+      "params_query": {}
+    },
+    {
+      "id": "types-list",
+      "label": "Task类型列表",
+      "method": "GET",
+      "path": "/api/skill/task/task-types",
+      "params": {},
+      "note": "无参数。返回44种Task类型的多语言文本+code值。用于列表筛选下拉框。",
+      "returns": "数组[{code,text,cn,tw,en}]；返回字段: code, message, data, code, text, cn, tw, en",
+      "params_query": {}
+    }
+  ]
+}

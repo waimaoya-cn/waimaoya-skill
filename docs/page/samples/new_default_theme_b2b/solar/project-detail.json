@@ -1,0 +1,923 @@
+{
+  "sections": {
+    "icon-box-fMmkhEBmSW": {
+      "type": "icon-box",
+      "blocks": {
+        "iconbox_1": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": null,
+            "image": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            },
+            "image_by_url": null,
+            "title": {
+              "text": "Category",
+              "lang_params": []
+            },
+            "description": {
+              "text": "Home Installation\n",
+              "lang_params": []
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        },
+        "iconbox_2": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": null,
+            "image": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            },
+            "image_by_url": null,
+            "title": {
+              "text": "Location",
+              "lang_params": []
+            },
+            "description": {
+              "text": "Residential Property",
+              "lang_params": []
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        },
+        "iconbox_3": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": null,
+            "image": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            },
+            "image_by_url": null,
+            "title": {
+              "text": "Status",
+              "lang_params": []
+            },
+            "description": {
+              "text": "Completed",
+              "lang_params": []
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        },
+        "iconbox_tmp5gu": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": null,
+            "image": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            },
+            "image_by_url": null,
+            "title": {
+              "text": "Client",
+              "lang_params": []
+            },
+            "description": {
+              "text": "Envato Corps",
+              "lang_params": []
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        },
+        "iconbox_LsPRYw": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": null,
+            "image": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            },
+            "image_by_url": null,
+            "title": {
+              "text": "Completion Date",
+              "lang_params": []
+            },
+            "description": {
+              "text": "30 May 2025",
+              "lang_params": []
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        }
+      },
+      "block_order": [
+        "iconbox_1",
+        "iconbox_2",
+        "iconbox_3",
+        "iconbox_tmp5gu",
+        "iconbox_LsPRYw"
+      ],
+      "settings": {
+        "cardID": "icon-box-fMmkhEBmSW",
+        "visibility": true,
+        "container": "container-fluid",
+        "color_scheme": null,
+        "heading": {
+          "text": "",
+          "lang_params": []
+        },
+        "heading_size": "h4",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "description": {
+          "text": "",
+          "lang_params": []
+        },
+        "header_alignment": "left",
+        "button_label": {
+          "text": "",
+          "lang_params": []
+        },
+        "button_link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "button_style": "f-button--primary",
+        "button_size": "f-button--small",
+        "item_per_row": 5,
+        "item_gap": 30,
+        "item_gap_mobile": 10,
+        "pcard_image_ratio": " ",
+        "card_style": "horizontal",
+        "image_max_width": "0",
+        "content_alignment": "start",
+        "hover_effect": "scaling-up",
+        "enable_slider": false,
+        "show_pagination": false,
+        "show_navigation": false,
+        "use_scroll_mobile": false,
+        "use_grid_column_mb": false,
+        "padding_top": 50,
+        "padding_bottom": 20,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ".f-icon-box{\nborder-radius:12px;\n  border: 1px solid rgb(var(--color-border));\npadding:16px 24px;\n}\n.f-icon-box__inner{\n   align-items: center;\n}\n.f-icon-box__heading{\nmargin:0;\n}"
+      },
+      "name": {
+        "text": "特色卡片",
+        "lang_params": {
+          "en": "Featured  card",
+          "tw": "特色卡片"
+        }
+      }
+    },
+    "custom-content-fHJbzmO5wX": {
+      "type": "custom-content",
+      "blocks": {
+        "text_1": {
+          "name": {
+            "text": "文本",
+            "lang_params": {
+              "en": "Text",
+              "tw": "文字"
+            }
+          },
+          "type": "text",
+          "settings": {
+            "title": {
+              "text": "Client Goal",
+              "lang_params": []
+            },
+            "subheading": {
+              "text": "",
+              "lang_params": []
+            },
+            "text": {
+              "text": "<p class=\"check\"> Reduce monthly electricity bills</p>\n<p class=\"check\"> Transition to renewable energy</p>\n<p class=\"check\"> Increase property value</p>\n<p class=\"check\"> Gain energy independence with minimal maintenance</p>",
+              "lang_params": []
+            },
+            "width": "50%",
+            "alignment": "center",
+            "align_text": "left",
+            "text_size": "small",
+            "text_color": "black",
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--primary",
+            "button_size": " ",
+            "animations": "inherit"
+          }
+        },
+        "text_Sq0aOs": {
+          "name": {
+            "text": "文本",
+            "lang_params": {
+              "en": "Text",
+              "tw": "文字"
+            }
+          },
+          "type": "text",
+          "settings": {
+            "title": {
+              "text": "Impact & Results",
+              "lang_params": []
+            },
+            "subheading": {
+              "text": "",
+              "lang_params": []
+            },
+            "text": {
+              "text": "<p class=\"check\"> Reduce monthly electricity bills</p>\n<p class=\"check\"> Transition to renewable energy</p>\n<p class=\"check\"> Increase property value</p>\n<p class=\"check\"> Gain energy independence with minimal maintenance</p>",
+              "lang_params": []
+            },
+            "width": "50%",
+            "alignment": "center",
+            "align_text": "left",
+            "text_size": "small",
+            "text_color": "black",
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--primary",
+            "button_size": " ",
+            "animations": "inherit"
+          }
+        },
+        "text_xfmdJt": {
+          "name": {
+            "text": "文本",
+            "lang_params": {
+              "en": "Text",
+              "tw": "文字"
+            }
+          },
+          "type": "text",
+          "settings": {
+            "title": {
+              "text": "<p style=\"font-size:24px;\">BrightHome Energy successfully completed the installation of a full-scale residential solar panel system on a modern sloped-roof home. This project supports the homeowner’s commitment to sustainability, energy independence, and long-term savings.</p><br>",
+              "lang_params": []
+            },
+            "subheading": {
+              "text": "",
+              "lang_params": []
+            },
+            "text": {
+              "text": "",
+              "lang_params": []
+            },
+            "width": "100%",
+            "alignment": "center",
+            "align_text": "left",
+            "text_size": "small",
+            "text_color": "inherit",
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--primary",
+            "button_size": " ",
+            "animations": "inherit"
+          }
+        }
+      },
+      "block_order": [
+        "text_xfmdJt",
+        "text_1",
+        "text_Sq0aOs"
+      ],
+      "settings": {
+        "cardID": "custom-content-fHJbzmO5wX",
+        "visibility": true,
+        "heading": {
+          "text": "",
+          "lang_params": []
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "description": {
+          "text": "",
+          "lang_params": []
+        },
+        "header_alignment": "left",
+        "container": "container-fluid",
+        "color_scheme": null,
+        "content_color_scheme": "default",
+        "background_image": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "background_image_mobile": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "enable_parallax": false,
+        "parallax_direction": "vertical",
+        "gap": 30,
+        "gap_mobile": 16,
+        "use_scroll_mobile": false,
+        "padding_top": 10,
+        "padding_bottom": 5,
+        "custom_class": null,
+        "custom_css": ".f-section-my{\nmargin-top:0;\n}\n.check::before {\n  content: \"✓\";\n  color: #FBEC6B;\n  margin-right: 8px;\n font-weight: 900;\n}"
+      },
+      "name": {
+        "text": "自定义版块",
+        "lang_params": {
+          "en": "Custom content",
+          "tw": "自定義板塊"
+        }
+      }
+    },
+    "brand-list-D4eVh1PTSo": {
+      "type": "brand-list",
+      "blocks": {
+        "image_1": {
+          "name": {
+            "text": "图片",
+            "lang_params": {
+              "en": "Image",
+              "tw": "圖片"
+            }
+          },
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/banner2/1.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 1600,
+              "height": 1066,
+              "ratio": "1.50",
+              "type": ""
+            },
+            "image_by_url": null,
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "max_width": ""
+          }
+        },
+        "image_2": {
+          "name": {
+            "text": "图片",
+            "lang_params": {
+              "en": "Image",
+              "tw": "圖片"
+            }
+          },
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/banner2/2.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 1600,
+              "height": 1066,
+              "ratio": "1.50",
+              "type": ""
+            },
+            "image_by_url": null,
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "max_width": ""
+          }
+        },
+        "image_4": {
+          "name": {
+            "text": "图片",
+            "lang_params": {
+              "en": "Image",
+              "tw": "圖片"
+            }
+          },
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/banner2/3.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 1600,
+              "height": 1066,
+              "ratio": "1.50",
+              "type": ""
+            },
+            "image_by_url": null,
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "max_width": ""
+          }
+        },
+        "image_vUxWBY": {
+          "name": {
+            "text": "图片",
+            "lang_params": {
+              "en": "Image",
+              "tw": "圖片"
+            }
+          },
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/banner2/4.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 1600,
+              "height": 1066,
+              "ratio": "1.50",
+              "type": ""
+            },
+            "image_by_url": null,
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "max_width": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_1",
+        "image_2",
+        "image_4",
+        "image_vUxWBY"
+      ],
+      "settings": {
+        "cardID": "brand-list-D4eVh1PTSo",
+        "visibility": true,
+        "heading": {
+          "text": "",
+          "lang_params": []
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "header_alignment": "center",
+        "container": "container-fluid",
+        "color_scheme": null,
+        "item_per_row": 3,
+        "column_gap": 30,
+        "row_gap": 30,
+        "column_gap_mobile": 10,
+        "row_gap_mobile": 10,
+        "enable_slider": true,
+        "show_nav": true,
+        "show_pagination": false,
+        "autorotate": true,
+        "autorotate_speed": 4,
+        "padding_top": 1,
+        "padding_bottom": 30,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": "",
+        "slides_center": true
+      },
+      "name": {
+        "text": "品牌列表",
+        "lang_params": {
+          "en": "Brands list",
+          "tw": "品牌列表"
+        }
+      }
+    },
+    "icon-box-VSB6nw4O7C": {
+      "type": "icon-box",
+      "blocks": {
+        "iconbox_1": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": null,
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/icon-box3/Telephone.png",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 200,
+              "height": 200,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "image_by_url": null,
+            "title": {
+              "text": "Need Our Services?",
+              "lang_params": []
+            },
+            "description": {
+              "text": "Call: +1 800 987 654\n\n",
+              "lang_params": []
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        },
+        "iconbox_2": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": null,
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/icon-box3/Time.png",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 200,
+              "height": 200,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "image_by_url": null,
+            "title": {
+              "text": "Work Hours",
+              "lang_params": []
+            },
+            "description": {
+              "text": "Mon to Sat 08:00 - 17:00\n\n",
+              "lang_params": []
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        },
+        "iconbox_3": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": null,
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/icon-box3/Email.png",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 200,
+              "height": 200,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "image_by_url": null,
+            "title": {
+              "text": "Email Us",
+              "lang_params": []
+            },
+            "description": {
+              "text": "customer@example.com\n\n",
+              "lang_params": []
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        }
+      },
+      "block_order": [
+        "iconbox_1",
+        "iconbox_2",
+        "iconbox_3"
+      ],
+      "settings": {
+        "cardID": "icon-box-VSB6nw4O7C",
+        "visibility": true,
+        "container": "container-fluid",
+        "color_scheme": "scheme-hxTsltNzq7yz",
+        "heading": {
+          "text": "",
+          "lang_params": []
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "description": {
+          "text": "",
+          "lang_params": []
+        },
+        "header_alignment": "center",
+        "button_label": {
+          "text": "",
+          "lang_params": []
+        },
+        "button_link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "button_style": "f-button--primary",
+        "button_size": "f-button--small",
+        "item_per_row": 3,
+        "item_gap": 30,
+        "item_gap_mobile": 10,
+        "pcard_image_ratio": "1/1",
+        "card_style": "horizontal",
+        "image_max_width": "60",
+        "content_alignment": "start",
+        "hover_effect": "scaling-up",
+        "enable_slider": false,
+        "show_pagination": false,
+        "show_navigation": false,
+        "use_scroll_mobile": false,
+        "use_grid_column_mb": false,
+        "padding_top": 100,
+        "padding_bottom": 100,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ".f-section-py{\nmargin-top:0;\nmargin-bottom:0;\n}"
+      },
+      "name": {
+        "text": "特色卡片",
+        "lang_params": {
+          "en": "Featured  card",
+          "tw": "特色卡片"
+        }
+      }
+    }
+  },
+  "order": [
+    "icon-box-fMmkhEBmSW",
+    "custom-content-fHJbzmO5wX",
+    "brand-list-D4eVh1PTSo",
+    "icon-box-VSB6nw4O7C"
+  ]
+}

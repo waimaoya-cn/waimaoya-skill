@@ -1,0 +1,392 @@
+{
+  "module": "google",
+  "label": "google插件",
+  "apis": [
+    {
+      "id": "analysis-get",
+      "label": "google analysis-获取配置",
+      "method": "GET",
+      "path": "/api/skill/addons-google/analysis-get",
+      "params": {},
+      "note": "获取GA衡量id。GA是必配项，未配置则google advertise不可用。",
+      "returns": "{ measurement_id }；返回字段: code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "analysis-set",
+      "label": "google analysis-保存配置",
+      "method": "POST",
+      "path": "/api/skill/addons-google/analysis-set",
+      "params": {
+        "measurement_id": {
+          "type": "string",
+          "required": true,
+          "note": "Google Analysis 衡量 id；Google Analytics衡量id"
+        }
+      },
+      "note": "保存GA衡量id。WaiMaoYa自动完成GA高级电商js打点，无需额外配置。",
+      "returns": "[object Object]；返回字段: code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "advertise-get",
+      "label": "google advertise-获取配置",
+      "method": "GET",
+      "path": "/api/skill/addons-google/advertise-get",
+      "params": {},
+      "note": "获取Google Ads转化配置（conversions数组）。需先配置GA。",
+      "returns": "{ conversions: [{conversion_id, conversion_label, conversion_goal}] }；返回字段: code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "advertise-set",
+      "label": "google advertise-保存配置",
+      "method": "POST",
+      "path": "/api/skill/addons-google/advertise-set",
+      "params": {
+        "conversions": {
+          "type": "Array",
+          "required": true,
+          "note": "广告转化目标数组（必填）；转化目标数组（每项必填）",
+          "items": {
+            "conversion_id": {
+              "type": "string",
+              "required": true,
+              "note": "Conversion ID"
+            },
+            "conversion_label": {
+              "type": "string",
+              "required": true,
+              "note": "Conversion Label"
+            },
+            "conversion_goal": {
+              "type": "string",
+              "required": true,
+              "note": "Conversion Goal，下拉条格式，通过 [google advertise-Conversion Goal](google/advertise-goal-types.md) 获取数据后选择一个"
+            }
+          }
+        }
+      },
+      "note": "保存Google Ads转化配置。先advertise-get再改再set。B2B/B2C转化目标不同（B2B无purchase/checkout/cart）。",
+      "returns": "[object Object]；返回字段: code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "advertise-goal-types",
+      "label": "google advertise-Conversion Goal",
+      "method": "GET",
+      "path": "/api/skill/addons-google/get-advertise-goal-types",
+      "params": {},
+      "note": "获取转化目标类型（key=code）。B2C返回8种（purchase/checkout/cart/inquiry/person/phone/email/whatsapp）；B2B仅inquiry/person/phone/email/whatsapp。",
+      "returns": "{ <code>: {text, code} }；返回字段: code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "feed-list",
+      "label": "google feed-列表",
+      "method": "GET",
+      "path": "/api/skill/addons-google/get-feed-list",
+      "params": {},
+      "note": "分页获取GMC feed列表。B2B无feed功能。feed_url相对路径需拼接public_url。",
+      "returns": "{ list: [feed完整字段], total, pageSize, totalPage }；返回字段: code, data, message",
+      "params_query": {
+        "pageNum": {
+          "type": "int",
+          "required": true,
+          "note": "页码，从 1 开始"
+        },
+        "pageSize": {
+          "type": "int",
+          "required": true,
+          "note": "每页数量"
+        }
+      }
+    },
+    {
+      "id": "feed-info",
+      "label": "google feed-详细",
+      "method": "GET",
+      "path": "/api/skill/addons-google/get-feed-info",
+      "params": {},
+      "note": "获取单个feed完整详情（含系统生成的feed_url/feed_zip_url）。可作为feed-save更新请求体参考。id空报102001001。",
+      "returns": "feed完整对象；返回字段: code, data, message",
+      "params_query": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "feed ID"
+        }
+      }
+    },
+    {
+      "id": "feed-save",
+      "label": "google feed-保存",
+      "method": "POST",
+      "path": "/api/skill/addons-google/save-feed",
+      "params": {
+        "id": {
+          "type": "int",
+          "required": false,
+          "note": "feed ID，**更新时必传**，新增时无需传递；更新时必传；新增省略"
+        },
+        "title": {
+          "type": "string",
+          "required": true,
+          "note": "标题，用于后台使用；后台使用的标题"
+        },
+        "feed_title": {
+          "type": "string",
+          "required": true,
+          "note": "feed xml title"
+        },
+        "feed_description": {
+          "type": "string",
+          "required": true,
+          "note": "feed xml description"
+        },
+        "feed_lang_code": {
+          "type": "string",
+          "required": true,
+          "note": "语言简码（需为店铺已启用的语言）；店铺已启用语言简码"
+        },
+        "feed_country_code": {
+          "type": "string",
+          "required": true,
+          "note": "国家简码"
+        },
+        "feed_currency_code": {
+          "type": "string",
+          "required": true,
+          "note": "货币简码"
+        },
+        "default_brand_name": {
+          "type": "string",
+          "required": false,
+          "note": "默认品牌（`identifier_exists=yes` 时必须填写；商品已填写 vendor 时优先使用 vendor 值）；identifier_exists=yes时必填（商品vendor优先）"
+        },
+        "product_type": {
+          "type": "int",
+          "required": true,
+          "note": "商品范围：1代表所有商品，2代表指定专辑；1所有商品 2指定专辑"
+        },
+        "collection_ids": {
+          "type": "json",
+          "required": false,
+          "note": "商品专辑 id 数组（product_type=2 时有效，这里存储专辑的 id 数组）；product_type=2时传专辑id数组；list/info返回JSON字符串"
+        },
+        "exclude_product_ids": {
+          "type": "json",
+          "required": false,
+          "note": "专辑中排除的商品 id；专辑中排除的商品id（save传数组；info返回字符串）"
+        },
+        "auto_update": {
+          "type": "int",
+          "required": true,
+          "note": "自动更新：1代表自动更新（每天一次），2代表否；1自动更新(每天) 2否"
+        },
+        "product_g_id_type": {
+          "type": "int",
+          "required": true,
+          "note": "G:ID：1使用商品规格变体 ID 作为 G:ID（默认值），2使用商品规格变体 SKU 作为 G:ID（备注：如果 SKU 不存在，则使用商品规格变体 ID）；G:ID：1变体ID 2变体SKU(缺则ID)"
+        },
+        "product_item_group_id_type": {
+          "type": "int",
+          "required": true,
+          "note": "G:item_group_id：1商品 id，2spu（spu 如果为空，则使用商品 id）；G:item_group_id：1商品id 2spu(缺则商品id)"
+        },
+        "product_g_mpn_type": {
+          "type": "int",
+          "required": true,
+          "note": "G:mpn：1变体 id，2sku（如果为空则使用变体 id，前台商城商品详情页 google 结构化数据 mpn 的值使用 SKU 作为 mpn，因此强烈建议勾选 SKU 作为 mpn），3spu（如果为空则使用商品 id），4自定义公式；G:mpn：1变体id 2sku 3spu 4自定义公式(建议2)"
+        },
+        "product_g_mpn_custom": {
+          "type": "string",
+          "required": false,
+          "note": "自定义公式（product_g_mpn_type=4 时有效）；product_g_mpn_type=4时必填"
+        },
+        "product_use_custom_feed": {
+          "type": "int",
+          "required": true,
+          "note": "优先使用商品 feed 自定义信息：1是，2否（默认选择否）；优先商品feed自定义信息：1是 2否"
+        },
+        "product_title_type": {
+          "type": "int",
+          "required": true,
+          "note": "商品 title 类型：1同步常规的产品标题到 feed 标题，2同步 seo 产品标题到 feed 标题；1常规标题 2SEO标题"
+        },
+        "product_description_type": {
+          "type": "int",
+          "required": true,
+          "note": "商品 description 类型：1同步常规的产品描述到 feed 描述，2同步 seo 产品描述到 feed 描述；1常规描述 2SEO描述"
+        },
+        "product_variant_sync_type": {
+          "type": "int",
+          "required": true,
+          "note": "同步变体范围：1同步所有变体，2只同步第一个变体；1所有变体 2只第一个变体"
+        },
+        "product_title_auto_lower": {
+          "type": "int",
+          "required": true,
+          "note": "产品标题自动转换大小写：1是，2否；标题自动小写：1是 2否"
+        },
+        "product_title_use_variant_title": {
+          "type": "int",
+          "required": true,
+          "note": "feed 商品标题：1附加变体标题，2不附加变体标题（商品标题附加变体属性值，如商品标题 my dress + 变体 red、L → my dress red / L）；标题附加变体属性：1附加 2不附加"
+        },
+        "show_none_google_varint_as_one": {
+          "type": "int",
+          "required": true,
+          "note": "google 不支持的变体属性：1作为一个 item 展示出来，2不作为一个 item 展示出来，忽略（google 支持的规格属性为：颜色[color]、图案[pattern]、材料[material]、年龄组[age_group]、性别[gender]、尺寸[size]；如果商品变体属性名称不在这个范围内，通过该配置决定是否展示）；google不支持的变体属性：1作为item展示 2忽略"
+        },
+        "feed_title_add_date": {
+          "type": "int",
+          "required": true,
+          "note": "标题是否加入当前的时间：1是，2否；标题加当前时间：1是 2否"
+        },
+        "product_id_prex": {
+          "type": "string",
+          "required": false,
+          "note": "产品 id 前缀；产品id前缀"
+        },
+        "product_is_set_clothes_default_value": {
+          "type": "int",
+          "required": true,
+          "note": "是否设置服装商品默认值：1是，2否（google 对服装类商品要求必须存在颜色和尺码变体属性，否则无法提交；勾选\"是\"后，商品不存在 google 支持的变体属性时，使用下面的默认值）；服装商品默认值：1是 2否"
+        },
+        "clothes_color_default_value": {
+          "type": "Object",
+          "required": false,
+          "note": "服装商品颜色值（product_is_set_clothes_default_value=1 时有效），支持多语言；服装颜色默认值（=1时必填，多语言）"
+        },
+        "clothes_size_default_value": {
+          "type": "Object",
+          "required": false,
+          "note": "服装商品尺码值（product_is_set_clothes_default_value=1 时有效），支持多语言；服装尺码默认值（=1时必填，多语言）"
+        },
+        "google_product_category_type": {
+          "type": "int",
+          "required": true,
+          "note": "1强制使用商品编辑的 product_category，2强制使用当前设置的默认 google product category，3如果商品有值则使用商品的数据，如果没有值则使用默认的 google product category；1强制商品值 2强制默认值 3商品有值用商品否则默认"
+        },
+        "default_google_product_category": {
+          "type": "int",
+          "required": true,
+          "note": "默认的 google product category；默认google product category"
+        },
+        "identifier_exists": {
+          "type": "string",
+          "required": true,
+          "note": "值：yes、no（详细说明见下文）；yes/no；yes时mpn/gtin/brand相关生效且default_brand_name必填"
+        },
+        "default_sex": {
+          "type": "string",
+          "required": true,
+          "note": "性别：male、female、unisex；male/female/unisex"
+        },
+        "condition": {
+          "type": "string",
+          "required": true,
+          "note": "商品条件：new、refurbished、used；new/refurbished/used"
+        },
+        "default_age_group": {
+          "type": "string",
+          "required": true,
+          "note": "年龄组：newborn、infant、toddler、kids、adult；newborn/infant/toddler/kids/adult"
+        },
+        "certification_status": {
+          "type": "int",
+          "required": true,
+          "note": "是否编辑能效等级：1是，2否；编辑能效等级：1是 2否"
+        },
+        "certification_type": {
+          "type": "int",
+          "required": false,
+          "note": "能效等级类型：1欧盟 EPREL 数据库，2自定义能效等级（certification_status=1 则必填）；1欧盟EPREL 2自定义（certification_status=1时必填）"
+        },
+        "certification_content": {
+          "type": "Object",
+          "required": false,
+          "note": "能效等级（certification_status=1 则必填）；{code,energy,min,max}（certification_status=1时必填）"
+        }
+      },
+      "note": "新增（不带id）/更新（带id）GMC feed。⚠️ 更新必须全量提交（缺字段报102001002，实测）；identifier_exists=yes时default_brand_name必填（缺失报102001002）。保存后需生成xml（feed模块generate/自动更新）。B2B无feed功能。",
+      "returns": "{ id }（新feed ID）；返回字段: code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "feed-delete",
+      "label": "google feed-删除",
+      "method": "POST",
+      "path": "/api/skill/addons-google/delete-feed",
+      "params": {
+        "ids": {
+          "type": "Array[int]",
+          "required": true,
+          "note": "feed ID 数组，如 `[193]`、`[193, 220]；feed ID数组"
+        }
+      },
+      "note": "批量删除feed。ids非法报102001003。删除后不再生成/更新。",
+      "returns": "[object Object]；返回字段: code, data, message",
+      "danger": true,
+      "warning": "删除不可恢复",
+      "params_query": {}
+    },
+    {
+      "id": "feed-get",
+      "label": "google feed-获取配置",
+      "method": "GET",
+      "path": "/api/skill/addons-google/feed-get",
+      "params": {},
+      "note": "获取feed变体属性映射配置（google color/size/pattern/material/age_group/gender与店铺属性名对应）。",
+      "returns": "{ certification_status, color[], size[], pattern[], material[], age_group[], gender[] }；返回字段: code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "feed-set",
+      "label": "google feed-保存配置",
+      "method": "POST",
+      "path": "/api/skill/addons-google/feed-set",
+      "params": {
+        "certification_status": {
+          "type": "int",
+          "required": true,
+          "note": "是否显示能效等级：1是，2否（设置能效等级不显示后，「商品编辑页」及「google feed 编辑页」将会隐藏该配置项）；显示能效等级：1是 2否"
+        },
+        "color": {
+          "type": "Array",
+          "required": true,
+          "note": "颜色属性对应的店铺变体属性名称数组，如 `[\"颜色\", \"カラー\"]；颜色属性对应店铺变体属性名数组"
+        },
+        "size": {
+          "type": "Array",
+          "required": true,
+          "note": "尺寸属性对应的店铺变体属性名称数组，如 `[\"尺码\", \"サイズ\"]；尺寸属性对应数组"
+        },
+        "pattern": {
+          "type": "json",
+          "required": false,
+          "note": "图案属性对应的店铺变体属性名称数组；图案属性对应数组或空串（可选）"
+        },
+        "material": {
+          "type": "json",
+          "required": false,
+          "note": "材料属性对应的店铺变体属性名称数组；材料属性对应数组或空串（可选）"
+        },
+        "age_group": {
+          "type": "json",
+          "required": false,
+          "note": "年龄组属性对应的店铺变体属性名称数组；年龄组属性对应数组或空串（可选）"
+        },
+        "gender": {
+          "type": "json",
+          "required": false,
+          "note": "性别属性对应的店铺变体属性名称数组；性别属性对应数组或空串（可选）"
+        }
+      },
+      "note": "保存feed变体属性映射。先feed-get再改再set。未设置字段传空数组或\"\"。B2B无feed功能。",
+      "returns": "[object Object]；返回字段: code, data, message",
+      "params_query": {}
+    }
+  ]
+}

@@ -1,0 +1,532 @@
+{
+  "name": {
+    "text": "折叠Tab客户评价",
+    "lang_params": {
+      "en": "Accordion & Reviews",
+      "tw": "摺疊Tab客戶評價"
+    }
+  },
+  "class": "f-accordion-reviews",
+  "disabled_on": {
+    "groups": [
+      "header",
+      "footer"
+    ]
+  },
+  "settings": [
+    {
+      "type": "header",
+      "content": {
+        "text": "通用设置",
+        "lang_params": {
+          "en": "General",
+          "tw": "通用設置"
+        }
+      }
+    },
+    {
+      "type": "select",
+      "id": "container",
+      "label": {
+        "text": "容器类型",
+        "lang_params": {
+          "en": "Container type",
+          "tw": "容器類型"
+        }
+      },
+      "default": "container-fluid",
+      "options": [
+        {
+          "value": "container-fluid",
+          "label": {
+            "text": "默认",
+            "lang_params": {
+              "en": "Default",
+              "tw": "默認"
+            }
+          }
+        },
+        {
+          "value": "w-full",
+          "label": {
+            "text": "全宽",
+            "lang_params": {
+              "en": "Full width",
+              "tw": "全寬"
+            }
+          }
+        },
+        {
+          "value": "container",
+          "label": {
+            "text": "使用容器框",
+            "lang_params": {
+              "en": "Use container box",
+              "tw": "使用容器框"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": {
+        "text": "配色方案",
+        "lang_params": {
+          "en": "Color scheme",
+          "tw": "配色方案"
+        }
+      }
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "左侧折叠Tab内容",
+        "lang_params": {
+          "en": "Left accordion content",
+          "tw": "左側摺疊Tab內容"
+        }
+      }
+    },
+    {
+      "type": "language_input",
+      "id": "tab_subheading",
+      "label": {
+        "text": "副标题",
+        "lang_params": {
+          "en": "Subheading",
+          "tw": "副標題"
+        }
+      },
+      "default": {
+        "text": "FAQ'S",
+        "lang_params": {}
+      }
+    },
+    {
+      "type": "language_input",
+      "id": "tab_heading",
+      "label": {
+        "text": "标题",
+        "lang_params": {
+          "en": "Heading",
+          "tw": "標題"
+        }
+      },
+      "default": {
+        "text": "General Questions",
+        "lang_params": {}
+      }
+    },
+    {
+      "type": "language_input",
+      "id": "tab_description",
+      "input_type": "textarea",
+      "rows": 3,
+      "label": {
+        "text": "描述",
+        "lang_params": {
+          "en": "Description",
+          "tw": "描述"
+        }
+      },
+      "default": {
+        "text": "Find answers to common questions about our products and services.",
+        "lang_params": {}
+      }
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "右侧客户评价内容",
+        "lang_params": {
+          "en": "Right reviews content",
+          "tw": "右側客戶評價內容"
+        }
+      }
+    },
+    {
+      "type": "language_input",
+      "id": "review_subheading",
+      "label": {
+        "text": "副标题",
+        "lang_params": {
+          "en": "Subheading",
+          "tw": "副標題"
+        }
+      },
+      "default": {
+        "text": "REVIEWS",
+        "lang_params": {}
+      }
+    },
+    {
+      "type": "language_input",
+      "id": "review_heading",
+      "label": {
+        "text": "标题",
+        "lang_params": {
+          "en": "Heading",
+          "tw": "標題"
+        }
+      },
+      "default": {
+        "text": "Customer Feedback",
+        "lang_params": {}
+      }
+    },
+    {
+      "type": "language_input",
+      "id": "review_description",
+      "input_type": "textarea",
+      "rows": 3,
+      "label": {
+        "text": "描述",
+        "lang_params": {
+          "en": "Description",
+          "tw": "描述"
+        }
+      },
+      "default": {
+        "text": "See what our clients say about working with us.",
+        "lang_params": {}
+      }
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "分区内边距",
+        "lang_params": {
+          "en": "Section padding",
+          "tw": "分區內邊距"
+        }
+      }
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": {
+        "text": "上内边距",
+        "lang_params": {
+          "en": "Padding top",
+          "tw": "上內邊距"
+        }
+      },
+      "default": 80,
+      "min": 0,
+      "max": 120,
+      "step": 2,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": {
+        "text": "下内边距",
+        "lang_params": {
+          "en": "Padding bottom",
+          "tw": "下內邊距"
+        }
+      },
+      "default": 80,
+      "min": 0,
+      "max": 120,
+      "step": 2,
+      "unit": "px"
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "动画效果",
+        "lang_params": {
+          "en": "Animations",
+          "tw": "動畫效果"
+        }
+      }
+    },
+    {
+      "type": "select",
+      "id": "animations",
+      "label": {
+        "text": "视图中可见动画",
+        "lang_params": {
+          "en": "Visible in the view animation",
+          "tw": "視圖中可見動畫"
+        }
+      },
+      "default": "inherit",
+      "options": [
+        {
+          "value": "inherit",
+          "label": {
+            "text": "继承全局设置",
+            "lang_params": {
+              "en": "Inherit global setting",
+              "tw": "繼承全局設置"
+            }
+          }
+        },
+        {
+          "value": "fade-in",
+          "label": {
+            "text": "淡入",
+            "lang_params": {
+              "en": "Fade in",
+              "tw": "淡入"
+            }
+          }
+        },
+        {
+          "value": "fade-in-up",
+          "label": {
+            "text": "向上淡入",
+            "lang_params": {
+              "en": "Fade in up",
+              "tw": "向上淡入"
+            }
+          }
+        },
+        {
+          "value": "fade-in-left",
+          "label": {
+            "text": "向左淡入",
+            "lang_params": {
+              "en": "Fade in left",
+              "tw": "向左淡入"
+            }
+          }
+        },
+        {
+          "value": "fade-in-right",
+          "label": {
+            "text": "向右淡入",
+            "lang_params": {
+              "en": "Fade in right",
+              "tw": "向右淡入"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "自定义属性",
+        "lang_params": {
+          "en": "Custom attributes",
+          "tw": "自訂屬性"
+        }
+      }
+    },
+    {
+      "type": "text",
+      "id": "custom_class",
+      "label": {
+        "text": "自定义classes",
+        "lang_params": {
+          "en": "Custom classes",
+          "tw": "自訂classes"
+        }
+      }
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "自定义css代码",
+        "lang_params": {
+          "en": "Custom CSS",
+          "tw": "自訂css"
+        }
+      }
+    },
+    {
+      "type": "text",
+      "id": "custom_css",
+      "input_type": "textarea",
+      "rows": 4,
+      "label": {
+        "text": "CSS仅限此卡片使用",
+        "lang_params": {
+          "en": "CSS only for this card",
+          "tw": "css僅此卡片使用"
+        }
+      },
+      "default": ""
+    }
+  ],
+  "blocks": [
+    {
+      "type": "accordion",
+      "name": {
+        "text": "折叠Tab",
+        "lang_params": {
+          "en": "Collapsible tab",
+          "tw": "摺疊Tab"
+        }
+      },
+      "settings": [
+        {
+          "type": "language_input",
+          "id": "title",
+          "label": {
+            "text": "标题",
+            "lang_params": {
+              "en": "Heading",
+              "tw": "標題"
+            }
+          },
+          "default": {
+            "text": "Why is sand important for industry?",
+            "lang_params": {}
+          }
+        },
+        {
+          "type": "language_input",
+          "id": "content",
+          "input_type": "textarea",
+          "rows": 5,
+          "label": {
+            "text": "内容",
+            "lang_params": {
+              "en": "Content",
+              "tw": "內容"
+            }
+          },
+          "default": {
+            "text": "<p>Randomised words which don't look even slightly believable. If you are going to use a passage of Lorem Ipsum, you need to be sure there isn't anything.</p>",
+            "lang_params": {}
+          }
+        }
+      ]
+    },
+    {
+      "type": "review",
+      "name": {
+        "text": "客户评价",
+        "lang_params": {
+          "en": "Customer review",
+          "tw": "客戶評價"
+        }
+      },
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": {
+            "text": "图片（头像）",
+            "lang_params": {
+              "en": "Image (avatar)",
+              "tw": "圖片（頭像）"
+            }
+          },
+          "recommended_image_size": {
+            "width": 200,
+            "height": 200
+          }
+        },
+        {
+          "type": "language_input",
+          "id": "title",
+          "label": {
+            "text": "标题",
+            "lang_params": {
+              "en": "Heading",
+              "tw": "標題"
+            }
+          },
+          "default": {
+            "text": "Best Company",
+            "lang_params": {}
+          }
+        },
+        {
+          "type": "language_input",
+          "id": "description",
+          "input_type": "textarea",
+          "rows": 5,
+          "label": {
+            "text": "描述",
+            "lang_params": {
+              "en": "Description",
+              "tw": "描述"
+            }
+          },
+          "default": {
+            "text": "<p>Podcasting operational change management inside of workflows to establish a framework. Taking seamless key performance indicators.</p>",
+            "lang_params": {}
+          }
+        },
+        {
+          "type": "language_input",
+          "id": "company",
+          "label": {
+            "text": "公司（姓名）",
+            "lang_params": {
+              "en": "Company (name)",
+              "tw": "公司（姓名）"
+            }
+          },
+          "default": {
+            "text": "Tom Hanks",
+            "lang_params": {}
+          }
+        },
+        {
+          "type": "language_input",
+          "id": "position",
+          "label": {
+            "text": "职位",
+            "lang_params": {
+              "en": "Position",
+              "tw": "職位"
+            }
+          },
+          "default": {
+            "text": "Customer",
+            "lang_params": {}
+          }
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": {
+        "text": "折叠Tab客户评价",
+        "lang_params": {
+          "en": "Accordion & Reviews",
+          "tw": "摺疊Tab客戶評價"
+        }
+      },
+      "card_type": "static",
+      "category": {
+        "text": "服务",
+        "lang_params": {
+          "en": "Services",
+          "tw": "服務"
+        }
+      },
+      "blocks": [
+        {
+          "type": "accordion"
+        },
+        {
+          "type": "accordion"
+        },
+        {
+          "type": "accordion"
+        },
+        {
+          "type": "accordion"
+        },
+        {
+          "type": "review"
+        },
+        {
+          "type": "review"
+        }
+      ]
+    }
+  ]
+}

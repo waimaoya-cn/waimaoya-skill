@@ -1,0 +1,22 @@
+{
+  "_comment": "网站类型加权评分信号表（ree-analyze.js 使用）。信号命中次数 × weight 累加，归一化为百分比。权重可调整，新增信号不改脚本逻辑。",
+  "signals": [
+    { "type": "b2c", "label": "add_to_cart", "weight": 30, "patterns": ["add to cart", "addtocart", "buy now", "add to bag", "加入购物车", "立即购买"] },
+    { "type": "b2c", "label": "product_price", "weight": 20, "patterns": ["$\\s?\\d", "€\\s?\\d", "£\\s?\\d", "price", "msrp", "our price"] },
+    { "type": "b2c", "label": "reviews", "weight": 10, "patterns": ["review", "rating", "stars", "testimonial", "评价", "评论"] },
+    { "type": "b2c", "label": "cart_icon", "weight": 10, "patterns": ["shopping-cart", "cart-count", "cart__", "cart-drawer", "购物车"] },
+    { "type": "b2c", "label": "wishlist", "weight": 5, "patterns": ["wishlist", "favorite", "收藏"] },
+    { "type": "b2b", "label": "rfq", "weight": 30, "patterns": ["request a quote", "request quote", "get a quote", "rfq", "request for quotation", "询价", "获取报价"] },
+    { "type": "b2b", "label": "catalog_pdf", "weight": 20, "patterns": ["download pdf", "product catalog", "catalog", "brochure", "数据手册", "产品目录", "下载手册"] },
+    { "type": "b2b", "label": "certification", "weight": 10, "patterns": ["certification", "iso", "ce certified", "rohs", "certificate", "认证", "资质"] },
+    { "type": "b2b", "label": "wholesale", "weight": 15, "patterns": ["wholesale", "distributor", "oem", "odm", "bulk order", "批发", "分销商"] },
+    { "type": "b2b", "label": "factory_capability", "weight": 10, "patterns": ["factory", "manufacturing", "capability", "production line", "工厂", "生产能力"] },
+    { "type": "brand", "label": "brand_story", "weight": 20, "patterns": ["our story", "brand story", "about us", "our mission", "我们的故事", "品牌故事"] },
+    { "type": "brand", "label": "lifestyle", "weight": 20, "patterns": ["lifestyle", "inspiration", "adventure", "journey", "生活方式", "灵感"] },
+    { "type": "brand", "label": "values", "weight": 10, "patterns": ["sustainability", "eco-friendly", "quality", "craftsmanship", "价值观", "匠心"] },
+    { "type": "content", "label": "blog_knowledge", "weight": 20, "patterns": ["blog", "knowledge center", "resource center", "documentation", "learn more", "博客", "知识中心", "文档"] },
+    { "type": "content", "label": "articles", "weight": 10, "patterns": ["article", "news", "insights", "press release", "文章", "资讯"] },
+    { "type": "marketplace", "label": "marketplace", "weight": 20, "patterns": ["marketplace", "multi-vendor", "become a seller", "开店", "成为卖家"] },
+    { "type": "saas", "label": "saas", "weight": 20, "patterns": ["sign up free", "start free trial", "pricing plans", "免费试用", "注册即用"] }
+  ]
+}

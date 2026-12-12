@@ -1,0 +1,107 @@
+{
+  "module": "scripttag",
+  "label": "自定义代码",
+  "apis": [
+    {
+      "id": "list",
+      "label": "自定义代码-列表",
+      "method": "GET",
+      "path": "/api/skill/addons-scripttag/list",
+      "params": {},
+      "note": "分页获取自定义代码列表；pageNum/pageSize不传返回全部。list中target_page_value为数组。",
+      "returns": "{ list: [{id,status,title,script,target_page_type,target_page_value,position}], total, pageSize, totalPage }；返回字段: code, data, message",
+      "params_query": {
+        "pageNum": {
+          "type": "int",
+          "required": false,
+          "note": "页码，从 1 开始。不传返回全部代码；页码；不传返回全部"
+        },
+        "pageSize": {
+          "type": "int",
+          "required": false,
+          "note": "每页数量。不传返回全部代码；每页数量；不传返回全部"
+        }
+      }
+    },
+    {
+      "id": "info",
+      "label": "自定义代码-详细",
+      "method": "GET",
+      "path": "/api/skill/addons-scripttag/info",
+      "params": {},
+      "note": "获取单个自定义代码完整内容。⚠️ 此处target_page_value为字符串（type=2时是JSON串，type=1时为空串），与list的数组格式不同。id空报102500001；id不存在返回200+data=null。",
+      "returns": "{id,status,title,script,target_page_type,target_page_value(字符串),position}；返回字段: code, data, message",
+      "params_query": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "自定义代码 ID"
+        }
+      }
+    },
+    {
+      "id": "save",
+      "label": "自定义代码-保存",
+      "method": "POST",
+      "path": "/api/skill/addons-scripttag/save",
+      "params": {
+        "id": {
+          "type": "int",
+          "required": false,
+          "note": "自定义代码 ID，**更新时必传**，新增时无需传递；更新时必传；新增省略"
+        },
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "状态：1开启，2关闭；1开启 2关闭；非法值被纠正为1（实测）"
+        },
+        "title": {
+          "type": "string",
+          "required": true,
+          "note": "代码名称"
+        },
+        "script": {
+          "type": "string",
+          "required": true,
+          "note": "js 代码部分，需要外层加上 `<script>` 标签；js代码，外层需含<script>标签；html代码可直接填"
+        },
+        "target_page_type": {
+          "type": "int",
+          "required": true,
+          "note": "触发页面类型：1全部页面，2指定页面；1全部页面 2指定页面；非法值被纠正为1"
+        },
+        "target_page_value": {
+          "type": "Array",
+          "required": false,
+          "note": "指定页面类型数组（target_page_type=2 时填写，如 `[\"home\",\"cart\"]`；target_page_type=1 时传空数组），通过 [页面类型列表](docs/shop-info/page_types.md) 获取；target_page_type=2时填页面类型数组（如[\"home\",\"cart\"]，见page-types接口）；type=1时空数组"
+        },
+        "position": {
+          "type": "int",
+          "required": true,
+          "note": "代码位置：1顶部，2底部；1顶部 2底部；非法值被纠正为1"
+        }
+      },
+      "note": "新增（不带id）/更新（带id）自定义代码。⚠️ 必须全量提交：缺title/script/target_page_value等字段时服务端返回500（IntegrityException，实测）而非保存成功；非法枚举值被纠正为默认1（实测）。",
+      "returns": "保存后的完整数据（含id）；返回字段: code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "delete",
+      "label": "自定义代码-删除",
+      "method": "POST",
+      "path": "/api/skill/addons-scripttag/delete",
+      "params": {
+        "ids": {
+          "type": "Array[int]",
+          "required": true,
+          "note": "自定义代码 ID 数组，如 `[13]`、`[2, 4]；代码ID数组，如[13]或[2,4]"
+        }
+      },
+      "note": "批量删除，删除后代码不再注入商城页面。ids非法报102500003；失败报102500004。",
+      "returns": "[object Object]；返回字段: code, data, message",
+      "danger": true,
+      "warning": "删除不可恢复",
+      "params_query": {}
+    }
+  ]
+}

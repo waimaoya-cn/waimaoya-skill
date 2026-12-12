@@ -1,0 +1,269 @@
+{
+  "name": {
+    "text": "空白区域",
+    "lang_params": {
+      "en": "Empty space",
+      "tw": "空白區域"
+    }
+  },
+  "disabled_on": {
+    "groups": [
+      "header",
+      "footer"
+    ]
+  },
+  "settings": [
+    {
+      "type": "header",
+      "content": {
+        "text": "常规设置",
+        "lang_params": {
+          "en": "General",
+          "tw": "常規設置"
+        }
+      }
+    },
+    {
+      "type": "select",
+      "id": "container",
+      "label": {
+        "text": "容器类型",
+        "lang_params": {
+          "en": "Container type",
+          "tw": "容器類型"
+        }
+      },
+      "default": "container-fluid",
+      "options": [
+        {
+          "value": "container-fluid",
+          "label": {
+            "text": "默认",
+            "lang_params": {
+              "en": "Default",
+              "tw": "默認"
+            }
+          }
+        },
+        {
+          "value": "w-full",
+          "label": {
+            "text": "全宽",
+            "lang_params": {
+              "en": "Full width",
+              "tw": "全寬"
+            }
+          }
+        },
+        {
+          "value": "container",
+          "label": {
+            "text": "使用容器盒",
+            "lang_params": {
+              "en": "Use container box",
+              "tw": "使用容器盒"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": {
+        "text": "配色方案",
+        "lang_params": {
+          "en": "Color scheme",
+          "tw": "配色方案"
+        }
+      }
+    },
+    {
+      "type": "checkbox",
+      "id": "show_divider_line",
+      "label": {
+        "text": "显示分割线",
+        "lang_params": {
+          "en": "Show divider line",
+          "tw": "顯示分割線"
+        }
+      },
+      "default": true
+    },
+    {
+      "type": "select",
+      "id": "divider_style",
+      "label": {
+        "text": "分割线样式",
+        "lang_params": {
+          "en": "Divider style",
+          "tw": "分割線樣式"
+        }
+      },
+      "options": [
+        {
+          "value": "solid",
+          "label": {
+            "text": "实线",
+            "lang_params": {
+              "en": "Solid",
+              "tw": "實線"
+            }
+          }
+        },
+        {
+          "value": "dotted",
+          "label": {
+            "text": "点线",
+            "lang_params": {
+              "en": "Dotted",
+              "tw": "點線"
+            }
+          }
+        },
+        {
+          "value": "double",
+          "label": {
+            "text": "双线",
+            "lang_params": {
+              "en": "Double",
+              "tw": "雙線"
+            }
+          }
+        },
+        {
+          "value": "dashed",
+          "label": {
+            "text": "虚线",
+            "lang_params": {
+              "en": "Dashed",
+              "tw": "虛線"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "range",
+      "label": {
+        "text": "分割线高度",
+        "lang_params": {
+          "en": "Divider height",
+          "tw": "分割線高度"
+        }
+      },
+      "id": "divider_height",
+      "min": 1,
+      "max": 10,
+      "step": 1,
+      "default": 1,
+      "unit": "px"
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "区块内边距",
+        "lang_params": {
+          "en": "Section Padding",
+          "tw": "區塊內邊距"
+        }
+      }
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": {
+        "text": "上边距",
+        "lang_params": {
+          "en": "Padding Top",
+          "tw": "上邊距"
+        }
+      },
+      "default": 50,
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": {
+        "text": "下边距",
+        "lang_params": {
+          "en": "Padding Bottom",
+          "tw": "下邊距"
+        }
+      },
+      "default": 50,
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "unit": "px"
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "自定义属性",
+        "lang_params": {
+          "en": "Custom Attributes",
+          "tw": "自訂屬性"
+        }
+      }
+    },
+    {
+      "type": "text",
+      "id": "custom_class",
+      "label": {
+        "text": "自定义classes",
+        "lang_params": {
+          "en": "Custom classes",
+          "tw": "自訂classes"
+        }
+      }
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "自定义css代码",
+        "lang_params": {
+          "en": "Custom css code",
+          "tw": "自訂css程式碼"
+        }
+      }
+    },
+    {
+      "type": "text",
+      "id": "custom_css",
+      "input_type": "textarea",
+      "rows": 4,
+      "label": {
+        "text": "CSS仅限此卡片使用",
+        "lang_params": {
+          "en": "CSS is only used for this card",
+          "tw": "css僅此卡片使用"
+        }
+      },
+      "default": "",
+      "info": {
+        "text": "您可以在这里填写自定义css，譬如： h2 { font-size:20px }。若要将自定义样式添加到您的整个在线商店，请到全局配置里面添加css",
+        "lang_params": {
+          "en": "You can fill in custom CSS here, for example: h2 { font-size:20px }. To add custom styles to your entire online store, please add CSS in the global configuration",
+          "tw": "您可以在這裡填寫自訂css，譬如： h2 { font-size:20px }。若要將自訂樣式新增至您的整個線上商店，請到全域配置裡面新增css"
+        }
+      }
+    }
+  ],
+  "presets": [
+    {
+      "name": {
+        "text": "空白区域",
+        "lang_params": {
+          "en": "Empty space",
+          "tw": "空白區域"
+        }
+      },
+      "card_type": "static"
+    }
+  ]
+}

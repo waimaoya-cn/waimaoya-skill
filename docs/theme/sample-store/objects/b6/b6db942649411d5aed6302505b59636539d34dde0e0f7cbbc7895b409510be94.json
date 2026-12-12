@@ -1,0 +1,247 @@
+{
+  "name": {
+    "text": "页头",
+    "lang_params": {
+      "tw": "Header",
+      "en": "頁頭"
+    }
+  },
+  "type": "header",
+  "order": [
+    "header-oPWcuGAeRu"
+  ],
+  "sections": {
+    "header-oPWcuGAeRu": {
+      "type": "header",
+      "blocks": {
+        "topbar_w9vjlr": {
+          "name": {
+            "text": "顶部栏",
+            "lang_params": {
+              "en": "Top Bar",
+              "tw": "頂部欄"
+            }
+          },
+          "type": "topbar",
+          "settings": {
+            "color_scheme": "default",
+            "show_divider": true,
+            "transparent_on_top": false,
+            "show_phone_numb": false,
+            "show_email": false,
+            "show_social_links": true,
+            "show_currency_switcher": true,
+            "show_language_switcher": true,
+            "alert_message": {
+              "text": "",
+              "lang_params": []
+            },
+            "show_stores_page": false
+          }
+        },
+        "banner_iFM1qd": {
+          "name": {
+            "text": "横幅(巨型菜单)",
+            "lang_params": {
+              "en": "Banner (Mega menu)",
+              "tw": "橫幅(巨型菜單)"
+            }
+          },
+          "type": "banner",
+          "settings": {
+            "pc_index": "3",
+            "wap_index": "3",
+            "container": "inherit",
+            "banner_style": "inside",
+            "banner_image": {
+              "src": "https://fashion.minimog.co/cdn/shop/files/shop-menu_95d6e495-d911-4fde-9e7d-21af8b978b1f.webp?v=1709202868&width=533",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 533,
+              "height": 360,
+              "ratio": "1.48",
+              "type": ""
+            },
+            "banner_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "banner_title": {
+              "text": "",
+              "lang_params": []
+            },
+            "banner_desc": {
+              "text": "",
+              "lang_params": []
+            },
+            "banner_button_text": {
+              "text": "",
+              "lang_params": []
+            }
+          }
+        },
+        "banner_SsWVn5": {
+          "name": {
+            "text": "横幅(巨型菜单)",
+            "lang_params": {
+              "en": "Banner (Mega menu)",
+              "tw": "橫幅(巨型菜單)"
+            }
+          },
+          "type": "banner",
+          "settings": {
+            "pc_index": "2",
+            "wap_index": "2",
+            "container": "inherit",
+            "banner_style": "outside",
+            "banner_image": {
+              "src": "https://demo.minimog.co/cdn/shop/files/menu-banner_1.jpg?v=1628329052&width=720",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 720,
+              "height": 418,
+              "ratio": "1.72",
+              "type": ""
+            },
+            "banner_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "banner_title": {
+              "text": "Season Shoes Edit",
+              "lang_params": []
+            },
+            "banner_desc": {
+              "text": "",
+              "lang_params": []
+            },
+            "banner_button_text": {
+              "text": "",
+              "lang_params": []
+            }
+          }
+        }
+      },
+      "block_order": [
+        "topbar_w9vjlr",
+        "banner_SsWVn5",
+        "banner_iFM1qd"
+      ],
+      "settings": {
+        "cardID": "header-oPWcuGAeRu",
+        "visibility": true,
+        "color_scheme": "default",
+        "color_scheme_menu": "dark",
+        "header_design": "logo-left__2l",
+        "container": "container",
+        "sticky_header": "on_scroll_up",
+        "transparent_on_top": false,
+        "transparent_text_color": "rgba(28, 30, 27, 1)",
+        "logo_text": "STORE LOGO",
+        "logo": {
+          "src": "https://niches.minimog.co/cdn/shop/files/logo_3bb12c3d-73be-4cb7-a1a9-1919d6059cd0.png?v=1623055172&width=500",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": 500,
+          "height": 112,
+          "ratio": "4.46",
+          "type": ""
+        },
+        "logo_mobile": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "logo_transparent": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "logo_max_width": 155,
+        "sticky_logo_max_width": 105,
+        "mobile_logo_max_width": 105,
+        "main_menu": {
+          "section_item_type": "menu",
+          "section_item_param": {
+            "id": 1,
+            "editId": "",
+            "title": "Header menu",
+            "handle": ""
+          },
+          "section_item_data": ""
+        },
+        "secondary_menu": {
+          "section_item_type": "menu",
+          "section_item_param": {
+            "id": "",
+            "editId": "",
+            "title": "",
+            "handle": ""
+          },
+          "section_item_data": ""
+        },
+        "mobile_menu": {
+          "section_item_type": "menu",
+          "section_item_param": {
+            "id": "",
+            "editId": "",
+            "title": "",
+            "handle": ""
+          },
+          "section_item_data": ""
+        },
+        "uppercase_parent_level": false,
+        "show_menu_column_divider": true,
+        "search": "show_full",
+        "show_account_icon": true,
+        "show_cart_icon": true,
+        "show_wishlist_icon": true,
+        "show_currency_switcher": false,
+        "show_language_switcher": false,
+        "mb_show_currency_switcher": true,
+        "mb_show_language_switcher": true,
+        "custom_css": "",
+        "wap_language": {
+          "section_item_type": "language",
+          "section_item_param": "",
+          "section_item_data": ""
+        },
+        "wap_currency": {
+          "section_item_type": "currency",
+          "section_item_param": "",
+          "section_item_data": ""
+        },
+        "custom_class": null
+      },
+      "name": {
+        "text": "页头",
+        "lang_params": {
+          "en": "Header",
+          "tw": "頁首"
+        }
+      }
+    }
+  }
+}

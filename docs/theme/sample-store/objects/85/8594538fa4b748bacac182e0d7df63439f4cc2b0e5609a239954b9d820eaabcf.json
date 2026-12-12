@@ -1,0 +1,1546 @@
+{
+  "sections": {
+    "background-slider-Z7Tk7yStQL": {
+      "type": "background-slider",
+      "blocks": {
+        "slider_item_1": {
+          "name": {
+            "text": "图片幻灯片",
+            "lang_params": {
+              "en": "Image slide",
+              "tw": "圖片幻燈片"
+            }
+          },
+          "type": "slider_item",
+          "settings": {
+            "background": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/banner/4.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 2000,
+              "height": 1200,
+              "ratio": "1.67",
+              "type": ""
+            },
+            "mb_background": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            },
+            "enable_preload_image": null
+          }
+        },
+        "slider_item_FN1Qe6": {
+          "name": {
+            "text": "图片幻灯片",
+            "lang_params": {
+              "en": "Image slide",
+              "tw": "圖片幻燈片"
+            }
+          },
+          "type": "slider_item",
+          "settings": {
+            "background": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/banner/3.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 2000,
+              "height": 1200,
+              "ratio": "1.67",
+              "type": ""
+            },
+            "mb_background": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            },
+            "enable_preload_image": null
+          }
+        },
+        "slider_item_Og9Sbf": {
+          "name": {
+            "text": "图片幻灯片",
+            "lang_params": {
+              "en": "Image slide",
+              "tw": "圖片幻燈片"
+            }
+          },
+          "type": "slider_item",
+          "settings": {
+            "background": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/banner/2.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 2000,
+              "height": 1333,
+              "ratio": "1.50",
+              "type": ""
+            },
+            "mb_background": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            },
+            "enable_preload_image": null
+          }
+        },
+        "slider_item_9ED6l8": {
+          "name": {
+            "text": "图片幻灯片",
+            "lang_params": {
+              "en": "Image slide",
+              "tw": "圖片幻燈片"
+            }
+          },
+          "type": "slider_item",
+          "settings": {
+            "background": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/banner/1.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 2000,
+              "height": 1333,
+              "ratio": "1.50",
+              "type": ""
+            },
+            "mb_background": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            },
+            "enable_preload_image": null
+          }
+        }
+      },
+      "block_order": [
+        "slider_item_1",
+        "slider_item_FN1Qe6",
+        "slider_item_Og9Sbf",
+        "slider_item_9ED6l8"
+      ],
+      "settings": {
+        "cardID": "background-slider-Z7Tk7yStQL",
+        "visibility": true,
+        "container": "w-full",
+        "slideshow_height": "fullscreen",
+        "show_overlay": true,
+        "dots_position": "bottom",
+        "dots_color": "light",
+        "show_dots": true,
+        "show_arrows": false,
+        "autorotate_speed": 5,
+        "content_in_container": false,
+        "content_position": "center middle",
+        "text_alignment": "center",
+        "text_size": "large",
+        "text_color": "white",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "title": {
+          "text": "Brightening Tomorrow with <br> Clean Solar Power.",
+          "lang_params": []
+        },
+        "description": {
+          "text": "At Solaria, we’re committed to delivering reliable, efficient, and sustainable solar energy solutions. <br>  From residential installations to commercial systems, we help you harness the power of the sun and <br>  reduce your energy bills while protecting the planet.",
+          "lang_params": []
+        },
+        "image_link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "button_text": {
+          "text": "Get Started",
+          "lang_params": []
+        },
+        "button_link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "button_style": "f-button--primary",
+        "button_size": " ",
+        "second_button_text": {
+          "text": "",
+          "lang_params": []
+        },
+        "second_button_link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "second_button_style": "f-button--primary",
+        "second_button_size": " ",
+        "show_footer": false,
+        "footer_alignment": "end",
+        "footer_text": {
+          "text": "New Collection",
+          "lang_params": []
+        },
+        "footer_button": {
+          "text": "Shop Now",
+          "lang_params": []
+        },
+        "footer_link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "use_content_above": false,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": "",
+        "left_image": {
+          "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/banner/ScreenShot.webp",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": 992,
+          "height": 898,
+          "ratio": "1.10",
+          "type": ""
+        },
+        "left_title": {
+          "text": "When Sustainability Meets Style",
+          "lang_params": []
+        },
+        "left_desc": {
+          "text": "Clean energy solutions designed to look great and perform efficiently that fits your lifestyle perfectly.",
+          "lang_params": []
+        },
+        "left_btn_text": {
+          "text": "View Services",
+          "lang_params": []
+        },
+        "left_btn_link": {
+          "url_type": 728,
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "bottom_left_button_style": "f-button--secondary",
+        "bottom_left_second_button_size": " ",
+        "right_card_1_icon": {
+          "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/banner/light.webp",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": 512,
+          "height": 512,
+          "ratio": "1.00",
+          "type": ""
+        },
+        "right_card_1_title": {
+          "text": "Clean Energy for a Future",
+          "lang_params": []
+        },
+        "right_card_1_description": {
+          "text": "Choosing solar is a step toward a future powered by clean, renewable, and reliable energy for generations to come.\n\n",
+          "lang_params": []
+        },
+        "right_card_2_icon": {
+          "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/banner/solar-panel.webp",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": 512,
+          "height": 512,
+          "ratio": "1.00",
+          "type": ""
+        },
+        "right_card_2_small_title": {
+          "text": "100K+",
+          "lang_params": []
+        },
+        "right_card_2_title": {
+          "text": "home installed solar panel",
+          "lang_params": []
+        },
+        "right_card_2_bg_color": "rgba(251, 236, 107, 1)",
+        "padding_top": 150,
+        "padding_bottom": 100
+      },
+      "name": {
+        "text": "背景幻灯片",
+        "lang_params": {
+          "en": "Background Slideshow",
+          "tw": "背景幻燈片"
+        }
+      }
+    },
+    "about-counter-lpuvsmOTWA": {
+      "type": "about-counter",
+      "blocks": {
+        "counter_1": {
+          "name": {
+            "text": "统计项",
+            "lang_params": {
+              "en": "Counter Item",
+              "tw": "統計項"
+            }
+          },
+          "type": "counter",
+          "settings": {
+            "number": "100",
+            "suffix": "K+",
+            "title": {
+              "text": "Solar Panels Installed",
+              "lang_params": []
+            }
+          }
+        },
+        "counter_2": {
+          "name": {
+            "text": "统计项",
+            "lang_params": {
+              "en": "Counter Item",
+              "tw": "統計項"
+            }
+          },
+          "type": "counter",
+          "settings": {
+            "number": "100",
+            "suffix": "K+",
+            "title": {
+              "text": "Homes Powered",
+              "lang_params": []
+            }
+          }
+        },
+        "counter_3": {
+          "name": {
+            "text": "统计项",
+            "lang_params": {
+              "en": "Counter Item",
+              "tw": "統計項"
+            }
+          },
+          "type": "counter",
+          "settings": {
+            "number": "100",
+            "suffix": "+",
+            "title": {
+              "text": "Years of Solar Expertise",
+              "lang_params": []
+            }
+          }
+        }
+      },
+      "block_order": [
+        "counter_1",
+        "counter_2",
+        "counter_3"
+      ],
+      "settings": {
+        "cardID": "about-counter-lpuvsmOTWA",
+        "visibility": true,
+        "section_title": {
+          "text": "About Us",
+          "lang_params": []
+        },
+        "section_description": {
+          "text": "You can use this space to present your company's key statistical data, such as total sales volume, annual revenue, number of projects completed, satisfied customers served, <span style=\"opacity: .3;\"> or any other performance metrics that best reflect your business achievements.</span>",
+          "lang_params": []
+        },
+        "padding_top": 26,
+        "padding_bottom": 26,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": "",
+        "color_scheme": "default",
+        "item_per_row": 3
+      },
+      "name": {
+        "text": "关于我们统计",
+        "lang_params": {
+          "en": "About Counter",
+          "tw": "關於我們統計"
+        }
+      }
+    },
+    "icon-box-h5zmZcqy5t": {
+      "type": "icon-box",
+      "blocks": {
+        "iconbox_1": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": null,
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/icon-box/3.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 600,
+              "height": 600,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "image_by_url": null,
+            "title": {
+              "text": "Solar Panel Installation",
+              "lang_params": []
+            },
+            "description": {
+              "text": "Fast, safe, and certified installation by experienced technicians.",
+              "lang_params": []
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--primary",
+            "button_size": " "
+          }
+        },
+        "iconbox_2": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": null,
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/icon-box/2.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 600,
+              "height": 600,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "image_by_url": null,
+            "title": {
+              "text": "Solar Panel Maintenance",
+              "lang_params": []
+            },
+            "description": {
+              "text": "Ensure peak performance with regular inspections and cleaning.\n",
+              "lang_params": []
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        },
+        "iconbox_3": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": null,
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/icon-box/1.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 600,
+              "height": 600,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "image_by_url": null,
+            "title": {
+              "text": "Custom System Design",
+              "lang_params": []
+            },
+            "description": {
+              "text": "We create efficient solar setups tailored to your energy goals.",
+              "lang_params": []
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        }
+      },
+      "block_order": [
+        "iconbox_1",
+        "iconbox_2",
+        "iconbox_3"
+      ],
+      "settings": {
+        "cardID": "icon-box-h5zmZcqy5t",
+        "visibility": true,
+        "container": "container-fluid",
+        "color_scheme": "scheme-6mko1udVLwuf",
+        "heading": {
+          "text": "Reliable, Renewable, and<br>  <span style=\"opacity: .3;\"> Cost-Effective Energy </span>",
+          "lang_params": []
+        },
+        "heading_size": "h2",
+        "subheading": {
+          "text": "Solar Energy Services",
+          "lang_params": []
+        },
+        "description": {
+          "text": "Switch to solar and enjoy lower bills, clean energy, and expert service designed <br >for homes, businesses, and beyond.\n",
+          "lang_params": []
+        },
+        "header_alignment": "center",
+        "item_per_row": 3,
+        "item_gap": 30,
+        "item_gap_mobile": 10,
+        "pcard_image_ratio": "1/1",
+        "card_style": "style-3",
+        "image_max_width": "",
+        "content_alignment": "start",
+        "hover_effect": "scaling-up",
+        "enable_slider": false,
+        "show_pagination": false,
+        "show_navigation": false,
+        "use_scroll_mobile": false,
+        "use_grid_column_mb": false,
+        "padding_top": 100,
+        "padding_bottom": 100,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": "",
+        "button_label": {
+          "text": "View All Services",
+          "lang_params": []
+        },
+        "button_link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "button_style": "f-button--primary",
+        "button_size": "f-button--small"
+      },
+      "name": {
+        "text": "特色卡片",
+        "lang_params": {
+          "en": "Featured  card",
+          "tw": "特色卡片"
+        }
+      }
+    },
+    "custom-content-XNFjJlDpNe": {
+      "type": "custom-content",
+      "blocks": {
+        "text_1": {
+          "name": {
+            "text": "文本",
+            "lang_params": {
+              "en": "Text",
+              "tw": "文字"
+            }
+          },
+          "type": "text",
+          "settings": {
+            "title": {
+              "text": "Solar Smart",
+              "lang_params": []
+            },
+            "subheading": {
+              "text": "",
+              "lang_params": []
+            },
+            "text": {
+              "text": "",
+              "lang_params": []
+            },
+            "width": "50%",
+            "alignment": "center",
+            "align_text": "center",
+            "text_size": "medium",
+            "text_color": "white",
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--primary",
+            "button_size": " ",
+            "animations": "inherit"
+          }
+        },
+        "text_CQ3JUU": {
+          "name": {
+            "text": "文本",
+            "lang_params": {
+              "en": "Text",
+              "tw": "文字"
+            }
+          },
+          "type": "text",
+          "settings": {
+            "title": {
+              "text": "",
+              "lang_params": []
+            },
+            "subheading": {
+              "text": "",
+              "lang_params": []
+            },
+            "text": {
+              "text": "We provide efficient, eco-friendly, and cost-effective solar energy solutions for homes, businesses, and industries. With cutting-edge technology and a team of experienced professionals, we help you switch to clean, sustainable energy.",
+              "lang_params": []
+            },
+            "width": "50%",
+            "alignment": "center",
+            "align_text": "left",
+            "text_size": "medium",
+            "text_color": "white",
+            "button_label": {
+              "text": "Get a Quote",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--primary",
+            "button_size": " ",
+            "animations": "inherit"
+          }
+        }
+      },
+      "block_order": [
+        "text_1",
+        "text_CQ3JUU"
+      ],
+      "settings": {
+        "cardID": "custom-content-XNFjJlDpNe",
+        "visibility": true,
+        "heading": {
+          "text": "",
+          "lang_params": []
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "description": {
+          "text": "",
+          "lang_params": []
+        },
+        "header_alignment": "center",
+        "container": "container-fluid",
+        "color_scheme": null,
+        "content_color_scheme": null,
+        "background_image": {
+          "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/background/ScreenShot.webp",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": 1933,
+          "height": 870,
+          "ratio": "2.22",
+          "type": ""
+        },
+        "background_image_mobile": {
+          "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/background/ScreenShot.webp",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": 1933,
+          "height": 870,
+          "ratio": "2.22",
+          "type": ""
+        },
+        "enable_parallax": false,
+        "parallax_direction": "vertical",
+        "gap": 30,
+        "gap_mobile": 16,
+        "use_scroll_mobile": false,
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "custom_class": null,
+        "custom_css": ".f-custom-content{\n  min-height:75vh;\n}\n.f-section-my {\nmargin-top:0;\nmargin-bottom:0;\npadding-top:180px;\n}\n\n@media only screen and (min-width: 1025px) {\n.f-richtext__title{\nline-height:1;\nfont-size:150px;\n    text-transform: uppercase;\n}\n}\n\n@media only screen and (max-width: 992px) {\n   .f-richtext__title {\n        font-size: 10vw;\n    }\n}"
+      },
+      "name": {
+        "text": "自定义版块",
+        "lang_params": {
+          "en": "Custom content",
+          "tw": "自定義板塊"
+        }
+      }
+    },
+    "image-overlay-content-1-P5xPgydqkF": {
+      "type": "image-overlay-content-1",
+      "blocks": {
+        "feature_1": {
+          "name": {
+            "text": "卖点",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "賣點"
+            }
+          },
+          "type": "feature",
+          "settings": {
+            "text": {
+              "text": "<p class=\"check\">Save money by generating your own power.\n</p> ",
+              "lang_params": []
+            }
+          }
+        },
+        "feature_2": {
+          "name": {
+            "text": "卖点",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "賣點"
+            }
+          },
+          "type": "feature",
+          "settings": {
+            "text": {
+              "text": "<p class=\"check\">Reduce your carbon footprint and protect the planet.\n</p> ",
+              "lang_params": []
+            }
+          }
+        },
+        "feature_3": {
+          "name": {
+            "text": "卖点",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "賣點"
+            }
+          },
+          "type": "feature",
+          "settings": {
+            "text": {
+              "text": "<p class=\"check\">Solar homes often see a higher resale value.</p> ",
+              "lang_params": []
+            }
+          }
+        },
+        "feature_4": {
+          "name": {
+            "text": "卖点",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "賣點"
+            }
+          },
+          "type": "feature",
+          "settings": {
+            "text": {
+              "text": "<p class=\"check\">Reduce reliance on the grid and rising utility costs.</p> ",
+              "lang_params": []
+            }
+          }
+        }
+      },
+      "block_order": [
+        "feature_1",
+        "feature_2",
+        "feature_3",
+        "feature_4"
+      ],
+      "settings": {
+        "cardID": "image-overlay-content-1-P5xPgydqkF",
+        "visibility": true,
+        "color_scheme": null,
+        "main_image": {
+          "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/p1.webp",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": 1000,
+          "height": 1350,
+          "ratio": "0.74",
+          "type": ""
+        },
+        "main_image_width": 60,
+        "secondary_image": {
+          "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/p2.webp",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": 1000,
+          "height": 1350,
+          "ratio": "0.74",
+          "type": ""
+        },
+        "secondary_image_width": 60,
+        "margin_px": 50,
+        "sub_image_on_top": false,
+        "subheading": {
+          "text": "Solar Power for Smarter Future",
+          "lang_params": []
+        },
+        "heading": {
+          "text": "Clean, Reliable Energy Made <span style=\"opacity: .3;\">Simple and Affordable</span>",
+          "lang_params": []
+        },
+        "description": {
+          "text": "<p>Use overlay text to give your customers insight into your brand. Select imagery and text that relates to your style and story.</p>",
+          "lang_params": []
+        },
+        "button_text": {
+          "text": "Get a Quote",
+          "lang_params": []
+        },
+        "button_link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "button_style": "f-button--primary",
+        "button_size": " ",
+        "padding_top": 80,
+        "padding_bottom": 80,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "图片叠加图文-1",
+        "lang_params": {
+          "en": "Image Overlay Content-1",
+          "tw": "圖片疊加圖文-1"
+        }
+      }
+    },
+    "scrolling-promotion-V3DZW8mKuB": {
+      "type": "scrolling-promotion",
+      "blocks": {
+        "image_1": {
+          "name": {
+            "text": "图片",
+            "lang_params": {
+              "en": "Image",
+              "tw": "圖片"
+            }
+          },
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            },
+            "image_height": 40,
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            }
+          }
+        },
+        "announcement_8TU9EC": {
+          "name": {
+            "text": "公告",
+            "lang_params": {
+              "en": "Announcement",
+              "tw": "公告"
+            }
+          },
+          "type": "announcement",
+          "settings": {
+            "custom_svg": null,
+            "icon_size": "medium",
+            "text": {
+              "text": "<p style=\"font-weight:600;\">Solar Panel Installation</p>",
+              "lang_params": []
+            },
+            "text_size": 40,
+            "text_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            }
+          }
+        }
+      },
+      "block_order": [
+        "image_1",
+        "announcement_8TU9EC"
+      ],
+      "settings": {
+        "cardID": "scrolling-promotion-V3DZW8mKuB",
+        "visibility": true,
+        "container": "w-full",
+        "direction": "right",
+        "speed": 5,
+        "item_gap": 50,
+        "item_gap_mobile": 30,
+        "color_scheme": "scheme-fG0DcHRJMQ3L",
+        "padding_top": 45,
+        "padding_bottom": 45,
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "滚动弹幕",
+        "lang_params": {
+          "en": "Scrolling subtitles",
+          "tw": "滾動彈幕"
+        }
+      }
+    },
+    "feature-hero-ovTNK7dO6h": {
+      "type": "feature-hero",
+      "blocks": {
+        "feature_1": {
+          "name": {
+            "text": "卖点",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "賣點"
+            }
+          },
+          "type": "feature",
+          "settings": {
+            "text": {
+              "text": "<p class=\"check\">\nSave money by generating your own power.\n</p> ",
+              "lang_params": []
+            }
+          }
+        },
+        "feature_2": {
+          "name": {
+            "text": "卖点",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "賣點"
+            }
+          },
+          "type": "feature",
+          "settings": {
+            "text": {
+              "text": "<p class=\"check\">\nReduce your carbon footprint and protect the planet.\n</p> \n",
+              "lang_params": []
+            }
+          }
+        },
+        "feature_3": {
+          "name": {
+            "text": "卖点",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "賣點"
+            }
+          },
+          "type": "feature",
+          "settings": {
+            "text": {
+              "text": "<p class=\"check\">\nSolar homes often see a higher resale value.\n</p> ",
+              "lang_params": []
+            }
+          }
+        }
+      },
+      "block_order": [
+        "feature_1",
+        "feature_2",
+        "feature_3"
+      ],
+      "settings": {
+        "cardID": "feature-hero-ovTNK7dO6h",
+        "visibility": true,
+        "color_scheme": "scheme-hxTsltNzq7yz",
+        "stat_number": {
+          "text": "100K+",
+          "lang_params": []
+        },
+        "stat_title": {
+          "text": "home installed solar panel",
+          "lang_params": []
+        },
+        "stat_icon": {
+          "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/banner/solar-panel.webp",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": 512,
+          "height": 512,
+          "ratio": "1.00",
+          "type": ""
+        },
+        "image_max_width": "80px",
+        "main_image": {
+          "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/s2.webp",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": 1000,
+          "height": 1000,
+          "ratio": "1.00",
+          "type": ""
+        },
+        "main_image_width": 80,
+        "secondary_image": {
+          "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/Image-with-text/s3.webp",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": 1000,
+          "height": 1000,
+          "ratio": "1.00",
+          "type": ""
+        },
+        "secondary_image_width": 100,
+        "margin_px": 50,
+        "sub_image_on_top": false,
+        "subheading": {
+          "text": "Solar Power for Smarter Future",
+          "lang_params": []
+        },
+        "heading": {
+          "text": "Clean & Reliable Energy Made Simple\n",
+          "lang_params": []
+        },
+        "description": {
+          "text": "Discover the power of the sun with our end-to-end solar energy solutions. Whether you're looking to reduce your electricity bills, increase property value, or lower your carbon footprint, we make it easy to go solar.\n\n",
+          "lang_params": []
+        },
+        "button_text": {
+          "text": "Get a Quote",
+          "lang_params": []
+        },
+        "button_link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "button_style": "f-button--primary",
+        "button_size": " ",
+        "padding_top": 80,
+        "padding_bottom": 80,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ".f-section-my {\nmargin-top:0;\nmargin-bottom:0;\nposition:relative;\nz-index:1;\n}\n\n.check::before {\n  content: \"✓\";\n  color: #FBEC6B;\n  margin-right: 8px;\n font-weight: 700;\n}\n"
+      },
+      "name": {
+        "text": "功能卖点",
+        "lang_params": {
+          "en": "Feature Hero",
+          "tw": "功能賣點"
+        }
+      }
+    },
+    "collapsible-tabs-FqumuPfIiz": {
+      "type": "collapsible-tabs",
+      "blocks": {
+        "item_1": {
+          "name": {
+            "text": "自定义内容",
+            "lang_params": {
+              "en": "Custom content",
+              "tw": "自訂內容"
+            }
+          },
+          "type": "item",
+          "settings": {
+            "header": {
+              "text": "How does solar energy work?",
+              "lang_params": []
+            },
+            "text_size": "h5",
+            "content": {
+              "text": "Solar panels absorb sunlight using photovoltaic (PV) cells, which convert it into direct current (DC) electricity. An inverter then transforms that into alternating current (AC), which powers your home or business.\n",
+              "lang_params": []
+            },
+            "open": null
+          }
+        },
+        "item_2": {
+          "name": {
+            "text": "自定义内容",
+            "lang_params": {
+              "en": "Custom content",
+              "tw": "自訂內容"
+            }
+          },
+          "type": "item",
+          "settings": {
+            "header": {
+              "text": "Will solar panels reduce my energy bills?",
+              "lang_params": []
+            },
+            "text_size": "h5",
+            "content": {
+              "text": "Yes. By generating your own electricity, you can significantly reduce or even eliminate your monthly utility bills, depending on your system size and energy usage.",
+              "lang_params": []
+            },
+            "open": null
+          }
+        },
+        "item_DZl68H": {
+          "name": {
+            "text": "自定义内容",
+            "lang_params": {
+              "en": "Custom content",
+              "tw": "自訂內容"
+            }
+          },
+          "type": "item",
+          "settings": {
+            "header": {
+              "text": "Is my home suitable for solar panels?",
+              "lang_params": []
+            },
+            "text_size": "h5",
+            "content": {
+              "text": "<p>Most homes are. Ideally, you'll need a roof with good sun exposure (minimal shade), enough space for the panels, and a structure in good condition. We provide a free assessment to confirm suitability.</p>",
+              "lang_params": []
+            },
+            "open": null
+          }
+        },
+        "item_ORhApY": {
+          "name": {
+            "text": "自定义内容",
+            "lang_params": {
+              "en": "Custom content",
+              "tw": "自訂內容"
+            }
+          },
+          "type": "item",
+          "settings": {
+            "header": {
+              "text": "What’s the lifespan of a solar system?",
+              "lang_params": []
+            },
+            "text_size": "h5",
+            "content": {
+              "text": "Solar panels typically last 25–30 years or more. Inverters and batteries may need replacement sooner, but most systems continue to function well with minimal maintenance.",
+              "lang_params": []
+            },
+            "open": null
+          }
+        },
+        "item_uprPzV": {
+          "name": {
+            "text": "自定义内容",
+            "lang_params": {
+              "en": "Custom content",
+              "tw": "自訂內容"
+            }
+          },
+          "type": "item",
+          "settings": {
+            "header": {
+              "text": "Do solar panels work on cloudy days?",
+              "lang_params": []
+            },
+            "text_size": "h5",
+            "content": {
+              "text": "Yes, solar panels still generate electricity in cloudy conditions—just at a lower output. Efficiency may drop by 10–25%, but you'll still be producing power.",
+              "lang_params": []
+            },
+            "open": null
+          }
+        }
+      },
+      "block_order": [
+        "item_1",
+        "item_2",
+        "item_DZl68H",
+        "item_ORhApY",
+        "item_uprPzV"
+      ],
+      "settings": {
+        "cardID": "collapsible-tabs-FqumuPfIiz",
+        "visibility": true,
+        "container": "container-fluid",
+        "color_scheme": null,
+        "image": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "image_position": null,
+        "column_gap": 38,
+        "heading": {
+          "text": "Frequently Asked  <br>Questions",
+          "lang_params": []
+        },
+        "heading_size": "h2",
+        "subheading": {
+          "text": "Everything You Need to Know\n",
+          "lang_params": []
+        },
+        "description": {
+          "text": "",
+          "lang_params": []
+        },
+        "header_alignment": "left",
+        "padding_top": 10,
+        "padding_bottom": 10,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": "",
+        "title_position": "left"
+      },
+      "name": {
+        "text": "可折叠Tab",
+        "lang_params": {
+          "en": "Collapsible tabs",
+          "tw": "可折疊Tab"
+        }
+      }
+    },
+    "icon-box-hbVjWJ2U3E": {
+      "type": "icon-box",
+      "blocks": {
+        "iconbox_1": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": null,
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/icon-box3/d2e3233f96de37b0dd8707d007df8002.png",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 200,
+              "height": 200,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "image_by_url": null,
+            "title": {
+              "text": "Need Our Services?",
+              "lang_params": []
+            },
+            "description": {
+              "text": "Call: +1 800 987 654\n\n",
+              "lang_params": []
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        },
+        "iconbox_2": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": null,
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/icon-box3/fbe080745d3170ab2bdb3e8b3f254ea3.png",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 200,
+              "height": 200,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "image_by_url": null,
+            "title": {
+              "text": "Work Hours",
+              "lang_params": []
+            },
+            "description": {
+              "text": "Mon to Sat 08:00 - 17:00\n\n",
+              "lang_params": []
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        },
+        "iconbox_3": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": null,
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/icon-box3/cd02b75a301110b0a8fa0b088ec58932.png",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 200,
+              "height": 200,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "image_by_url": null,
+            "title": {
+              "text": "Email Us",
+              "lang_params": []
+            },
+            "description": {
+              "text": "customer@example.com\n\n",
+              "lang_params": []
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        }
+      },
+      "block_order": [
+        "iconbox_1",
+        "iconbox_2",
+        "iconbox_3"
+      ],
+      "settings": {
+        "cardID": "icon-box-hbVjWJ2U3E",
+        "visibility": true,
+        "container": "container-fluid",
+        "color_scheme": "scheme-fG0DcHRJMQ3L",
+        "heading": {
+          "text": "",
+          "lang_params": []
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "description": {
+          "text": "",
+          "lang_params": []
+        },
+        "header_alignment": "center",
+        "button_label": {
+          "text": "",
+          "lang_params": []
+        },
+        "button_link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "button_style": "f-button--primary",
+        "button_size": "f-button--small",
+        "item_per_row": 3,
+        "item_gap": 30,
+        "item_gap_mobile": 10,
+        "pcard_image_ratio": "1/1",
+        "card_style": "horizontal",
+        "image_max_width": "60px",
+        "content_alignment": "start",
+        "hover_effect": "scaling-up",
+        "enable_slider": false,
+        "show_pagination": false,
+        "show_navigation": false,
+        "use_scroll_mobile": false,
+        "use_grid_column_mb": false,
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "特色卡片",
+        "lang_params": {
+          "en": "Featured  card",
+          "tw": "特色卡片"
+        }
+      }
+    }
+  },
+  "order": [
+    "background-slider-Z7Tk7yStQL",
+    "about-counter-lpuvsmOTWA",
+    "icon-box-h5zmZcqy5t",
+    "custom-content-XNFjJlDpNe",
+    "image-overlay-content-1-P5xPgydqkF",
+    "scrolling-promotion-V3DZW8mKuB",
+    "feature-hero-ovTNK7dO6h",
+    "collapsible-tabs-FqumuPfIiz",
+    "icon-box-hbVjWJ2U3E"
+  ]
+}

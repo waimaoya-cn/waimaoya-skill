@@ -1,0 +1,474 @@
+{
+  "module": "thirdbuy",
+  "label": "电商平台导流",
+  "apis": [
+    {
+      "id": "get",
+      "label": "电商平台导流-获取配置",
+      "method": "GET",
+      "path": "/api/skill/addons-thirdbuy/get",
+      "params": {},
+      "note": "获取插件基础配置（展示方式/弹窗模式/跳转模式）。先get再set。",
+      "returns": "{ show_type, popup_type, popup_no_url_text, redirect_type }；返回字段: code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "set",
+      "label": "电商平台导流-保存配置",
+      "method": "POST",
+      "path": "/api/skill/addons-thirdbuy/set",
+      "params": {
+        "show_type": {
+          "type": "int",
+          "required": true,
+          "note": "展示方式：1默认模式，2弹窗模式；展示方式 1默认模式 2弹窗模式"
+        },
+        "redirect_type": {
+          "type": "int",
+          "required": true,
+          "note": "跳转模式：1当前页面跳转，2浏览器新 tab 跳转；跳转模式 1当前页面 2新tab"
+        },
+        "popup_type": {
+          "type": "int",
+          "required": false,
+          "note": "弹窗模式：1默认，2强制（当 show_type=2 时有效且必填）；弹窗模式 1默认 2强制（show_type=2时有效；官方标注必填，API实测不强制，缺省保留旧值）"
+        },
+        "popup_no_url_text": {
+          "type": "Object",
+          "required": false,
+          "note": "强制模式的缺省文字（当 show_type=2 且 popup_type=2 时有效且必填），多语言字段，结构：`{\"text\": \"...\", \"lang_params\": {...}}；强制模式缺省文字 {text, lang_params}（show_type=2且popup_type=2时必填）"
+        }
+      },
+      "note": "保存插件配置。按字段更新（实测），未提交字段保留原值。建议先get当前配置再修改提交。",
+      "returns": "[object Object]；返回字段: code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "platform-list",
+      "label": "电商平台导流-平台-列表",
+      "method": "GET",
+      "path": "/api/skill/addons-thirdbuy/get-platform-list",
+      "params": {},
+      "note": "获取店铺已添加的平台列表（状态/排序/按钮颜色/商品个数）。",
+      "returns": "{ platform_info: [{id, type, position, status, product_count, button_color_type, button_color_custom}] }；返回字段: code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "platform-info",
+      "label": "电商平台导流-平台-详细",
+      "method": "GET",
+      "path": "/api/skill/addons-thirdbuy/get-platform-info",
+      "params": {},
+      "note": "获取单个平台完整配置（优惠券文案/按钮颜色/订阅/WhatsApp）。id不存在时返回data.info=null（非错误）。可作为update-platform请求体参考。",
+      "returns": "{ info: {id, status, type, button_color_*, coupon_*, whatsapp_info, product_count} }；返回字段: code, data, message",
+      "params_query": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "平台 ID"
+        }
+      }
+    },
+    {
+      "id": "platform-sort",
+      "label": "电商平台导流-平台-排序",
+      "method": "POST",
+      "path": "/api/skill/addons-thirdbuy/sort-platform",
+      "params": {
+        "sorts": {
+          "type": "Array",
+          "required": true,
+          "note": "排序数组，需包含全部已添加平台（含关闭的）",
+          "items": {
+            "id": {
+              "type": "int",
+              "required": true,
+              "note": "平台 ID"
+            },
+            "position": {
+              "type": "int",
+              "required": true,
+              "note": "排序值，从 1 开始，数字越小越靠前"
+            }
+          }
+        }
+      },
+      "note": "控制平台在商品详情页的展示顺序。未包含的平台排序可能被重置，务必传全量。",
+      "returns": "[object Object]；返回字段: code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "platform-add-mutil",
+      "label": "电商平台导流-添加多个平台",
+      "method": "POST",
+      "path": "/api/skill/addons-thirdbuy/add-platforms",
+      "params": {
+        "platform_types": {
+          "type": "Array",
+          "required": true,
+          "note": "平台类型简码数组，如 `[\"jd\", \"tmall\"]`，从 [电商平台导流-平台类型-下拉条列表](docs/thirdbuy/platform-types.md) 获取；平台类型简码数组，如[\"jd\",\"tmall\"]，见platform-types下拉条"
+        }
+      },
+      "note": "批量添加平台（添加后前台商品详情页可显示）。",
+      "returns": "[object Object]；返回字段: code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "platform-update",
+      "label": "电商平台导流-平台-更新",
+      "method": "POST",
+      "path": "/api/skill/addons-thirdbuy/update-platform",
+      "params": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "平台 ID；平台ID"
+        },
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "状态：1开启，2关闭；1开启 2关闭"
+        },
+        "type": {
+          "type": "string",
+          "required": false,
+          "note": "平台类型值（更新不需要改动）；平台类型简码（更新传原值即可）"
+        },
+        "position": {
+          "type": "int",
+          "required": false,
+          "note": "排序值（更新不需要改动）；排序值（更新传原值即可）"
+        },
+        "button_color_type": {
+          "type": "int",
+          "required": true,
+          "note": "按钮颜色类型：1默认，2自定义；1默认 2自定义"
+        },
+        "button_color_custom": {
+          "type": "string",
+          "required": false,
+          "note": "按钮自定义颜色，当 button_color_type=2 时有效且必填；button_color_type=2时必填"
+        },
+        "coupon_status": {
+          "type": "int",
+          "required": true,
+          "note": "优惠券状态：1开启，2关闭；优惠券状态 1开启 2关闭"
+        },
+        "coupon_title": {
+          "type": "Object",
+          "required": true,
+          "note": "优惠券标题名称，多语言字段；优惠券标题 {name, lang_params}，支持{title}占位符"
+        },
+        "coupon_description": {
+          "type": "Object",
+          "required": true,
+          "note": "优惠券备注说明，多语言字段；优惠券说明 {name, lang_params}"
+        },
+        "coupon_button_title": {
+          "type": "Object",
+          "required": true,
+          "note": "优惠券按钮名称，多语言字段；优惠券按钮文字 {name, lang_params}，支持{title}"
+        },
+        "coupon_button_color_type": {
+          "type": "int",
+          "required": true,
+          "note": "优惠券-按钮颜色类型：1默认，2自定义；1默认 2自定义"
+        },
+        "coupon_button_color_custom": {
+          "type": "string",
+          "required": false,
+          "note": "优惠券-按钮自定义颜色，当 coupon_button_color_type=2 时有效且必填；coupon_button_color_type=2时必填"
+        },
+        "coupon_is_subscribe": {
+          "type": "int",
+          "required": true,
+          "note": "是否订阅：1代表订阅，2代表不订阅；1订阅 2不订阅"
+        },
+        "coupon_subscribe_button_title": {
+          "type": "Object",
+          "required": false,
+          "note": "订阅按钮名称，多语言字段（coupon_is_subscribe=1 时有效且必填）；订阅按钮文字（coupon_is_subscribe=1时必填）"
+        },
+        "coupon_subscribe_has_name": {
+          "type": "int",
+          "required": false,
+          "note": "是否需要姓名：1需要姓名，2不需要（coupon_is_subscribe=1 时有效且必填）；1需要姓名 2不需要（coupon_is_subscribe=1时必填）"
+        },
+        "whatsapp_info": {
+          "type": "Object",
+          "required": false,
+          "note": "WhatsApp 信息（type 为 whatsapp 时必填，其他平台不需要填写）；WhatsApp信息 {account, coupon, name, message}，仅type=whatsapp必填"
+        }
+      },
+      "note": "更新平台配置。建议先platform-info获取当前配置再修改提交；type/position传原值；custom_info/product_count已废弃不接收。",
+      "returns": "[object Object]；返回字段: code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "platform-delete",
+      "label": "电商平台导流-平台-删除",
+      "method": "POST",
+      "path": "/api/skill/addons-thirdbuy/delete-platform",
+      "params": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "平台 ID"
+        }
+      },
+      "note": "删除平台（前台不再显示）。可重新add-platforms恢复。",
+      "returns": "[object Object]；返回字段: code, data, message",
+      "danger": true,
+      "warning": "删除平台及其商品关联",
+      "params_query": {}
+    },
+    {
+      "id": "platform-product-list",
+      "label": "电商平台导流-平台-商品列表",
+      "method": "GET",
+      "path": "/api/skill/addons-thirdbuy/get-platform-product-list",
+      "params": {},
+      "note": "分页获取指定平台已关联商品（含跳转链接/优惠券/国家信息）。list[].id为平台商品记录ID，供后续更新接口使用。",
+      "returns": "{ list: [{id, product_id, redirect_url, coupon_code, country_info, product}], total, pageSize, totalPage }；返回字段: code, data, message",
+      "params_query": {
+        "pageNum": {
+          "type": "int",
+          "required": true,
+          "note": "页码，从 1 开始"
+        },
+        "pageSize": {
+          "type": "int",
+          "required": true,
+          "note": "每页数量"
+        },
+        "platform_id": {
+          "type": "int",
+          "required": true,
+          "note": "平台 ID"
+        }
+      }
+    },
+    {
+      "id": "platform-product-update",
+      "label": "电商平台导流-平台-更新商品",
+      "method": "POST",
+      "path": "/api/skill/addons-thirdbuy/update-platform-product",
+      "params": {
+        "platform_id": {
+          "type": "int",
+          "required": true,
+          "note": "平台 ID"
+        },
+        "add_product_ids": {
+          "type": "Array",
+          "required": true,
+          "note": "需要添加关联的商品 ID 数组；添加关联的商品ID数组"
+        },
+        "del_product_ids": {
+          "type": "Array",
+          "required": true,
+          "note": "需要删除关联的商品 ID 数组（可为空数组）；删除关联的商品ID数组（可为空数组）"
+        }
+      },
+      "note": "批量添加/删除平台商品关联。add与del可同时传或只传其一（另一个空数组）。",
+      "returns": "[object Object]；返回字段: code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "platform-product-update-url",
+      "label": "电商平台导流-平台-更新商品跳转链接",
+      "method": "POST",
+      "path": "/api/skill/addons-thirdbuy/update-product-redirect-url",
+      "params": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "平台商品记录 ID（[电商平台导流-平台-商品列表](docs/thirdbuy/platform-product-list.md) 返回的 list[].id）；平台商品记录ID（product-list返回的list[].id，非商品ID）"
+        },
+        "redirect_url": {
+          "type": "string",
+          "required": true,
+          "note": "商品跳转链接，如 `https://www.ebay.com/；第三方平台完整URL"
+        }
+      },
+      "note": "更新商品跳转链接（用户点击平台按钮后跳转的第三方链接）。",
+      "returns": "[object Object]；返回字段: code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "platform-update-country-info",
+      "label": "电商平台导流-平台-更新国家信息",
+      "method": "POST",
+      "path": "/api/skill/addons-thirdbuy/update-country-info",
+      "params": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "平台商品记录 ID（[电商平台导流-平台-商品列表](docs/thirdbuy/platform-product-list.md) 返回的 list[].id）；平台商品记录ID（非商品ID）"
+        },
+        "country_info": {
+          "type": "Array",
+          "required": true,
+          "note": "国家信息数组；按国家配置跳转与优惠券，整体替换原国家信息",
+          "items": {
+            "country_code": {
+              "type": "string",
+              "required": true,
+              "note": "国家代码，如 `BD`、`BY`"
+            },
+            "url": {
+              "type": "string",
+              "required": true,
+              "note": "该国家的跳转链接"
+            },
+            "coupon_code": {
+              "type": "string",
+              "required": true,
+              "note": "该国家的优惠券码"
+            }
+          }
+        }
+      },
+      "note": "按国家分别配置跳转链接与优惠券，实现不同国家用户跳不同链接。country_info整体替换。",
+      "returns": "[object Object]；返回字段: code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "update-coupon",
+      "label": "电商平台导流-更新优惠券",
+      "method": "POST",
+      "path": "/api/skill/addons-thirdbuy/update-product-coupon-code",
+      "params": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "平台商品记录 ID（[电商平台导流-平台-商品列表](docs/thirdbuy/platform-product-list.md) 返回的 list[].id）；平台商品记录ID（非商品ID）"
+        },
+        "coupon_code": {
+          "type": "string",
+          "required": true,
+          "note": "优惠券码"
+        }
+      },
+      "note": "更新单个平台商品记录的优惠券码。",
+      "returns": "[object Object]；返回字段: code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "update-coupon-mutil",
+      "label": "电商平台导流-批量更新优惠券",
+      "method": "POST",
+      "path": "/api/skill/addons-thirdbuy/update-mutil-product-coupon-code",
+      "params": {
+        "platform_id": {
+          "type": "int",
+          "required": true,
+          "note": "平台 ID"
+        },
+        "type": {
+          "type": "int",
+          "required": true,
+          "note": "选择商品的类型：1为当前勾选的商品，2为所有商品；1=勾选的商品 2=平台所有商品"
+        },
+        "coupon_code": {
+          "type": "string",
+          "required": true,
+          "note": "优惠券码"
+        },
+        "product_ids": {
+          "type": "Array",
+          "required": false,
+          "note": "当 type=1 时有效，这里是勾选的商品 ID 数组；type=1时必填（商品ID数组）；type=2无需传"
+        }
+      },
+      "note": "批量更新平台下商品优惠券码。type=1需product_ids；type=2覆盖全部。",
+      "returns": "[object Object]；返回字段: code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "platform-type-list",
+      "label": "电商平台导流-平台类型-列表",
+      "method": "GET",
+      "path": "/api/skill/addons-thirdbuy/get-platform-type-list",
+      "params": {},
+      "note": "平台类型列表（不分页）：system=14种系统平台[code,name]，custom=自定义平台[id,code,name,logo]。",
+      "returns": "{ platform_types: { system: [{code,name}], custom: [{id,code,name,logo}] } }；返回字段: code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "platform-types",
+      "label": "电商平台导流-平台类型-下拉条列表",
+      "method": "GET",
+      "path": "/api/skill/addons-thirdbuy/get-platform-types",
+      "params": {},
+      "note": "下拉条格式（对象，key=平台简码）：系统平台含logo字段，自定义平台含img字段。add-platforms的platform_types用其key。",
+      "returns": "{ <code>: { text, code, logo|img } }；返回字段: code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "platform-type-info",
+      "label": "电商平台导流-平台类型-详细",
+      "method": "GET",
+      "path": "/api/skill/addons-thirdbuy/get-platform-type-info",
+      "params": {},
+      "note": "获取自定义平台类型详情（仅自定义平台有ID，系统平台不可用）。",
+      "returns": "{ info: {id, code, name, logo} }；返回字段: code, data, message",
+      "params_query": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "自定义平台类型 ID"
+        }
+      }
+    },
+    {
+      "id": "platform-type-save",
+      "label": "电商平台导流-平台类型-保存",
+      "method": "POST",
+      "path": "/api/skill/addons-thirdbuy/save-platform-type",
+      "params": {
+        "id": {
+          "type": "int",
+          "required": false,
+          "note": "自定义平台类型 ID，**更新时必传**，新增时无需传递；自定义平台类型ID（更新时必传，新增省略）"
+        },
+        "name": {
+          "type": "string",
+          "required": true,
+          "note": "平台名称"
+        },
+        "code": {
+          "type": "string",
+          "required": true,
+          "note": "平台简码（唯一）"
+        },
+        "logo": {
+          "type": "string",
+          "required": true,
+          "note": "平台 logo。如果图片值不是 http 开头，可以通过 [得到网站基础URL](docs/shop-info/site_base_url.md) 返回的 `api_base_url` 拼接得到图片的完整 URL；如果想要图片上传，可以通过 [图片-上传图片](docs/base-images/upload.md) 接口；平台logo（相对路径需api_base_url拼接，或用图片上传接口）"
+        }
+      },
+      "note": "保存自定义平台类型（新增或更新）。系统平台不可保存。",
+      "returns": "[object Object]；返回字段: code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "platform-type-delete",
+      "label": "电商平台导流-平台类型-删除",
+      "method": "POST",
+      "path": "/api/skill/addons-thirdbuy/delete-platform-type",
+      "params": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "自定义平台类型 ID"
+        }
+      },
+      "note": "删除自定义平台类型（系统平台不可删除）。删除后不再出现在平台类型列表。",
+      "returns": "[object Object]；返回字段: code, data, message",
+      "danger": true,
+      "warning": "删除自定义平台类型",
+      "params_query": {}
+    }
+  ]
+}

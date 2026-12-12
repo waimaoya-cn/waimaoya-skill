@@ -1,0 +1,419 @@
+{
+  "name": {
+    "text": "查找门店",
+    "lang_params": {
+      "en": "Find a store",
+      "tw": "查找門店"
+    }
+  },
+  "settings": [
+    {
+      "type": "header",
+      "content": {
+        "text": "通用",
+        "lang_params": {
+          "en": "General",
+          "tw": "通用"
+        }
+      }
+    },
+    {
+      "type": "select",
+      "id": "container",
+      "label": {
+        "text": "容器类型",
+        "lang_params": {
+          "en": "Container type",
+          "tw": "容器類型"
+        }
+      },
+      "default": "container-fluid",
+      "options": [
+        {
+          "value": "container-fluid",
+          "label": {
+            "text": "默认",
+            "lang_params": {
+              "en": "Default",
+              "tw": "預設"
+            }
+          }
+        },
+        {
+          "value": "w-full",
+          "label": {
+            "text": "全宽",
+            "lang_params": {
+              "en": "Full width",
+              "tw": "全寬"
+            }
+          }
+        },
+        {
+          "value": "container",
+          "label": {
+            "text": "使用容器盒",
+            "lang_params": {
+              "en": "Use container box",
+              "tw": "使用容器盒"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "range",
+      "id": "gap",
+      "label": {
+        "text": "列间距",
+        "lang_params": {
+          "en": "Column gap",
+          "tw": "欄距"
+        }
+      },
+      "default": 40,
+      "min": 0,
+      "max": 200,
+      "step": 5,
+      "unit": "px"
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "移动端设置",
+        "lang_params": {
+          "en": "Mobile Settings",
+          "tw": "行動端設定"
+        }
+      }
+    },
+    {
+      "type": "range",
+      "id": "gap_mobile",
+      "label": {
+        "text": "列间距",
+        "lang_params": {
+          "en": "Column gap",
+          "tw": "欄距"
+        }
+      },
+      "default": 0,
+      "min": 0,
+      "max": 50,
+      "step": 1,
+      "unit": "px"
+    }
+  ],
+  "max_blocks": 6,
+  "blocks": [
+    {
+      "type": "image",
+      "name": {
+        "text": "图片",
+        "lang_params": {
+          "en": "Image",
+          "tw": "圖片"
+        }
+      },
+      "settings": [
+        {
+          "type": "header",
+          "content": {
+            "text": "图片设置",
+            "lang_params": {
+              "en": "Image settings",
+              "tw": "圖片設定"
+            }
+          }
+        },
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": {
+            "text": "图片",
+            "lang_params": {
+              "en": "Image",
+              "tw": "圖片"
+            }
+          },
+          "recommended_image_size": {
+            "width": 900,
+            "height": 600
+          },
+          "info": {
+            "text": "建议尺寸 900 x 600px",
+            "lang_params": {
+              "en": "900 x 600px recommended",
+              "tw": "建議尺寸為 900 x 600px"
+            }
+          }
+        },
+        {
+          "type": "select",
+          "id": "width",
+          "label": {
+            "text": "宽度",
+            "lang_params": {
+              "en": "Width",
+              "tw": "寬度"
+            }
+          },
+          "default": "50%",
+          "options": [
+            {
+              "value": "16%",
+              "label": {
+                "text": "16%",
+                "lang_params": {
+                  "en": "16%",
+                  "tw": "16%"
+                }
+              }
+            },
+            {
+              "value": "25%",
+              "label": {
+                "text": "25%",
+                "lang_params": {
+                  "en": "25%",
+                  "tw": "25%"
+                }
+              }
+            },
+            {
+              "value": "33%",
+              "label": {
+                "text": "33%",
+                "lang_params": {
+                  "en": "33%",
+                  "tw": "33%"
+                }
+              }
+            },
+            {
+              "value": "50%",
+              "label": {
+                "text": "50%",
+                "lang_params": {
+                  "en": "50%",
+                  "tw": "50%"
+                }
+              }
+            },
+            {
+              "value": "66%",
+              "label": {
+                "text": "66%",
+                "lang_params": {
+                  "en": "66%",
+                  "tw": "66%"
+                }
+              }
+            },
+            {
+              "value": "75%",
+              "label": {
+                "text": "75%",
+                "lang_params": {
+                  "en": "75%",
+                  "tw": "75%"
+                }
+              }
+            },
+            {
+              "value": "83%",
+              "label": {
+                "text": "83%",
+                "lang_params": {
+                  "en": "83%",
+                  "tw": "83%"
+                }
+              }
+            },
+            {
+              "value": "100%",
+              "label": {
+                "text": "100%",
+                "lang_params": {
+                  "en": "100%",
+                  "tw": "100%"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "content": {
+            "text": "高级",
+            "lang_params": {
+              "en": "Advanced",
+              "tw": "進階"
+            }
+          }
+        },
+        {
+          "type": "checkbox",
+          "id": "enable_preload_image",
+          "label": {
+            "text": "启用图片预加载",
+            "lang_params": {
+              "en": "Enable preload image",
+              "tw": "啟用圖片預載入"
+            }
+          },
+          "info": {
+            "text": "如果此部分在页面加载时可见，启用此设置可以减少 LCP 并可能提高网站速度评分。",
+            "lang_params": {
+              "en": "If this section is visible when the page loads, enabling this setting can reduce LCP and may improve site speed scores.",
+              "tw": "如果此部分在頁面載入時可見，啟用此設定可減少 LCP 並可能提升網站速度分數。"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "content",
+      "name": {
+        "text": "内容",
+        "lang_params": {
+          "en": "Content",
+          "tw": "內容"
+        }
+      },
+      "settings": [
+        {
+          "type": "header",
+          "content": {
+            "text": "内容设置",
+            "lang_params": {
+              "en": "Content settings",
+              "tw": "內容設定"
+            }
+          }
+        },
+        {
+          "type": "language_input",
+          "input_type": "textarea",
+          "rows": 4,
+          "id": "heading",
+          "label": {
+            "text": "门店标题",
+            "lang_params": {
+              "en": "Store title",
+              "tw": "門店標題"
+            }
+          },
+          "default": "Store name"
+        },
+        {
+          "type": "language_input",
+          "input_type": "textarea",
+          "rows": 6,
+          "id": "content",
+          "label": {
+            "text": "内容",
+            "lang_params": {
+              "en": "Content",
+              "tw": "內容"
+            }
+          }
+        },
+        {
+          "type": "select",
+          "id": "width",
+          "label": {
+            "text": "宽度",
+            "lang_params": {
+              "en": "width",
+              "tw": "寬度"
+            }
+          },
+          "default": "50%",
+          "options": [
+            {
+              "value": "16%",
+              "label": {
+                "text": "16%",
+                "lang_params": {
+                  "en": "16%",
+                  "tw": "16%"
+                }
+              }
+            },
+            {
+              "value": "25%",
+              "label": {
+                "text": "25%",
+                "lang_params": {
+                  "en": "25%",
+                  "tw": "25%"
+                }
+              }
+            },
+            {
+              "value": "33%",
+              "label": {
+                "text": "33%",
+                "lang_params": {
+                  "en": "33%",
+                  "tw": "33%"
+                }
+              }
+            },
+            {
+              "value": "50%",
+              "label": {
+                "text": "50%",
+                "lang_params": {
+                  "en": "50%",
+                  "tw": "50%"
+                }
+              }
+            },
+            {
+              "value": "66%",
+              "label": {
+                "text": "66%",
+                "lang_params": {
+                  "en": "66%",
+                  "tw": "66%"
+                }
+              }
+            },
+            {
+              "value": "75%",
+              "label": {
+                "text": "75%",
+                "lang_params": {
+                  "en": "75%",
+                  "tw": "75%"
+                }
+              }
+            },
+            {
+              "value": "83%",
+              "label": {
+                "text": "83%",
+                "lang_params": {
+                  "en": "83%",
+                  "tw": "83%"
+                }
+              }
+            },
+            {
+              "value": "100%",
+              "label": {
+                "text": "100%",
+                "lang_params": {
+                  "en": "100%",
+                  "tw": "100%"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

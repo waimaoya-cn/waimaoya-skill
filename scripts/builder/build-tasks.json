@@ -1,0 +1,489 @@
+{
+  "version": "2.1",
+  "groups": {
+    "crawler": 2,
+    "ai": 2,
+    "image": 2,
+    "api": 2
+  },
+  "tasks": [
+    {
+      "id": "scope-context",
+      "stage": "0",
+      "mode": "manual",
+      "effect": "read",
+      "deps": [],
+      "modules": [],
+      "group": "ai",
+      "command": "核实当前站点、业务类型/交易方式、任务范围和已有资产；写构建上下文与能力/事实缺口，不重置线上数据。",
+      "outputs": [],
+      "retries": 0,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "collect-site-data",
+      "stage": "1",
+      "mode": "auto",
+      "effect": "read",
+      "deps": [
+        "scope-context"
+      ],
+      "modules": [],
+      "group": "crawler",
+      "command": "node scripts/builder/collect-site-data.js",
+      "outputs": [
+        "site-data.json"
+      ],
+      "retries": 1,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "analysis",
+      "stage": "1",
+      "mode": "manual",
+      "effect": "read",
+      "deps": [
+        "collect-site-data"
+      ],
+      "modules": [],
+      "group": "ai",
+      "command": "AI 分析实际商品和已有资产，完成 profile.json；区分全站建设/增量/修复/只读审计，标明保留与变更。",
+      "outputs": [],
+      "retries": 0,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "keywords",
+      "stage": "1",
+      "mode": "auto",
+      "effect": "read",
+      "deps": [
+        "analysis"
+      ],
+      "modules": [
+        "research",
+        "catalog",
+        "pages",
+        "seo"
+      ],
+      "group": "api",
+      "command": "node scripts/builder/generate-keywords.js --profile-file=temp/site-builder/profile.json",
+      "outputs": [
+        "keywords.json"
+      ],
+      "retries": 0,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "reference-plan",
+      "stage": "2",
+      "mode": "manual",
+      "effect": "read",
+      "deps": [
+        "keywords"
+      ],
+      "modules": [
+        "research"
+      ],
+      "group": "ai",
+      "command": "先发现候选站并形成 candidates/candidate-sites 采集范围及授权；不由探测脚本凭空生成候选。候选写 cases/candidate-sites.json。",
+      "outputs": [],
+      "retries": 0,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "site-probe",
+      "stage": "2",
+      "mode": "auto",
+      "effect": "read",
+      "deps": [
+        "reference-plan"
+      ],
+      "modules": [
+        "research"
+      ],
+      "group": "crawler",
+      "command": "node scripts/builder/site-probe.js --candidates=temp/site-builder/cases/candidate-sites.json",
+      "outputs": [
+        "cases/candidate-sites.json"
+      ],
+      "retries": 1,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "deep-collect",
+      "stage": "2",
+      "mode": "auto",
+      "effect": "read",
+      "deps": [
+        "site-probe"
+      ],
+      "modules": [
+        "research"
+      ],
+      "group": "crawler",
+      "command": "node scripts/builder/collect-supervised.js --cases",
+      "outputs": [],
+      "retries": 0,
+      "timeoutMs": 3600000
+    },
+    {
+      "id": "research-raw",
+      "stage": "2",
+      "mode": "manual",
+      "effect": "read",
+      "deps": [
+        "deep-collect"
+      ],
+      "modules": [
+        "research"
+      ],
+      "group": "ai",
+      "command": "AI 阅读已采集文字/结构，形成 research-raw.json；仅补失败站，不重复整批抓取。",
+      "outputs": [],
+      "retries": 0,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "research-ia",
+      "stage": "2",
+      "mode": "auto",
+      "effect": "read",
+      "deps": [
+        "research-raw"
+      ],
+      "modules": [
+        "research"
+      ],
+      "group": "api",
+      "command": "node scripts/builder/generate-research-ia.js",
+      "outputs": [
+        "research-ia.json"
+      ],
+      "retries": 0,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "research-gate",
+      "stage": "2",
+      "mode": "auto",
+      "effect": "read",
+      "deps": [
+        "research-ia"
+      ],
+      "modules": [
+        "research"
+      ],
+      "group": "api",
+      "command": "node scripts/builder/check-research-ready.js",
+      "outputs": [],
+      "retries": 0,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "framework",
+      "stage": "3",
+      "mode": "manual",
+      "effect": "read",
+      "deps": [
+        "analysis",
+        "keywords",
+        "research-gate"
+      ],
+      "modules": [],
+      "group": "ai",
+      "command": "按本次范围规划业务/商品/页面/导航/主题与字段归属；生成可审阅的详细 plan.md，单项修复不扩大为整站重建。",
+      "outputs": [],
+      "retries": 0,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "page-plan",
+      "stage": "3",
+      "mode": "manual",
+      "effect": "read",
+      "deps": [
+        "framework"
+      ],
+      "modules": [
+        "pages"
+      ],
+      "group": "ai",
+      "command": "按 custom-pages/buyer-questions/human-centered-geo-writing/gmc-readiness 生成 page-plan.json；问题池仅作内部研究和覆盖检查，无100/150条数量目标。先聚类采购决策任务并逐页固定reader_goal/voice_brief/content_flow，不能把问题ID直接当文章大纲；缺资料保留待办。",
+      "outputs": [],
+      "retries": 0,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "page-plan-gate",
+      "stage": "3",
+      "mode": "auto",
+      "effect": "read",
+      "deps": [
+        "page-plan"
+      ],
+      "modules": [
+        "pages"
+      ],
+      "group": "api",
+      "command": "node scripts/builder/check-page-plan.js --phase=plan",
+      "outputs": [],
+      "retries": 0,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "seo-plan",
+      "stage": "3",
+      "mode": "auto",
+      "effect": "read",
+      "deps": [
+        "framework"
+      ],
+      "modules": [
+        "seo"
+      ],
+      "group": "api",
+      "command": "node scripts/builder/seo-plan.js",
+      "outputs": [
+        "seo-plan.json"
+      ],
+      "retries": 0,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "approval",
+      "stage": "3",
+      "mode": "manual",
+      "effect": "read",
+      "deps": [
+        "page-plan-gate",
+        "seo-plan",
+        "framework"
+      ],
+      "modules": [],
+      "group": "ai",
+      "command": "保存实际用户授权出处、批准范围与不可变 approved-plan.json；已有同范围授权不重问，技术 token 不代表批准。只读审计记录只读范围。 确认后缺经营资料不反复询问：依delivery-resilience契约完成可做部分，收尾集中补交。",
+      "outputs": [],
+      "retries": 0,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "attribute-plan",
+      "stage": "2b",
+      "mode": "manual",
+      "effect": "read",
+      "deps": [
+        "approval"
+      ],
+      "modules": [
+        "attributes"
+      ],
+      "group": "ai",
+      "command": "准备分类/属性/合并tag方案与AI翻译，仅计算差异；不清空全店tag，不为凑属性数编造值。",
+      "outputs": [],
+      "retries": 0,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "attribute-write",
+      "stage": "2b",
+      "mode": "manual",
+      "effect": "write",
+      "deps": [
+        "attribute-plan"
+      ],
+      "modules": [
+        "attributes"
+      ],
+      "group": "ai",
+      "command": "按授权差异追加/合并属性和tag，保存逐对象前值与回读；已有目标状态直接复用。",
+      "outputs": [],
+      "retries": 0,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "data-content",
+      "stage": "4",
+      "mode": "manual",
+      "effect": "write",
+      "deps": [
+        "attribute-write",
+        "approval"
+      ],
+      "modules": [
+        "catalog",
+        "pages"
+      ],
+      "group": "ai",
+      "command": "对象所有者统一提交专辑/页面/博客正文+meta；新建自定义页默认直接生成语义化响应式HTML并以description_json_status=2创建，按真人采购阅读路径写作，再反向核对selected问题覆盖，GEO强在结构而非模板腔；只有用户明确指定页面内容模板装修且已有会话证据时，DIY页才保存完整草稿并标render_stage5；不重复属性步骤、不重置或重新整站采集。 缺手机号/邮箱/公司/政策事实仅搁置对应字段或页面，登记business_data，提交completed_with_gaps后继续。",
+      "outputs": [],
+      "retries": 0,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "data-gate",
+      "stage": "4",
+      "mode": "auto",
+      "effect": "read",
+      "deps": [
+        "data-content"
+      ],
+      "modules": [
+        "catalog",
+        "pages"
+      ],
+      "group": "api",
+      "command": "node scripts/builder/check-stage-data.js",
+      "outputs": [],
+      "retries": 0,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "theme-prepare",
+      "stage": "5",
+      "mode": "manual",
+      "effect": "write",
+      "deps": [
+        "data-gate",
+        "approval"
+      ],
+      "modules": [
+        "theme"
+      ],
+      "group": "ai",
+      "command": "按授权新建或修复指定新架构主题；首次创建立即记录真实ID到 target-theme.json；超时先查询确认，不重建。 先做卡片承载映射：复用→同族系统卡片→必要时按开发流程新增；生成提交前核实店铺默认语言。",
+      "outputs": [],
+      "retries": 0,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "page-render",
+      "stage": "5",
+      "mode": "manual",
+      "effect": "write",
+      "deps": [
+        "data-gate",
+        "theme-prepare"
+      ],
+      "modules": [
+        "pages"
+      ],
+      "group": "ai",
+      "command": "仅处理用户明确指定页面内容模板装修、已有当前会话证据且标记render_stage5的页面：使用本轮目标/明确复用的主题token渲染DIY页并提交；无此类页面则记录not_applicable，不把默认HTML页面重新渲染或覆盖；完整页不要再次创建；逐页证据与内链待最终整合。",
+      "outputs": [],
+      "retries": 0,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "navigation",
+      "stage": "5",
+      "mode": "manual",
+      "effect": "write",
+      "deps": [
+        "page-render",
+        "theme-prepare",
+        "data-gate"
+      ],
+      "modules": [
+        "catalog",
+        "pages",
+        "theme"
+      ],
+      "group": "ai",
+      "command": "全部目标真实存在后，基于最新菜单一次合并提交最终树；确需过渡菜单才分批。同一菜单只设一个写入负责人。 依据navigation-layout实测一级宽度/文字行框与二三级容量，动态归组与博客专辑入口；仅绑定真实可用目标，不以两行导航解决溢出。",
+      "outputs": [],
+      "retries": 0,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "theme-finalize",
+      "stage": "5",
+      "mode": "manual",
+      "effect": "write",
+      "deps": [
+        "navigation"
+      ],
+      "modules": [
+        "theme"
+      ],
+      "group": "ai",
+      "command": "统一完成主题文件/选择器/过滤/图片/首页与footer绑定；幂等比较后保存，最终QA前不再批量套用初始模板。 商品装修图必须参考原图AI重新生成并保真，decoration-assets留内部证据；前台文案/alt/图注/水印禁止说明图片由AI生成，事实证据禁用AI图；手机/平板/PC真实浏览器QA与细节复验，记录delivery-review。",
+      "outputs": [],
+      "retries": 0,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "seo-finalize",
+      "stage": "5",
+      "mode": "manual",
+      "effect": "write",
+      "deps": [
+        "navigation",
+        "page-render",
+        "theme-finalize",
+        "approval"
+      ],
+      "modules": [
+        "seo"
+      ],
+      "group": "ai",
+      "command": "汇总最终真实内容，补SEO差异/重定向/JSON-LD与robots；llms增量保留原文并含固定10组GEO记录。不得再次覆盖正文。 宿主AI按实际默认语言生成首页三项meta，经网站SEO插件addons-siteseo/set写入/get回读；禁止直接提交seo-plan骨架或英文/工厂套话。",
+      "outputs": [],
+      "retries": 0,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "operations",
+      "stage": "5",
+      "mode": "manual",
+      "effect": "write",
+      "deps": [
+        "approval"
+      ],
+      "modules": [
+        "operations"
+      ],
+      "group": "ai",
+      "command": "只处理授权运营配置；没有配置授权则只读核实并用noop_reason记录。询盘与零售分别核验，不默认开插件。",
+      "outputs": [],
+      "retries": 0,
+      "timeoutMs": 180000
+    },
+    {
+      "id": "build-gates",
+      "stage": "6",
+      "mode": "auto",
+      "effect": "read",
+      "deps": [
+        "theme-finalize",
+        "seo-finalize",
+        "operations",
+        "navigation",
+        "data-gate"
+      ],
+      "modules": [],
+      "group": "api",
+      "command": "node scripts/builder/check-build-gates.js",
+      "outputs": [
+        "build-gates-report.json"
+      ],
+      "retries": 0,
+      "timeoutMs": 3600000
+    },
+    {
+      "id": "acceptance",
+      "stage": "6",
+      "mode": "manual",
+      "effect": "read",
+      "deps": [
+        "build-gates"
+      ],
+      "modules": [],
+      "group": "ai",
+      "command": "审查聚合门禁、实际桌面/手机交互和视觉证据、业务待办与运营状态；仅已完成范围标记done。预览交付不等于发布；发布授权另行核实。 自定义页逐页记录reader_walkthrough并核验geo_structure/human_readability/natural_voice/buyer_journey/question_integration；按responsive-qa检查全部变更页面三端、AI图片前台来源标签/像素水印、细节与问题修复复验；汇总缺资料一张清单交用户，补交后只续办受影响任务。",
+      "outputs": [],
+      "retries": 0,
+      "timeoutMs": 180000
+    }
+  ]
+}

@@ -1,0 +1,4878 @@
+{
+  "version": 1,
+  "generatedAt": "2026-08-09",
+  "apis": {
+    "/api/skill/theme-liquid/add-template-file": {
+      "module": "theme",
+      "id": "add-template-file",
+      "reqFields": ["theme_id", "source_file_name", "target_name"],
+      "retFields": []
+    },
+    "/api/skill/addons-additionattr/update-group-product": {
+      "module": "additionattr",
+      "id": "add-and-delete-products",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-additionattr/unbind-group-product": {
+      "module": "additionattr",
+      "id": "delete-products",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-additionattr/delete": {
+      "module": "additionattr",
+      "id": "delete",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-additionattr/info": {
+      "module": "additionattr",
+      "id": "info",
+      "reqFields": [],
+      "retFields": [
+        "data.type"
+      ]
+    },
+    "/api/skill/addons-additionattr/list": {
+      "module": "additionattr",
+      "id": "list",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-additionattr/get-group-product-list": {
+      "module": "additionattr",
+      "id": "products",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-additionattr/save": {
+      "module": "additionattr",
+      "id": "save",
+      "reqFields": [
+        "type",
+        "type"
+      ],
+      "retFields": []
+    },
+    "/api/skill/addons-additionattr/get-group-select": {
+      "module": "additionattr",
+      "id": "select-list",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-atmosphere/change-status": {
+      "module": "atmosphere",
+      "id": "change-status",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-atmosphere/delete": {
+      "module": "atmosphere",
+      "id": "delete",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-atmosphere/info": {
+      "module": "atmosphere",
+      "id": "info",
+      "reqFields": [],
+      "retFields": [
+        "data.show_page_type"
+      ]
+    },
+    "/api/skill/addons-atmosphere/list": {
+      "module": "atmosphere",
+      "id": "list",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-atmosphere/save": {
+      "module": "atmosphere",
+      "id": "save",
+      "reqFields": [
+        "show_page_type",
+        "show_page_value"
+      ],
+      "retFields": []
+    },
+    "/api/skill/addons-autoaddress/get": {
+      "module": "autoaddress",
+      "id": "get",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-autoaddress/set": {
+      "module": "autoaddress",
+      "id": "set",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-autocurrency/get": {
+      "module": "autocurrency",
+      "id": "get",
+      "reqFields": [],
+      "retFields": [
+        "data.target_page_value"
+      ]
+    },
+    "/api/skill/addons-autocurrency/get-page-types": {
+      "module": "autocurrency",
+      "id": "page-types",
+      "reqFields": [],
+      "retFields": [
+        "data",
+        "data.page_types",
+        "data.page_types[].text",
+        "data.page_types[].code"
+      ]
+    },
+    "/api/skill/addons-autocurrency/set": {
+      "module": "autocurrency",
+      "id": "set",
+      "reqFields": [
+        "target_page_value"
+      ],
+      "retFields": []
+    },
+    "/api/skill/addons-b2binquiresheet/get": {
+      "module": "b2binquiresheet",
+      "id": "config-get",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-b2binquiresheet/set": {
+      "module": "b2binquiresheet",
+      "id": "config-set",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-b2cinquire/change-status": {
+      "module": "b2cinquire",
+      "id": "change-status",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-b2cinquire/get": {
+      "module": "b2cinquire",
+      "id": "config-get",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-b2cinquire/set": {
+      "module": "b2cinquire",
+      "id": "config-set",
+      "reqFields": [
+        "inquire_phone_status"
+      ],
+      "retFields": []
+    },
+    "/api/skill/addons-b2cinquire/info": {
+      "module": "b2cinquire",
+      "id": "info",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-b2cinquire/list": {
+      "module": "b2cinquire",
+      "id": "list",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-b2cinquire/save": {
+      "module": "b2cinquire",
+      "id": "save",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-b2cinquire/recover": {
+      "module": "b2cinquire",
+      "id": "recover",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-b2cinquire/soft-delete": {
+      "module": "b2cinquire",
+      "id": "soft-delete",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-barrage/get": {
+      "module": "barrage",
+      "id": "get",
+      "reqFields": [],
+      "retFields": [
+        "data.color_type"
+      ]
+    },
+    "/api/skill/addons-barrage/set": {
+      "module": "barrage",
+      "id": "set",
+      "reqFields": [
+        "color_type"
+      ],
+      "retFields": []
+    },
+    "/api/skill/addons-bing/clarity-get": {
+      "module": "bing",
+      "id": "clarity-get",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-bing/clarity-set": {
+      "module": "bing",
+      "id": "clarity-set",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-bing/delete-feed": {
+      "module": "bing",
+      "id": "feed-delete",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-bing/get-feed-info": {
+      "module": "bing",
+      "id": "feed-info",
+      "reqFields": [],
+      "retFields": [
+        "data.feed_type",
+        "data.product_type"
+      ]
+    },
+    "/api/skill/addons-bing/get-feed-list": {
+      "module": "bing",
+      "id": "feed-list",
+      "reqFields": [],
+      "retFields": [
+        "data.list[].feed_type",
+        "data.list[].product_type"
+      ]
+    },
+    "/api/skill/addons-bing/save-feed": {
+      "module": "bing",
+      "id": "feed-save",
+      "reqFields": [
+        "product_type"
+      ],
+      "retFields": []
+    },
+    "/api/skill/addons-bing/ads-get": {
+      "module": "bing",
+      "id": "ads-get",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-bing/ads-set": {
+      "module": "bing",
+      "id": "ads-set",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-blockaccess/get": {
+      "module": "blockaccess",
+      "id": "get",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-blockaccess/set": {
+      "module": "blockaccess",
+      "id": "set",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-blockprice/get": {
+      "module": "blockprice",
+      "id": "get",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-blockprice/set": {
+      "module": "blockprice",
+      "id": "set",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-cartlimit/get": {
+      "module": "cartlimit",
+      "id": "get",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-cartlimit/set": {
+      "module": "cartlimit",
+      "id": "set",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-cfsaas/get": {
+      "module": "cfsaas",
+      "id": "get",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-cfsaas/set": {
+      "module": "cfsaas",
+      "id": "set",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-cloudstorage/get-aliyun-bucket-list": {
+      "module": "cloudstorage",
+      "id": "aliyun-bucket-list",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-cloudstorage/get-cos-bucket-list": {
+      "module": "cloudstorage",
+      "id": "cos-bucket-list",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-cloudstorage/get-storage-engines": {
+      "module": "cloudstorage",
+      "id": "storage-engines",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-cloudstorage/get": {
+      "module": "cloudstorage",
+      "id": "get",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-cloudstorage/get-image-press-rates": {
+      "module": "cloudstorage",
+      "id": "image-press-rates",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-cloudstorage/set": {
+      "module": "cloudstorage",
+      "id": "set",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-colladvertise/change-status": {
+      "module": "colladvertise",
+      "id": "change-status",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-colladvertise/create": {
+      "module": "colladvertise",
+      "id": "create",
+      "reqFields": [
+        "url_type",
+        "object_id",
+        "code"
+      ],
+      "retFields": []
+    },
+    "/api/skill/addons-colladvertise/delete": {
+      "module": "colladvertise",
+      "id": "delete",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-colladvertise/info": {
+      "module": "colladvertise",
+      "id": "info",
+      "reqFields": [],
+      "retFields": [
+        "url_type",
+        "object_id",
+        "code"
+      ]
+    },
+    "/api/skill/addons-colladvertise/list": {
+      "module": "colladvertise",
+      "id": "list",
+      "reqFields": [],
+      "retFields": [
+        "url_type",
+        "object_id",
+        "code"
+      ]
+    },
+    "/api/skill/addons-colladvertise/update": {
+      "module": "colladvertise",
+      "id": "update",
+      "reqFields": [
+        "url_type",
+        "object_id",
+        "code"
+      ],
+      "retFields": []
+    },
+    "/api/skill/addons-collsort/get": {
+      "module": "collsort",
+      "id": "get",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-collsort/set": {
+      "module": "collsort",
+      "id": "set",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-collvariantimage/get": {
+      "module": "collvariantimage",
+      "id": "get",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-collvariantimage/set": {
+      "module": "collvariantimage",
+      "id": "set",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-colorcard/create": {
+      "module": "colorcard",
+      "id": "create",
+      "reqFields": [
+        "link_open_type",
+        "url_type",
+        "object_id",
+        "code"
+      ],
+      "retFields": []
+    },
+    "/api/skill/addons-colorcard/delete": {
+      "module": "colorcard",
+      "id": "delete",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-colorcard/get": {
+      "module": "colorcard",
+      "id": "get",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-colorcard/info": {
+      "module": "colorcard",
+      "id": "info",
+      "reqFields": [],
+      "retFields": [
+        "link_open_type",
+        "url_type",
+        "object_id",
+        "code"
+      ]
+    },
+    "/api/skill/addons-colorcard/list": {
+      "module": "colorcard",
+      "id": "list",
+      "reqFields": [],
+      "retFields": [
+        "link_open_type",
+        "url_type",
+        "object_id",
+        "code"
+      ]
+    },
+    "/api/skill/addons-colorcard/set": {
+      "module": "colorcard",
+      "id": "set",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-colorcard/update": {
+      "module": "colorcard",
+      "id": "update",
+      "reqFields": [
+        "link_open_type",
+        "url_type",
+        "object_id",
+        "code"
+      ],
+      "retFields": []
+    },
+    "/api/skill/addons-contactsform/change-position": {
+      "module": "contactsform",
+      "id": "change-position",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-contactsform/delete": {
+      "module": "contactsform",
+      "id": "delete",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-contactsform/get": {
+      "module": "contactsform",
+      "id": "get",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-contactsform/info": {
+      "module": "contactsform",
+      "id": "info",
+      "reqFields": [],
+      "retFields": [
+        "data.system_type",
+        "data.attr_type",
+        "data.items"
+      ]
+    },
+    "/api/skill/addons-contactsform/list": {
+      "module": "contactsform",
+      "id": "list",
+      "reqFields": [],
+      "retFields": [
+        "data.list[].system_type",
+        "data.list[].attr_type",
+        "data.list[].items"
+      ]
+    },
+    "/api/skill/addons-contactsform/save": {
+      "module": "contactsform",
+      "id": "save",
+      "reqFields": [
+        "attr_type"
+      ],
+      "retFields": [
+        "data.system_type",
+        "data.attr_type"
+      ]
+    },
+    "/api/skill/addons-contactsform/set": {
+      "module": "contactsform",
+      "id": "set",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-customervip/delete": {
+      "module": "customervip",
+      "id": "delete",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-customervip/enable-list": {
+      "module": "customervip",
+      "id": "enable-all-list",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-customervip/info": {
+      "module": "customervip",
+      "id": "info",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-customervip/list": {
+      "module": "customervip",
+      "id": "list",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-customervip/save": {
+      "module": "customervip",
+      "id": "save",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-emailrecall/activities-delete": {
+      "module": "emailrecall",
+      "id": "activities-delete",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-emailrecall/activities-info": {
+      "module": "emailrecall",
+      "id": "activities-info",
+      "reqFields": [],
+      "retFields": [
+        "data.type"
+      ]
+    },
+    "/api/skill/addons-emailrecall/activities-list": {
+      "module": "emailrecall",
+      "id": "activities-list",
+      "reqFields": [],
+      "retFields": [
+        "data.list[].type"
+      ]
+    },
+    "/api/skill/addons-emailrecall/delete-activities-message": {
+      "module": "emailrecall",
+      "id": "activities-message-delete",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-emailrecall/get-activities-message-info": {
+      "module": "emailrecall",
+      "id": "activities-message-info",
+      "reqFields": [],
+      "retFields": [
+        "data.c_date_time_type",
+        "data.type"
+      ]
+    },
+    "/api/skill/addons-emailrecall/get-activities-message-list": {
+      "module": "emailrecall",
+      "id": "activities-message-list",
+      "reqFields": [],
+      "retFields": [
+        "data.message[].c_date_time_type",
+        "data.message[].type"
+      ]
+    },
+    "/api/skill/addons-emailrecall/save-activities-message": {
+      "module": "emailrecall",
+      "id": "activities-message-save",
+      "reqFields": [
+        "c_date_time_type",
+        "type"
+      ],
+      "retFields": []
+    },
+    "/api/skill/addons-emailrecall/activities-save": {
+      "module": "emailrecall",
+      "id": "activities-save",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-emailrecall/get": {
+      "module": "emailrecall",
+      "id": "get",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-emailrecall/get-default-email-template": {
+      "module": "emailrecall",
+      "id": "message-email-default-theme",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-emailrecall/get-email-vars": {
+      "module": "emailrecall",
+      "id": "message-email-vars",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-emailrecall/get-default-sms-template": {
+      "module": "emailrecall",
+      "id": "message-sms-default-theme",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-emailrecall/get-sms-vars": {
+      "module": "emailrecall",
+      "id": "message-sms-vars",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-emailrecall/get-all-theme-template": {
+      "module": "emailrecall",
+      "id": "message-system-example-email-theme",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-emailrecall/delete-template": {
+      "module": "emailrecall",
+      "id": "message-template-delete",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-emailrecall/get-template-info": {
+      "module": "emailrecall",
+      "id": "message-template-info",
+      "reqFields": [],
+      "retFields": [
+        "data.type"
+      ]
+    },
+    "/api/skill/addons-emailrecall/get-template-list": {
+      "module": "emailrecall",
+      "id": "message-template-list",
+      "reqFields": [],
+      "retFields": [
+        "data.list[].type"
+      ]
+    },
+    "/api/skill/addons-emailrecall/save-template": {
+      "module": "emailrecall",
+      "id": "message-template-save",
+      "reqFields": [
+        "type",
+        "email_body_html"
+      ],
+      "retFields": []
+    },
+    "/api/skill/addons-emailrecall/get-template-arr": {
+      "module": "emailrecall",
+      "id": "message-template-select-list",
+      "reqFields": [
+        "type"
+      ],
+      "retFields": [
+        "data[].type"
+      ]
+    },
+    "/api/skill/addons-emailrecall/order-info": {
+      "module": "emailrecall",
+      "id": "order-info",
+      "reqFields": [],
+      "retFields": [
+        "data.type"
+      ]
+    },
+    "/api/skill/addons-emailrecall/order-list": {
+      "module": "emailrecall",
+      "id": "order-list",
+      "reqFields": [],
+      "retFields": [
+        "data.list[].type"
+      ]
+    },
+    "/api/skill/addons-emailrecall/set": {
+      "module": "emailrecall",
+      "id": "set",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-facebook/delete-feed": {
+      "module": "facebook",
+      "id": "feed-delete",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-facebook/get-feed-info": {
+      "module": "facebook",
+      "id": "feed-info",
+      "reqFields": [],
+      "retFields": [
+        "data.feed_type",
+        "data.product_type"
+      ]
+    },
+    "/api/skill/addons-facebook/get-feed-list": {
+      "module": "facebook",
+      "id": "feed-list",
+      "reqFields": [],
+      "retFields": [
+        "data.list[].feed_type",
+        "data.list[].product_type"
+      ]
+    },
+    "/api/skill/addons-facebook/save-feed": {
+      "module": "facebook",
+      "id": "feed-save",
+      "reqFields": [
+        "product_type"
+      ],
+      "retFields": []
+    },
+    "/api/skill/addons-facebook/get": {
+      "module": "facebook",
+      "id": "get",
+      "reqFields": [],
+      "retFields": [
+        "data[].page_type"
+      ]
+    },
+    "/api/skill/addons-facebook/set": {
+      "module": "facebook",
+      "id": "set",
+      "reqFields": [
+        "page_type"
+      ],
+      "retFields": []
+    },
+    "/api/skill/addons-fblogin/get": {
+      "module": "fblogin",
+      "id": "get",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-fblogin/set": {
+      "module": "fblogin",
+      "id": "set",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-fileupload/delete": {
+      "module": "fileupload",
+      "id": "delete",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-fileupload/list": {
+      "module": "fileupload",
+      "id": "list",
+      "reqFields": [
+        "type"
+      ],
+      "retFields": [
+        "data.list[].type",
+        "data.list[].app",
+        "data.list[].group_type"
+      ]
+    },
+    "/api/skill/addons-fileupload/upload": {
+      "module": "fileupload",
+      "id": "upload",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-fixedcart/get": {
+      "module": "fixedcart",
+      "id": "get",
+      "reqFields": [],
+      "retFields": [
+        "data.color_type"
+      ]
+    },
+    "/api/skill/addons-fixedcart/set": {
+      "module": "fixedcart",
+      "id": "set",
+      "reqFields": [
+        "color_type"
+      ],
+      "retFields": []
+    },
+    "/api/skill/addons-goaffpro/get": {
+      "module": "goaffpro",
+      "id": "get",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-goaffpro/set": {
+      "module": "goaffpro",
+      "id": "set",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-google/get-advertise-goal-types": {
+      "module": "google",
+      "id": "advertise-goal-types",
+      "reqFields": [],
+      "retFields": [
+        "data"
+      ]
+    },
+    "/api/skill/addons-google/advertise-get": {
+      "module": "google",
+      "id": "advertise-get",
+      "reqFields": [],
+      "retFields": [
+        "data.conversions[].conversion_goal"
+      ]
+    },
+    "/api/skill/addons-google/advertise-set": {
+      "module": "google",
+      "id": "advertise-set",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-google/analysis-get": {
+      "module": "google",
+      "id": "analysis-get",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-google/analysis-set": {
+      "module": "google",
+      "id": "analysis-set",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-google/delete-feed": {
+      "module": "google",
+      "id": "feed-delete",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-google/feed-get": {
+      "module": "google",
+      "id": "feed-get",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-google/get-feed-info": {
+      "module": "google",
+      "id": "feed-info",
+      "reqFields": [],
+      "retFields": [
+        "data.feed_type",
+        "data.product_title_type",
+        "data.product_description_type",
+        "data.google_product_category_type",
+        "data.certification_type",
+        "data.product_g_id_type",
+        "data.product_item_group_id_type",
+        "data.product_g_mpn_type"
+      ]
+    },
+    "/api/skill/addons-google/get-feed-list": {
+      "module": "google",
+      "id": "feed-list",
+      "reqFields": [],
+      "retFields": [
+        "data.list[].feed_type",
+        "data.list[].product_title_type",
+        "data.list[].product_description_type",
+        "data.list[].google_product_category_type",
+        "data.list[].certification_type",
+        "data.list[].product_g_id_type",
+        "data.list[].product_item_group_id_type",
+        "data.list[].product_g_mpn_type"
+      ]
+    },
+    "/api/skill/addons-google/save-feed": {
+      "module": "google",
+      "id": "feed-save",
+      "reqFields": [
+        "product_title_type",
+        "product_description_type",
+        "certification_type"
+      ],
+      "retFields": []
+    },
+    "/api/skill/addons-google/feed-set": {
+      "module": "google",
+      "id": "feed-set",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-googlelogin/get": {
+      "module": "googlelogin",
+      "id": "get",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-googlelogin/set": {
+      "module": "googlelogin",
+      "id": "set",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-groupbuy/update-group-product": {
+      "module": "groupbuy",
+      "id": "add-and-delete-product",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-groupbuy/create": {
+      "module": "groupbuy",
+      "id": "create",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-groupbuy/unbind-group-product": {
+      "module": "groupbuy",
+      "id": "delete-product",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-groupbuy/delete": {
+      "module": "groupbuy",
+      "id": "delete",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-groupbuy/info": {
+      "module": "groupbuy",
+      "id": "info",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-groupbuy/list": {
+      "module": "groupbuy",
+      "id": "list",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-groupbuy/get-group-product-list": {
+      "module": "groupbuy",
+      "id": "product-list",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-groupbuy/get-group-select": {
+      "module": "groupbuy",
+      "id": "select-list",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-groupbuy/update": {
+      "module": "groupbuy",
+      "id": "update",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-imagetowebp/add-task": {
+      "module": "imagetowebp",
+      "id": "add-task",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-imagetowebp/get": {
+      "module": "imagetowebp",
+      "id": "get",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-imagetowebp/set": {
+      "module": "imagetowebp",
+      "id": "set",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-insurance/get": {
+      "module": "insurance",
+      "id": "get",
+      "reqFields": [],
+      "retFields": [
+        "data.diy.path_url.url_type",
+        "data.diy.path_url.object_id",
+        "code"
+      ]
+    },
+    "/api/skill/addons-insurance/set": {
+      "module": "insurance",
+      "id": "set",
+      "reqFields": [
+        "diy.path_url.url_type",
+        "diy.path_url.object_id",
+        "code"
+      ],
+      "retFields": []
+    },
+    "/api/skill/addons-japancheckout/get": {
+      "module": "japancheckout",
+      "id": "get",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-japancheckout/set": {
+      "module": "japancheckout",
+      "id": "set",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-livechat/get": {
+      "module": "livechat",
+      "id": "get",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-livechat/set": {
+      "module": "livechat",
+      "id": "set",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-orderinvoice/get-example-order-invoice-html": {
+      "module": "orderinvoice",
+      "id": "example",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-orderinvoice/generate-order-invoice-html": {
+      "module": "orderinvoice",
+      "id": "generate-html-theme",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-orderinvoice/get-default-invoice-html": {
+      "module": "orderinvoice",
+      "id": "get-default-html-theme",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-orderinvoice/get-invoice-html-theme": {
+      "module": "orderinvoice",
+      "id": "get-html-theme",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-orderinvoice/get": {
+      "module": "orderinvoice",
+      "id": "get",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-orderinvoice/set-invoice-html-theme": {
+      "module": "orderinvoice",
+      "id": "save-html-theme",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-orderinvoice/set": {
+      "module": "orderinvoice",
+      "id": "set",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-orderremark/delete": {
+      "module": "orderremark",
+      "id": "delete",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-orderremark/get": {
+      "module": "orderremark",
+      "id": "get",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-orderremark/info": {
+      "module": "orderremark",
+      "id": "info",
+      "reqFields": [],
+      "retFields": [
+        "data.type"
+      ]
+    },
+    "/api/skill/addons-orderremark/list": {
+      "module": "orderremark",
+      "id": "list",
+      "reqFields": [],
+      "retFields": [
+        "data.list[].type"
+      ]
+    },
+    "/api/skill/addons-orderremark/save": {
+      "module": "orderremark",
+      "id": "save",
+      "reqFields": [
+        "type"
+      ],
+      "retFields": []
+    },
+    "/api/skill/addons-orderremark/set": {
+      "module": "orderremark",
+      "id": "set",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-ordertips/get": {
+      "module": "ordertips",
+      "id": "get",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-ordertips/set": {
+      "module": "ordertips",
+      "id": "set",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-pinterest/delete-feed": {
+      "module": "pinterest",
+      "id": "catalog-feed-delete",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-pinterest/get-feed-info": {
+      "module": "pinterest",
+      "id": "catalog-feed-info",
+      "reqFields": [],
+      "retFields": [
+        "data.feed_type",
+        "data.product_type",
+        "data.google_product_category_type",
+        "data.image_type"
+      ]
+    },
+    "/api/skill/addons-pinterest/get-feed-list": {
+      "module": "pinterest",
+      "id": "catalog-feed-list",
+      "reqFields": [],
+      "retFields": [
+        "data.list[].feed_type",
+        "data.list[].product_type",
+        "data.list[].google_product_category_type",
+        "data.list[].image_type"
+      ]
+    },
+    "/api/skill/addons-pinterest/save-feed": {
+      "module": "pinterest",
+      "id": "catalog-feed-save",
+      "reqFields": [
+        "product_type",
+        "google_product_category_type",
+        "image_type"
+      ],
+      "retFields": []
+    },
+    "/api/skill/addons-pinterest/ads-get": {
+      "module": "pinterest",
+      "id": "ads-get",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-pinterest/delete-rss-feed": {
+      "module": "pinterest",
+      "id": "rss-feed-delete",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-pinterest/get-rss-feed-info": {
+      "module": "pinterest",
+      "id": "rss-feed-info",
+      "reqFields": [],
+      "retFields": [
+        "data.feed_type",
+        "data.product_type",
+        "data.image_type"
+      ]
+    },
+    "/api/skill/addons-pinterest/get-rss-feed-list": {
+      "module": "pinterest",
+      "id": "rss-feed-list",
+      "reqFields": [],
+      "retFields": [
+        "data.list[].feed_type",
+        "data.list[].product_type",
+        "data.list[].sub_attr"
+      ]
+    },
+    "/api/skill/addons-pinterest/save-rss-feed": {
+      "module": "pinterest",
+      "id": "rss-feed-save",
+      "reqFields": [
+        "product_type",
+        "image_type"
+      ],
+      "retFields": []
+    },
+    "/api/skill/addons-pinterest/ads-set": {
+      "module": "pinterest",
+      "id": "ads-set",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-popup/change-status": {
+      "module": "popup",
+      "id": "change-status",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-popup/copy": {
+      "module": "popup",
+      "id": "copy",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-popup/create": {
+      "module": "popup",
+      "id": "create",
+      "reqFields": [
+        "type",
+        "rebate_id",
+        "diy_style",
+        "trigger_condition",
+        "target_customer"
+      ],
+      "retFields": []
+    },
+    "/api/skill/addons-popup/delete": {
+      "module": "popup",
+      "id": "delete",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-popup/get-by-rebate-id": {
+      "module": "popup",
+      "id": "get-rebate-info",
+      "reqFields": [],
+      "retFields": [
+        "data.popup.type"
+      ]
+    },
+    "/api/skill/addons-popup/info": {
+      "module": "popup",
+      "id": "info",
+      "reqFields": [],
+      "retFields": [
+        "data.type"
+      ]
+    },
+    "/api/skill/addons-popup/list": {
+      "module": "popup",
+      "id": "list",
+      "reqFields": [],
+      "retFields": [
+        "data.list[].type"
+      ]
+    },
+    "/api/skill/addons-popup/get-types": {
+      "module": "popup",
+      "id": "types",
+      "reqFields": [],
+      "retFields": [
+        "data",
+        "data[].text",
+        "data[].code"
+      ]
+    },
+    "/api/skill/addons-popup/update": {
+      "module": "popup",
+      "id": "update",
+      "reqFields": [
+        "type",
+        "rebate_id",
+        "diy_style",
+        "trigger_condition",
+        "target_customer"
+      ],
+      "retFields": []
+    },
+    "/api/skill/addons-prodattr/get-attr-all-and-items": {
+      "module": "prodattr",
+      "id": "attr-and-items",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-prodattr/attr-create": {
+      "module": "prodattr",
+      "id": "attr-create",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-prodattr/attr-delete": {
+      "module": "prodattr",
+      "id": "attr-delete",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-prodattr/attr-info": {
+      "module": "prodattr",
+      "id": "attr-info",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-prodattr/items-delete": {
+      "module": "prodattr",
+      "id": "items-delete",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-prodattr/items-list": {
+      "module": "prodattr",
+      "id": "items-list",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-prodattr/items-save-all": {
+      "module": "prodattr",
+      "id": "items-save-all",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-prodattr/items-save": {
+      "module": "prodattr",
+      "id": "items-save",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-prodattr/attr-list": {
+      "module": "prodattr",
+      "id": "attr-list",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-prodattr/attr-enable-list": {
+      "module": "prodattr",
+      "id": "attr-select-list",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-prodattr/attr-update": {
+      "module": "prodattr",
+      "id": "attr-update",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-prodattr/get": {
+      "module": "prodattr",
+      "id": "get",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-prodattr/product-mutil-update": {
+      "module": "prodattr",
+      "id": "mutil-product-set-attr",
+      "reqFields": [
+        "update_type"
+      ],
+      "retFields": []
+    },
+    "/api/skill/addons-prodattr/set": {
+      "module": "prodattr",
+      "id": "set",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-prodban/change-status": {
+      "module": "prodban",
+      "id": "change-status",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-prodban/delete": {
+      "module": "prodban",
+      "id": "delete",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-prodban/get": {
+      "module": "prodban",
+      "id": "get",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-prodban/info": {
+      "module": "prodban",
+      "id": "info",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-prodban/list": {
+      "module": "prodban",
+      "id": "list",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-prodban/get-prodban-product-list": {
+      "module": "prodban",
+      "id": "product-list",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-prodban/save": {
+      "module": "prodban",
+      "id": "save",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-prodban/set": {
+      "module": "prodban",
+      "id": "set",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-prodban/update-prodban-products": {
+      "module": "prodban",
+      "id": "update-product",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-prodcollection/page-create": {
+      "module": "prodcollection",
+      "id": "collections-create",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-prodcollection/page-delete": {
+      "module": "prodcollection",
+      "id": "collections-delete",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-prodcollection/page-info": {
+      "module": "prodcollection",
+      "id": "collections-info",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-prodcollection/page-list": {
+      "module": "prodcollection",
+      "id": "collections-list",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-prodcollection/page-update": {
+      "module": "prodcollection",
+      "id": "collections-update",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-prodcollection/create": {
+      "module": "prodcollection",
+      "id": "custom-filter-create",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-prodcollection/delete": {
+      "module": "prodcollection",
+      "id": "custom-filter-delete",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-prodcollection/info": {
+      "module": "prodcollection",
+      "id": "custom-filter-info",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-prodcollection/list": {
+      "module": "prodcollection",
+      "id": "custom-filter-list",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-prodcollection/update": {
+      "module": "prodcollection",
+      "id": "custom-filter-update",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-prodcollection/get": {
+      "module": "prodcollection",
+      "id": "get",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-prodcollection/set": {
+      "module": "prodcollection",
+      "id": "set",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-proddlfile/update-group-product": {
+      "module": "proddlfile",
+      "id": "add-and-delete-product",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-proddlfile/create": {
+      "module": "proddlfile",
+      "id": "create",
+      "reqFields": [
+        "type"
+      ],
+      "retFields": []
+    },
+    "/api/skill/addons-proddlfile/unbind-group-product": {
+      "module": "proddlfile",
+      "id": "delete-product",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-proddlfile/delete": {
+      "module": "proddlfile",
+      "id": "delete",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-proddlfile/info": {
+      "module": "proddlfile",
+      "id": "info",
+      "reqFields": [],
+      "retFields": [
+        "file_type",
+        "type"
+      ]
+    },
+    "/api/skill/addons-proddlfile/list": {
+      "module": "proddlfile",
+      "id": "list",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-proddlfile/get-group-product-list": {
+      "module": "proddlfile",
+      "id": "product-list",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-proddlfile/update": {
+      "module": "proddlfile",
+      "id": "update",
+      "reqFields": [
+        "type"
+      ],
+      "retFields": []
+    },
+    "/api/skill/addons-prodfaq/change-status": {
+      "module": "prodfaq",
+      "id": "change-status",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-prodfaq/create": {
+      "module": "prodfaq",
+      "id": "create",
+      "reqFields": [
+        "product_type",
+        "product_value"
+      ],
+      "retFields": [
+        "data.product_type"
+      ]
+    },
+    "/api/skill/addons-prodfaq/delete": {
+      "module": "prodfaq",
+      "id": "delete",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-prodfaq/get": {
+      "module": "prodfaq",
+      "id": "get",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-prodfaq/info": {
+      "module": "prodfaq",
+      "id": "info",
+      "reqFields": [],
+      "retFields": [
+        "data.product_type",
+        "data.product_value"
+      ]
+    },
+    "/api/skill/addons-prodfaq/list": {
+      "module": "prodfaq",
+      "id": "list",
+      "reqFields": [],
+      "retFields": [
+        "data.list[].product_type",
+        "data.list[].product_value"
+      ]
+    },
+    "/api/skill/addons-prodfaq/set": {
+      "module": "prodfaq",
+      "id": "set",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-prodfaq/update": {
+      "module": "prodfaq",
+      "id": "update",
+      "reqFields": [
+        "product_type",
+        "product_value"
+      ],
+      "retFields": [
+        "data.product_type"
+      ]
+    },
+    "/api/skill/addons-prodgroup/update-group-product": {
+      "module": "prodgroup",
+      "id": "add-product",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-prodgroup/create": {
+      "module": "prodgroup",
+      "id": "create",
+      "reqFields": [
+        "popup_content.link_open_type",
+        "url_type",
+        "object_id",
+        "code"
+      ],
+      "retFields": []
+    },
+    "/api/skill/addons-prodgroup/update-title": {
+      "module": "prodgroup",
+      "id": "custom-title",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-prodgroup/unbind-group-product": {
+      "module": "prodgroup",
+      "id": "delete-product",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-prodgroup/delete": {
+      "module": "prodgroup",
+      "id": "delete",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-prodgroup/info": {
+      "module": "prodgroup",
+      "id": "info",
+      "reqFields": [],
+      "retFields": [
+        "data.popup_content.link_open_type",
+        "url_type",
+        "object_id",
+        "code"
+      ]
+    },
+    "/api/skill/addons-prodgroup/list": {
+      "module": "prodgroup",
+      "id": "list",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-prodgroup/get-group-product-list": {
+      "module": "prodgroup",
+      "id": "product-list",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-prodgroup/update": {
+      "module": "prodgroup",
+      "id": "update",
+      "reqFields": [
+        "url_type",
+        "object_id"
+      ],
+      "retFields": []
+    },
+    "/api/skill/addons-prodlistattr/get": {
+      "module": "prodlistattr",
+      "id": "get",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-prodlistattr/positions": {
+      "module": "prodlistattr",
+      "id": "positions",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-prodlistattr/set": {
+      "module": "prodlistattr",
+      "id": "set",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-prodreview/get": {
+      "module": "prodreview",
+      "id": "get",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-prodreview/delete": {
+      "module": "prodreview",
+      "id": "delete",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-prodreview/info": {
+      "module": "prodreview",
+      "id": "info",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-prodreview/list": {
+      "module": "prodreview",
+      "id": "list",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-prodreview/save": {
+      "module": "prodreview",
+      "id": "save",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-prodreview/set": {
+      "module": "prodreview",
+      "id": "set",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-prodshipping/change-status": {
+      "module": "prodshipping",
+      "id": "change-status",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-prodshipping/create": {
+      "module": "prodshipping",
+      "id": "create",
+      "reqFields": [
+        "icon_type"
+      ],
+      "retFields": []
+    },
+    "/api/skill/addons-prodshipping/delete": {
+      "module": "prodshipping",
+      "id": "delete",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-prodshipping/get": {
+      "module": "prodshipping",
+      "id": "get",
+      "reqFields": [],
+      "retFields": [
+        "data.icon_type"
+      ]
+    },
+    "/api/skill/addons-prodshipping/info": {
+      "module": "prodshipping",
+      "id": "info",
+      "reqFields": [],
+      "retFields": [
+        "icon_type"
+      ]
+    },
+    "/api/skill/addons-prodshipping/list": {
+      "module": "prodshipping",
+      "id": "list",
+      "reqFields": [],
+      "retFields": [
+        "icon_type"
+      ]
+    },
+    "/api/skill/addons-prodshipping/set": {
+      "module": "prodshipping",
+      "id": "set",
+      "reqFields": [
+        "icon_type"
+      ],
+      "retFields": []
+    },
+    "/api/skill/addons-prodshipping/update": {
+      "module": "prodshipping",
+      "id": "update",
+      "reqFields": [
+        "icon_type"
+      ],
+      "retFields": []
+    },
+    "/api/skill/addons-prodvideo/get": {
+      "module": "prodvideo",
+      "id": "get",
+      "reqFields": [],
+      "retFields": [
+        "data.play_type"
+      ]
+    },
+    "/api/skill/addons-prodvideo/positions": {
+      "module": "prodvideo",
+      "id": "image-icon-position",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-prodvideo/sizes": {
+      "module": "prodvideo",
+      "id": "image-icon-size",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-prodvideo/set": {
+      "module": "prodvideo",
+      "id": "set",
+      "reqFields": [
+        "play_type"
+      ],
+      "retFields": []
+    },
+    "/api/skill/addons-prodviewed/get": {
+      "module": "prodviewed",
+      "id": "get",
+      "reqFields": [],
+      "retFields": [
+        "data.show_pages"
+      ]
+    },
+    "/api/skill/addons-prodviewed/set": {
+      "module": "prodviewed",
+      "id": "set",
+      "reqFields": [
+        "show_pages"
+      ],
+      "retFields": []
+    },
+    "/api/skill/addons-rebate/copy": {
+      "module": "rebate",
+      "id": "copy",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-rebate/create": {
+      "module": "rebate",
+      "id": "create",
+      "reqFields": [
+        "rebate_type",
+        "rebate_content",
+        "product_type",
+        "banner_image_show_type",
+        "banner_text_color_type",
+        "global_banner_color_type",
+        "product_detail_color_type"
+      ],
+      "retFields": []
+    },
+    "/api/skill/addons-rebate/end-rebate": {
+      "module": "rebate",
+      "id": "end",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-rebate/info": {
+      "module": "rebate",
+      "id": "info",
+      "reqFields": [],
+      "retFields": [
+        "data.rebate_type",
+        "data.product_type",
+        "data.banner_image_show_type",
+        "data.banner_text_color_type",
+        "data.global_banner_show_type",
+        "data.global_banner_color_type",
+        "data.product_detail_color_type"
+      ]
+    },
+    "/api/skill/addons-rebate/list": {
+      "module": "rebate",
+      "id": "list",
+      "reqFields": [
+        "rebate_type"
+      ],
+      "retFields": [
+        "data.list[].rebate_type",
+        "data.list[].rebate_content",
+        "data.list[].product_type",
+        "data.list[].banner_image_show_type",
+        "data.list[].banner_text_color_type",
+        "data.list[].global_banner_show_type",
+        "data.list[].global_banner_color_type",
+        "data.list[].product_detail_color_type"
+      ]
+    },
+    "/api/skill/addons-rebate/rebate-types": {
+      "module": "rebate",
+      "id": "types",
+      "reqFields": [],
+      "retFields": [
+        "data",
+        "data[].text",
+        "data[].code"
+      ]
+    },
+    "/api/skill/addons-rebate/update": {
+      "module": "rebate",
+      "id": "update",
+      "reqFields": [
+        "rebate_type",
+        "rebate_content",
+        "product_type",
+        "banner_image_show_type",
+        "banner_text_color_type",
+        "global_banner_color_type",
+        "product_detail_color_type"
+      ],
+      "retFields": []
+    },
+    "/api/skill/addons-scripttag/delete": {
+      "module": "scripttag",
+      "id": "delete",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-scripttag/info": {
+      "module": "scripttag",
+      "id": "info",
+      "reqFields": [],
+      "retFields": [
+        "data.target_page_type",
+        "data.target_page_value"
+      ]
+    },
+    "/api/skill/addons-scripttag/list": {
+      "module": "scripttag",
+      "id": "list",
+      "reqFields": [],
+      "retFields": [
+        "data.list[].target_page_type",
+        "data.list[].target_page_value"
+      ]
+    },
+    "/api/skill/addons-scripttag/save": {
+      "module": "scripttag",
+      "id": "save",
+      "reqFields": [
+        "target_page_type",
+        "target_page_value"
+      ],
+      "retFields": []
+    },
+    "/api/skill/addons-searchengines/add-sync-task": {
+      "module": "searchengines",
+      "id": "add-sync-task",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-searchengines/advance-get": {
+      "module": "searchengines",
+      "id": "advance-get",
+      "reqFields": [],
+      "retFields": [
+        "data.is_type"
+      ]
+    },
+    "/api/skill/addons-searchengines/advance-set": {
+      "module": "searchengines",
+      "id": "advance-set",
+      "reqFields": [
+        "is_type"
+      ],
+      "retFields": []
+    },
+    "/api/skill/addons-searchengines/create-product-collection": {
+      "module": "searchengines",
+      "id": "create-product-collection",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-searchengines/create-upload-image-collection": {
+      "module": "searchengines",
+      "id": "create-upload-image-collection",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-searchengines/delete-collection": {
+      "module": "searchengines",
+      "id": "delete-collections",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-searchengines/get-addition-attrs": {
+      "module": "searchengines",
+      "id": "get-addition-attrs",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-searchengines/get-collection-data-info": {
+      "module": "searchengines",
+      "id": "get-collection-data-info",
+      "reqFields": [],
+      "retFields": [
+        "data.data.type"
+      ]
+    },
+    "/api/skill/addons-searchengines/get-collection-data-list": {
+      "module": "searchengines",
+      "id": "get-collection-data-list",
+      "reqFields": [],
+      "retFields": [
+        "type"
+      ]
+    },
+    "/api/skill/addons-searchengines/get-collection-default-addition-attrs": {
+      "module": "searchengines",
+      "id": "get-collection-default-addition-attrs",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-searchengines/get-collection-default-variant-options": {
+      "module": "searchengines",
+      "id": "get-collection-default-variant-options",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-searchengines/get-collection-exist-languages": {
+      "module": "searchengines",
+      "id": "get-collection-exist-languages",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-searchengines/get-variant-options": {
+      "module": "searchengines",
+      "id": "get-variant-options",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-searchengines/get": {
+      "module": "searchengines",
+      "id": "get",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-searchengines/list-collections": {
+      "module": "searchengines",
+      "id": "list-collections",
+      "reqFields": [],
+      "retFields": [
+        "type"
+      ]
+    },
+    "/api/skill/addons-searchengines/set": {
+      "module": "searchengines",
+      "id": "set",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-seckill/end-seckill": {
+      "module": "seckill",
+      "id": "end-task",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-seckill/get-product-list": {
+      "module": "seckill",
+      "id": "get-product-list",
+      "reqFields": [],
+      "retFields": [
+        "data.product_list[].type"
+      ]
+    },
+    "/api/skill/addons-seckill/get-selected-collection-ids": {
+      "module": "seckill",
+      "id": "get-selected-collection-ids",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-seckill/get-selected-collection-product-ids": {
+      "module": "seckill",
+      "id": "get-selected-collection-product-ids",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-seckill/get-selected-product-ids": {
+      "module": "seckill",
+      "id": "get-selected-product-ids",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-seckill/info": {
+      "module": "seckill",
+      "id": "info",
+      "reqFields": [],
+      "retFields": [
+        "data.products[].variants[].stock_type"
+      ]
+    },
+    "/api/skill/addons-seckill/list": {
+      "module": "seckill",
+      "id": "list",
+      "reqFields": [
+        "seckill_type"
+      ],
+      "retFields": [
+        "data.list[].seckill_type",
+        "data.list[].banner_text_color_type",
+        "data.list[].product_detail_color_type"
+      ]
+    },
+    "/api/skill/addons-seckill/save": {
+      "module": "seckill",
+      "id": "save",
+      "reqFields": [
+        "seckill_type",
+        "stock_type",
+        "banner_text_color_type",
+        "product_detail_color_type"
+      ],
+      "retFields": []
+    },
+    "/api/skill/addons-securepay/get-site-secure-types": {
+      "module": "securepay",
+      "id": "site-secure-get-page-types",
+      "reqFields": [],
+      "retFields": [
+        "data",
+        "data[].text",
+        "data[].code"
+      ]
+    },
+    "/api/skill/addons-securepay/site-secure-get": {
+      "module": "securepay",
+      "id": "site-secure-get",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-securepay/site-secure-list": {
+      "module": "securepay",
+      "id": "site-secure-list",
+      "reqFields": [],
+      "retFields": [
+        "data.list[].page_type"
+      ]
+    },
+    "/api/skill/addons-securepay/site-secure-popup-get": {
+      "module": "securepay",
+      "id": "site-secure-popup-get",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-securepay/site-secure-popup-set": {
+      "module": "securepay",
+      "id": "site-secure-popup-set",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-securepay/site-secure-save": {
+      "module": "securepay",
+      "id": "site-secure-save",
+      "reqFields": [
+        "page_type",
+        "client_type"
+      ],
+      "retFields": []
+    },
+    "/api/skill/addons-securepay/site-secure-set": {
+      "module": "securepay",
+      "id": "site-secure-set",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-securepay/trust-badge-delete": {
+      "module": "securepay",
+      "id": "trust-badge-delete",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-securepay/get-trust-badge-icon-list": {
+      "module": "securepay",
+      "id": "trust-badge-icon-list",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-securepay/trust-badge-info": {
+      "module": "securepay",
+      "id": "trust-badge-info",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-securepay/trust-badge-list": {
+      "module": "securepay",
+      "id": "trust-badge-list",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-securepay/trust-badge-save": {
+      "module": "securepay",
+      "id": "trust-badge-save",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-shareasale/get": {
+      "module": "shareasale",
+      "id": "get",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-shareasale/set": {
+      "module": "shareasale",
+      "id": "set",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-sitemap/generate": {
+      "module": "sitemap",
+      "id": "generate",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-sitemap/get-sitemap-info": {
+      "module": "sitemap",
+      "id": "get-info",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-sizechart/change-status": {
+      "module": "sizechart",
+      "id": "change-status",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-sizechart/create": {
+      "module": "sizechart",
+      "id": "create",
+      "reqFields": [
+        "icon_name",
+        "icon_type",
+        "product_type",
+        "icon_name.iconType",
+        "type",
+        "units_type",
+        "units_default",
+        "units_conversion"
+      ],
+      "retFields": []
+    },
+    "/api/skill/addons-sizechart/delete": {
+      "module": "sizechart",
+      "id": "delete",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-sizechart/get": {
+      "module": "sizechart",
+      "id": "get",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-sizechart/info": {
+      "module": "sizechart",
+      "id": "info",
+      "reqFields": [],
+      "retFields": [
+        "data.icon_type",
+        "data.product_type",
+        "icon_name.iconType",
+        "type",
+        "units_type",
+        "units_default",
+        "units_conversion"
+      ]
+    },
+    "/api/skill/addons-sizechart/list": {
+      "module": "sizechart",
+      "id": "list",
+      "reqFields": [],
+      "retFields": [
+        "data.list[].icon_type",
+        "data.list[].product_type"
+      ]
+    },
+    "/api/skill/addons-sizechart/set": {
+      "module": "sizechart",
+      "id": "set",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-sizechart/get-sizechart": {
+      "module": "sizechart",
+      "id": "unit-info",
+      "reqFields": [],
+      "retFields": [
+        "data.types",
+        "data.types[].text",
+        "data.types[].code"
+      ]
+    },
+    "/api/skill/addons-sizechart/get-units": {
+      "module": "sizechart",
+      "id": "unit-ratio",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-sizechart/update": {
+      "module": "sizechart",
+      "id": "update",
+      "reqFields": [
+        "icon_name",
+        "icon_type",
+        "product_type",
+        "icon_name.iconType",
+        "type",
+        "units_type",
+        "units_default",
+        "units_conversion"
+      ],
+      "retFields": []
+    },
+    "/api/skill/addons-thirdbuy/get": {
+      "module": "thirdbuy",
+      "id": "get",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-thirdbuy/add-platforms": {
+      "module": "thirdbuy",
+      "id": "platform-add-mutil",
+      "reqFields": [
+        "platform_types"
+      ],
+      "retFields": []
+    },
+    "/api/skill/addons-thirdbuy/delete-platform": {
+      "module": "thirdbuy",
+      "id": "platform-delete",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-thirdbuy/get-platform-info": {
+      "module": "thirdbuy",
+      "id": "platform-info",
+      "reqFields": [],
+      "retFields": [
+        "data.info.type",
+        "data.info.button_color_type",
+        "data.info.coupon_button_color_type"
+      ]
+    },
+    "/api/skill/addons-thirdbuy/get-platform-list": {
+      "module": "thirdbuy",
+      "id": "platform-list",
+      "reqFields": [],
+      "retFields": [
+        "data.platform_info[].type",
+        "data.platform_info[].button_color_type"
+      ]
+    },
+    "/api/skill/addons-thirdbuy/get-platform-product-list": {
+      "module": "thirdbuy",
+      "id": "platform-product-list",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-thirdbuy/update-product-redirect-url": {
+      "module": "thirdbuy",
+      "id": "platform-product-update-url",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-thirdbuy/update-platform-product": {
+      "module": "thirdbuy",
+      "id": "platform-product-update",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-thirdbuy/sort-platform": {
+      "module": "thirdbuy",
+      "id": "platform-sort",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-thirdbuy/delete-platform-type": {
+      "module": "thirdbuy",
+      "id": "platform-type-delete",
+      "reqFields": [
+        "id"
+      ],
+      "retFields": []
+    },
+    "/api/skill/addons-thirdbuy/get-platform-type-info": {
+      "module": "thirdbuy",
+      "id": "platform-type-info",
+      "reqFields": [
+        "id"
+      ],
+      "retFields": [
+        "data",
+        "data.info",
+        "data.info.id"
+      ]
+    },
+    "/api/skill/addons-thirdbuy/get-platform-type-list": {
+      "module": "thirdbuy",
+      "id": "platform-type-list",
+      "reqFields": [],
+      "retFields": [
+        "data",
+        "data.platform_types",
+        "data.platform_types.custom[].id"
+      ]
+    },
+    "/api/skill/addons-thirdbuy/save-platform-type": {
+      "module": "thirdbuy",
+      "id": "platform-type-save",
+      "reqFields": [
+        "id"
+      ],
+      "retFields": []
+    },
+    "/api/skill/addons-thirdbuy/get-platform-types": {
+      "module": "thirdbuy",
+      "id": "platform-types",
+      "reqFields": [],
+      "retFields": [
+        "data"
+      ]
+    },
+    "/api/skill/addons-thirdbuy/update-country-info": {
+      "module": "thirdbuy",
+      "id": "platform-update-country-info",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-thirdbuy/update-platform": {
+      "module": "thirdbuy",
+      "id": "platform-update",
+      "reqFields": [
+        "type",
+        "button_color_type",
+        "coupon_button_color_type"
+      ],
+      "retFields": []
+    },
+    "/api/skill/addons-thirdbuy/set": {
+      "module": "thirdbuy",
+      "id": "set",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-thirdbuy/update-mutil-product-coupon-code": {
+      "module": "thirdbuy",
+      "id": "update-coupon-mutil",
+      "reqFields": [
+        "type"
+      ],
+      "retFields": []
+    },
+    "/api/skill/addons-thirdbuy/update-product-coupon-code": {
+      "module": "thirdbuy",
+      "id": "update-coupon",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-tiktok/get": {
+      "module": "tiktok",
+      "id": "get",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-tiktok/set": {
+      "module": "tiktok",
+      "id": "set",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-variantimage/get": {
+      "module": "variantimage",
+      "id": "get",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-variantimage/set": {
+      "module": "variantimage",
+      "id": "set",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-variantmutilimage/get": {
+      "module": "variantmutilimage",
+      "id": "get",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-variantmutilimage/set": {
+      "module": "variantmutilimage",
+      "id": "set",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-virtualshipping/create": {
+      "module": "virtualshipping",
+      "id": "create",
+      "reqFields": [
+        "icon_type"
+      ],
+      "retFields": [
+        "data.icon_type"
+      ]
+    },
+    "/api/skill/addons-virtualshipping/delete": {
+      "module": "virtualshipping",
+      "id": "delete",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-virtualshipping/get": {
+      "module": "virtualshipping",
+      "id": "get",
+      "reqFields": [],
+      "retFields": [
+        "data.icon_color_type"
+      ]
+    },
+    "/api/skill/addons-virtualshipping/info": {
+      "module": "virtualshipping",
+      "id": "info",
+      "reqFields": [],
+      "retFields": [
+        "data.icon_type"
+      ]
+    },
+    "/api/skill/addons-virtualshipping/list": {
+      "module": "virtualshipping",
+      "id": "list",
+      "reqFields": [],
+      "retFields": [
+        "data.list[].icon_type"
+      ]
+    },
+    "/api/skill/addons-virtualshipping/set": {
+      "module": "virtualshipping",
+      "id": "set",
+      "reqFields": [
+        "icon_color_type"
+      ],
+      "retFields": []
+    },
+    "/api/skill/addons-virtualshipping/update": {
+      "module": "virtualshipping",
+      "id": "update",
+      "reqFields": [
+        "icon_type"
+      ],
+      "retFields": [
+        "data.icon_type"
+      ]
+    },
+    "/api/skill/addons-webhook/delete": {
+      "module": "webhook",
+      "id": "delete",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-webhook/get-webhook-event-types": {
+      "module": "webhook",
+      "id": "event-type-select-list",
+      "reqFields": [],
+      "retFields": [
+        "data",
+        "data[].text",
+        "data[].note",
+        "data[].code"
+      ]
+    },
+    "/api/skill/addons-webhook/generate-secret-key": {
+      "module": "webhook",
+      "id": "generate-secret-key",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-webhook/get": {
+      "module": "webhook",
+      "id": "get",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-webhook/info": {
+      "module": "webhook",
+      "id": "info",
+      "reqFields": [],
+      "retFields": [
+        "data.types",
+        "data.types[].id",
+        "data.types[].event_type"
+      ]
+    },
+    "/api/skill/addons-webhook/list": {
+      "module": "webhook",
+      "id": "list",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-webhook/detail-info": {
+      "module": "webhook",
+      "id": "log-info",
+      "reqFields": [],
+      "retFields": [
+        "data.event_type"
+      ]
+    },
+    "/api/skill/addons-webhook/detail-list": {
+      "module": "webhook",
+      "id": "log-list",
+      "reqFields": [
+        "event_type"
+      ],
+      "retFields": [
+        "data.list[].event_type"
+      ]
+    },
+    "/api/skill/addons-webhook/save": {
+      "module": "webhook",
+      "id": "save",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-webhook/get-webhook-arr": {
+      "module": "webhook",
+      "id": "select-list",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-webhook/set": {
+      "module": "webhook",
+      "id": "set",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-webhook/save-webhook-event-types": {
+      "module": "webhook",
+      "id": "update-event-types",
+      "reqFields": [
+        "event_types"
+      ],
+      "retFields": []
+    },
+    "/api/skill/addons-wechat/get": {
+      "module": "wechat",
+      "id": "get",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-wechat/set": {
+      "module": "wechat",
+      "id": "set",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-wholesale/get": {
+      "module": "wholesale",
+      "id": "get",
+      "reqFields": [],
+      "retFields": [
+        "price_color_type"
+      ]
+    },
+    "/api/skill/addons-wholesale/set": {
+      "module": "wholesale",
+      "id": "set",
+      "reqFields": [
+        "price_color_type"
+      ],
+      "retFields": []
+    },
+    "/api/skill/shopb2b/get": {
+      "module": "shopb2b",
+      "id": "config-get",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/shopb2b/set": {
+      "module": "shopb2b",
+      "id": "config-set",
+      "reqFields": [
+        "inquire_phone_status"
+      ],
+      "retFields": []
+    },
+    "/api/skill/base-image/delete-images": {
+      "module": "base-images",
+      "id": "delete",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/base-download/delete": {
+      "module": "base-download",
+      "id": "delete",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/base-download/list": {
+      "module": "base-download",
+      "id": "list",
+      "reqFields": [
+        "type"
+      ],
+      "retFields": [
+        "data.list[].type",
+        "data.list[].app",
+        "data.list[].group_type"
+      ]
+    },
+    "/api/skill/base-download/get-file-types": {
+      "module": "base-download",
+      "id": "types",
+      "reqFields": [],
+      "retFields": [
+        "data",
+        "data[].type_code",
+        "data[].text",
+        "data[].code"
+      ]
+    },
+    "/api/skill/base-download/upload": {
+      "module": "base-download",
+      "id": "upload",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/feed/change-auto-update-status": {
+      "module": "feed",
+      "id": "change-auto-update",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/feed/add-task": {
+      "module": "feed",
+      "id": "generate",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/base/get-country-list": {
+      "module": "shop-info",
+      "id": "country_list",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/base/get-shop-currencys": {
+      "module": "shop-info",
+      "id": "currencies",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/base/get-europe-country-codes": {
+      "module": "shop-info",
+      "id": "europe_countries",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/base/get-shop-languages": {
+      "module": "shop-info",
+      "id": "languages",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/base/get-phone-codes": {
+      "module": "shop-info",
+      "id": "phone_codes",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/base/get-site-base-url": {
+      "module": "shop-info",
+      "id": "site_base_url",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/base/get-template-types": {
+      "module": "shop-info",
+      "id": "template_types",
+      "reqFields": [
+        "page_type"
+      ],
+      "retFields": []
+    },
+    "/api/skill/base/get-timezone-list": {
+      "module": "shop-info",
+      "id": "timezone_list",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/base-image/get-image-list": {
+      "module": "base-images",
+      "id": "list",
+      "reqFields": [
+        "group_type"
+      ],
+      "retFields": []
+    },
+    "/api/skill/base/page-types": {
+      "module": "shop-info",
+      "id": "page_types",
+      "reqFields": [],
+      "retFields": [
+        "data",
+        "text",
+        "service",
+        "code"
+      ]
+    },
+    "/api/skill/base/reflush-shop-cache": {
+      "module": "shop-info",
+      "id": "reflush_cache",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/base-image/upload": {
+      "module": "base-images",
+      "id": "upload",
+      "reqFields": [
+        "group_type"
+      ],
+      "retFields": []
+    },
+    "/api/skill/blog-article/create": {
+      "module": "blog-article",
+      "id": "create",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/blog-article/delete": {
+      "module": "blog-article",
+      "id": "delete",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/blog-article/get": {
+      "module": "blog-article",
+      "id": "get_settings",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/blog-article/info": {
+      "module": "blog-article",
+      "id": "info",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/blog-article/list": {
+      "module": "blog-article",
+      "id": "list",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/blog-article/set": {
+      "module": "blog-article",
+      "id": "set_settings",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/blog-article/change-publish-status": {
+      "module": "blog-article",
+      "id": "publish",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/blog-article/update": {
+      "module": "blog-article",
+      "id": "update",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/blog-collection/update-collect-article": {
+      "module": "blog-collection",
+      "id": "update_articles",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/blog-collection/create": {
+      "module": "blog-collection",
+      "id": "create",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/blog-collection/unbind-collect-article": {
+      "module": "blog-collection",
+      "id": "unbind_article",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/blog-collection/delete": {
+      "module": "blog-collection",
+      "id": "delete",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/blog-collection/get-collect-article-list": {
+      "module": "blog-collection",
+      "id": "get_articles",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/blog-collection/info": {
+      "module": "blog-collection",
+      "id": "info",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/blog-collection/list": {
+      "module": "blog-collection",
+      "id": "list",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/blog-collection/set-article-top": {
+      "module": "blog-collection",
+      "id": "set_top",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/blog-collection/unset-article-top": {
+      "module": "blog-collection",
+      "id": "unset_top",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/blog-collection/update": {
+      "module": "blog-collection",
+      "id": "update",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/coupon/get-all-statistics": {
+      "module": "coupon",
+      "id": "statistics-all",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/coupon/create": {
+      "module": "coupon",
+      "id": "create",
+      "reqFields": [
+        "value_type",
+        "product_selection_type",
+        "minimum_requirements_type",
+        "banner_show_type",
+        "copywriting.timeType",
+        "copywriting",
+        "copywriting.color",
+        "copywriting.backgroundLeft",
+        "copywriting.backgroundRight",
+        "copywriting.fontTip",
+        "copywriting.timeBg",
+        "copywriting.timeFont",
+        "copywriting.couponBg",
+        "copywriting.couponFont",
+        "copywriting.couponBtLeft",
+        "copywriting.couponBtRight",
+        "copywriting.couponBtFont",
+        "copywriting.copyColor"
+      ],
+      "retFields": []
+    },
+    "/api/skill/coupon/delete": {
+      "module": "coupon",
+      "id": "delete",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/coupon/disable": {
+      "module": "coupon",
+      "id": "disable",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/coupon/get-all-active-list": {
+      "module": "coupon",
+      "id": "active-list",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/coupon/generate-coupon-code": {
+      "module": "coupon",
+      "id": "generate",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/coupon/info": {
+      "module": "coupon",
+      "id": "info",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/coupon/list": {
+      "module": "coupon",
+      "id": "list",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/coupon/get-coupon-statistics": {
+      "module": "coupon",
+      "id": "statistics-info",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/coupon/get-all-coupon-statistics": {
+      "module": "coupon",
+      "id": "statistics-list",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/coupon/update": {
+      "module": "coupon",
+      "id": "update",
+      "reqFields": [
+        "value_type",
+        "product_selection_type",
+        "minimum_requirements_type",
+        "prerequisite_quantity",
+        "banner_show_type",
+        "copywriting.timeType",
+        "copywriting",
+        "copywriting.color",
+        "copywriting.backgroundLeft",
+        "copywriting.backgroundRight",
+        "copywriting.fontTip",
+        "copywriting.timeBg",
+        "copywriting.timeFont",
+        "copywriting.couponBg",
+        "copywriting.couponFont",
+        "copywriting.couponBtLeft",
+        "copywriting.couponBtRight",
+        "copywriting.couponBtFont",
+        "copywriting.copyColor"
+      ],
+      "retFields": []
+    },
+    "/api/skill/addons-currency/get-currency": {
+      "module": "currency",
+      "id": "get",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-currency/save-currency": {
+      "module": "currency",
+      "id": "set",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-currency/get-all-currencys": {
+      "module": "currency",
+      "id": "all-currencies",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-currency/init-currency-rate": {
+      "module": "currency",
+      "id": "get-rate",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/customer/get-address-list": {
+      "module": "customer",
+      "id": "address_list",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/customer/change-contacts-status": {
+      "module": "customer",
+      "id": "contacts_status",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/customer/get-contacts-info": {
+      "module": "customer",
+      "id": "contacts_info",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/customer/get-contacts-list": {
+      "module": "customer",
+      "id": "contacts_list",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/customer/create-customer": {
+      "module": "customer",
+      "id": "create",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/customer/delete-customer": {
+      "module": "customer",
+      "id": "delete",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/customer/get-customer-info": {
+      "module": "customer",
+      "id": "info",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/customer/get-customer-list": {
+      "module": "customer",
+      "id": "list",
+      "reqFields": [
+        "customer_type"
+      ],
+      "retFields": []
+    },
+    "/api/skill/customer/get-order-list": {
+      "module": "customer",
+      "id": "order_list",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/customer/update-customer": {
+      "module": "customer",
+      "id": "update",
+      "reqFields": [
+        "email"
+      ],
+      "retFields": []
+    },
+    "/api/skill/addons-customfile/change-status": {
+      "module": "customfile",
+      "id": "change-status",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-customfile/create": {
+      "module": "customfile",
+      "id": "create",
+      "reqFields": [
+        "type"
+      ],
+      "retFields": []
+    },
+    "/api/skill/addons-customfile/delete": {
+      "module": "customfile",
+      "id": "delete",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-customfile/info": {
+      "module": "customfile",
+      "id": "info",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-customfile/list": {
+      "module": "customfile",
+      "id": "list",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-customfile/update": {
+      "module": "customfile",
+      "id": "update",
+      "reqFields": [
+        "type"
+      ],
+      "retFields": []
+    },
+    "/api/skill/overview/b2b-shop": {
+      "module": "statistics",
+      "id": "b2b-dashboard",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/data/get-customer-data": {
+      "module": "statistics",
+      "id": "customer",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/overview/b2c-shop": {
+      "module": "statistics",
+      "id": "b2c-dashboard",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/data/get-order-data": {
+      "module": "statistics",
+      "id": "order",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/data/get-product-ranking-data": {
+      "module": "statistics",
+      "id": "product-sales",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/data/get-product-variant-ranking-data": {
+      "module": "statistics",
+      "id": "variant-sales",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/data/get-product-data": {
+      "module": "statistics",
+      "id": "product",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/task/end-task": {
+      "module": "task",
+      "id": "end-task",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/task/info": {
+      "module": "task",
+      "id": "info",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/task/list": {
+      "module": "task",
+      "id": "list",
+      "reqFields": [
+        "type"
+      ],
+      "retFields": []
+    },
+    "/api/skill/task/task-status": {
+      "module": "task",
+      "id": "status-list",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/task/task-types": {
+      "module": "task",
+      "id": "types-list",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-gcookie/get": {
+      "module": "gcookie",
+      "id": "get",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-gcookie/set": {
+      "module": "gcookie",
+      "id": "set",
+      "reqFields": [
+        "country_type",
+        "refuse_logic_type"
+      ],
+      "retFields": []
+    },
+    "/api/skill/addons-goseo/get": {
+      "module": "goseo",
+      "id": "get",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-goseo/set": {
+      "module": "goseo",
+      "id": "set",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-language/get-all-languages": {
+      "module": "language",
+      "id": "all-languages",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-language/get-blog-article-translate": {
+      "module": "language",
+      "id": "get-blog-article-translate",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-language/get-blog-collection-translate": {
+      "module": "language",
+      "id": "get-blog-collection-translate",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-language/get-site-seo-translate": {
+      "module": "language",
+      "id": "get-home-seo-translate",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-language/get-menu-item-translate": {
+      "module": "language",
+      "id": "get-menu-item-translate",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-language/get-page-translate": {
+      "module": "language",
+      "id": "get-page-translate",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-language/get-collection-translate": {
+      "module": "language",
+      "id": "get-collection-translate",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-language/get-product-translate": {
+      "module": "language",
+      "id": "get-product-translate-data",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-language/get-option-item-translate": {
+      "module": "language",
+      "id": "get-option-item-translate",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-language/get-option-translate": {
+      "module": "language",
+      "id": "get-option-translate",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-language/get": {
+      "module": "language",
+      "id": "config-get",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-language/save-blog-article-translate": {
+      "module": "language",
+      "id": "save-blog-article-translate",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-language/save-blog-collection-translate": {
+      "module": "language",
+      "id": "save-blog-collection-translate",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-language/set-site-seo-translate": {
+      "module": "language",
+      "id": "save-home-seo-translate",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-language/save-menu-item-translate": {
+      "module": "language",
+      "id": "save-menu-item-translate",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-language/save-page-translate": {
+      "module": "language",
+      "id": "save-page-translate",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-language/save-collection-translate": {
+      "module": "language",
+      "id": "save-collection-translate",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-language/save-product-translate": {
+      "module": "language",
+      "id": "save-product-translate-body",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-language/save-option-item-translate": {
+      "module": "language",
+      "id": "save-product-item-translate",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-language/save-option-translate": {
+      "module": "language",
+      "id": "save-product-option-translate",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-language/save-language": {
+      "module": "language",
+      "id": "save-language",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-language/set": {
+      "module": "language",
+      "id": "config-set",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-language/get-languages": {
+      "module": "language",
+      "id": "shop-languages",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-language/get-translate-langs": {
+      "module": "language",
+      "id": "translate-langs",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/menu/create": {
+      "module": "menu",
+      "id": "create",
+      "reqFields": [
+        "translate_type",
+        "url_type",
+        "object_id"
+      ],
+      "retFields": []
+    },
+    "/api/skill/menu/delete": {
+      "module": "menu",
+      "id": "delete",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/menu/info": {
+      "module": "menu",
+      "id": "info",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/menu/list": {
+      "module": "menu",
+      "id": "list",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/menu/update": {
+      "module": "menu",
+      "id": "update",
+      "reqFields": [
+        "translate_type",
+        "url_type",
+        "object_id"
+      ],
+      "retFields": []
+    },
+    "/api/skill/menu/get-item-types": {
+      "module": "menu",
+      "id": "url-select",
+      "reqFields": [
+        "theme_identity"
+      ],
+      "retFields": []
+    },
+    "/api/skill/addons-notice/get-email-categorys": {
+      "module": "notice",
+      "id": "categorys",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-notice/get": {
+      "module": "notice",
+      "id": "email-config-get",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-notice/set": {
+      "module": "notice",
+      "id": "email-config-set",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-notice/reload-email-theme": {
+      "module": "notice",
+      "id": "reload-all",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-notice/reload-special-email-theme": {
+      "module": "notice",
+      "id": "reload-special",
+      "reqFields": [
+        "type"
+      ],
+      "retFields": []
+    },
+    "/api/skill/addons-notice/sms-get": {
+      "module": "notice",
+      "id": "sms-config-get",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-notice/sms-set": {
+      "module": "notice",
+      "id": "sms-config-set",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-notice/change-status": {
+      "module": "notice",
+      "id": "theme-change-status",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-notice/delete-lang-email": {
+      "module": "notice",
+      "id": "theme-delete-languages",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-notice/get-lang-emails": {
+      "module": "notice",
+      "id": "theme-get-languages",
+      "reqFields": [
+        "type"
+      ],
+      "retFields": []
+    },
+    "/api/skill/addons-notice/info": {
+      "module": "notice",
+      "id": "theme-info",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-notice/list": {
+      "module": "notice",
+      "id": "theme-list",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-notice/lang-email-save": {
+      "module": "notice",
+      "id": "theme-save-languages",
+      "reqFields": [
+        "type"
+      ],
+      "retFields": []
+    },
+    "/api/skill/addons-notice/test": {
+      "module": "notice",
+      "id": "theme-test-send",
+      "reqFields": [
+        "email_type"
+      ],
+      "retFields": []
+    },
+    "/api/skill/addons-notice/update": {
+      "module": "notice",
+      "id": "theme-update",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-notice/get-email-types": {
+      "module": "notice",
+      "id": "types",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/order/order-archive-cancel": {
+      "module": "order",
+      "id": "archive-cancel",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/order/order-archive": {
+      "module": "order",
+      "id": "archive",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/order/order-cancel": {
+      "module": "order",
+      "id": "cancel",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/order/create-order": {
+      "module": "order",
+      "id": "create",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/order/order-force-payed": {
+      "module": "order",
+      "id": "force-pay",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/order/get-order-fulfill-product-list": {
+      "module": "order",
+      "id": "fulfill-product-list",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/order/order-fulfill-cancel": {
+      "module": "order",
+      "id": "fulfill-cancel",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/order/order-receive": {
+      "module": "order",
+      "id": "fulfill-receive",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/order/order-fulfill": {
+      "module": "order",
+      "id": "fulfill-dispatch",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/order/update-order-fulfill": {
+      "module": "order",
+      "id": "fulfill-update-shipping",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/order/order-receive-cancel": {
+      "module": "order",
+      "id": "fulfill-cancel-receive",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/order/get-shiped-package-list": {
+      "module": "order",
+      "id": "fulfill-shipped-list",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/order/get-order-logs": {
+      "module": "order",
+      "id": "history-log",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/order/get-order-info": {
+      "module": "order",
+      "id": "info",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/order/get-pending-order-list": {
+      "module": "order",
+      "id": "list-pending",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/order/get-order-list": {
+      "module": "order",
+      "id": "list-recalled",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/order/update-order-note": {
+      "module": "order",
+      "id": "remark-save",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/order/get-shipping-address": {
+      "module": "order",
+      "id": "address-get",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/order/change-shipping-address": {
+      "module": "order",
+      "id": "address-set",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/order/add-order-tag": {
+      "module": "order",
+      "id": "tag-add",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/order/delete-order-tag": {
+      "module": "order",
+      "id": "tag-delete",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/page/create": {
+      "module": "page",
+      "id": "create",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/page/delete": {
+      "module": "page",
+      "id": "delete",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/page/info": {
+      "module": "page",
+      "id": "info",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/page/list": {
+      "module": "page",
+      "id": "list",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/page/update": {
+      "module": "page",
+      "id": "update",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/order/remove-pending-order-discount": {
+      "module": "order",
+      "id": "pending-cancel-discount",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/order/cancel-pending-order": {
+      "module": "order",
+      "id": "pending-cancel",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/order/change-pending-order-discount-amount": {
+      "module": "order",
+      "id": "pending-change-discount",
+      "reqFields": [
+        "discount_type"
+      ],
+      "retFields": []
+    },
+    "/api/skill/addons-prodfavorite/get-customer-favorite-products": {
+      "module": "prodfavorite",
+      "id": "customer-favorite-list",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-prodfavorite/get": {
+      "module": "prodfavorite",
+      "id": "get",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-prodfavorite/set": {
+      "module": "prodfavorite",
+      "id": "set",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-prodfavorite/product-top100": {
+      "module": "prodfavorite",
+      "id": "top-100",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-prodtwoimage/get": {
+      "module": "prodtwoimage",
+      "id": "get",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-prodtwoimage/set": {
+      "module": "prodtwoimage",
+      "id": "set",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/product-collection/update-collect-product": {
+      "module": "collections",
+      "id": "update_products",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/product-collection/create": {
+      "module": "collections",
+      "id": "create",
+      "reqFields": [
+        "type",
+        "type"
+      ],
+      "retFields": []
+    },
+    "/api/skill/product-collection/unbind-collect-product": {
+      "module": "collections",
+      "id": "unbind_product",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/product-collection/delete": {
+      "module": "collections",
+      "id": "delete",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/product-collection/get-all-filter-attr": {
+      "module": "collections",
+      "id": "filter-all",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/product-collection/get-current-filter-attr": {
+      "module": "collections",
+      "id": "filter-current",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/product-collection/set-current-filter-attr": {
+      "module": "collections",
+      "id": "filter-save",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/product-collection/get-collect-product-list": {
+      "module": "collections",
+      "id": "get_products",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/product-collection/info": {
+      "module": "collections",
+      "id": "info",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/product-collection/list": {
+      "module": "collections",
+      "id": "list",
+      "reqFields": [
+        "type"
+      ],
+      "retFields": []
+    },
+    "/api/skill/product-collection/set-product-top": {
+      "module": "collections",
+      "id": "set_top",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/product-collection/unset-product-top": {
+      "module": "collections",
+      "id": "unset_top",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/product-collection/update": {
+      "module": "collections",
+      "id": "update",
+      "reqFields": [
+        "type",
+        "type"
+      ],
+      "retFields": []
+    },
+    "/api/skill/product/create-language-product": {
+      "module": "products",
+      "id": "create_lang",
+      "reqFields": [
+        "type",
+        "translate_type",
+        "source_type",
+        "google_product_type_id",
+        "button_type",
+        "lens_type"
+      ],
+      "retFields": []
+    },
+    "/api/skill/product/create": {
+      "module": "products",
+      "id": "create",
+      "reqFields": [
+        "type",
+        "translate_type",
+        "source_type",
+        "google_product_type_id",
+        "button_type",
+        "lens_type"
+      ],
+      "retFields": []
+    },
+    "/api/skill/product/update-stock-qty": {
+      "module": "products",
+      "id": "update_stock",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/product/delete": {
+      "module": "products",
+      "id": "delete",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/product/get-google-product-categorys": {
+      "module": "products",
+      "id": "google_categorys",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/product/info": {
+      "module": "products",
+      "id": "info",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/product/get-product-translate-data": {
+      "module": "products",
+      "id": "get_product_translate_data",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/product/save-product-translate-data": {
+      "module": "products",
+      "id": "save_product_translate_data",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/product/list": {
+      "module": "products",
+      "id": "list",
+      "reqFields": [
+        "tags_type"
+      ],
+      "retFields": []
+    },
+    "/api/skill/product/update-status": {
+      "module": "products",
+      "id": "update_status",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/product-review/change-show-in-review-page-all": {
+      "module": "product-review",
+      "id": "show_page_all",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/product-review/add-review": {
+      "module": "product-review",
+      "id": "create",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/product-review/delete-review": {
+      "module": "product-review",
+      "id": "delete",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/product-review/change-review-feature": {
+      "module": "product-review",
+      "id": "feature",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/product-review/get-review-info": {
+      "module": "product-review",
+      "id": "info",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/product-review/get-review-list": {
+      "module": "product-review",
+      "id": "list",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/product-review/get-product-review-list": {
+      "module": "product-review",
+      "id": "product_list",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/product-review/change-review-status": {
+      "module": "product-review",
+      "id": "publish",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/product-review/review-random-likes": {
+      "module": "product-review",
+      "id": "random_likes",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/product-review/reply-review": {
+      "module": "product-review",
+      "id": "reply",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/product-review/update-review": {
+      "module": "product-review",
+      "id": "update",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/product-tag/create": {
+      "module": "product-tag",
+      "id": "create",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/product-tag/delete": {
+      "module": "product-tag",
+      "id": "delete",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/product-tag/info": {
+      "module": "product-tag",
+      "id": "info",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/product-tag/list": {
+      "module": "product-tag",
+      "id": "list",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/product-tag/update": {
+      "module": "product-tag",
+      "id": "update",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/product/update-language-product": {
+      "module": "products",
+      "id": "update_lang",
+      "reqFields": [
+        "type",
+        "translate_type",
+        "source_type",
+        "google_product_type_id",
+        "button_type",
+        "lens_type"
+      ],
+      "retFields": []
+    },
+    "/api/skill/product/update": {
+      "module": "products",
+      "id": "update",
+      "reqFields": [
+        "type",
+        "translate_type",
+        "source_type",
+        "google_product_type_id",
+        "button_type",
+        "lens_type"
+      ],
+      "retFields": []
+    },
+    "/api/skill/product/update-language-columns": {
+      "module": "products",
+      "id": "update_columns_lang",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/product/update-columns": {
+      "module": "products",
+      "id": "update_columns",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/base/init": {
+      "module": "shop-info",
+      "id": "init",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-siteseo/get": {
+      "module": "siteseo",
+      "id": "get",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-siteseo/set": {
+      "module": "siteseo",
+      "id": "set",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/system-setting/advance-get": {
+      "module": "system-settings",
+      "id": "advance_get",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/system-setting/advance-set": {
+      "module": "system-settings",
+      "id": "advance_set",
+      "reqFields": [
+        "download_file_type"
+      ],
+      "retFields": []
+    },
+    "/api/skill/system-setting/basic-get": {
+      "module": "system-settings",
+      "id": "basic_get",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/system-setting/basic-set-currency-code": {
+      "module": "system-settings",
+      "id": "basic_set_currency",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/system-setting/basic-set": {
+      "module": "system-settings",
+      "id": "basic_set",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/system-setting/cache-get": {
+      "module": "system-settings",
+      "id": "cache_get",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/system-setting/cache-set": {
+      "module": "system-settings",
+      "id": "cache_set",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/system-setting/captcha-get": {
+      "module": "system-settings",
+      "id": "captcha_get",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/system-setting/captcha-set": {
+      "module": "system-settings",
+      "id": "captcha_set",
+      "reqFields": [
+        "str_type"
+      ],
+      "retFields": []
+    },
+    "/api/skill/system-setting/order-get": {
+      "module": "system-settings",
+      "id": "checkout_get",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/system-setting/order-set": {
+      "module": "system-settings",
+      "id": "checkout_set",
+      "reqFields": [
+        "contact_type",
+        "name_type"
+      ],
+      "retFields": []
+    },
+    "/api/skill/system-setting/country-get": {
+      "module": "system-settings",
+      "id": "country_get",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/system-setting/country-set": {
+      "module": "system-settings",
+      "id": "country_set",
+      "reqFields": [
+        "status"
+      ],
+      "retFields": []
+    },
+    "/api/skill/product/get-product": {
+      "module": "system-settings",
+      "id": "product_get",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/product-review/get": {
+      "module": "system-settings",
+      "id": "review_get",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/product-review/set": {
+      "module": "system-settings",
+      "id": "review_set",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/product/set-product": {
+      "module": "system-settings",
+      "id": "product_set",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/system-setting/task-get": {
+      "module": "system-settings",
+      "id": "task_get",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/system-setting/task-set": {
+      "module": "system-settings",
+      "id": "task_set",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/payment/cancel-payment-top": {
+      "module": "payment",
+      "id": "cancel-top",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/payment/get-payment-setting": {
+      "module": "payment",
+      "id": "info",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/payment/active-payment-list": {
+      "module": "payment",
+      "id": "active-list",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/payment/set-payment-top": {
+      "module": "payment",
+      "id": "set-top",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/payment/update-payment-status": {
+      "module": "payment",
+      "id": "update-status",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/payment/list": {
+      "module": "payment",
+      "id": "list",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/system-user/create-role": {
+      "module": "permission",
+      "id": "role-create",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/system-user/delete-role": {
+      "module": "permission",
+      "id": "role-delete",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/system-user/get-role-info": {
+      "module": "permission",
+      "id": "role-info",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/system-user/get-role-list": {
+      "module": "permission",
+      "id": "role-list",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/system-user/get-role-select-list": {
+      "module": "permission",
+      "id": "role-select-list",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/system-user/update-role": {
+      "module": "permission",
+      "id": "role-update",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/system-user/create-user": {
+      "module": "permission",
+      "id": "user-create",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/system-user/delete-user": {
+      "module": "permission",
+      "id": "user-delete",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/system-user/get-user-info": {
+      "module": "permission",
+      "id": "user-info",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/system-user/get-user-list": {
+      "module": "permission",
+      "id": "user-list",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/system-user/update-user-role": {
+      "module": "permission",
+      "id": "user-role",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/system-user/update-user-status": {
+      "module": "permission",
+      "id": "user-status",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/system-user/update-user": {
+      "module": "permission",
+      "id": "user-update",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/system-user/get-role-resource-tree": {
+      "module": "permission",
+      "id": "resource-tree",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/tax/change-base-tax-status": {
+      "module": "tax",
+      "id": "base-change-status",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/tax/get-base-tax-info": {
+      "module": "tax",
+      "id": "base-info",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/tax/get-base-tax-list": {
+      "module": "tax",
+      "id": "base-list",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/tax/save-base-tax": {
+      "module": "tax",
+      "id": "base-save",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/tax/get-custom-tax-country-taxs": {
+      "module": "tax",
+      "id": "custom-country-tax-list",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/tax/save-custom-tax-country-taxs": {
+      "module": "tax",
+      "id": "custom-country-tax-save",
+      "reqFields": [
+        "country_taxs[].type"
+      ],
+      "retFields": []
+    },
+    "/api/skill/tax/create-custom-tax": {
+      "module": "tax",
+      "id": "custom-create",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/tax/get-custom-tax-info": {
+      "module": "tax",
+      "id": "custom-info",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/tax/get-custom-tax-list": {
+      "module": "tax",
+      "id": "custom-list",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/tax/get-custom-tax-products": {
+      "module": "tax",
+      "id": "custom-product-list",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/tax/update-custom-tax-products": {
+      "module": "tax",
+      "id": "custom-product-update",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/tax/update-custom-tax": {
+      "module": "tax",
+      "id": "custom-update",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/shipping/change-shipping-status": {
+      "module": "shipping",
+      "id": "shipping-change-status",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/shipping/create-shipping": {
+      "module": "shipping",
+      "id": "shipping-create",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/shipping/delete-shipping": {
+      "module": "shipping",
+      "id": "shipping-delete",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/shipping/get-shipping-info": {
+      "module": "shipping",
+      "id": "shipping-info",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/shipping/get-shipping-selected-country-and-provinces": {
+      "module": "shipping",
+      "id": "zone-countries",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/shipping/shipping-create-zone": {
+      "module": "shipping",
+      "id": "zone-create",
+      "reqFields": [
+        "type"
+      ],
+      "retFields": []
+    },
+    "/api/skill/shipping/shipping-delete-zone": {
+      "module": "shipping",
+      "id": "zone-delete",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/shipping/get-shipping-zone-info": {
+      "module": "shipping",
+      "id": "zone-info",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/shipping/shipping-update-zone": {
+      "module": "shipping",
+      "id": "zone-update",
+      "reqFields": [
+        "type"
+      ],
+      "retFields": []
+    },
+    "/api/skill/shipping/get-shipping-list": {
+      "module": "shipping",
+      "id": "shipping-list",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/shipping/update-shipping": {
+      "module": "shipping",
+      "id": "shipping-update",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/theme-liquid/get-all-fonts": {
+      "module": "theme",
+      "id": "fonts",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/theme-liquid/delete-file": {
+      "module": "theme",
+      "id": "file-delete",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/theme-liquid/get-diy-navigation-add-sections": {
+      "module": "theme",
+      "id": "get-diy-navigation-add-sections",
+      "reqFields": [
+        "page_type"
+      ],
+      "retFields": []
+    },
+    "/api/skill/theme-liquid/get-file-content": {
+      "module": "theme",
+      "id": "file-content-get",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/theme-liquid/get-file-tree": {
+      "module": "theme",
+      "id": "file-tree",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/theme-liquid/get-liquid-html": {
+      "module": "theme",
+      "id": "get-liquid-html",
+      "reqFields": [
+        "page_type",
+        "type",
+        "type",
+        "settings"
+      ],
+      "retFields": []
+    },
+    "/api/skill/theme-liquid/get-page-type-select": {
+      "module": "theme",
+      "id": "get-page-type-select",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/theme-liquid/use-market-theme-diy": {
+      "module": "theme",
+      "id": "market-add-theme",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/theme-liquid/get-market-list": {
+      "module": "theme",
+      "id": "market-list",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/theme-liquid/get-page-content-diy-navigation-add-sections": {
+      "module": "theme",
+      "id": "get-page-content-diy-navigation-add-sections",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/theme-liquid/save-file-content": {
+      "module": "theme",
+      "id": "file-content-save",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/theme/center-add-theme-to-shop": {
+      "module": "theme",
+      "id": "center-add-shop",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/theme/get-theme-center-list": {
+      "module": "theme",
+      "id": "center-list",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/theme/copy-theme": {
+      "module": "theme",
+      "id": "shop-copy",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/theme/shop-delete-theme": {
+      "module": "theme",
+      "id": "shop-delete",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/theme/get-shop-theme-list": {
+      "module": "theme",
+      "id": "shop-list",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/theme/publish-theme": {
+      "module": "theme",
+      "id": "shop-publish",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/theme/rename-theme": {
+      "module": "theme",
+      "id": "shop-rename",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/theme/shop-add-theme": {
+      "module": "theme",
+      "id": "shop-add-theme",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/theme/get-addons-theme-list": {
+      "module": "theme",
+      "id": "system-list",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/redirect/create": {
+      "module": "url-redirect",
+      "id": "create",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/redirect/delete": {
+      "module": "url-redirect",
+      "id": "delete",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/redirect/info": {
+      "module": "url-redirect",
+      "id": "info",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/redirect/list": {
+      "module": "url-redirect",
+      "id": "list",
+      "reqFields": [
+        "type"
+      ],
+      "retFields": []
+    },
+    "/api/skill/redirect/types": {
+      "module": "url-redirect",
+      "id": "types",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/redirect/update": {
+      "module": "url-redirect",
+      "id": "update",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/geo/get-geo-status": {
+      "module": "geo",
+      "id": "get-geo-status",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/geo/enable-geo": {
+      "module": "geo",
+      "id": "enable-geo",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/geo/disable-geo": {
+      "module": "geo",
+      "id": "disable-geo",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/geo/product-list": {
+      "module": "geo",
+      "id": "product-list",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/geo/product-info": {
+      "module": "geo",
+      "id": "product-info",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/geo/product-save": {
+      "module": "geo",
+      "id": "product-save",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/geo/product-delete": {
+      "module": "geo",
+      "id": "product-delete",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/geo/collection-list": {
+      "module": "geo",
+      "id": "collection-list",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/geo/collection-info": {
+      "module": "geo",
+      "id": "collection-info",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/geo/collection-save": {
+      "module": "geo",
+      "id": "collection-save",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/geo/collection-delete": {
+      "module": "geo",
+      "id": "collection-delete",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/geo/page-list": {
+      "module": "geo",
+      "id": "page-list",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/geo/page-info": {
+      "module": "geo",
+      "id": "page-info",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/geo/page-save": {
+      "module": "geo",
+      "id": "page-save",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/geo/page-delete": {
+      "module": "geo",
+      "id": "page-delete",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/geo/blog-collection-list": {
+      "module": "geo",
+      "id": "blog-collection-list",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/geo/blog-collection-info": {
+      "module": "geo",
+      "id": "blog-collection-info",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/geo/blog-collection-save": {
+      "module": "geo",
+      "id": "blog-collection-save",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/geo/blog-collection-delete": {
+      "module": "geo",
+      "id": "blog-collection-delete",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/geo/article-list": {
+      "module": "geo",
+      "id": "article-list",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/geo/article-info": {
+      "module": "geo",
+      "id": "article-info",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/geo/article-save": {
+      "module": "geo",
+      "id": "article-save",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/geo/article-delete": {
+      "module": "geo",
+      "id": "article-delete",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/addons-securepay/site-secure-info": {
+      "module": "securepay",
+      "id": "site-secure-info",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/shopb2b/list": {
+      "module": "shopb2b",
+      "id": "list",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/shopb2b/info": {
+      "module": "shopb2b",
+      "id": "info",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/shopb2b/save": {
+      "module": "shopb2b",
+      "id": "save",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/shopb2b/change-status": {
+      "module": "shopb2b",
+      "id": "change-status",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/shopb2b/soft-delete": {
+      "module": "shopb2b",
+      "id": "soft-delete",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/shopb2b/recover": {
+      "module": "shopb2b",
+      "id": "recover",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/tax/delete-custom-tax": {
+      "module": "tax",
+      "id": "custom-delete",
+      "reqFields": [],
+      "retFields": []
+    },
+    "/api/skill/base/get-render-preview-token": {
+      "module": "shop-info",
+      "id": "render_preview_token",
+      "reqFields": [],
+      "retFields": []
+    }
+  }
+}

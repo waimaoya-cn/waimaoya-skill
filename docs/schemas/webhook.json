@@ -1,0 +1,218 @@
+{
+  "module": "webhook",
+  "label": "webhook",
+  "apis": [
+    {
+      "id": "delete",
+      "label": "webhook-订阅-删除",
+      "method": "POST",
+      "path": "/api/skill/addons-webhook/delete",
+      "note": "批量删除 webhook 订阅，通过 `ids` 数组指定要删除的订阅 ID 列表。",
+      "returns": "code, data, message",
+      "params": {
+        "ids": {
+          "type": "Array",
+          "required": true,
+          "note": "webhook 订阅 ID 数组，如 `[2]`、`[2, 25]`"
+        }
+      }
+    },
+    {
+      "id": "event-type-select-list",
+      "label": "webhook-订阅-事件类型下拉条",
+      "method": "GET",
+      "path": "/api/skill/addons-webhook/get-webhook-event-types",
+      "note": "获取 webhook 事件类型下拉条列表，供绑定事件类型时选择。",
+      "returns": "code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "generate-secret-key",
+      "label": "webhook-订阅-生成密钥",
+      "method": "POST",
+      "path": "/api/skill/addons-webhook/generate-secret-key",
+      "note": "为指定的 webhook 订阅生成密钥（secret_key），用于推送数据验签。",
+      "returns": "code, data, message",
+      "params": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "webhook 订阅 ID"
+        }
+      }
+    },
+    {
+      "id": "get",
+      "label": "webhook-获取配置",
+      "method": "GET",
+      "path": "/api/skill/addons-webhook/get",
+      "note": "获取 webhook 插件的配置信息（插件开关状态）。",
+      "returns": "code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "info",
+      "label": "webhook-订阅-详细",
+      "method": "GET",
+      "path": "/api/skill/addons-webhook/info",
+      "note": "根据 webhook 订阅 ID 获取单个 webhook 订阅的完整详情（含绑定的事件类型）。",
+      "returns": "code, data, message",
+      "params_query": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "webhook 订阅 ID"
+        }
+      }
+    },
+    {
+      "id": "list",
+      "label": "webhook-订阅-列表",
+      "method": "GET",
+      "path": "/api/skill/addons-webhook/list",
+      "note": "分页获取 webhook 订阅列表。",
+      "returns": "code, data, message",
+      "params_query": {
+        "pageNum": {
+          "type": "int",
+          "required": false,
+          "note": "页码，从 1 开始，默认 1"
+        },
+        "pageSize": {
+          "type": "int",
+          "required": false,
+          "note": "每页数量，默认 20"
+        }
+      }
+    },
+    {
+      "id": "log-info",
+      "label": "webhook-推送-日志详细",
+      "method": "GET",
+      "path": "/api/skill/addons-webhook/detail-info",
+      "note": "根据推送日志 ID 获取单个 webhook 推送日志的完整详情（含推送 logs）。",
+      "returns": "code, data, message",
+      "params_query": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "推送日志 ID"
+        }
+      }
+    },
+    {
+      "id": "log-list",
+      "label": "webhook-推送-日志列表",
+      "method": "GET",
+      "path": "/api/skill/addons-webhook/detail-list",
+      "note": "分页获取 webhook 推送日志列表，可按 webhook 订阅和事件类型筛选。",
+      "returns": "code, data, message",
+      "params_query": {
+        "pageNum": {
+          "type": "int",
+          "required": false,
+          "note": "页码，从 1 开始，默认 1"
+        },
+        "pageSize": {
+          "type": "int",
+          "required": false,
+          "note": "每页数量，默认 20"
+        },
+        "webhook_id": {
+          "type": "int",
+          "required": false,
+          "note": "webhook 订阅 ID，不传时返回全部 webhook 的推送日志"
+        },
+        "event_type": {
+          "type": "int",
+          "required": false,
+          "note": "事件类型 code（通过 [webhook-订阅-事件类型下拉条](docs/webhook/event-type-select-list.md) 获取）"
+        }
+      }
+    },
+    {
+      "id": "save",
+      "label": "webhook-订阅-保存",
+      "method": "POST",
+      "path": "/api/skill/addons-webhook/save",
+      "note": "新增或更新 webhook 订阅。携带 `id` 为更新已有订阅，不带 `id` 为新增订阅。",
+      "returns": "code, data, message",
+      "params": {
+        "id": {
+          "type": "int",
+          "required": false,
+          "note": "webhook 订阅 ID，**更新时必传**，新增时无需传递"
+        },
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "webhook 订阅状态：1开启，2关闭"
+        },
+        "is_auth": {
+          "type": "int",
+          "required": true,
+          "note": "webhook 推送是否验签：1开启，2关闭"
+        },
+        "url": {
+          "type": "string",
+          "required": true,
+          "note": "Webhook URL（接收推送的地址）"
+        },
+        "title": {
+          "type": "string",
+          "required": true,
+          "note": "事件名称"
+        },
+        "fail_max_count": {
+          "type": "int",
+          "required": true,
+          "note": "执行次数（webhook 发送失败后，继续重新发送次数）"
+        }
+      }
+    },
+    {
+      "id": "select-list",
+      "label": "webhook-订阅-下拉条列表",
+      "method": "GET",
+      "path": "/api/skill/addons-webhook/get-webhook-arr",
+      "note": "获取 webhook 订阅下拉条列表（用于页面下拉选择）。",
+      "returns": "code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "set",
+      "label": "webhook-保存配置",
+      "method": "POST",
+      "path": "/api/skill/addons-webhook/set",
+      "note": "保存 webhook 插件的配置信息（插件开关状态）。",
+      "returns": "code, data, message",
+      "params": {
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "插件开关状态：1开启，2关闭"
+        }
+      }
+    },
+    {
+      "id": "update-event-types",
+      "label": "webhook-订阅-更新事件类型",
+      "method": "POST",
+      "path": "/api/skill/addons-webhook/save-webhook-event-types",
+      "note": "更新 webhook 订阅绑定的事件类型。",
+      "returns": "code, data, message",
+      "params": {
+        "webhook_id": {
+          "type": "int",
+          "required": true,
+          "note": "webhook 订阅 ID"
+        },
+        "event_types": {
+          "type": "Array",
+          "required": true,
+          "note": "事件类型 code 数组（通过 [webhook-订阅-事件类型下拉条](docs/webhook/event-type-select-list.md) 获取）"
+        }
+      }
+    }
+  ]
+}

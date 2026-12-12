@@ -1,0 +1,360 @@
+{
+  "module": "customer",
+  "label": "客户管理",
+  "apis": [
+    {
+      "id": "list",
+      "label": "客户列表",
+      "method": "GET",
+      "path": "/api/skill/customer/get-customer-list",
+      "note": "全部选填。支持邮箱模糊搜索、国家/会员/时间/订单数量金额区间筛选。",
+      "params": {},
+      "params_query": {
+        "pageNum": {
+          "type": "int",
+          "required": false,
+          "note": "第几页，不填写则默认第 1 页"
+        },
+        "pageSize": {
+          "type": "int",
+          "required": false,
+          "note": "每页的数据个数，不填写则使用系统默认值"
+        },
+        "email": {
+          "type": "string",
+          "required": false,
+          "note": "客户邮箱，模糊搜索"
+        },
+        "customer_type": {
+          "type": "int",
+          "required": false,
+          "note": "客户类型。`1` = 订阅用户，`2` = 已购用户，`3` = 复购用户，`4` = 下载用户（下载 PDF 需留邮箱）"
+        },
+        "accepts_marketing": {
+          "type": "int",
+          "required": false,
+          "note": "邮件订阅状态。`1` = 接受营销邮件，`2` = 拒绝营销邮件"
+        },
+        "created_at_begin": {
+          "type": "string",
+          "required": false,
+          "note": "账号创建时间区间 - 开始（大于），如 `2026-05-01 00:00:00"
+        },
+        "created_at_end": {
+          "type": "string",
+          "required": false,
+          "note": "账号创建时间区间 - 结束（小于等于），如 `2026-05-25 23:59:59"
+        },
+        "phone": {
+          "type": "string",
+          "required": false,
+          "note": "客户手机号码"
+        },
+        "country_code": {
+          "type": "string",
+          "required": false,
+          "note": "客户国家简码（如 `US`、`CN`）"
+        },
+        "order_count_begin": {
+          "type": "int",
+          "required": false,
+          "note": "下单个数区间 - 开始（大于）"
+        },
+        "order_count_end": {
+          "type": "int",
+          "required": false,
+          "note": "下单个数区间 - 结束（小于等于）"
+        },
+        "order_amount_begin": {
+          "type": "float",
+          "required": false,
+          "note": "订单总额区间 - 开始金额（大于）"
+        },
+        "order_amount_end": {
+          "type": "float",
+          "required": false,
+          "note": "订单总额区间 - 结束金额（小于等于）"
+        },
+        "customervip_id": {
+          "type": "int",
+          "required": false,
+          "note": "会员等级 ID"
+        },
+        "payafteruse_status": {
+          "type": "int",
+          "required": false,
+          "note": "先用后付状态。`1` = 先用后付客户，`2` = 非先用后付客户"
+        }
+      },
+      "returns": "返回字段: code, message, data, total, pageSize, totalPage, list, id, shop_id, email, register_type, first_name"
+    },
+    {
+      "id": "info",
+      "label": "客户详情",
+      "method": "GET",
+      "path": "/api/skill/customer/get-customer-info",
+      "params": {},
+      "note": "返回比列表更多字段：accepts_marketing/verified_email/payafteruse/fist_loading_url等",
+      "params_query": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "客户 ID"
+        }
+      },
+      "returns": "返回字段: code, message, data, id, shop_id, email, register_type, first_name, last_name, status, created_at, updated_at"
+    },
+    {
+      "id": "create",
+      "label": "创建客户",
+      "method": "POST",
+      "path": "/api/skill/customer/create-customer",
+      "param_style": "json",
+      "params": {
+        "email": {
+          "type": "string",
+          "required": true,
+          "note": "客户邮箱"
+        },
+        "first_name": {
+          "type": "string",
+          "required": false,
+          "note": "名（不传时为空字符串）"
+        },
+        "last_name": {
+          "type": "string",
+          "required": false,
+          "note": "姓（不传时为空字符串）"
+        },
+        "phone": {
+          "type": "string",
+          "required": false,
+          "note": "手机号"
+        },
+        "accepts_marketing": {
+          "type": "int",
+          "required": false,
+          "note": "邮件订阅状态。`1` = 接受营销邮件，`2` = 拒绝营销邮件。默认 `2"
+        },
+        "note": {
+          "type": "string",
+          "required": false,
+          "note": "客户备注"
+        },
+        "customervip_id": {
+          "type": "int",
+          "required": false,
+          "note": "会员等级 ID，不传时默认为 `0`；会员等级 ID，不传时默认为 `0"
+        },
+        "payafteruse_status": {
+          "type": "int",
+          "required": false,
+          "note": "先用后付状态。`1` = 先用后付客户，`2` = 非先用后付客户"
+        },
+        "payafteruse_level": {
+          "type": "int",
+          "required": false,
+          "note": "先用后付额度等级"
+        }
+      },
+      "note": "后台创建的客户status为5。",
+      "returns": "[object Object]；返回字段: code, message, data, id, shop_id, email, first_name, last_name, status, note, phone, accepts_marketing",
+      "params_query": {}
+    },
+    {
+      "id": "update",
+      "label": "更新客户",
+      "method": "POST",
+      "path": "/api/skill/customer/update-customer",
+      "param_style": "json",
+      "params": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "客户 ID"
+        },
+        "first_name": {
+          "type": "string",
+          "required": false,
+          "note": "名"
+        },
+        "last_name": {
+          "type": "string",
+          "required": false,
+          "note": "姓"
+        },
+        "phone": {
+          "type": "string",
+          "required": false,
+          "note": "手机号"
+        },
+        "email": {
+          "type": "string",
+          "required": false,
+          "note": "客户邮箱（邮箱注册类型的客户不可修改；手机号注册类型的客户可修改）"
+        },
+        "accepts_marketing": {
+          "type": "int",
+          "required": false,
+          "note": "邮件订阅状态。`1` = 接受营销邮件，`2` = 拒绝营销邮件"
+        },
+        "note": {
+          "type": "string",
+          "required": false,
+          "note": "客户备注"
+        },
+        "customervip_id": {
+          "type": "int",
+          "required": false,
+          "note": "会员等级 ID。传空字符串 `\"\"` 表示不修改"
+        },
+        "payafteruse_status": {
+          "type": "int",
+          "required": false,
+          "note": "先用后付状态。`1` = 先用后付客户，`2` = 非先用后付客户"
+        },
+        "payafteruse_level": {
+          "type": "int",
+          "required": false,
+          "note": "先用后付额度等级"
+        }
+      },
+      "note": "email和status不可修改。只传需修改的字段。",
+      "params_query": {},
+      "returns": "返回字段: code, message, data, id, shop_id, email, first_name, last_name, note, phone, accepts_marketing, customervip_id"
+    },
+    {
+      "id": "delete",
+      "label": "删除客户",
+      "method": "POST",
+      "path": "/api/skill/customer/delete-customer",
+      "param_style": "json",
+      "danger": true,
+      "params": {
+        "ids": {
+          "type": "Array[int]",
+          "required": true,
+          "note": "要删除的客户 ID 数组"
+        }
+      },
+      "note": "不可恢复。不存在的ID不报错。",
+      "params_query": {},
+      "returns": "返回字段: code, message, data"
+    },
+    {
+      "id": "order_list",
+      "label": "客户订单列表",
+      "method": "GET",
+      "path": "/api/skill/customer/get-order-list",
+      "params": {},
+      "note": "返回订单摘要，不含明细和收货地址。",
+      "params_query": {
+        "customer_id": {
+          "type": "int",
+          "required": false,
+          "note": "客户 ID（不传时返回空列表）"
+        },
+        "pageNum": {
+          "type": "int",
+          "required": false,
+          "note": "第几页，不填写则默认第 1 页"
+        },
+        "pageSize": {
+          "type": "int",
+          "required": false,
+          "note": "每页的数据个数，不填写则使用系统默认值"
+        }
+      },
+      "returns": "返回字段: code, message, data, total, pageSize, totalPage, list, id, shop_id, order_number, items_count, created_at"
+    },
+    {
+      "id": "address_list",
+      "label": "客户收货地址列表",
+      "method": "GET",
+      "path": "/api/skill/customer/get-address-list",
+      "params": {},
+      "note": "返回该客户所有收货地址。",
+      "params_query": {
+        "customer_id": {
+          "type": "int",
+          "required": false,
+          "note": "客户 ID（不传时返回空数组）"
+        }
+      },
+      "returns": "返回字段: code, message, data, id, shop_id, customer_id, address_1, address_2, city, country_code, company, first_name"
+    },
+    {
+      "id": "contacts_list",
+      "label": "客户留言列表",
+      "method": "GET",
+      "path": "/api/skill/customer/get-contacts-list",
+      "params": {},
+      "note": "全部选填。status: 1未处理/2已处理。",
+      "params_query": {
+        "email": {
+          "type": "string",
+          "required": false,
+          "note": "客户邮箱"
+        },
+        "created_at_begin": {
+          "type": "string",
+          "required": false,
+          "note": "创建时间区间 - 开始，如 `2026-05-01 00:00:00"
+        },
+        "created_at_end": {
+          "type": "string",
+          "required": false,
+          "note": "创建时间区间 - 结束，如 `2026-05-25 23:59:59"
+        },
+        "pageNum": {
+          "type": "int",
+          "required": false,
+          "note": "第几页，不填写则默认第 1 页"
+        },
+        "pageSize": {
+          "type": "int",
+          "required": false,
+          "note": "每页的数据个数，不填写则使用系统默认值"
+        }
+      },
+      "returns": "返回字段: code, message, data, total, pageSize, totalPage, list, id, shop_id, name, telephone, email"
+    },
+    {
+      "id": "contacts_info",
+      "label": "客户留言详情",
+      "method": "GET",
+      "path": "/api/skill/customer/get-contacts-info",
+      "params": {},
+      "note": "返回info(留言内容)+client_details(浏览器/IP等)。",
+      "params_query": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "留言 ID"
+        }
+      },
+      "returns": "返回字段: code, message, data, info, client_details, id, shop_id, status, name, telephone, email, comment"
+    },
+    {
+      "id": "contacts_status",
+      "label": "更改留言状态",
+      "method": "POST",
+      "path": "/api/skill/customer/change-contacts-status",
+      "param_style": "json",
+      "params": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "留言 ID"
+        },
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "处理状态。`1` = 已处理（已读），`2` = 未处理（未读）；1已处理(已读)/2未处理(未读)"
+        }
+      },
+      "params_query": {},
+      "returns": "返回字段: code, message, data"
+    }
+  ]
+}

@@ -1,0 +1,5045 @@
+{
+ "autocurrency": {
+  "name": "访客国家货币弹窗",
+  "addons_type": 1,
+  "type": 1,
+  "description": "根据访客Ip，弹窗显示国家货币让用户确认",
+  "is_b2c": true,
+  "is_b2b": false,
+  "pages": [
+   {
+    "path": "/addons/autocurrency/setting",
+    "name": {
+     "text": "访客国家货币弹窗",
+     "lang_params": {
+      "en": "Visitor's country currency pop-up",
+      "tw": "訪客國家貨幣彈窗"
+     }
+    }
+   }
+  ]
+ },
+ "blockaccess": {
+  "name": "屏蔽国家访问",
+  "addons_type": 1,
+  "type": 1,
+  "description": "屏蔽某些国家的用户访问前台商城",
+  "is_b2c": true,
+  "is_b2b": true,
+  "pages": [
+   {
+    "path": "/addons/blockaccess/setting",
+    "name": {
+     "text": "屏蔽国家访问",
+     "lang_params": {
+      "en": "Blocking access to countries",
+      "tw": "屏蔽國家訪問"
+     }
+    }
+   }
+  ]
+ },
+ "blog": {
+  "name": "博客插件",
+  "addons_type": 1,
+  "type": 1,
+  "description": "博客系统插件",
+  "is_b2c": true,
+  "is_b2b": true,
+  "pages": [
+   {
+    "path": "/addons/blog/collection",
+    "name": {
+     "text": "博客专辑",
+     "lang_params": {
+      "en": "Blog Collection",
+      "tw": "博客專輯"
+     }
+    }
+   },
+   {
+    "path": "/addons/blog/collection/info",
+    "name": {
+     "text": "专辑信息",
+     "lang_params": {
+      "en": "Album Information",
+      "tw": "專輯訊息"
+     }
+    }
+   },
+   {
+    "path": "/addons/blog/collection/add",
+    "name": {
+     "text": "新建专辑",
+     "lang_params": {
+      "en": "New Album",
+      "tw": "新建專輯"
+     }
+    }
+   },
+   {
+    "path": "/addons/blog/article",
+    "name": {
+     "text": "博客文章",
+     "lang_params": {
+      "en": "Blog Article",
+      "tw": "博客文章"
+     }
+    }
+   },
+   {
+    "path": "/addons/blog/article/info",
+    "name": {
+     "text": "文章信息",
+     "lang_params": {
+      "en": "Article Information",
+      "tw": "文章訊息"
+     }
+    }
+   },
+   {
+    "path": "/addons/blog/article/add",
+    "name": {
+     "text": "文章信息",
+     "lang_params": {
+      "en": "Article Information",
+      "tw": "文章訊息"
+     }
+    }
+   }
+  ]
+ },
+ "cfsaas": {
+  "name": "CloudFlare SaaS",
+  "addons_type": 1,
+  "type": 1,
+  "description": "cloudflare saas模式，实现一个pro账号拖百个独立站，节省成本",
+  "is_b2c": true,
+  "is_b2b": true,
+  "pages": [
+   {
+    "path": "/addons/saas/config",
+    "name": {
+     "text": "基础配置",
+     "lang_params": {
+      "en": "Basic configuration",
+      "tw": "基礎配置"
+     }
+    }
+   }
+  ]
+ },
+ "countryredirect": {
+  "name": "顾客国家跳转",
+  "addons_type": 1,
+  "type": 1,
+  "description": "检测顾客的浏览器，IP国家，进而跳转到某个地址",
+  "is_b2c": true,
+  "is_b2b": true,
+  "pages": [
+   {
+    "path": "/addons/countryredirect",
+    "name": {
+     "text": "顾客国家跳转",
+     "lang_params": {
+      "en": "Customer country redirection",
+      "tw": "顧客國家跳轉"
+     }
+    }
+   }
+  ]
+ },
+ "customervip": {
+  "name": "会员等级",
+  "addons_type": 1,
+  "type": 1,
+  "description": "不同的会员等级，显示不同的商品价格",
+  "is_b2c": true,
+  "is_b2b": true,
+  "pages": [
+   {
+    "path": "/addons/customer-vip",
+    "name": {
+     "text": "自定义文件",
+     "lang_params": {
+      "en": "Custom file",
+      "tw": "自訂文件"
+     }
+    }
+   },
+   {
+    "path": "/addons/customer-vip-info",
+    "name": {
+     "text": "会员等级配置",
+     "lang_params": {
+      "en": "Membership level configuration",
+      "tw": "會員等級配置"
+     }
+    }
+   }
+  ]
+ },
+ "customfile": {
+  "name": "自定义文件",
+  "addons_type": 1,
+  "type": 1,
+  "description": "创建可以直接url访问的文件",
+  "is_b2c": true,
+  "is_b2b": true,
+  "pages": [
+   {
+    "path": "/addons/custom-file",
+    "name": {
+     "text": "自定义文件",
+     "lang_params": {
+      "en": "Custom file",
+      "tw": "自訂文件"
+     }
+    }
+   },
+   {
+    "path": "/addons/custom-file-edit",
+    "name": {
+     "text": "自定义文件",
+     "lang_params": {
+      "en": "Custom file",
+      "tw": "自訂文件"
+     }
+    }
+   }
+  ]
+ },
+ "fileupload": {
+  "name": "文件上传助手",
+  "addons_type": 1,
+  "type": 1,
+  "description": "文件上传助手",
+  "is_b2c": true,
+  "is_b2b": true,
+  "pages": [
+   {
+    "path": "/addons/fileupload/list",
+    "name": {
+     "text": "文件列表",
+     "lang_params": {
+      "en": "File List",
+      "tw": "文件列表"
+     }
+    }
+   }
+  ]
+ },
+ "gcookie": {
+  "name": "Cookie意见征求",
+  "addons_type": 1,
+  "type": 1,
+  "description": "前台商城google等使用cookie，征求用户意见的底部弹窗",
+  "is_b2c": true,
+  "is_b2b": true,
+  "pages": [
+   {
+    "path": "/addons/cookie/setting",
+    "name": {
+     "text": "Cookie意见征求",
+     "lang_params": {
+      "en": "Cookie Feedback",
+      "tw": "Cookie意見徵求"
+     }
+    }
+   }
+  ]
+ },
+ "generatesku": {
+  "name": "sku批量生成",
+  "addons_type": 1,
+  "type": 1,
+  "description": "批量生成商品的sku",
+  "is_b2c": true,
+  "is_b2b": true,
+  "pages": [
+   {
+    "path": "/addons/generatesku",
+    "name": {
+     "text": "SKU批量生成",
+     "lang_params": {
+      "en": "Batch SKU generation",
+      "tw": "SKU批量生成"
+     }
+    }
+   }
+  ]
+ },
+ "goseo": {
+  "name": "Google SEO结构化数据",
+  "addons_type": 1,
+  "type": 1,
+  "description": "Google SEO结构化数据",
+  "is_b2c": true,
+  "is_b2b": true,
+  "pages": [
+   {
+    "path": "/addons/google/seo",
+    "name": {
+     "text": "Google SEO",
+     "lang_params": {
+      "en": "",
+      "tw": ""
+     }
+    }
+   }
+  ]
+ },
+ "imagetowebp": {
+  "name": "图片格式转webp",
+  "addons_type": 1,
+  "type": 1,
+  "description": "上传png，jpg等格式图片，自动转换成体积更小的webp，支持商品图片批量转换webp格式",
+  "is_b2c": true,
+  "is_b2b": true,
+  "pages": [
+   {
+    "path": "/addons/imagetowebp/config",
+    "name": {
+     "text": "图片转webp",
+     "lang_params": {
+      "en": "Image converted to WebP",
+      "tw": "圖片轉webp"
+     }
+    }
+   },
+   {
+    "path": "/addons/imagetowebp/task",
+    "name": {
+     "text": "批量转换任务",
+     "lang_params": {
+      "en": "Batch conversion tasks",
+      "tw": "批次轉換任務"
+     }
+    }
+   }
+  ]
+ },
+ "imgdataclear": {
+  "name": "图片数据清除",
+  "addons_type": 1,
+  "type": 1,
+  "description": "将找不到图片文件的数据清除",
+  "is_b2c": true,
+  "is_b2b": true,
+  "pages": [
+   {
+    "path": "/addons/imgdataclear",
+    "name": {
+     "text": "图片数据批量清理",
+     "lang_params": {
+      "en": "Batch cleanup of image data",
+      "tw": "圖片資料批量清理"
+     }
+    }
+   }
+  ]
+ },
+ "insurance": {
+  "name": "订单保险",
+  "addons_type": 1,
+  "type": 1,
+  "description": "订单结账加入保险功能，额外赚取订单利润",
+  "is_b2c": true,
+  "is_b2b": false,
+  "pages": [
+   {
+    "path": "/addons/insurance",
+    "name": {
+     "text": "订单保险",
+     "lang_params": {
+      "en": "Order insurance",
+      "tw": "訂單保險"
+     }
+    }
+   }
+  ]
+ },
+ "japancheckout": {
+  "name": "日本订单结账页",
+  "addons_type": 1,
+  "type": 1,
+  "description": "针对日本国家用户习惯的订单结账页UI以及功能",
+  "is_b2c": true,
+  "is_b2b": false,
+  "pages": [
+   {
+    "path": "/addons/japancheckout/setting",
+    "name": {
+     "text": "日本订单结账页",
+     "lang_params": {
+      "en": "Japanese order checkout page",
+      "tw": "日本訂單結帳頁"
+     }
+    }
+   }
+  ]
+ },
+ "notice": {
+  "name": "消息通知",
+  "addons_type": 1,
+  "type": 1,
+  "description": "邮件等消息通知",
+  "is_b2c": true,
+  "is_b2b": true,
+  "pages": [
+   {
+    "path": "/addons/email/list",
+    "name": {
+     "text": "邮件模板",
+     "lang_params": {
+      "en": "Email template",
+      "tw": "郵件模板"
+     }
+    }
+   },
+   {
+    "path": "/addons/email/detail",
+    "name": {
+     "text": "模板详情",
+     "lang_params": {
+      "en": "Template Details",
+      "tw": "模板詳情"
+     }
+    }
+   },
+   {
+    "path": "/addons/email/setting",
+    "name": {
+     "text": "邮件设置",
+     "lang_params": {
+      "en": "Email settings",
+      "tw": "郵件設定"
+     }
+    }
+   },
+   {
+    "path": "/addons/sms/setting",
+    "name": {
+     "text": "短信设置",
+     "lang_params": {
+      "en": "SMS settings",
+      "tw": "簡訊設定"
+     }
+    }
+   }
+  ]
+ },
+ "openapi": {
+  "name": "开放 Api",
+  "addons_type": 1,
+  "type": 1,
+  "description": "开放 Api",
+  "is_b2c": true,
+  "is_b2b": true,
+  "pages": [
+   {
+    "path": "/addons/openapi/list",
+    "name": {
+     "text": "开放Api",
+     "lang_params": {
+      "en": "Open API",
+      "tw": "開放Api"
+     }
+    }
+   },
+   {
+    "path": "/addons/openapi/add-api",
+    "name": {
+     "text": "添加权限",
+     "lang_params": {
+      "en": "Add permissions",
+      "tw": "新增權限"
+     }
+    }
+   }
+  ]
+ },
+ "orderinvoice": {
+  "name": "订单发票invoice",
+  "addons_type": 1,
+  "type": 1,
+  "description": "已支付订单，生成pdf格式的invoice发票文件",
+  "is_b2c": true,
+  "is_b2b": false,
+  "pages": [
+   {
+    "path": "/addons/orderinvoice/config",
+    "name": {
+     "text": "基础配置",
+     "lang_params": {
+      "en": "Basic configuration",
+      "tw": "基礎配置"
+     }
+    }
+   },
+   {
+    "path": "/addons/orderinvoice/template",
+    "name": {
+     "text": "发票模板",
+     "lang_params": {
+      "en": "Invoice template",
+      "tw": "發票模板"
+     }
+    }
+   }
+  ]
+ },
+ "orderremark": {
+  "name": "订单结账备注",
+  "addons_type": 1,
+  "type": 1,
+  "description": "订单结账，填写备注，身份证，税号等",
+  "is_b2c": true,
+  "is_b2b": false,
+  "pages": [
+   {
+    "path": "/addons/orderremark/setting",
+    "name": {
+     "text": "基础设置",
+     "lang_params": {
+      "en": "Basic settings",
+      "tw": "基礎設定"
+     }
+    }
+   },
+   {
+    "path": "/addons/orderremark/list",
+    "name": {
+     "text": "备注配置列表",
+     "lang_params": {
+      "en": "Remarks Configuration List",
+      "tw": "備註配置列表"
+     }
+    }
+   },
+   {
+    "path": "/addons/orderremark/operate",
+    "name": {
+     "text": "订单备注配置",
+     "lang_params": {
+      "en": "Order Remarks Configuration",
+      "tw": "訂單備註配置"
+     }
+    }
+   }
+  ]
+ },
+ "proddescdiy": {
+  "name": "商品描述装修",
+  "addons_type": 1,
+  "type": 1,
+  "description": "类似于模版装修，商品描述支持装修卡片组装",
+  "is_b2c": true,
+  "is_b2b": true,
+  "pages": [
+   {
+    "path": "/addons/proddescdiy",
+    "name": {
+     "text": "商品描述装修",
+     "lang_params": {
+      "en": "Product Description Decoration",
+      "tw": "商品描述裝修"
+     }
+    }
+   }
+  ]
+ },
+ "prodfaq": {
+  "name": "商品常见问答",
+  "addons_type": 1,
+  "type": 1,
+  "description": "商品的常见问题解答",
+  "is_b2c": true,
+  "is_b2b": true,
+  "pages": [
+   {
+    "path": "/addons/prodfaq/setting",
+    "name": {
+     "text": "基础设置",
+     "lang_params": {
+      "en": "Basic",
+      "tw": "基礎設置"
+     }
+    }
+   },
+   {
+    "path": "/addons/prodfaq/list",
+    "name": {
+     "text": "常见问答列表",
+     "lang_params": {
+      "en": "Frequently Asked Questions List",
+      "tw": "常見問答列表"
+     }
+    }
+   },
+   {
+    "path": "/addons/prodfaq/info",
+    "name": {
+     "text": "配置方案",
+     "lang_params": {
+      "en": "Configuration Scheme",
+      "tw": "配置方案"
+     }
+    }
+   }
+  ]
+ },
+ "prodfavorite": {
+  "name": "商品收藏",
+  "addons_type": 1,
+  "type": 1,
+  "description": "对商品收藏， 支持多个收藏夹，支持游客收藏商品，支持收藏夹分享链接",
+  "is_b2c": true,
+  "is_b2b": true,
+  "pages": [
+   {
+    "path": "/addons/prodfavorite/config",
+    "name": {
+     "text": "基础配置",
+     "lang_params": {
+      "en": "Basic configuration",
+      "tw": "基礎配置"
+     }
+    }
+   },
+   {
+    "path": "/addons/prodfavorite/list",
+    "name": {
+     "text": "商品收藏排行",
+     "lang_params": {
+      "en": "Product Collection Ranking",
+      "tw": "商品收藏排行"
+     }
+    }
+   }
+  ]
+ },
+ "prodlabel": {
+  "name": "商品标签",
+  "addons_type": 1,
+  "type": 1,
+  "description": "在专辑商品列表，搜索页面显示商品标签",
+  "is_b2c": true,
+  "is_b2b": true,
+  "pages": [
+   {
+    "path": "/addons/prodlabel/list",
+    "name": {
+     "text": "角标列表",
+     "lang_params": {
+      "en": "Subscript list",
+      "tw": "角標列表"
+     }
+    }
+   },
+   {
+    "path": "/addons/prodlabel/operate",
+    "name": {
+     "text": "商品标签操作",
+     "lang_params": {
+      "en": "",
+      "tw": ""
+     }
+    }
+   },
+   {
+    "path": "/addons/prodlabel/task",
+    "name": {
+     "text": "批量设置",
+     "lang_params": {
+      "en": "Batch settings",
+      "tw": "大量設定"
+     }
+    }
+   }
+  ]
+ },
+ "prodlistattr": {
+  "name": "商品列表描述",
+  "addons_type": 1,
+  "type": 1,
+  "description": "商品的简短描述，列表形式展示在商品图片右侧",
+  "is_b2c": true,
+  "is_b2b": true,
+  "pages": [
+   {
+    "path": "/addons/prod-list-attr",
+    "name": {
+     "text": "商品列表描述",
+     "lang_params": {
+      "en": "Product List Description",
+      "tw": "商品列表描述"
+     }
+    }
+   }
+  ]
+ },
+ "prodtwoimage": {
+  "name": "商品移入换图",
+  "addons_type": 1,
+  "type": 1,
+  "description": "商品列表，鼠标移入图片切换另一张图片",
+  "is_b2c": true,
+  "is_b2b": true,
+  "pages": [
+   {
+    "path": "/addons/prodtwoimage",
+    "name": {
+     "text": "商品移入换图",
+     "lang_params": {
+      "en": "Product import and image change",
+      "tw": "商品移入換圖"
+     }
+    }
+   }
+  ]
+ },
+ "prodviewed": {
+  "name": "商品浏览记录",
+  "addons_type": 1,
+  "type": 1,
+  "description": "顾客浏览商品的历史记录",
+  "is_b2c": true,
+  "is_b2b": true,
+  "pages": [
+   {
+    "path": "/addons/prodviewed/setting",
+    "name": {
+     "text": "基础设置",
+     "lang_params": {
+      "en": "Basic",
+      "tw": "基礎設置"
+     }
+    }
+   }
+  ]
+ },
+ "scripttag": {
+  "name": "自定义代码",
+  "addons_type": 1,
+  "type": 1,
+  "description": "将html，script代码加入到商城的顶部和底部",
+  "is_b2c": true,
+  "is_b2b": true,
+  "pages": [
+   {
+    "path": "/addons/scripttag/list",
+    "name": {
+     "text": "自定义代码",
+     "lang_params": {
+      "en": "Custom code",
+      "tw": "自訂程式碼"
+     }
+    }
+   },
+   {
+    "path": "/addons/scripttag/info",
+    "name": {
+     "text": "代码详情",
+     "lang_params": {
+      "en": "Code details",
+      "tw": "代碼詳情"
+     }
+    }
+   }
+  ]
+ },
+ "sitemap": {
+  "name": "Sitemap",
+  "addons_type": 1,
+  "type": 1,
+  "description": "Google Sitemap 网站地图",
+  "is_b2c": true,
+  "is_b2b": true,
+  "pages": [
+   {
+    "path": "/addons/sitemap/task",
+    "name": {
+     "text": "生成sitemap",
+     "lang_params": {
+      "en": "Generate sitemap",
+      "tw": "生成sitemap"
+     }
+    }
+   }
+  ]
+ },
+ "siteseo": {
+  "name": "网站SEO",
+  "addons_type": 1,
+  "type": 1,
+  "description": "网站首页添加SEO信息",
+  "is_b2c": true,
+  "is_b2b": true,
+  "pages": [
+   {
+    "path": "/addons/seo/website",
+    "name": {
+     "text": "网站SEO",
+     "lang_params": {
+      "en": "Website SEO",
+      "tw": "網站SEO"
+     }
+    }
+   }
+  ]
+ },
+ "variantremark": {
+  "name": "规格属性说明",
+  "addons_type": 1,
+  "type": 1,
+  "description": "商品详情页，对商品规格属性进行详细说明",
+  "is_b2c": true,
+  "is_b2b": false,
+  "pages": [
+   {
+    "path": "/addons/variantremark/list",
+    "name": {
+     "text": "规格属性说明",
+     "lang_params": {
+      "en": "Specifications and attributes",
+      "tw": "規格屬性說明"
+     }
+    }
+   },
+   {
+    "path": "/addons/variantremark/info",
+    "name": {
+     "text": "属性说明信息",
+     "lang_params": {
+      "en": "Attribute description information",
+      "tw": "屬性說明訊息"
+     }
+    }
+   }
+  ]
+ },
+ "webhook": {
+  "name": "Webhook",
+  "addons_type": 1,
+  "type": 1,
+  "description": "Webhook网络钩子",
+  "is_b2c": true,
+  "is_b2b": false,
+  "pages": [
+   {
+    "path": "/addons/webhook/setting",
+    "name": {
+     "text": "基础设置",
+     "lang_params": {
+      "en": "Basic",
+      "tw": "基礎設置"
+     }
+    }
+   },
+   {
+    "path": "/addons/webhook/list",
+    "name": {
+     "text": "webhook订阅",
+     "lang_params": {
+      "en": "webhook subscription",
+      "tw": "webhook訂閱"
+     }
+    }
+   },
+   {
+    "path": "/addons/webhook/info",
+    "name": {
+     "text": "订阅详情",
+     "lang_params": {
+      "en": "Subscription Details",
+      "tw": "訂閱詳情"
+     }
+    }
+   },
+   {
+    "path": "/addons/webhook/detail",
+    "name": "网络钩子"
+   },
+   {
+    "path": "/addons/webhook/push",
+    "name": {
+     "text": "Webhook推送",
+     "lang_params": {
+      "en": "Webhook push",
+      "tw": "Webhook推播"
+     }
+    }
+   },
+   {
+    "path": "/addons/webhook/push-info",
+    "name": {
+     "text": "推送详情",
+     "lang_params": {
+      "en": "Push details",
+      "tw": "推送詳情"
+     }
+    }
+   }
+  ]
+ },
+ "aliylbbrecommend": {
+  "name": "1688商品推荐",
+  "addons_type": 1,
+  "type": 2,
+  "description": "在商品详情页，商品专辑页面，进行1688相关商品的推荐（通过商品的副标题或标题）",
+  "is_b2c": true,
+  "is_b2b": true,
+  "pages": [
+   {
+    "path": "/addons/ali-recommend",
+    "name": {
+     "text": "1688商品推荐",
+     "lang_params": {
+      "en": "1688 Product Recommendations",
+      "tw": "1688商品推薦"
+     }
+    }
+   }
+  ]
+ },
+ "aliylbbsearch": {
+  "name": "1688Api搜索",
+  "addons_type": 1,
+  "type": 2,
+  "description": "前台商城使用1688Api搜索，自动同步创建商品",
+  "is_b2c": true,
+  "is_b2b": true,
+  "pages": [
+   {
+    "path": "/addons/ali-search",
+    "name": {
+     "text": "1688Api搜索",
+     "lang_params": {
+      "en": "1688 API Search",
+      "tw": "1688Api搜索"
+     }
+    }
+   }
+  ]
+ },
+ "atmosphere": {
+  "name": "节日装扮",
+  "addons_type": 1,
+  "type": 2,
+  "description": "圣诞节等节日，加入节日装扮元素，显示在首页等页面，烘托节日气氛",
+  "is_b2c": true,
+  "is_b2b": true,
+  "pages": [
+   {
+    "path": "/addons/atmosphere/list",
+    "name": {
+     "text": "装扮配置列表",
+     "lang_params": {
+      "en": "Outfit Configuration List",
+      "tw": "裝扮配置列表"
+     }
+    }
+   },
+   {
+    "path": "/addons/atmosphere/info",
+    "name": {
+     "text": "配置方案",
+     "lang_params": {
+      "en": "Configuration Scheme",
+      "tw": "配置方案"
+     }
+    }
+   }
+  ]
+ },
+ "autoaddress": {
+  "name": "地址信息自动补全",
+  "addons_type": 1,
+  "type": 2,
+  "description": "订单结账，地址信息自动补全",
+  "is_b2c": true,
+  "is_b2b": false,
+  "pages": [
+   {
+    "path": "/addons/autoAddress",
+    "name": {
+     "text": "自动补全",
+     "lang_params": {
+      "en": "Auto-completion",
+      "tw": "自動補全"
+     }
+    }
+   }
+  ]
+ },
+ "b2binquiresheet": {
+  "name": "B2B询价表",
+  "addons_type": 1,
+  "type": 2,
+  "description": "对多个商品同时询价",
+  "is_b2c": false,
+  "is_b2b": true,
+  "pages": [
+   {
+    "path": "/addons/inquire-sheet/config",
+    "name": {
+     "text": "B2B询盘表",
+     "lang_params": {
+      "en": "B2B Inquiry Form",
+      "tw": "B2B詢價表"
+     }
+    }
+   }
+  ]
+ },
+ "b2cinquire": {
+  "name": "商品在线询盘",
+  "addons_type": 1,
+  "type": 2,
+  "description": "商品页面发起询盘，类似于B2B的询盘",
+  "is_b2c": true,
+  "is_b2b": false,
+  "pages": [
+   {
+    "path": "/addons/inquire/config",
+    "name": {
+     "text": "询盘设置",
+     "lang_params": {
+      "en": "Inquiry settings",
+      "tw": "詢盤設定"
+     }
+    }
+   },
+   {
+    "path": "/addons/inquire/list",
+    "name": {
+     "text": "询盘列表",
+     "lang_params": {
+      "en": "Inquiry list",
+      "tw": "詢價列表"
+     }
+    }
+   },
+   {
+    "path": "/addons/inquire/detail",
+    "name": {
+     "text": "询盘详情",
+     "lang_params": {
+      "en": "Inquiry Details",
+      "tw": "詢盤詳情"
+     }
+    }
+   },
+   {
+    "path": "/addons/inquire/recyclebin",
+    "name": {
+     "text": "回收站",
+     "lang_params": {
+      "en": "Recycling Station",
+      "tw": "回收站"
+     }
+    }
+   }
+  ]
+ },
+ "barrage": {
+  "name": "商品购买弹幕",
+  "addons_type": 1,
+  "type": 2,
+  "description": "商品详情页，显示商品购买记录的弹幕，营造热销的气氛",
+  "is_b2c": true,
+  "is_b2b": false,
+  "pages": [
+   {
+    "path": "/addons/barrage/config",
+    "name": {
+     "text": "基础设置",
+     "lang_params": {
+      "en": "Basic",
+      "tw": "基礎設置"
+     }
+    }
+   }
+  ]
+ },
+ "blockprice": {
+  "name": "屏蔽价格",
+  "addons_type": 1,
+  "type": 2,
+  "description": "不显示商品价格，或者登录账号后才显示商品价格",
+  "is_b2c": true,
+  "is_b2b": false,
+  "pages": [
+   {
+    "path": "/addons/blockprice/config",
+    "name": {
+     "text": "商品价格屏蔽",
+     "lang_params": {
+      "en": "Product price shielding",
+      "tw": "商品價格屏蔽"
+     }
+    }
+   }
+  ]
+ },
+ "cartlimit": {
+  "name": "商品加购限制",
+  "addons_type": 1,
+  "type": 2,
+  "description": "设置商品加入购物车的最小个数，以及购物车生成订单的最低金额",
+  "is_b2c": true,
+  "is_b2b": false,
+  "pages": [
+   {
+    "path": "/addons/cartlimit/config",
+    "name": {
+     "text": "基础配置",
+     "lang_params": {
+      "en": "Basic configuration",
+      "tw": "基礎配置"
+     }
+    }
+   }
+  ]
+ },
+ "cloudstorage": {
+  "name": "云图片存储",
+  "addons_type": 1,
+  "type": 2,
+  "description": "阿里云，七牛云等OSS存储图片",
+  "is_b2c": true,
+  "is_b2b": true,
+  "pages": [
+   {
+    "path": "/addons/cloudstorage/setting",
+    "name": {
+     "text": "云存储配置",
+     "lang_params": {
+      "en": "Cloud storage configuration",
+      "tw": "雲端儲存配置"
+     }
+    }
+   },
+   {
+    "path": "/addons/cloudstorage/task",
+    "name": {
+     "text": "批量同步",
+     "lang_params": {
+      "en": "Batch synchronization",
+      "tw": "批量同步"
+     }
+    }
+   },
+   {
+    "path": "/addons/cloudstorage/resize",
+    "name": {
+     "text": "S3图片缩略图",
+     "lang_params": {
+      "en": "S3 image thumbnail",
+      "tw": "S3圖片縮圖"
+     }
+    }
+   }
+  ]
+ },
+ "colladvertise": {
+  "name": "专辑商品广告",
+  "addons_type": 1,
+  "type": 2,
+  "description": "在专辑页面，在商品列表中嵌入自定义的广告内容",
+  "is_b2c": true,
+  "is_b2b": false,
+  "pages": [
+   {
+    "path": "/addons/colladvertise/list",
+    "name": {
+     "text": "专辑广告列表",
+     "lang_params": {
+      "en": "Album Ad List",
+      "tw": "專輯廣告列表"
+     }
+    }
+   },
+   {
+    "path": "/addons/colladvertise/info",
+    "name": {
+     "text": "专辑广告方案",
+     "lang_params": {
+      "en": "Album Advertising Plan",
+      "tw": "專輯廣告方案"
+     }
+    }
+   }
+  ]
+ },
+ "collsort": {
+  "name": "专辑商品动态排序",
+  "addons_type": 1,
+  "type": 2,
+  "description": "通过在专辑url中加入showspu参数，进而决定将那几个商品置顶",
+  "is_b2c": true,
+  "is_b2b": false,
+  "pages": [
+   {
+    "path": "/addons/collsort/setting",
+    "name": {
+     "text": "基础配置",
+     "lang_params": {
+      "en": "Basic configuration",
+      "tw": "基礎配置"
+     }
+    }
+   }
+  ]
+ },
+ "collvariantimage": {
+  "name": "专辑商品规格图",
+  "addons_type": 1,
+  "type": 2,
+  "description": "专辑商品列表页面，显示变体图，以及通过变体图切换商品主图",
+  "is_b2c": true,
+  "is_b2b": true,
+  "pages": [
+   {
+    "path": "/addons/collvariantimage/config",
+    "name": {
+     "text": "基础配置",
+     "lang_params": {
+      "en": "Basic configuration",
+      "tw": "基礎配置"
+     }
+    }
+   }
+  ]
+ },
+ "colorcard": {
+  "name": "商品属性色卡",
+  "addons_type": 1,
+  "type": 2,
+  "description": "商品详情页，商品规格属性子项以色卡的形式显示，同时也支持商品自定义属性的文字选项类型",
+  "is_b2c": true,
+  "is_b2b": false,
+  "pages": [
+   {
+    "path": "/addons/colorcard/config",
+    "name": {
+     "text": "商品属性色卡",
+     "lang_params": {
+      "en": "Product Attribute Color Chart",
+      "tw": "商品屬性色卡"
+     }
+    }
+   },
+   {
+    "path": "/addons/colorcard/list",
+    "name": {
+     "text": "属性色卡列表",
+     "lang_params": {
+      "en": "Attribute color chart list",
+      "tw": "屬性色卡列表"
+     }
+    }
+   },
+   {
+    "path": "/addons/colorcard/info",
+    "name": {
+     "text": "属性色卡信息",
+     "lang_params": {
+      "en": "Attribute color card information",
+      "tw": "屬性色卡資訊"
+     }
+    }
+   }
+  ]
+ },
+ "contactsform": {
+  "name": " Contacts自定义表单",
+  "addons_type": 1,
+  "type": 2,
+  "description": "前台商城contacts页面，自定义表单里面的属性，支持输入框，下拉条，文本框，上传文件等多种",
+  "is_b2c": true,
+  "is_b2b": true,
+  "pages": [
+   {
+    "path": "/addons/contactsform/config",
+    "name": {
+     "text": "基础设置",
+     "lang_params": {
+      "en": "Basic",
+      "tw": "基礎設置"
+     }
+    }
+   },
+   {
+    "path": "/addons/contactsform/list",
+    "name": {
+     "text": "表单列表",
+     "lang_params": {
+      "en": "Form List",
+      "tw": "表單列表"
+     }
+    }
+   },
+   {
+    "path": "/addons/contactsform/info",
+    "name": {
+     "text": "表单配置",
+     "lang_params": {
+      "en": "Form configuration",
+      "tw": "表單配置"
+     }
+    }
+   }
+  ]
+ },
+ "currency": {
+  "name": "多货币",
+  "addons_type": 1,
+  "type": 2,
+  "description": "多货币插件",
+  "is_b2c": true,
+  "is_b2b": true,
+  "pages": [
+   {
+    "path": "/addons/currency",
+    "name": {
+     "text": "多货币",
+     "lang_params": {
+      "en": "Multi-currency",
+      "tw": "多貨幣"
+     }
+    }
+   }
+  ]
+ },
+ "emailrecall": {
+  "name": "订单强化召回",
+  "addons_type": 1,
+  "type": 2,
+  "description": "未支付订单，通过强化的邮件发送逻辑，提高转化率",
+  "is_b2c": true,
+  "is_b2b": false,
+  "pages": [
+   {
+    "path": "/addons/emailrecall/config",
+    "name": {
+     "text": "基础设置",
+     "lang_params": {
+      "en": "Basic",
+      "tw": "基礎設置"
+     }
+    }
+   },
+   {
+    "path": "/addons/emailrecall/activities-list",
+    "name": {
+     "text": "营销活动",
+     "lang_params": {
+      "en": "Marketing campaign",
+      "tw": "行銷活動"
+     }
+    }
+   },
+   {
+    "path": "/addons/emailrecall/activities-info",
+    "name": {
+     "text": "营销活动",
+     "lang_params": {
+      "en": "Marketing campaign",
+      "tw": "行銷活動"
+     }
+    }
+   },
+   {
+    "path": "/addons/emailrecall/message-list",
+    "name": {
+     "text": "消息模板",
+     "lang_params": {
+      "en": "Message Template",
+      "tw": "訊息模板"
+     }
+    }
+   },
+   {
+    "path": "/addons/emailrecall/message-info",
+    "name": {
+     "text": "配置方案",
+     "lang_params": {
+      "en": "Configuration Scheme",
+      "tw": "配置方案"
+     }
+    }
+   },
+   {
+    "path": "/addons/emailrecall/order-activity-list",
+    "name": {
+     "text": "营销订单",
+     "lang_params": {
+      "en": "Marketing orders",
+      "tw": "行銷訂單"
+     }
+    }
+   },
+   {
+    "path": "/addons/emailrecall/order-activity-info",
+    "name": {
+     "text": "营销订单详情",
+     "lang_params": {
+      "en": "Marketing order details",
+      "tw": "行銷訂單詳情"
+     }
+    }
+   }
+  ]
+ },
+ "fblogin": {
+  "name": "Facebook登录",
+  "addons_type": 1,
+  "type": 2,
+  "description": "用户通过Facebook快捷登录账号",
+  "is_b2c": true,
+  "is_b2b": true,
+  "pages": [
+   {
+    "path": "/addons/facebook/login",
+    "name": {
+     "text": "Facebook登录",
+     "lang_params": {
+      "en": "Facebook Login",
+      "tw": "Facebook登入"
+     }
+    }
+   }
+  ]
+ },
+ "fixedcart": {
+  "name": "购物车悬浮栏",
+  "addons_type": 1,
+  "type": 2,
+  "description": "商品详情页，加入购物车栏在底部悬浮",
+  "is_b2c": true,
+  "is_b2b": false,
+  "pages": [
+   {
+    "path": "/addons/fixedcart/setting",
+    "name": {
+     "text": "购物车悬浮栏",
+     "lang_params": {
+      "en": "Floating shopping cart bar",
+      "tw": "購物車懸浮欄"
+     }
+    }
+   }
+  ]
+ },
+ "googlelogin": {
+  "name": "Google登录",
+  "addons_type": 1,
+  "type": 2,
+  "description": "用户通过Google快捷登录账号",
+  "is_b2c": true,
+  "is_b2b": true,
+  "pages": [
+   {
+    "path": "/addons/google/login",
+    "name": {
+     "text": "Google登录",
+     "lang_params": {
+      "en": "Google Login",
+      "tw": "Google登入"
+     }
+    }
+   }
+  ]
+ },
+ "groupbuy": {
+  "name": "商品组合购买",
+  "addons_type": 1,
+  "type": 2,
+  "description": "一次将多个商品同时加入购物车，进行组合整体购买",
+  "is_b2c": true,
+  "is_b2b": false,
+  "pages": [
+   {
+    "path": "/addons/groupbuy/list",
+    "name": {
+     "text": "搭配方案列表",
+     "lang_params": {
+      "en": "List of matching options",
+      "tw": "搭配方案列表"
+     }
+    }
+   },
+   {
+    "path": "/addons/groupbuy/info",
+    "name": {
+     "text": "搭配方案",
+     "lang_params": {
+      "en": "Matching scheme",
+      "tw": "搭配方案"
+     }
+    }
+   }
+  ]
+ },
+ "ipcloak": {
+  "name": "同域双库斗篷",
+  "addons_type": 1,
+  "type": 2,
+  "description": "同域双库Ip斗篷，特定访问入口防三方钓鱼",
+  "is_b2c": true,
+  "is_b2b": true,
+  "pages": [
+   {
+    "path": "/addons/ipcloak",
+    "name": {
+     "text": "基础设置",
+     "lang_params": {
+      "en": "Basic",
+      "tw": "基礎設置"
+     }
+    }
+   },
+   {
+    "path": "/addons/ipcloak/manage",
+    "name": {
+     "text": "斗篷配置",
+     "lang_params": {
+      "en": "Cloak Configuration",
+      "tw": "斗篷配置"
+     }
+    }
+   },
+   {
+    "path": "/addons/ipcloak/param",
+    "name": {
+     "text": "广告参数",
+     "lang_params": {
+      "en": "Ad parameters",
+      "tw": "廣告參數"
+     }
+    }
+   },
+   {
+    "path": "/addons/ipcloak/param-info",
+    "name": {
+     "text": "参数详情",
+     "lang_params": {
+      "en": "Parameter details",
+      "tw": "參數詳情"
+     }
+    }
+   }
+  ]
+ },
+ "judge": {
+  "name": "Judge评论",
+  "addons_type": 1,
+  "type": 2,
+  "description": "Judge评论对接",
+  "is_b2c": true,
+  "is_b2b": false
+ },
+ "language": {
+  "name": "多语言插件",
+  "addons_type": 1,
+  "type": 2,
+  "description": "多语言插件",
+  "is_b2c": true,
+  "is_b2b": true,
+  "pages": [
+   {
+    "path": "/addons/language",
+    "name": {
+     "text": "多语言配置",
+     "lang_params": {
+      "en": "Multilingual configuration",
+      "tw": "多語言配置"
+     }
+    }
+   },
+   {
+    "path": "/addons/language/product",
+    "name": {
+     "text": "商品列表",
+     "lang_params": {
+      "en": "Product List",
+      "tw": "商品列表"
+     }
+    }
+   },
+   {
+    "path": "/addons/language/product/translate",
+    "name": {
+     "text": "商品列表",
+     "lang_params": {
+      "en": "Product List",
+      "tw": "商品列表"
+     }
+    }
+   },
+   {
+    "path": "/addons/language/variant",
+    "name": {
+     "text": "商品变体",
+     "lang_params": {
+      "en": "Product Variations",
+      "tw": "商品變體"
+     }
+    }
+   },
+   {
+    "path": "/addons/language/product/type",
+    "name": {
+     "text": "商品类型",
+     "lang_params": {
+      "en": "Product Type",
+      "tw": "商品類型"
+     }
+    }
+   },
+   {
+    "path": "/addons/language/collection",
+    "name": {
+     "text": "商品专辑",
+     "lang_params": {
+      "en": "Collections",
+      "tw": "商品專輯"
+     }
+    }
+   },
+   {
+    "path": "/addons/language/collection/translate",
+    "name": {
+     "text": "专辑翻译",
+     "lang_params": {
+      "en": "Album Translation",
+      "tw": "專輯翻譯"
+     }
+    }
+   },
+   {
+    "path": "/addons/language/blog-article",
+    "name": {
+     "text": "博客文章",
+     "lang_params": {
+      "en": "Blog Article",
+      "tw": "博客文章"
+     }
+    }
+   },
+   {
+    "path": "/addons/language/blog-article/translate",
+    "name": {
+     "text": "文章翻译",
+     "lang_params": {
+      "en": "Article translation",
+      "tw": "文章翻譯"
+     }
+    }
+   },
+   {
+    "path": "/addons/language/blog-collection",
+    "name": {
+     "text": "博客专辑",
+     "lang_params": {
+      "en": "Blog Collection",
+      "tw": "博客專輯"
+     }
+    }
+   },
+   {
+    "path": "/addons/language/blog-collection/translate",
+    "name": {
+     "text": "专辑翻译",
+     "lang_params": {
+      "en": "Album Translation",
+      "tw": "專輯翻譯"
+     }
+    }
+   },
+   {
+    "path": "/addons/language/page",
+    "name": {
+     "text": "自定义页面",
+     "lang_params": {
+      "en": "Custom Pages",
+      "tw": "自定義頁面"
+     }
+    }
+   },
+   {
+    "path": "/addons/language/page/translate",
+    "name": {
+     "text": "自定义页翻译",
+     "lang_params": {
+      "en": "Custom page translation",
+      "tw": "自訂頁翻譯"
+     }
+    }
+   },
+   {
+    "path": "/addons/language/menu-item",
+    "name": {
+     "text": "菜单列表",
+     "lang_params": {
+      "en": "Menu List",
+      "tw": "選單列表"
+     }
+    }
+   },
+   {
+    "path": "/addons/language/menu-item/info",
+    "name": {
+     "text": "菜单目录结构",
+     "lang_params": {
+      "en": "Menu directory structure",
+      "tw": "選單目錄結構"
+     }
+    }
+   },
+   {
+    "path": "/addons/language/menu-item/translate",
+    "name": {
+     "text": "菜单翻译",
+     "lang_params": {
+      "en": "Menu Translation",
+      "tw": "選單翻譯"
+     }
+    }
+   },
+   {
+    "path": "/addons/language/seo",
+    "name": {
+     "text": "SEO翻译（首页）",
+     "lang_params": {
+      "en": "SEO Translation (Homepage)",
+      "tw": "SEO翻譯（首頁）"
+     }
+    }
+   },
+   {
+    "path": "/addons/language/translate",
+    "name": {
+     "text": "翻译Api配置",
+     "lang_params": {
+      "en": "Translation API Configuration",
+      "tw": "翻譯Api配置"
+     }
+    }
+   },
+   {
+    "path": "/addons/language/batch",
+    "name": {
+     "text": "批量翻译",
+     "lang_params": {
+      "en": "Batch translation",
+      "tw": "大量翻譯"
+     }
+    }
+   }
+  ]
+ },
+ "livechat": {
+  "name": "在线聊天",
+  "addons_type": 1,
+  "type": 2,
+  "description": "在线聊天",
+  "is_b2c": true,
+  "is_b2b": true,
+  "pages": [
+   {
+    "path": "/addons/livechat",
+    "name": {
+     "text": "在线聊天",
+     "lang_params": {
+      "en": "Online chat",
+      "tw": "線上聊天"
+     }
+    }
+   }
+  ]
+ },
+ "notifications": {
+  "name": "浏览器桌面通知",
+  "addons_type": 1,
+  "type": 2,
+  "description": "推送商品数据，在pc，手机浏览器显示消息",
+  "is_b2c": true,
+  "is_b2b": true,
+  "pages": [
+   {
+    "path": "/addons/notifications/config",
+    "name": {
+     "text": "通知设置",
+     "lang_params": {
+      "en": "Notification settings",
+      "tw": "通知設定"
+     }
+    }
+   },
+   {
+    "path": "/addons/notifications/list",
+    "name": {
+     "text": "webhook订阅",
+     "lang_params": {
+      "en": "webhook subscription",
+      "tw": "webhook訂閱"
+     }
+    }
+   },
+   {
+    "path": "/addons/notifications/details",
+    "name": {
+     "text": "订阅详情",
+     "lang_params": {
+      "en": "Subscription Details",
+      "tw": "訂閱詳情"
+     }
+    }
+   },
+   {
+    "path": "/addons/notifications/task-list",
+    "name": {
+     "text": "任务列表",
+     "lang_params": {
+      "en": "Task List",
+      "tw": "任務清單"
+     }
+    }
+   },
+   {
+    "path": "/addons/notifications/task-details",
+    "name": {
+     "text": "任务详情",
+     "lang_params": {
+      "en": "Task Details",
+      "tw": "任務詳情"
+     }
+    }
+   },
+   {
+    "path": "/addons/notifications/add-task",
+    "name": {
+     "text": "添加任务",
+     "lang_params": {
+      "en": "Add task",
+      "tw": "新增任務"
+     }
+    }
+   }
+  ]
+ },
+ "ordertips": {
+  "name": "订单小费",
+  "addons_type": 1,
+  "type": 2,
+  "description": "订单中添加小费功能，顾客根据需要给与额外的订单小费",
+  "is_b2c": true,
+  "is_b2b": false,
+  "pages": [
+   {
+    "path": "/addons/ordertips/config",
+    "name": {
+     "text": "订单小费",
+     "lang_params": {
+      "en": "Order tip",
+      "tw": "訂單小費"
+     }
+    }
+   }
+  ]
+ },
+ "plc": {
+  "name": "偏移量PLC",
+  "addons_type": 1,
+  "type": 2,
+  "description": "提前通过脚本计算前台商城的高度，进而解决浏览器偏移量PLC问题，提高客户体验以及google网站评分",
+  "is_b2c": true,
+  "is_b2b": true,
+  "pages": [
+   {
+    "path": "/addons/plc/config",
+    "name": {
+     "text": "基础配置",
+     "lang_params": {
+      "en": "Basic configuration",
+      "tw": "基礎配置"
+     }
+    }
+   },
+   {
+    "path": "/addons/plc/computed",
+    "name": {
+     "text": "偏移量计算",
+     "lang_params": {
+      "en": "Offset calculation",
+      "tw": "偏移量計算"
+     }
+    }
+   },
+   {
+    "path": "/addons/plc/list",
+    "name": {
+     "text": "PLC列表",
+     "lang_params": {
+      "en": "PLC List",
+      "tw": "PLC列表"
+     }
+    }
+   },
+   {
+    "path": "/addons/plc/info",
+    "name": {
+     "text": "偏移量PLC",
+     "lang_params": {
+      "en": "Offset PLC",
+      "tw": "偏移量PLC"
+     }
+    }
+   }
+  ]
+ },
+ "popup": {
+  "name": "弹窗公告",
+  "addons_type": 1,
+  "type": 2,
+  "description": "顾客进入商城弹出订阅，优惠券等活动公告",
+  "is_b2c": true,
+  "is_b2b": false,
+  "pages": [
+   {
+    "path": "/addons/popup/list",
+    "name": {
+     "text": "公告弹窗",
+     "lang_params": {
+      "en": "Announcement pop-up",
+      "tw": "公告彈窗"
+     }
+    }
+   },
+   {
+    "path": "/addons/popup/operation",
+    "name": {
+     "text": "操作",
+     "lang_params": {
+      "en": "operate",
+      "tw": "操作"
+     }
+    }
+   }
+  ]
+ },
+ "prodattr": {
+  "name": "商品附加属性",
+  "addons_type": 1,
+  "type": 2,
+  "description": "对商品增加更多的描述性属性",
+  "is_b2c": true,
+  "is_b2b": true,
+  "pages": [
+   {
+    "path": "/addons/prodattr/config",
+    "name": {
+     "text": "基础设置",
+     "lang_params": {
+      "en": "Basic",
+      "tw": "基礎設置"
+     }
+    }
+   },
+   {
+    "path": "/addons/prodattr/list",
+    "name": {
+     "text": "属性列表",
+     "lang_params": {
+      "en": "Attribute List",
+      "tw": "屬性列表"
+     }
+    }
+   },
+   {
+    "path": "/addons/prodattr/info",
+    "name": {
+     "text": "商品属性",
+     "lang_params": {
+      "en": "Product Attributes",
+      "tw": "商品屬性"
+     }
+    }
+   },
+   {
+    "path": "/addons/prodattr/task",
+    "name": {
+     "text": "批量设置",
+     "lang_params": {
+      "en": "Batch settings",
+      "tw": "大量設定"
+     }
+    }
+   }
+  ]
+ },
+ "prodban": {
+  "name": "商品禁售",
+  "addons_type": 1,
+  "type": 2,
+  "description": "禁止特定商品：在特定国家销售、使用特定货运方式、或通过特定支付方式交易。",
+  "is_b2c": true,
+  "is_b2b": false,
+  "pages": [
+   {
+    "path": "/addons/prodban/config",
+    "name": {
+     "text": "基础配置",
+     "lang_params": {
+      "en": "Basic configuration",
+      "tw": "基礎配置"
+     }
+    }
+   },
+   {
+    "path": "/addons/prodban/list",
+    "name": {
+     "text": "禁售列表",
+     "lang_params": {
+      "en": "Prohibited Sales List",
+      "tw": "禁售列表"
+     }
+    }
+   },
+   {
+    "path": "/addons/prodban/edit",
+    "name": {
+     "text": "编辑方案",
+     "lang_params": {
+      "en": "Editing scheme",
+      "tw": "編輯方案"
+     }
+    }
+   },
+   {
+    "path": "/addons/prodban/add",
+    "name": {
+     "text": "新建方案",
+     "lang_params": {
+      "en": "New scheme",
+      "tw": "新方案"
+     }
+    }
+   }
+  ]
+ },
+ "prodbtmodify": {
+  "name": "批量编辑",
+  "addons_type": 1,
+  "type": 2,
+  "description": "批量编辑商品价格，标题，描述，博客文章，自定义页面等",
+  "is_b2c": true,
+  "is_b2b": true,
+  "pages": [
+   {
+    "path": "/addons/modify/product",
+    "name": {
+     "text": "商品编辑",
+     "lang_params": {
+      "en": "Product Editing",
+      "tw": "商品編輯"
+     }
+    }
+   },
+   {
+    "path": "/addons/modify/page",
+    "name": {
+     "text": "自定义页编辑",
+     "lang_params": {
+      "en": "Custom page editing",
+      "tw": "自訂頁編輯"
+     }
+    }
+   },
+   {
+    "path": "/addons/modify/blog-article",
+    "name": {
+     "text": "博客文章编辑",
+     "lang_params": {
+      "en": "Blog post editor",
+      "tw": "部落格文章編輯"
+     }
+    }
+   }
+  ]
+ },
+ "prodcollection": {
+  "name": "商品专辑列表",
+  "addons_type": 1,
+  "type": 2,
+  "description": "加入显示所有商品的专辑页，以及在商品专辑页面，显示其他的专辑列表信息，方便用户点击进行切换专辑",
+  "is_b2c": true,
+  "is_b2b": true,
+  "pages": [
+   {
+    "path": "/addons/prodcollection/config",
+    "name": {
+     "text": "基础配置",
+     "lang_params": {
+      "en": "Basic configuration",
+      "tw": "基礎配置"
+     }
+    }
+   },
+   {
+    "path": "/addons/prodcollection/list",
+    "name": {
+     "text": "自定义专辑过滤",
+     "lang_params": {
+      "en": "Custom album filtering",
+      "tw": "自訂專輯過濾"
+     }
+    }
+   },
+   {
+    "path": "/addons/prodcollection-album/list",
+    "name": {
+     "text": "专辑列表页",
+     "lang_params": {
+      "en": "Album list page",
+      "tw": "專輯列表頁"
+     }
+    }
+   }
+  ]
+ },
+ "prodcsvedit": {
+  "name": "商品在线表格编辑",
+  "addons_type": 1,
+  "type": 2,
+  "description": "通过在线表格的方式，对多个商品数据进行批量编辑",
+  "is_b2c": true,
+  "is_b2b": true,
+  "pages": [
+   {
+    "path": "/addons/prodcsvedit/page",
+    "name": {
+     "text": "商品在线表格编辑",
+     "lang_params": {
+      "en": "Online product form editor",
+      "tw": "商品線上表格編輯"
+     }
+    }
+   }
+  ]
+ },
+ "proddlfile": {
+  "name": "商品说明文件下载",
+  "addons_type": 1,
+  "type": 2,
+  "description": "为每个商品设置单独的下载说明文件",
+  "is_b2c": true,
+  "is_b2b": true,
+  "pages": [
+   {
+    "path": "/addons/proddlfile/list",
+    "name": {
+     "text": "说明文件下载",
+     "lang_params": {
+      "en": "Documentation download",
+      "tw": "說明文件下載"
+     }
+    }
+   },
+   {
+    "path": "/addons/proddlfile/group/info",
+    "name": {
+     "text": "商品文件",
+     "lang_params": {
+      "en": "Product Documents",
+      "tw": "商品文件"
+     }
+    }
+   }
+  ]
+ },
+ "prodgroup": {
+  "name": "商品组",
+  "addons_type": 1,
+  "type": 2,
+  "description": "将多个商品设置成一个组，前台商品详情页可以查看组之内的其他商品，点击后直接跳转到其他商品页",
+  "is_b2c": true,
+  "is_b2b": false,
+  "pages": [
+   {
+    "path": "/addons/prodgroup/list",
+    "name": {
+     "text": "商品组列表",
+     "lang_params": {
+      "en": "Product group list",
+      "tw": "商品組列表"
+     }
+    }
+   },
+   {
+    "path": "/addons/prodgroup/info",
+    "name": {
+     "text": "商品组",
+     "lang_params": {
+      "en": "Product Group",
+      "tw": "商品組"
+     }
+    }
+   }
+  ]
+ },
+ "prodreview": {
+  "name": "商品评论汇总",
+  "addons_type": 1,
+  "type": 2,
+  "description": "将商品的评论进行汇总，放到一个页面展示",
+  "is_b2c": true,
+  "is_b2b": false,
+  "pages": [
+   {
+    "path": "/addons/prodreview/setting",
+    "name": {
+     "text": "基础设置",
+     "lang_params": {
+      "en": "Basic",
+      "tw": "基礎設置"
+     }
+    }
+   },
+   {
+    "path": "/addons/prodreview/list",
+    "name": {
+     "text": "评论菜单列表",
+     "lang_params": {
+      "en": "Comments menu list",
+      "tw": "評論選單列表"
+     }
+    }
+   },
+   {
+    "path": "/addons/prodreview/info",
+    "name": {
+     "text": "评论菜单",
+     "lang_params": {
+      "en": "Comments menu",
+      "tw": "評論選單"
+     }
+    }
+   }
+  ]
+ },
+ "prodshipping": {
+  "name": "商品详情页运费",
+  "addons_type": 1,
+  "type": 2,
+  "description": "商品详情页，展示物流运费信息",
+  "is_b2c": true,
+  "is_b2b": false,
+  "pages": [
+   {
+    "path": "/addons/prodshipping/setting",
+    "name": {
+     "text": "基础设置",
+     "lang_params": {
+      "en": "Basic",
+      "tw": "基礎設置"
+     }
+    }
+   },
+   {
+    "path": "/addons/prodshipping/list",
+    "name": {
+     "text": "运费方案列表",
+     "lang_params": {
+      "en": "Shipping plans list",
+      "tw": "運費方案列表"
+     }
+    }
+   },
+   {
+    "path": "/addons/prodshipping/info",
+    "name": {
+     "text": "配置方案",
+     "lang_params": {
+      "en": "Configuration Scheme",
+      "tw": "配置方案"
+     }
+    }
+   }
+  ]
+ },
+ "prodvideo": {
+  "name": "商品视频",
+  "addons_type": 1,
+  "type": 2,
+  "description": "商品视频",
+  "is_b2c": true,
+  "is_b2b": true,
+  "pages": [
+   {
+    "path": "/addons/prodvideo",
+    "name": {
+     "text": "商品视频",
+     "lang_params": {
+      "en": "Product Video",
+      "tw": "商品影片"
+     }
+    }
+   }
+  ]
+ },
+ "searchbar": {
+  "name": "高级搜索栏",
+  "addons_type": 1,
+  "type": 2,
+  "description": "搜索输入框的顶部，显示多个栏目，每个栏目可对应站内搜索，站内专辑搜索，以及1688搜索等，顾客点击不同的栏目进而切换不同的搜索方式",
+  "is_b2c": true,
+  "is_b2b": false,
+  "pages": [
+   {
+    "path": "/addons/searchbar/config",
+    "name": {
+     "text": "基础配置",
+     "lang_params": {
+      "en": "Basic configuration",
+      "tw": "基礎配置"
+     }
+    }
+   },
+   {
+    "path": "/addons/searchbar/list",
+    "name": {
+     "text": "搜索配置列表",
+     "lang_params": {
+      "en": "Search configuration list",
+      "tw": "搜尋配置列表"
+     }
+    }
+   },
+   {
+    "path": "/addons/searchbar/info",
+    "name": {
+     "text": "配置详情",
+     "lang_params": {
+      "en": "Configuration details",
+      "tw": "配置詳情"
+     }
+    }
+   }
+  ]
+ },
+ "searchengines": {
+  "name": "搜索引擎",
+  "addons_type": 1,
+  "type": 2,
+  "description": "专业搜索引擎工具，替代mysql，进行关键词搜索，专辑商品列表，商品图片搜索推荐商品等，极大提升店铺性能",
+  "is_b2c": true,
+  "is_b2b": true,
+  "pages": [
+   {
+    "path": "/addons/searchengines/config",
+    "name": {
+     "text": "基础设置",
+     "lang_params": {
+      "en": "Basic",
+      "tw": "基礎設置"
+     }
+    }
+   },
+   {
+    "path": "/addons/searchengines/collection-list",
+    "name": {
+     "text": "搜索表",
+     "lang_params": {
+      "en": "Search table",
+      "tw": "搜尋表"
+     }
+    }
+   },
+   {
+    "path": "/addons/searchengines/collection-info",
+    "name": {
+     "text": "表数据详情",
+     "lang_params": {
+      "en": "Table data details",
+      "tw": "表數據詳情"
+     }
+    }
+   },
+   {
+    "path": "/addons/searchengines/collection-sync",
+    "name": {
+     "text": "数据同步",
+     "lang_params": {
+      "en": "Data synchronization",
+      "tw": "資料同步"
+     }
+    }
+   },
+   {
+    "path": "/addons/searchengines/collection-create",
+    "name": {
+     "text": "创建搜索表",
+     "lang_params": {
+      "en": "Create a search table",
+      "tw": "建立搜尋表"
+     }
+    }
+   }
+  ]
+ },
+ "securepay": {
+  "name": "支付安全徽标",
+  "addons_type": 1,
+  "type": 2,
+  "description": "显示商城支持的支付图标，以及安全徽标",
+  "is_b2c": true,
+  "is_b2b": true,
+  "pages": [
+   {
+    "path": "/addons/securepay/emblem",
+    "name": {
+     "text": "信任徽章",
+     "lang_params": {
+      "en": "Trust Badge",
+      "tw": "信任徽章"
+     }
+    }
+   },
+   {
+    "path": "/addons/securepay/emblem-config",
+    "name": {
+     "text": "配置方案",
+     "lang_params": {
+      "en": "Configuration Scheme",
+      "tw": "配置方案"
+     }
+    }
+   },
+   {
+    "path": "/addons/securepay/netsecurity",
+    "name": {
+     "text": "网站安全",
+     "lang_params": {
+      "en": "Website security",
+      "tw": "網站安全"
+     }
+    }
+   },
+   {
+    "path": "/addons/securepay/netsecurity-config",
+    "name": {
+     "text": "配置方案",
+     "lang_params": {
+      "en": "Configuration Scheme",
+      "tw": "配置方案"
+     }
+    }
+   }
+  ]
+ },
+ "shortvideo": {
+  "name": "短视频",
+  "addons_type": 1,
+  "type": 2,
+  "description": "通过短视频的方式做商品介绍，提高转化率",
+  "is_b2c": true,
+  "is_b2b": true,
+  "pages": [
+   {
+    "path": "/addons/shortvideo/list",
+    "name": {
+     "text": "短视频列表",
+     "lang_params": {
+      "en": "Short video list",
+      "tw": "短視頻列表"
+     }
+    }
+   },
+   {
+    "path": "/addons/shortvideo/info",
+    "name": {
+     "text": "短视频方案",
+     "lang_params": {
+      "en": "Short video solution",
+      "tw": "短視頻方案"
+     }
+    }
+   }
+  ]
+ },
+ "sitecloak": {
+  "name": "站点斗篷",
+  "addons_type": 1,
+  "type": 2,
+  "description": "同域双库，根据斗篷切换站点内容",
+  "is_b2c": true,
+  "is_b2b": false,
+  "pages": [
+   {
+    "path": "/addons/sitecloak",
+    "name": {
+     "text": "基础设置",
+     "lang_params": {
+      "en": "Basic",
+      "tw": "基礎設置"
+     }
+    }
+   },
+   {
+    "path": "/addons/sitecloak/manage",
+    "name": {
+     "text": "斗篷配置",
+     "lang_params": {
+      "en": "Cloak Configuration",
+      "tw": "斗篷配置"
+     }
+    }
+   },
+   {
+    "path": "/addons/sitecloak/param",
+    "name": {
+     "text": "广告参数",
+     "lang_params": {
+      "en": "Ad parameters",
+      "tw": "廣告參數"
+     }
+    }
+   },
+   {
+    "path": "/addons/sitecloak/param-info",
+    "name": {
+     "text": "参数详情",
+     "lang_params": {
+      "en": "Parameter details",
+      "tw": "參數詳情"
+     }
+    }
+   }
+  ]
+ },
+ "sizechart": {
+  "name": "尺码表",
+  "addons_type": 1,
+  "type": 2,
+  "description": "用于服装等一些长度，重量等尺码表",
+  "is_b2c": true,
+  "is_b2b": true,
+  "pages": [
+   {
+    "path": "/addons/sizechart/list",
+    "name": {
+     "text": "尺码表",
+     "lang_params": {
+      "en": "Size chart",
+      "tw": "尺寸表"
+     }
+    }
+   },
+   {
+    "path": "/addons/sizechart/operate",
+    "name": {
+     "text": "尺码表操作",
+     "lang_params": {
+      "en": "Size chart operation",
+      "tw": "尺寸表操作"
+     }
+    }
+   },
+   {
+    "path": "/addons/sizechart/setting",
+    "name": {
+     "text": "尺码表设置",
+     "lang_params": {
+      "en": "Size chart settings",
+      "tw": "尺寸表設定"
+     }
+    }
+   }
+  ]
+ },
+ "thirdbuy": {
+  "name": "电商平台导流",
+  "addons_type": 1,
+  "type": 2,
+  "description": "独立站导流，点击导流按钮跳转到amazon等电商平台",
+  "is_b2c": true,
+  "is_b2b": true,
+  "pages": [
+   {
+    "path": "/addons/thirdbuy/setting",
+    "name": {
+     "text": "基础设置",
+     "lang_params": {
+      "en": "Basic",
+      "tw": "基礎設置"
+     }
+    }
+   },
+   {
+    "path": "/addons/thirdbuy-type-list",
+    "name": {
+     "text": "平台类型",
+     "lang_params": {
+      "en": "Platform type",
+      "tw": "平台類型"
+     }
+    }
+   },
+   {
+    "path": "/addons/thirdbuy-type-info",
+    "name": {
+     "text": "平台信息",
+     "lang_params": {
+      "en": "Platform Information",
+      "tw": "平台資訊"
+     }
+    }
+   },
+   {
+    "path": "/addons/thirdbuy/list",
+    "name": {
+     "text": "平台导流",
+     "lang_params": {
+      "en": "Platform traffic redirection",
+      "tw": "平台導流"
+     }
+    }
+   },
+   {
+    "path": "/addons/thirdbuy/operate",
+    "name": {
+     "text": "平台管理",
+     "lang_params": {
+      "en": "Platform Management",
+      "tw": "平台管理"
+     }
+    }
+   },
+   {
+    "path": "/addons/thirdbuy/goods",
+    "name": {
+     "text": "商品管理",
+     "lang_params": {
+      "en": "Product Management",
+      "tw": "商品管理"
+     }
+    }
+   }
+  ]
+ },
+ "tracking": {
+  "name": "物流追踪",
+  "addons_type": 1,
+  "type": 2,
+  "description": "订单包裹的物流追踪信息",
+  "is_b2c": true,
+  "is_b2b": false,
+  "pages": [
+   {
+    "path": "/addons/tracking/setting",
+    "name": {
+     "text": "物流追踪",
+     "lang_params": {
+      "en": "Logistics tracking",
+      "tw": "物流追蹤"
+     }
+    }
+   }
+  ]
+ },
+ "variantfold": {
+  "name": "规格属性折叠",
+  "addons_type": 1,
+  "type": 2,
+  "description": "手机h5模式下，对商品的规格属性，自定义属性进行折叠处理",
+  "is_b2c": true,
+  "is_b2b": false,
+  "pages": [
+   {
+    "path": "/addons/variantfold/config",
+    "name": {
+     "text": "规格属性折叠",
+     "lang_params": {
+      "en": "Specifications and attributes folded",
+      "tw": "規格屬性折疊"
+     }
+    }
+   }
+  ]
+ },
+ "variantimage": {
+  "name": "商品规格图片",
+  "addons_type": 1,
+  "type": 2,
+  "description": "前台商城商品规格以图片形式展示",
+  "is_b2c": true,
+  "is_b2b": false,
+  "pages": [
+   {
+    "path": "/addons/variant-image",
+    "name": {
+     "text": "商品规格图片",
+     "lang_params": {
+      "en": "Product specifications images",
+      "tw": "商品規格圖片"
+     }
+    }
+   }
+  ]
+ },
+ "variantmutilimage": {
+  "name": "商品规格多图",
+  "addons_type": 1,
+  "type": 2,
+  "description": "商品的每一个规格，支持添加多张图片，商品详情页点击规格，只显示规格对应的多张图片，而不是商品的全部图片",
+  "is_b2c": true,
+  "is_b2b": false,
+  "pages": [
+   {
+    "path": "/addons/variantmutilimage",
+    "name": {
+     "text": "商品规格多图",
+     "lang_params": {
+      "en": "Product Specifications (Multiple Images)",
+      "tw": "商品規格多圖"
+     }
+    }
+   }
+  ]
+ },
+ "virtualshipping": {
+  "name": "虚拟物流",
+  "addons_type": 1,
+  "type": 2,
+  "description": "订单未发货前，展示一些虚拟的物流信息",
+  "is_b2c": true,
+  "is_b2b": false,
+  "pages": [
+   {
+    "path": "/addons/virtualshipping/setting",
+    "name": {
+     "text": "基础设置",
+     "lang_params": {
+      "en": "Basic",
+      "tw": "基礎設置"
+     }
+    }
+   },
+   {
+    "path": "/addons/virtualshipping/list",
+    "name": {
+     "text": "物流节点列表",
+     "lang_params": {
+      "en": "Logistics node list",
+      "tw": "物流節點列表"
+     }
+    }
+   },
+   {
+    "path": "/addons/virtualshipping/info",
+    "name": {
+     "text": "配置信息",
+     "lang_params": {
+      "en": "Configuration information",
+      "tw": "配置資訊"
+     }
+    }
+   }
+  ]
+ },
+ "waterfallreview": {
+  "name": "瀑布流评论",
+  "addons_type": 1,
+  "type": 2,
+  "description": "商品详情页，以瀑布流的方式显示商品评论信息",
+  "is_b2c": true,
+  "is_b2b": false,
+  "pages": [
+   {
+    "path": "/addons/waterfallreview",
+    "name": {
+     "text": "基础设置",
+     "lang_params": {
+      "en": "Basic",
+      "tw": "基礎設置"
+     }
+    }
+   }
+  ]
+ },
+ "webimglocal": {
+  "name": "商品网络图转本地",
+  "addons_type": 1,
+  "type": 2,
+  "description": "对于采集的alibaba，1688等平台的商品，图片还是平台的网络图片，您可以通过该插件将其保存到本地的存储",
+  "is_b2c": true,
+  "is_b2b": true,
+  "pages": [
+   {
+    "path": "/addons/webimglocal/config",
+    "name": {
+     "text": "商品网络图转本地",
+     "lang_params": {
+      "en": "Product network diagram to local",
+      "tw": "商品網路圖轉本地"
+     }
+    }
+   }
+  ]
+ },
+ "wechat": {
+  "name": "微信H5登录与分享",
+  "addons_type": 1,
+  "type": 2,
+  "description": "微信H5账号登录与微信分享",
+  "is_b2c": true,
+  "is_b2b": true,
+  "pages": [
+   {
+    "path": "/addons/wechat",
+    "name": {
+     "text": "微信",
+     "lang_params": {
+      "en": "WeChat",
+      "tw": "微信"
+     }
+    }
+   }
+  ]
+ },
+ "wholesale": {
+  "name": "商品批发价格",
+  "addons_type": 1,
+  "type": 2,
+  "description": "购买商品多个数量，可以享受更优惠的批发价格",
+  "is_b2c": true,
+  "is_b2b": true,
+  "pages": [
+   {
+    "path": "/addons/wholesale",
+    "name": {
+     "text": "商品批发价格",
+     "lang_params": {
+      "en": "Wholesale prices of goods",
+      "tw": "商品批發價格"
+     }
+    }
+   }
+  ]
+ },
+ "affiliate": {
+  "name": "网站联盟营销",
+  "addons_type": 1,
+  "type": 3,
+  "description": "网站联盟营销",
+  "is_b2c": true,
+  "is_b2b": false,
+  "pages": [
+   {
+    "path": "/addons/affiliate/setting",
+    "name": {
+     "text": "基础设置",
+     "lang_params": {
+      "en": "Basic",
+      "tw": "基礎設置"
+     }
+    }
+   },
+   {
+    "path": "/addons/affiliate/page-config",
+    "name": {
+     "text": "自定义页配置",
+     "lang_params": {
+      "en": "Custom page configuration",
+      "tw": "自訂頁配置"
+     }
+    }
+   },
+   {
+    "path": "/addons/affiliate-management/list",
+    "name": {
+     "text": "网盟商管理",
+     "lang_params": {
+      "en": "Network Alliance Management",
+      "tw": "網盟商管理"
+     }
+    }
+   },
+   {
+    "path": "/addons/affiliate-management/info",
+    "name": {
+     "text": "网盟商详情",
+     "lang_params": {
+      "en": "Network Affiliate Details",
+      "tw": "網盟商詳情"
+     }
+    }
+   },
+   {
+    "path": "/addons/affiliate-level/list",
+    "name": {
+     "text": "网盟商级别管理",
+     "lang_params": {
+      "en": "Network Alliance Merchant Level Management",
+      "tw": "網盟商層級管理"
+     }
+    }
+   },
+   {
+    "path": "/addons/affiliate-level/info",
+    "name": {
+     "text": "配置方案",
+     "lang_params": {
+      "en": "Configuration Scheme",
+      "tw": "配置方案"
+     }
+    }
+   },
+   {
+    "path": "/addons/affiliate/withdrawal",
+    "name": {
+     "text": "提现管理",
+     "lang_params": {
+      "en": "Withdrawal Management",
+      "tw": "提現管理"
+     }
+    }
+   },
+   {
+    "path": "/addons/affiliate/order",
+    "name": {
+     "text": "订单收益",
+     "lang_params": {
+      "en": "Order revenue",
+      "tw": "訂單收益"
+     }
+    }
+   },
+   {
+    "path": "/addons/affiliate/statistical",
+    "name": {
+     "text": "统计信息",
+     "lang_params": {
+      "en": "Statistical information",
+      "tw": "統計訊息"
+     }
+    }
+   }
+  ]
+ },
+ "bing": {
+  "name": "Bing 必应",
+  "addons_type": 1,
+  "type": 3,
+  "description": "必应feed",
+  "is_b2c": true,
+  "is_b2b": true,
+  "pages": [
+   {
+    "path": "/addons/bing/feed",
+    "name": {
+     "text": "Bing",
+     "lang_params": {
+      "en": "",
+      "tw": ""
+     }
+    }
+   },
+   {
+    "path": "/addons/bing/feed/info",
+    "name": {
+     "text": "Feed详情",
+     "lang_params": {
+      "en": "Feed details",
+      "tw": "Feed詳情"
+     }
+    }
+   },
+   {
+    "path": "/addons/bing/config",
+    "name": {
+     "text": "Bing 配置",
+     "lang_params": {
+      "en": "Bing configuration",
+      "tw": "Bing 配置"
+     }
+    }
+   },
+   {
+    "path": "/addons/bing/clarity",
+    "name": {
+     "text": "屏幕录制",
+     "lang_params": {
+      "en": "",
+      "tw": ""
+     }
+    }
+   }
+  ]
+ },
+ "facebook": {
+  "name": "Facebook",
+  "addons_type": 1,
+  "type": 3,
+  "description": "Facebook像素，Facebook Feed",
+  "is_b2c": true,
+  "is_b2b": false,
+  "pages": [
+   {
+    "path": "/addons/facebook/setting",
+    "name": {
+     "text": "Facebook",
+     "lang_params": {
+      "en": "",
+      "tw": ""
+     }
+    }
+   },
+   {
+    "path": "/addons/facebook/feed",
+    "name": {
+     "text": " Feed",
+     "lang_params": {
+      "en": "",
+      "tw": ""
+     }
+    }
+   },
+   {
+    "path": "/addons/facebook/feed/info",
+    "name": {
+     "text": "Feed详情",
+     "lang_params": {
+      "en": "Feed details",
+      "tw": "Feed詳情"
+     }
+    }
+   }
+  ]
+ },
+ "goaffpro": {
+  "name": "GOAFFPRO",
+  "addons_type": 1,
+  "type": 3,
+  "description": "GOAFFPRO联盟营销",
+  "is_b2c": true,
+  "is_b2b": false,
+  "pages": [
+   {
+    "path": "/addons/goaffpro",
+    "name": {
+     "text": "GOAFFPRO",
+     "lang_params": {
+      "en": "",
+      "tw": ""
+     }
+    }
+   }
+  ]
+ },
+ "google": {
+  "name": "Google",
+  "addons_type": 1,
+  "type": 3,
+  "description": "Google Analysis，Google Advertise,Google Merchant Center等对接",
+  "is_b2c": true,
+  "is_b2b": true,
+  "pages": [
+   {
+    "path": "/addons/google/analysis",
+    "name": {
+     "text": "Analysis",
+     "lang_params": {
+      "en": "",
+      "tw": ""
+     }
+    }
+   },
+   {
+    "path": "/addons/google/advertise",
+    "name": {
+     "text": " Advertise",
+     "lang_params": {
+      "en": "",
+      "tw": ""
+     }
+    }
+   },
+   {
+    "path": "/addons/google/feed",
+    "name": {
+     "text": " Feed",
+     "lang_params": {
+      "en": "",
+      "tw": ""
+     }
+    }
+   },
+   {
+    "path": "/addons/google/feed/info",
+    "name": {
+     "text": "Feed详情",
+     "lang_params": {
+      "en": "Feed details",
+      "tw": "Feed詳情"
+     }
+    }
+   }
+  ]
+ },
+ "mambasms": {
+  "name": "MambaSMS邮件营销",
+  "addons_type": 1,
+  "type": 3,
+  "description": "MambaSMS强大的短信邮件营销，帮你更深触达用户，精细化自动营销，更简单，更高效",
+  "is_b2c": true,
+  "is_b2b": false,
+  "pages": [
+   {
+    "path": "/addons/mambasms/config",
+    "name": {
+     "text": "基础配置",
+     "lang_params": {
+      "en": "Basic configuration",
+      "tw": "基礎配置"
+     }
+    }
+   },
+   {
+    "path": "/addons/mambasms/task",
+    "name": {
+     "text": "数据同步",
+     "lang_params": {
+      "en": "Data synchronization",
+      "tw": "資料同步"
+     }
+    }
+   }
+  ]
+ },
+ "omnisend": {
+  "name": "Omnisend邮件营销",
+  "addons_type": 1,
+  "type": 3,
+  "description": "面向电商企业的营销自动化平台，主要帮助店铺通过邮件、短信等方式来推广产品、提高销售和保持客户互动",
+  "is_b2c": true,
+  "is_b2b": false,
+  "pages": [
+   {
+    "path": "/addons/omnisend/config",
+    "name": {
+     "text": "基础配置",
+     "lang_params": {
+      "en": "Basic configuration",
+      "tw": "基礎配置"
+     }
+    }
+   },
+   {
+    "path": "/addons/omnisend/task",
+    "name": {
+     "text": "数据同步",
+     "lang_params": {
+      "en": "Data synchronization",
+      "tw": "資料同步"
+     }
+    }
+   }
+  ]
+ },
+ "pinterest": {
+  "name": "Pinterest",
+  "addons_type": 1,
+  "type": 3,
+  "description": "Pinterest feed",
+  "is_b2c": true,
+  "is_b2b": false,
+  "pages": [
+   {
+    "path": "/addons/pinterest/rss-feed",
+    "name": {
+     "text": "Rss Feed",
+     "lang_params": {
+      "en": "RSS Feed",
+      "tw": "Rss Feed"
+     }
+    }
+   },
+   {
+    "path": "/addons/pinterest/rss-feed/info",
+    "name": {
+     "text": "Feed详情",
+     "lang_params": {
+      "en": "Feed details",
+      "tw": "Feed詳情"
+     }
+    }
+   },
+   {
+    "path": "/addons/pinterest/feed",
+    "name": {
+     "text": "目录 Feed",
+     "lang_params": {
+      "en": "Table of Contents Feed",
+      "tw": "目錄Feed"
+     }
+    }
+   },
+   {
+    "path": "/addons/pinterest/feed/info",
+    "name": {
+     "text": "Feed详情",
+     "lang_params": {
+      "en": "Feed details",
+      "tw": "Feed詳情"
+     }
+    }
+   },
+   {
+    "path": "/addons/pinterest/config",
+    "name": {
+     "text": "Pinterest 配置",
+     "lang_params": {
+      "en": "Pinterest Configuration",
+      "tw": "Pinterest 配置"
+     }
+    }
+   }
+  ]
+ },
+ "rebate": {
+  "name": "满减活动",
+  "addons_type": 1,
+  "type": 3,
+  "description": "满减活动",
+  "is_b2c": true,
+  "is_b2b": false,
+  "pages": [
+   {
+    "path": "/addons/rebate/list",
+    "name": {
+     "text": "满减活动",
+     "lang_params": {
+      "en": "Discount activities",
+      "tw": "滿減活動"
+     }
+    }
+   },
+   {
+    "path": "/addons/rebate/info",
+    "name": {
+     "text": "活动详情",
+     "lang_params": {
+      "en": "Event Details",
+      "tw": "活動詳情"
+     }
+    }
+   }
+  ]
+ },
+ "seckill": {
+  "name": "限时促销",
+  "addons_type": 1,
+  "type": 3,
+  "description": "限时促销",
+  "is_b2c": true,
+  "is_b2b": false,
+  "pages": [
+   {
+    "path": "/addons/seckill/list",
+    "name": {
+     "text": "限时促销",
+     "lang_params": {
+      "en": "Limited-time promotion",
+      "tw": "限時促銷"
+     }
+    }
+   },
+   {
+    "path": "/addons/seckill/info",
+    "name": {
+     "text": "活动详情",
+     "lang_params": {
+      "en": "Event Details",
+      "tw": "活動詳情"
+     }
+    }
+   }
+  ]
+ },
+ "shareasale": {
+  "name": "ShareASale",
+  "addons_type": 1,
+  "type": 3,
+  "description": "ShareASale联盟营销平台对接",
+  "is_b2c": true,
+  "is_b2b": false,
+  "pages": [
+   {
+    "path": "/addons/shareASale",
+    "name": {
+     "text": "ShareASale",
+     "lang_params": {
+      "en": "",
+      "tw": ""
+     }
+    }
+   }
+  ]
+ },
+ "simprosysapis": {
+  "name": "simprosysapis",
+  "addons_type": 1,
+  "type": 3,
+  "description": "同步商品与订单至Simprosys，即可自动生成多平台Feed，且Feed生成能力更强大",
+  "is_b2c": true,
+  "is_b2b": false,
+  "pages": [
+   {
+    "path": "/addons/simprosysapis/config",
+    "name": {
+     "text": "基础配置",
+     "lang_params": {
+      "en": "Basic configuration",
+      "tw": "基礎配置"
+     }
+    }
+   },
+   {
+    "path": "/addons/simprosysapis/task",
+    "name": {
+     "text": "数据同步",
+     "lang_params": {
+      "en": "Data synchronization",
+      "tw": "資料同步"
+     }
+    }
+   }
+  ]
+ },
+ "tiktok": {
+  "name": "Tiktok",
+  "addons_type": 1,
+  "type": 3,
+  "description": "Tiktok像素",
+  "is_b2c": true,
+  "is_b2b": false,
+  "pages": [
+   {
+    "path": "/addons/tiktok",
+    "name": {
+     "text": "TikTok",
+     "lang_params": {
+      "en": "",
+      "tw": ""
+     }
+    }
+   }
+  ]
+ },
+ "aliylbb": {
+  "name": "1688供货平台",
+  "addons_type": 1,
+  "type": 5,
+  "description": "对接1688的商品和订单api，全面实现一键铺货",
+  "is_b2c": true,
+  "is_b2b": true,
+  "pages": [
+   {
+    "path": "/addons/alibaba/config",
+    "name": {
+     "text": "授权管理",
+     "lang_params": {
+      "en": "Authorization Management",
+      "tw": "授權管理"
+     }
+    }
+   },
+   {
+    "path": "/addons/alibaba/purchasing",
+    "name": {
+     "text": "代采模式",
+     "lang_params": {
+      "en": "procurement agency model",
+      "tw": "代採模式"
+     }
+    }
+   }
+  ]
+ },
+ "cjalibaba": {
+  "name": "采集alibaba",
+  "addons_type": 1,
+  "type": 5,
+  "description": "采集alibaba",
+  "is_b2c": true,
+  "is_b2b": true,
+  "pages": [
+   {
+    "path": "/addons/cjalibaba/config",
+    "name": {
+     "text": "采集配置",
+     "lang_params": {
+      "en": "Data collection configuration",
+      "tw": "採集配置"
+     }
+    }
+   },
+   {
+    "path": "/addons/cjalibaba/code",
+    "name": {
+     "text": "采集执行代码",
+     "lang_params": {
+      "en": "Collect execution code",
+      "tw": "採集執行程式碼"
+     }
+    }
+   },
+   {
+    "path": "/addons/cjalibaba/list",
+    "name": {
+     "text": "采集链接列表",
+     "lang_params": {
+      "en": "Collection link list",
+      "tw": "採集連結列表"
+     }
+    }
+   }
+  ]
+ },
+ "cjshopify": {
+  "name": "采集shopify ",
+  "addons_type": 1,
+  "type": 5,
+  "description": "采集shopify店铺的商品数据，同步到商城",
+  "is_b2c": true,
+  "is_b2b": true,
+  "pages": [
+   {
+    "path": "/addons/cjshopify/config",
+    "name": {
+     "text": "采集shopify",
+     "lang_params": {
+      "en": "Scraping Shopify",
+      "tw": "採集shopify"
+     }
+    }
+   }
+  ]
+ },
+ "cjshopifycsv": {
+  "name": "采集shopify导出csv",
+  "addons_type": 1,
+  "type": 5,
+  "description": "采集shopify店铺商品数据，导出csv表格文件",
+  "is_b2c": true,
+  "is_b2b": true,
+  "pages": [
+   {
+    "path": "/addons/shopifycsv/setting",
+    "name": {
+     "text": "shopify采集",
+     "lang_params": {
+      "en": "Shopify data collection",
+      "tw": "shopify採集"
+     }
+    }
+   }
+  ]
+ },
+ "excelimport": {
+  "name": "产品采集数据导入",
+  "addons_type": 1,
+  "type": 5,
+  "description": "产品数据采集Excel导入",
+  "is_b2c": true,
+  "is_b2b": false,
+  "pages": [
+   {
+    "path": "/addons/import",
+    "name": {
+     "text": "采集导入",
+     "lang_params": {
+      "en": "Data collection and import",
+      "tw": "採集導入"
+     }
+    }
+   }
+  ]
+ },
+ "excelimportdxm": {
+  "name": "店小秘商品导入",
+  "addons_type": 1,
+  "type": 5,
+  "description": "店小秘ERP导出商品Excel表格，导入waimaoya系统",
+  "is_b2c": true,
+  "is_b2b": true,
+  "pages": [
+   {
+    "path": "/addons/dxm-import",
+    "name": {
+     "text": "店小秘商品导入",
+     "lang_params": {
+      "en": "product import by dianxiaomi",
+      "tw": "店小秘商品導入"
+     }
+    }
+   }
+  ]
+ },
+ "orderairexport": {
+  "name": "云汇订单导出",
+  "addons_type": 1,
+  "type": 5,
+  "description": "云汇订单导出",
+  "is_b2c": true,
+  "is_b2b": false,
+  "pages": [
+   {
+    "path": "/addons/orderairexport",
+    "name": {
+     "text": "云汇订单导出",
+     "lang_params": {
+      "en": "Yunhui Order Export",
+      "tw": "雲匯訂單匯出"
+     }
+    }
+   }
+  ]
+ },
+ "prodlangimport": {
+  "name": "商品多语言导入",
+  "addons_type": 1,
+  "type": 5,
+  "description": "多语言格式的商品csv表格，导入商城系统",
+  "is_b2c": true,
+  "is_b2b": true,
+  "pages": [
+   {
+    "path": "/addons/prod-lang-import",
+    "name": {
+     "text": "商品多语言导入",
+     "lang_params": {
+      "en": "Multilingual product import",
+      "tw": "商品多語言導入"
+     }
+    }
+   }
+  ]
+ },
+ "prodqtysync": {
+  "name": "商品库存csv更新",
+  "addons_type": 1,
+  "type": 5,
+  "description": "通过csv表格导入，更新商品库存",
+  "is_b2c": true,
+  "is_b2b": false,
+  "pages": [
+   {
+    "path": "/addons/prodqtysync",
+    "name": {
+     "text": "基础设置",
+     "lang_params": {
+      "en": "Basic",
+      "tw": "基礎設置"
+     }
+    }
+   }
+  ]
+ },
+ "shopify": {
+  "name": "shopify数据同步",
+  "addons_type": 1,
+  "type": 5,
+  "description": "同步shopify数据到waimaoya，包括订单，产品，用户等数据",
+  "is_b2c": true,
+  "is_b2b": false,
+  "pages": [
+   {
+    "path": "/addons/shopify/setting",
+    "name": {
+     "text": "Shopify配置",
+     "lang_params": {
+      "en": "Shopify configuration",
+      "tw": "Shopify配置"
+     }
+    }
+   },
+   {
+    "path": "/addons/shopify/task",
+    "name": {
+     "text": "批量同步",
+     "lang_params": {
+      "en": "Batch synchronization",
+      "tw": "批量同步"
+     }
+    }
+   }
+  ]
+ },
+ "shopifyexport": {
+  "name": "shopify格式表格导出",
+  "addons_type": 1,
+  "type": 5,
+  "description": "导出shopify格式的商品数据表格",
+  "is_b2c": true,
+  "is_b2b": false,
+  "pages": [
+   {
+    "path": "/addons/shopifyexport",
+    "name": {
+     "text": "shopify格式表格导出",
+     "lang_params": {
+      "en": "Exporting Shopify spreadsheets",
+      "tw": "shopify格式表格匯出"
+     }
+    }
+   }
+  ]
+ },
+ "storesync": {
+  "name": "店铺数据同步",
+  "addons_type": 1,
+  "type": 5,
+  "description": "A店铺的商品等数据，同步到B店铺",
+  "is_b2c": true,
+  "is_b2b": false,
+  "pages": [
+   {
+    "path": "/addons/storesync",
+    "name": {
+     "text": "店铺数据同步",
+     "lang_params": {
+      "en": "Store data synchronization",
+      "tw": "店鋪資料同步"
+     }
+    }
+   }
+  ]
+ },
+ "additionattr": {
+  "name": "商品自定义属性",
+  "addons_type": 1,
+  "type": 8,
+  "description": "用户在商城商品详情页，可以上传图片，填写文字，复选框勾选等等",
+  "is_b2c": true,
+  "is_b2b": false,
+  "pages": [
+   {
+    "path": "/addons/additionattr/group/list",
+    "name": {
+     "text": "商品自定义属性",
+     "lang_params": {
+      "en": "Custom attributes for products",
+      "tw": "商品自訂屬性"
+     }
+    }
+   },
+   {
+    "path": "/addons/additionattr/group/info",
+    "name": {
+     "text": "属性组信息",
+     "lang_params": {
+      "en": "Attribute group information",
+      "tw": "屬性組資訊"
+     }
+    }
+   }
+  ]
+ },
+ "customeow": {
+  "name": "商品POD定制",
+  "addons_type": 1,
+  "type": 8,
+  "description": "Customeow是强有力的商品定制工具，通过对接定制喵来实现商品的定制，譬如：杯子上面印上客户自己照片，音乐盒定制自己的专属音乐等",
+  "is_b2c": true,
+  "is_b2b": false,
+  "pages": [
+   {
+    "path": "/addons/customeow/config",
+    "name": {
+     "text": "基础配置",
+     "lang_params": {
+      "en": "Basic configuration",
+      "tw": "基礎配置"
+     }
+    }
+   },
+   {
+    "path": "/addons/customeow/list",
+    "name": {
+     "text": "定制SKU列表",
+     "lang_params": {
+      "en": "Custom SKU list",
+      "tw": "客製化SKU列表"
+     }
+    }
+   }
+  ]
+ },
+ "dressattr": {
+  "name": "礼服自定义属性",
+  "addons_type": 1,
+  "type": 8,
+  "description": "针对礼服婚纱等服装类商品的自定义属性",
+  "is_b2c": true,
+  "is_b2b": false,
+  "pages": [
+   {
+    "path": "/addons/dressattr",
+    "name": {
+     "text": "基础设置",
+     "lang_params": {
+      "en": "Basic",
+      "tw": "基礎設置"
+     }
+    }
+   }
+  ]
+ },
+ "glasses": {
+  "name": "眼镜定制",
+  "addons_type": 1,
+  "type": 8,
+  "description": "眼镜定制",
+  "is_b2c": true,
+  "is_b2b": false,
+  "pages": [
+   {
+    "path": "/addons/glasses",
+    "name": {
+     "text": "眼镜定制",
+     "lang_params": {
+      "en": "Custom eyeglasses",
+      "tw": "眼鏡定制"
+     }
+    }
+   },
+   {
+    "path": "/addons/glasses/config",
+    "name": {
+     "text": "眼镜配置",
+     "lang_params": {
+      "en": "Eyeglasses configuration",
+      "tw": "眼鏡配置"
+     }
+    }
+   },
+   {
+    "path": "/addons/glasses/setting",
+    "name": {
+     "text": "配置信息",
+     "lang_params": {
+      "en": "Configuration information",
+      "tw": "配置資訊"
+     }
+    }
+   },
+   {
+    "path": "/addons/glasses/history",
+    "name": {
+     "text": "处方历史",
+     "lang_params": {
+      "en": "Prescription history",
+      "tw": "處方歷史"
+     }
+    }
+   },
+   {
+    "path": "/addons/glasses/history/info",
+    "name": {
+     "text": "处方详细",
+     "lang_params": {
+      "en": "Prescription details",
+      "tw": "處方詳細"
+     }
+    }
+   },
+   {
+    "path": "/addons/glasses/color",
+    "name": {
+     "text": "镜片功能颜色",
+     "lang_params": {
+      "en": "Lens Function Color",
+      "tw": "鏡片功能顏色"
+     }
+    }
+   }
+  ]
+ },
+ "payafteruse": {
+  "name": "先用后付",
+  "addons_type": 1,
+  "type": 8,
+  "description": "先下单使用，后续按照账期结算",
+  "is_b2c": true,
+  "is_b2b": false,
+  "pages": [
+   {
+    "path": "/addons/payafteruse/setting",
+    "name": {
+     "text": "基础设置",
+     "lang_params": {
+      "en": "Basic settings",
+      "tw": "基礎設定"
+     }
+    }
+   },
+   {
+    "path": "/addons/payafteruse/order-list",
+    "name": {
+     "text": "订单列表",
+     "lang_params": {
+      "en": "Order List",
+      "tw": "訂單列表"
+     }
+    }
+   },
+   {
+    "path": "/addons/payafteruse/bill-list",
+    "name": {
+     "text": "账单列表",
+     "lang_params": {
+      "en": "Bill List",
+      "tw": "帳單清單"
+     }
+    }
+   },
+   {
+    "path": "/addons/payafteruse/bill-info",
+    "name": {
+     "text": "账单详情",
+     "lang_params": {
+      "en": "Bill Details",
+      "tw": "帳單詳情"
+     }
+    }
+   },
+   {
+    "path": "/addons/payafteruse/audit-order-list",
+    "name": {
+     "text": "待审核订单",
+     "lang_params": {
+      "en": "Waiting review",
+      "tw": "待審核訂單"
+     }
+    }
+   },
+   {
+    "path": "/addons/payafteruse/customer-statistics",
+    "name": {
+     "text": "顾客统计",
+     "lang_params": {
+      "en": "Customer Statistics",
+      "tw": "顧客統計"
+     }
+    }
+   }
+  ]
+ },
+ "pod": {
+  "name": "POD定制",
+  "addons_type": 1,
+  "type": 8,
+  "description": "POD（Print on Demand）定制是一种按需打印的技术，允许商家在接收到订单后才进行生产和发货",
+  "is_b2c": true,
+  "is_b2b": false
+ },
+ "specialxingyun": {
+  "name": "定制-行云",
+  "addons_type": 1,
+  "type": 8,
+  "description": "定制-行云",
+  "is_b2c": true,
+  "is_b2b": false,
+  "pages": [
+   {
+    "path": "/addons/specialxingyun",
+    "name": {
+     "text": "定制分销",
+     "lang_params": {
+      "en": "",
+      "tw": ""
+     }
+    }
+   }
+  ]
+ },
+ "boya": {
+  "name": "博雅支付",
+  "addons_type": 1,
+  "type": 9,
+  "description": "Boya（博雅支付）专注于为特殊产品提供合规的国际支付解决方案，支持 PayPal、Visa、Mastercard。",
+  "is_b2c": true,
+  "is_b2b": false,
+  "pages": [
+   {
+    "path": "/addons/boya/config",
+    "name": {
+     "text": "设置",
+     "lang_params": {
+      "en": "",
+      "tw": ""
+     }
+    }
+   }
+  ]
+ },
+ "koipay": {
+  "name": "锦鲤支付",
+  "addons_type": 1,
+  "type": 9,
+  "description": "锦鲤支付专注为跨境产品与出海商户提供合规的国际支付解决方案，支持 PayPal 及 Visa、Mastercard 等主流卡组织，同时覆盖多种本地支付方式，帮助产品快速接入并提升支付成功率。",
+  "is_b2c": true,
+  "is_b2b": false,
+  "pages": [
+   {
+    "path": "/addons/koipay/config",
+    "name": {
+     "text": "设置",
+     "lang_params": {
+      "en": "",
+      "tw": ""
+     }
+    }
+   }
+  ]
+ },
+ "lulutong": {
+  "name": "路路通支付",
+  "addons_type": 1,
+  "type": 9,
+  "description": "路路通是连接支付公司与购物系统的中转平台，帮助支付公司快速、低成本完成系统接入",
+  "is_b2c": true,
+  "is_b2b": false,
+  "pages": [
+   {
+    "path": "/addons/lulutong/config",
+    "name": {
+     "text": "设置",
+     "lang_params": {
+      "en": "",
+      "tw": ""
+     }
+    }
+   }
+  ]
+ },
+ "netnewpower": {
+  "name": "netnewpower",
+  "addons_type": 1,
+  "type": 9,
+  "description": "新动力集成支付",
+  "is_b2c": true,
+  "is_b2b": false,
+  "pages": [
+   {
+    "path": "/addons/netnewpower/config",
+    "name": {
+     "text": "在线聊天",
+     "lang_params": {
+      "en": "",
+      "tw": ""
+     }
+    }
+   }
+  ]
+ },
+ "offlinepay": {
+  "name": "线下支付",
+  "addons_type": 1,
+  "type": 9,
+  "description": "通过展示银行卡信息，用户线下打款的支付方式",
+  "is_b2c": true,
+  "is_b2b": false,
+  "pages": [
+   {
+    "path": "/addons/offlinepay",
+    "name": {
+     "text": "线下支付",
+     "lang_params": {
+      "en": "Offline payment",
+      "tw": "線下支付"
+     }
+    }
+   }
+  ]
+ },
+ "paypalrandom": {
+  "name": "Paypal轮询支付",
+  "addons_type": 1,
+  "type": 9,
+  "description": "配置多个paypal账号，前台商城订单支付随机指定一个paypal账号收款",
+  "is_b2c": true,
+  "is_b2b": false,
+  "pages": [
+   {
+    "path": "/addons/paypalrandom/config",
+    "name": {
+     "text": "基础设置",
+     "lang_params": {
+      "en": "Basic",
+      "tw": "基礎設置"
+     }
+    }
+   },
+   {
+    "path": "/addons/paypalrandom/list",
+    "name": {
+     "text": "轮询列表",
+     "lang_params": {
+      "en": "Polling list",
+      "tw": "輪詢列表"
+     }
+    }
+   },
+   {
+    "path": "/addons/paypalrandom/info",
+    "name": {
+     "text": "配置方案",
+     "lang_params": {
+      "en": "Configuration Scheme",
+      "tw": "配置方案"
+     }
+    }
+   }
+  ]
+ },
+ "payzl": {
+  "name": "payzl",
+  "addons_type": 1,
+  "type": 9,
+  "description": "payzl支付方式",
+  "is_b2c": true,
+  "is_b2b": false,
+  "pages": [
+   {
+    "path": "/addons/payzl/config",
+    "name": {
+     "text": "Payzl",
+     "lang_params": {
+      "en": "",
+      "tw": ""
+     }
+    }
+   }
+  ]
+ },
+ "erpbanma": {
+  "name": "斑马ERP",
+  "addons_type": 1,
+  "type": 10,
+  "description": "通过斑马ERP处理商城订单发货",
+  "is_b2c": true,
+  "is_b2b": false,
+  "pages": [
+   {
+    "path": "/addons/erp-banma",
+    "name": {
+     "text": "斑马",
+     "lang_params": {
+      "en": "banma",
+      "tw": "斑馬"
+     }
+    }
+   }
+  ]
+ },
+ "erpdianxiaomi": {
+  "name": "店小秘ERP",
+  "addons_type": 1,
+  "type": 10,
+  "description": "通过店小秘erp处理商城订单发货",
+  "is_b2c": true,
+  "is_b2b": false,
+  "pages": [
+   {
+    "path": "/addons/erp-dianxiaomi",
+    "name": {
+     "text": "店小秘",
+     "lang_params": {
+      "en": "shop secretary",
+      "tw": "店小秘"
+     }
+    }
+   }
+  ]
+ },
+ "erpeccang": {
+  "name": "易仓ERP",
+  "addons_type": 1,
+  "type": 10,
+  "description": "通过易仓erp处理商城订单发货",
+  "is_b2c": true,
+  "is_b2b": false,
+  "pages": [
+   {
+    "path": "/addons/erp-eccang",
+    "name": {
+     "text": "易仓",
+     "lang_params": {
+      "en": "eccang",
+      "tw": "易倉"
+     }
+    }
+   }
+  ]
+ },
+ "erpjst": {
+  "name": "聚水潭 ERP",
+  "addons_type": 1,
+  "type": 10,
+  "description": "通过聚水潭erp对接订单数据1",
+  "is_b2c": true,
+  "is_b2b": false,
+  "pages": [
+   {
+    "path": "/addons/erp-jst",
+    "name": {
+     "text": "聚水潭",
+     "lang_params": {
+      "en": "Jushuitan",
+      "tw": "聚水潭"
+     }
+    }
+   }
+  ]
+ },
+ "erpmabang": {
+  "name": "马帮ERP",
+  "addons_type": 1,
+  "type": 10,
+  "description": "通过马帮erp处理商城订单发货",
+  "is_b2c": true,
+  "is_b2b": false,
+  "pages": [
+   {
+    "path": "/addons/erp-mabang",
+    "name": {
+     "text": "马帮",
+     "lang_params": {
+      "en": "mabang",
+      "tw": "馬幫"
+     }
+    }
+   }
+  ]
+ },
+ "erpmango": {
+  "name": "芒果店长ERP",
+  "addons_type": 1,
+  "type": 10,
+  "description": "通过芒果店长erp处理商城订单发货",
+  "is_b2c": true,
+  "is_b2b": false,
+  "pages": [
+   {
+    "path": "/addons/erp-mango",
+    "name": {
+     "text": "芒果店长",
+     "lang_params": {
+      "en": "mongo",
+      "tw": "芒果店長"
+     }
+    }
+   }
+  ]
+ },
+ "aiproddesc": {
+  "name": "AI商品描述生成11",
+  "addons_type": 1,
+  "type": 11,
+  "description": "通过商品的标题和描述基本信息，通过chatgpt生成商品的描述",
+  "is_b2c": true,
+  "is_b2b": true,
+  "pages": [
+   {
+    "path": "/addons/aiproddesc/template",
+    "name": {
+     "text": "描述模板",
+     "lang_params": {
+      "en": "Description template",
+      "tw": "描述模板"
+     }
+    }
+   },
+   {
+    "path": "/addons/aiproddesc/task",
+    "name": {
+     "text": "生成描述任务",
+     "lang_params": {
+      "en": "Generate description task",
+      "tw": "產生描述任務"
+     }
+    }
+   }
+  ]
+ },
+ "aiprodimageedit": {
+  "name": "AI智能创图",
+  "addons_type": 1,
+  "type": 11,
+  "description": "通过一个原始图，加一段修改的文字，通过Gemini 2.5 Flash Image生成新的商品图",
+  "is_b2c": true,
+  "is_b2b": true,
+  "pages": [
+   {
+    "path": "/addons/aiprodimageedit/config",
+    "name": {
+     "text": "基础配置",
+     "lang_params": {
+      "en": "Basic configuration",
+      "tw": "基礎配置"
+     }
+    }
+   },
+   {
+    "path": "/addons/aiprodimageedit/template",
+    "name": {
+     "text": "文字命令模版",
+     "lang_params": {
+      "en": "Text command template",
+      "tw": "文字命令模版"
+     }
+    }
+   },
+   {
+    "path": "/addons/aiprodimageedit/task",
+    "name": {
+     "text": "AI批量创图",
+     "lang_params": {
+      "en": "AI-generated batch images",
+      "tw": "AI批量創圖"
+     }
+    }
+   }
+  ]
+ },
+ "aiprodimgmerge": {
+  "name": "商品智能拼图",
+  "addons_type": 1,
+  "type": 11,
+  "description": "将多个商品图片，拼成一个原创图片，进而发布到pinterest等平台",
+  "is_b2c": true,
+  "is_b2b": true,
+  "pages": [
+   {
+    "path": "/addons/aiprodimgmerge/config",
+    "name": {
+     "text": "基础配置",
+     "lang_params": {
+      "en": "Basic configuration",
+      "tw": "基礎配置"
+     }
+    }
+   },
+   {
+    "path": "/addons/aiprodimgmerge/task",
+    "name": {
+     "text": "智能拼图任务",
+     "lang_params": {
+      "en": "Intelligent puzzle task",
+      "tw": "智慧拼圖任務"
+     }
+    }
+   }
+  ]
+ },
+ "aiprodmeta": {
+  "name": "AI商品Meta生成",
+  "addons_type": 1,
+  "type": 11,
+  "description": "通过商品的标题和描述基本信息，通过chatgpt生成商品的meta title，meta description，meta keywords等",
+  "is_b2c": true,
+  "is_b2b": true,
+  "pages": [
+   {
+    "path": "/addons/aiprodmeta/template",
+    "name": {
+     "text": "Meta模板",
+     "lang_params": {
+      "en": "Meta template",
+      "tw": "Meta模板"
+     }
+    }
+   },
+   {
+    "path": "/addons/aiprodmeta/task",
+    "name": {
+     "text": "生成Meta任务",
+     "lang_params": {
+      "en": "Generate Meta Task",
+      "tw": "產生Meta任務"
+     }
+    }
+   }
+  ]
+ },
+ "aiprodtitle": {
+  "name": "AI商品标题生成",
+  "addons_type": 1,
+  "type": 11,
+  "description": "通过商品的标题和描述基本信息，通过chatgpt生成商品的标题",
+  "is_b2c": true,
+  "is_b2b": true,
+  "pages": [
+   {
+    "path": "/addons/aiprodtitle/template",
+    "name": {
+     "text": "基础配置",
+     "lang_params": {
+      "en": "Basic configuration",
+      "tw": "基礎配置"
+     }
+    }
+   },
+   {
+    "path": "/addons/aiprodtitle/task",
+    "name": {
+     "text": "生成标题任务",
+     "lang_params": {
+      "en": "Title generation task",
+      "tw": "生成標題任務"
+     }
+    }
+   }
+  ]
+ },
+ "aiproduct": {
+  "name": "AI商品数据生成",
+  "addons_type": 1,
+  "type": 11,
+  "description": "AI智能化一键式处理商品数据，无论采集还是自己上传的商品数据，通过AI处理标题，描述，图片，生成多份商品数据，同步到多个店铺或csv表格导出商品数据",
+  "is_b2c": true,
+  "is_b2b": true,
+  "pages": [
+   {
+    "path": "/addons/aiproduct/config",
+    "name": {
+     "text": "基础配置",
+     "lang_params": {
+      "en": "Basic configuration",
+      "tw": "基礎配置"
+     }
+    }
+   },
+   {
+    "path": "/addons/aiproduct/title",
+    "name": {
+     "text": "文字模板",
+     "lang_params": {
+      "en": "Text template",
+      "tw": "文字模板"
+     }
+    }
+   },
+   {
+    "path": "/addons/aiproduct/desc",
+    "name": {
+     "text": "描述模板",
+     "lang_params": {
+      "en": "Description template",
+      "tw": "描述模板"
+     }
+    }
+   },
+   {
+    "path": "/addons/aiproduct/img",
+    "name": {
+     "text": "图片文字模板",
+     "lang_params": {
+      "en": "Image Text Template",
+      "tw": "圖片文字模板"
+     }
+    }
+   },
+   {
+    "path": "/addons/aiproduct/product-list",
+    "name": {
+     "text": "系统商品",
+     "lang_params": {
+      "en": "System Products",
+      "tw": "系統商品"
+     }
+    }
+   },
+   {
+    "path": "/addons/aiproduct/product-info",
+    "name": {
+     "text": "商品数据详情",
+     "lang_params": {
+      "en": "Product Data Details",
+      "tw": "商品數據詳情"
+     }
+    }
+   },
+   {
+    "path": "/addons/aiproduct/product-task",
+    "name": {
+     "text": "商品数据生成",
+     "lang_params": {
+      "en": "Product data generation",
+      "tw": "商品數據生成"
+     }
+    }
+   },
+   {
+    "path": "/addons/aiproduct/img-list",
+    "name": {
+     "text": "上传商品",
+     "lang_params": {
+      "en": "Upload Products",
+      "tw": "上傳商品"
+     }
+    }
+   },
+   {
+    "path": "/addons/aiproduct/img-info",
+    "name": {
+     "text": "商品图片详情",
+     "lang_params": {
+      "en": "Product Image Details",
+      "tw": "商品圖片詳情"
+     }
+    }
+   },
+   {
+    "path": "/addons/aiproduct/product-img-list",
+    "name": {
+     "text": "商品数据列表",
+     "lang_params": {
+      "en": "Product Data List",
+      "tw": "商品數據列表"
+     }
+    }
+   },
+   {
+    "path": "/addons/aiproduct/product-img-info",
+    "name": {
+     "text": "商品数据详情",
+     "lang_params": {
+      "en": "Product Data Details",
+      "tw": "商品數據詳情"
+     }
+    }
+   }
+  ]
+ },
+ "aiprodvideo": {
+  "name": "AI图片生成视频",
+  "addons_type": 1,
+  "type": 11,
+  "description": "多张商品图片，生成视频文件，进而发布到pinterest，youtube等平台",
+  "is_b2c": true,
+  "is_b2b": true,
+  "pages": [
+   {
+    "path": "/addons/aiprodvideo/task",
+    "name": {
+     "text": "生成视频任务",
+     "lang_params": {
+      "en": "Video generation task",
+      "tw": "產生視訊任務"
+     }
+    }
+   }
+  ]
+ },
+ "aiprospector": {
+  "name": "AI客户数据挖掘",
+  "addons_type": 1,
+  "type": 11,
+  "description": "AI客户数据挖掘",
+  "is_b2c": true,
+  "is_b2b": true,
+  "pages": [
+   {
+    "path": "/addons/aiprospector/company-list",
+    "name": {
+     "text": "公司信息",
+     "lang_params": {
+      "en": "Company Information",
+      "tw": "公司資訊"
+     }
+    }
+   },
+   {
+    "path": "/addons/aiprospector/company-info",
+    "name": {
+     "text": "公司详情",
+     "lang_params": {
+      "en": "Company Details",
+      "tw": "公司詳情"
+     }
+    }
+   },
+   {
+    "path": "/addons/aiprospector/category-list",
+    "name": {
+     "text": "公司分类",
+     "lang_params": {
+      "en": "Company Classification",
+      "tw": "公司分類"
+     }
+    }
+   },
+   {
+    "path": "/addons/aiprospector/completion-task",
+    "name": {
+     "text": "AI企信补全",
+     "lang_params": {
+      "en": "AI-powered enterprise information completion",
+      "tw": "AI企信補全"
+     }
+    }
+   },
+   {
+    "path": "/addons/aiprospector/mining-task",
+    "name": {
+     "text": "AI企新挖掘",
+     "lang_params": {
+      "en": "AI Enterprise New Discovery",
+      "tw": "AI企新挖掘"
+     }
+    }
+   },
+   {
+    "path": "/addons/aiprospector/setting",
+    "name": {
+     "text": "基础配置",
+     "lang_params": {
+      "en": "Basic configuration",
+      "tw": "基礎配置"
+     }
+    }
+   },
+   {
+    "path": "/addons/aiprospector/log-list",
+    "name": {
+     "text": "日志管理",
+     "lang_params": {
+      "en": "Log Management",
+      "tw": "日誌管理"
+     }
+    }
+   },
+   {
+    "path": "/addons/aiprospector/log-info",
+    "name": {
+     "text": "日志详情",
+     "lang_params": {
+      "en": "Log details",
+      "tw": "日誌詳情"
+     }
+    }
+   }
+  ]
+ },
+ "aisite": {
+  "name": "AI智能建站",
+  "addons_type": 1,
+  "type": 11,
+  "description": "AI智能化一键式快速生成网站",
+  "is_b2c": true,
+  "is_b2b": true,
+  "pages": [
+   {
+    "path": "/addons/aisite/config",
+    "name": {
+     "text": "基础配置",
+     "lang_params": {
+      "en": "Basic configuration",
+      "tw": "基礎配置"
+     }
+    }
+   },
+   {
+    "path": "/addons/aisite/list",
+    "name": {
+     "text": "AI建站任务列表",
+     "lang_params": {
+      "en": "AI website building task list",
+      "tw": "AI建站任務列表"
+     }
+    }
+   },
+   {
+    "path": "/addons/aisite/info",
+    "name": {
+     "text": "AI建站任务详情",
+     "lang_params": {
+      "en": "AI website building task details",
+      "tw": "AI建站任務詳情"
+     }
+    }
+   }
+  ]
+ },
+ "aitheme": {
+  "name": "AI模板装修",
+  "addons_type": 1,
+  "type": 11,
+  "description": "AI智能化模板装修",
+  "is_b2c": true,
+  "is_b2b": true,
+  "pages": [
+   {
+    "path": "/addons/aitheme/page",
+    "name": {
+     "text": "基础配置",
+     "lang_params": {
+      "en": "Basic configuration",
+      "tw": "基礎配置"
+     }
+    }
+   },
+   {
+    "path": "/addons/aitheme/list",
+    "name": {
+     "text": "装修任务列表",
+     "lang_params": {
+      "en": "Renovation task list",
+      "tw": "裝修任務列表"
+     }
+    }
+   },
+   {
+    "path": "/addons/aitheme/info",
+    "name": {
+     "text": "装修配置详情",
+     "lang_params": {
+      "en": "Decoration configuration details",
+      "tw": "裝修配置詳情"
+     }
+    }
+   }
+  ]
+ },
+ "autoblog": {
+  "name": "博客自动生成",
+  "addons_type": 1,
+  "type": 11,
+  "description": "博客自动生成",
+  "is_b2c": true,
+  "is_b2b": true,
+  "pages": [
+   {
+    "path": "/addons/autoblog/list",
+    "name": {
+     "text": "Task列表",
+     "lang_params": {
+      "en": "Task List",
+      "tw": "Task列表"
+     }
+    }
+   },
+   {
+    "path": "/addons/autoblog/info",
+    "name": {
+     "text": "Task信息",
+     "lang_params": {
+      "en": "Task Information",
+      "tw": "Task訊息"
+     }
+    }
+   }
+  ]
+ },
+ "autoreview": {
+  "name": "评论自动生成",
+  "addons_type": 1,
+  "type": 11,
+  "description": "评论自动生成",
+  "is_b2c": true,
+  "is_b2b": false,
+  "pages": [
+   {
+    "path": "/addons/autoreview/theme-list",
+    "name": {
+     "text": "评论模板",
+     "lang_params": {
+      "en": "Comment template",
+      "tw": "評論模板"
+     }
+    }
+   },
+   {
+    "path": "/addons/autoreview/theme-info",
+    "name": {
+     "text": "配置方案",
+     "lang_params": {
+      "en": "Configuration Scheme",
+      "tw": "配置方案"
+     }
+    }
+   },
+   {
+    "path": "/addons/autoreview/task-list",
+    "name": {
+     "text": "Task列表",
+     "lang_params": {
+      "en": "Task List",
+      "tw": "Task列表"
+     }
+    }
+   },
+   {
+    "path": "/addons/autoreview/task-info",
+    "name": {
+     "text": "Task信息",
+     "lang_params": {
+      "en": "Task Information",
+      "tw": "Task訊息"
+     }
+    }
+   }
+  ]
+ },
+ "chatgpt": {
+  "name": "OpenAi ChatGPT",
+  "addons_type": 1,
+  "type": 11,
+  "description": "ChatGPT",
+  "is_b2c": true,
+  "is_b2b": true,
+  "pages": [
+   {
+    "path": "/addons/openAI/templates",
+    "name": {
+     "text": "OpenAI工具",
+     "lang_params": {
+      "en": "OpenAI tools",
+      "tw": "OpenAI工具"
+     }
+    }
+   },
+   {
+    "path": "/addons/openAI/config",
+    "name": {
+     "text": "基础配置",
+     "lang_params": {
+      "en": "Basic configuration",
+      "tw": "基礎配置"
+     }
+    }
+   },
+   {
+    "path": "/addons/openAI/module",
+    "name": {
+     "text": "模块",
+     "lang_params": {
+      "en": "Module",
+      "tw": "模組"
+     }
+    }
+   },
+   {
+    "path": "/addons/ChatGPT",
+    "name": {
+     "text": "ChatGPT",
+     "lang_params": {
+      "en": "",
+      "tw": ""
+     }
+    }
+   },
+   {
+    "path": "/addons/openAI/module/picture",
+    "name": {
+     "text": "生成图片",
+     "lang_params": {
+      "en": "Generate image",
+      "tw": "生成圖片"
+     }
+    }
+   },
+   {
+    "path": "/addons/chatgpt-store",
+    "name": {
+     "text": "店铺余额",
+     "lang_params": {
+      "en": "Store Balance",
+      "tw": "店鋪餘額"
+     }
+    }
+   },
+   {
+    "path": "/addons/chatgpt-log",
+    "name": {
+     "text": "消费日志",
+     "lang_params": {
+      "en": "Consumption Log",
+      "tw": "消耗日誌"
+     }
+    }
+   },
+   {
+    "path": "/addons/chatgpt/consumption-info",
+    "name": {
+     "text": "消费明细",
+     "lang_params": {
+      "en": "Expense details",
+      "tw": "消費明細"
+     }
+    }
+   }
+  ]
+ },
+ "chatgpthelper": {
+  "name": "AI编辑助手",
+  "addons_type": 1,
+  "type": 11,
+  "description": "AI编辑助手",
+  "is_b2c": true,
+  "is_b2b": true,
+  "pages": [
+   {
+    "path": "/addons/chatgpt/ai-template",
+    "name": {
+     "text": "文字模板",
+     "lang_params": {
+      "en": "Text template",
+      "tw": "文字模板"
+     }
+    }
+   },
+   {
+    "path": "/addons/chatgpt/b2c-email",
+    "name": {
+     "text": "AI编辑助手",
+     "lang_params": {
+      "en": "",
+      "tw": ""
+     }
+    }
+   },
+   {
+    "path": "/addons/chatgpt/b2b-email",
+    "name": {
+     "text": "AI编辑助手",
+     "lang_params": {
+      "en": "",
+      "tw": ""
+     }
+    }
+   },
+   {
+    "path": "/addons/chatgpt/marketing",
+    "name": {
+     "text": "营销推广",
+     "lang_params": {
+      "en": "Marketing and promotion",
+      "tw": "行銷推廣"
+     }
+    }
+   },
+   {
+    "path": "/addons/chatgpt/translate",
+    "name": {
+     "text": "翻译助手",
+     "lang_params": {
+      "en": "Translation Assistant",
+      "tw": "翻譯助手"
+     }
+    }
+   }
+  ]
+ },
+ "cutoutimage": {
+  "name": "图片抠图加背景",
+  "addons_type": 1,
+  "type": 11,
+  "description": "商品图片人物抠图，以及图片加入自定义背景色",
+  "is_b2c": true,
+  "is_b2b": true,
+  "pages": [
+   {
+    "path": "/addons/cutoutimage/config",
+    "name": {
+     "text": "AI抠图配置",
+     "lang_params": {
+      "en": "AI background removal configuration",
+      "tw": "AI摳圖配置"
+     }
+    }
+   },
+   {
+    "path": "/addons/cutoutimage/task",
+    "name": {
+     "text": "AI批量抠图",
+     "lang_params": {
+      "en": "AI batch image cutout",
+      "tw": "AI批量摳圖"
+     }
+    }
+   }
+  ]
+ },
+ "doctor": {
+  "name": "AI网站体检",
+  "addons_type": 1,
+  "type": 11,
+  "description": "智能检测商城系统的配置参数和业务数据",
+  "is_b2c": true,
+  "is_b2b": true,
+  "pages": [
+   {
+    "path": "/addons/doctor",
+    "name": {
+     "text": "基础设置",
+     "lang_params": {
+      "en": "Basic",
+      "tw": "基礎設置"
+     }
+    }
+   }
+  ]
+ },
+ "translateimage": {
+  "name": "图片翻译",
+  "addons_type": 1,
+  "type": 11,
+  "description": "通过阿里云等翻译工具，进行商品图片的翻译",
+  "is_b2c": true,
+  "is_b2b": true,
+  "pages": [
+   {
+    "path": "/addons/translateimage/config",
+    "name": {
+     "text": "图片翻译配置",
+     "lang_params": {
+      "en": "Image translation configuration",
+      "tw": "圖片翻譯配置"
+     }
+    }
+   },
+   {
+    "path": "/addons/translateimage/task",
+    "name": {
+     "text": "图片批量翻译",
+     "lang_params": {
+      "en": "Batch translation of images",
+      "tw": "圖片批次翻譯"
+     }
+    }
+   }
+  ]
+ },
+ "brand_theme": {
+  "name": "品牌站模板",
+  "addons_type": 2,
+  "type": 7,
+  "description": "品牌站模板",
+  "is_b2c": true,
+  "is_b2b": false
+ },
+ "new_default_theme": {
+  "name": "B2C New Mirox模版",
+  "addons_type": 2,
+  "type": 7,
+  "description": "B2C New Mirox模版，重构后支持liquid模版开发的新模版",
+  "is_b2c": true,
+  "is_b2b": false
+ },
+ "new_default_theme_b2b": {
+  "name": "B2B New Birox模板",
+  "addons_type": 2,
+  "type": 7,
+  "description": "B2B New Miron模板",
+  "is_b2c": false,
+  "is_b2b": true
+ },
+ "platform_theme": {
+  "name": "综合站模板-默认",
+  "addons_type": 2,
+  "type": 7,
+  "description": "综合站模板",
+  "is_b2c": true,
+  "is_b2b": false
+ },
+ "theme_b2b_fly": {
+  "name": "B2B FLY模板",
+  "addons_type": 2,
+  "type": 7,
+  "description": "B2B Fly模板",
+  "is_b2c": false,
+  "is_b2b": true
+ },
+ "theme_b2b_official": {
+  "name": "企业官网模板-cn",
+  "addons_type": 2,
+  "type": 7,
+  "description": "企业官网模板-cn",
+  "is_b2c": false,
+  "is_b2b": true
+ },
+ "theme_b2b_sky": {
+  "name": "B2B Sky模板",
+  "addons_type": 2,
+  "type": 7,
+  "description": "B2B Sky模板",
+  "is_b2c": false,
+  "is_b2b": true
+ },
+ "theme_b2c_air": {
+  "name": "B2C AIR 模版",
+  "addons_type": 2,
+  "type": 7,
+  "description": "B2C AIR模板",
+  "is_b2c": true,
+  "is_b2b": false
+ },
+ "theme_b2c_ell": {
+  "name": "B2C 大类模板",
+  "addons_type": 2,
+  "type": 7,
+  "description": "B2C ELL模板",
+  "is_b2c": true,
+  "is_b2b": false
+ },
+ "theme_b2c_grey": {
+  "name": "B2C 暗黑风格模板",
+  "addons_type": 2,
+  "type": 7,
+  "description": "B2c Grey模板",
+  "is_b2c": true,
+  "is_b2b": false
+ },
+ "theme_b2c_las": {
+  "name": "B2C LAS模板",
+  "addons_type": 2,
+  "type": 7,
+  "description": "B2c LAS模板",
+  "is_b2c": true,
+  "is_b2b": false
+ },
+ "theme_b2c_vog": {
+  "name": "B2C Vog模板",
+  "addons_type": 2,
+  "type": 7,
+  "description": "B2C VOG模板",
+  "is_b2c": true,
+  "is_b2b": false
+ },
+ "page": {
+  "name": "自定义页面",
+  "addons_type": 0,
+  "type": 0,
+  "description": "自定义页面：在主题装修中管理店铺自定义页面（关于我们、联系、活动落地页等）",
+  "is_b2c": true,
+  "is_b2b": true,
+  "pages": [
+   {
+    "path": "/shop/page/list",
+    "name": {
+     "text": "自定义页面",
+     "lang_params": {}
+    }
+   }
+  ]
+ }
+}

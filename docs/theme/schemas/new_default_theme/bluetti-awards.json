@@ -1,0 +1,182 @@
+{
+  "name": {
+    "text": "荣誉奖项",
+    "lang_params": {
+      "en": "Awards",
+      "tw": "榮譽獎項"
+    }
+  },
+  "disabled_on": {
+    "groups": [
+      "header",
+      "footer"
+    ]
+  },
+  "settings": [
+    {
+      "type": "language_input",
+      "id": "title",
+      "label": {
+        "text": "标题",
+        "lang_params": {
+          "en": "Title",
+          "tw": "標題"
+        }
+      },
+      "default": {
+        "text": "Awards and Recognition",
+        "lang_params": {}
+      }
+    },
+    {
+      "type": "language_input",
+      "id": "text",
+      "input_type": "textarea",
+      "rows": 4,
+      "label": {
+        "text": "描述",
+        "lang_params": {
+          "en": "Text",
+          "tw": "描述"
+        }
+      },
+      "default": {
+        "text": "BLUETTI's efforts on R&D and sustainability are globally recognized.",
+        "lang_params": {}
+      }
+    },
+    {
+      "type": "language_input",
+      "id": "link_label",
+      "label": {
+        "text": "按钮文字",
+        "lang_params": {
+          "en": "Button label",
+          "tw": "按鈕文字"
+        }
+      },
+      "default": {
+        "text": "Learn More",
+        "lang_params": {}
+      }
+    },
+    {
+      "type": "url",
+      "id": "link",
+      "label": {
+        "text": "链接",
+        "lang_params": {
+          "en": "Link",
+          "tw": "連結"
+        }
+      }
+    },
+    {
+      "type": "image_picker",
+      "id": "bg_image",
+      "label": {
+        "text": "背景图",
+        "lang_params": {
+          "en": "Background image",
+          "tw": "背景圖"
+        }
+      }
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "高级",
+        "lang_params": {
+          "en": "Advanced",
+          "tw": "進階"
+        }
+      }
+    },
+    {
+      "type": "checkbox",
+      "id": "visibility",
+      "label": {
+        "text": "显示",
+        "lang_params": {
+          "en": "Visible",
+          "tw": "顯示"
+        }
+      },
+      "default": true
+    },
+    {
+      "type": "textarea",
+      "id": "custom_css",
+      "label": {
+        "text": "自定义CSS",
+        "lang_params": {
+          "en": "Custom CSS",
+          "tw": "自定義CSS"
+        }
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "type": "award",
+      "name": {
+        "text": "奖项卡",
+        "lang_params": {
+          "en": "Award card",
+          "tw": "獎項卡"
+        }
+      },
+      "settings": [
+        {
+          "type": "language_input",
+          "id": "logo",
+          "label": {
+            "text": "机构/标志",
+            "lang_params": {
+              "en": "Logo",
+              "tw": "機構/標誌"
+            }
+          }
+        },
+        {
+          "type": "language_input",
+          "id": "title",
+          "label": {
+            "text": "奖项",
+            "lang_params": {
+              "en": "Title",
+              "tw": "獎項"
+            }
+          }
+        },
+        {
+          "type": "language_input",
+          "id": "text",
+          "input_type": "textarea",
+          "rows": 3,
+          "label": {
+            "text": "说明",
+            "lang_params": {
+              "en": "Text",
+              "tw": "說明"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "card_type": "static",
+      "category": "图片",
+      "blocks": [
+        {
+          "type": "award"
+        },
+        {
+          "type": "award"
+        }
+      ]
+    }
+  ]
+}

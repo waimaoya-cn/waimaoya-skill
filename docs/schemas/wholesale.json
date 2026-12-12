@@ -1,0 +1,62 @@
+{
+  "module": "wholesale",
+  "label": "商品批发价格",
+  "apis": [
+    {
+      "id": "get",
+      "label": "商品批发价格-获取配置",
+      "method": "GET",
+      "path": "/api/skill/addons-wholesale/get",
+      "params": {},
+      "note": "获取配置(status+diy_config装修样式)。先get再set。",
+      "returns": "{ status, diy_config }；返回字段: code, message, price_color_type, price_color, text_color, background_color, text_size",
+      "params_query": {}
+    },
+    {
+      "id": "set",
+      "label": "商品批发价格-保存配置",
+      "method": "POST",
+      "path": "/api/skill/addons-wholesale/set",
+      "params": {
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "插件开启状态，`1` 开启，`2` 关闭；1=开启 2=关闭"
+        },
+        "diy_config": {
+          "type": "object",
+          "required": true,
+          "note": "装修设计（前台批发价格的展示样式），见下方「diy_config 字段说明」；装修样式{price_color_type,price_color?,text_color,background_color,text_size}"
+        },
+        "price_color_type": {
+          "type": "int",
+          "required": true,
+          "note": "价格颜色类型：`1` 默认，`2` 自定义"
+        },
+        "price_color": {
+          "type": "string",
+          "required": false,
+          "note": "自定义价格颜色，当 `price_color_type` 值为 `2`（自定义）时有效，格式为十六进制色值（如 `#EE04DB`）"
+        },
+        "text_color": {
+          "type": "string",
+          "required": true,
+          "note": "文字颜色，格式为十六进制色值（如 `#333333`）"
+        },
+        "background_color": {
+          "type": "string",
+          "required": true,
+          "note": "背景色，格式为十六进制色值（如 `#f9f9f9`）"
+        },
+        "text_size": {
+          "type": "string",
+          "required": true,
+          "note": "文字大小，只能从这 3 个里面取一个值：`small`、`middle`、`big`，分别对应：小、中、大"
+        }
+      },
+      "note": "保存配置。按字段更新，未提交字段保持原值（实测确认）。批发价格数据在商品编辑页设置(非本插件API)。",
+      "returns": "[object Object]；返回字段: code, message, data",
+      "params_query": {}
+    }
+  ]
+}

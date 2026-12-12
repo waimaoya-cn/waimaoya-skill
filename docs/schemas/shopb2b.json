@@ -1,0 +1,209 @@
+{
+  "module": "shopb2b",
+  "label": "B2B询盘",
+  "apis": [
+    {
+      "id": "config-get",
+      "label": "B2B询盘-获取配置",
+      "method": "GET",
+      "path": "/api/skill/shopb2b/get",
+      "params": {},
+      "note": "获取B2B询盘功能配置(前台价格显示/询价表单电话字段)。仅B2B店铺。先get再set。",
+      "returns": "{ show_price, inquire_phone_status }；返回字段: code, message",
+      "params_query": {}
+    },
+    {
+      "id": "config-set",
+      "label": "B2B询盘-保存配置",
+      "method": "POST",
+      "path": "/api/skill/shopb2b/set",
+      "params": {
+        "show_price": {
+          "type": "int",
+          "required": true,
+          "note": "前台商城是否显示商品价格：`1` 展示，`2` 不展示"
+        },
+        "inquire_phone_status": {
+          "type": "int",
+          "required": true,
+          "note": "询价表单电话字段显示类型：`1` 必填，`2` 选填，`3` 隐藏（表单不显示电话输入框）"
+        }
+      },
+      "note": "全量覆盖,漏传字段不报错而是静默重置为默认值,必须先get拿两字段底本再set。B2B内置功能,B2C返回10000025。",
+      "returns": "[object Object]；返回字段: code, message, data",
+      "params_query": {}
+    },
+    {
+      "id": "list",
+      "label": "B2B询盘-列表",
+      "method": "GET",
+      "path": "/api/skill/shopb2b/list",
+      "params": {},
+      "note": "is_deleted必传。customer_id=0为游客。product_ids空数组=通用询盘。时间区间成对使用。",
+      "returns": "{ list:[], total, pageSize, totalPage }",
+      "params_query": {
+        "pageNum": {
+          "type": "int",
+          "required": false
+        },
+        "pageSize": {
+          "type": "int",
+          "required": false
+        },
+        "is_deleted": {
+          "type": "int",
+          "required": false
+        },
+        "status": {
+          "type": "int",
+          "required": false
+        },
+        "name": {
+          "type": "string",
+          "required": false
+        },
+        "email": {
+          "type": "string",
+          "required": false
+        },
+        "phone": {
+          "type": "string",
+          "required": false
+        },
+        "created_at_begin": {
+          "type": "string",
+          "required": false
+        },
+        "created_at_end": {
+          "type": "string",
+          "required": false
+        },
+        "updated_at_begin": {
+          "type": "string",
+          "required": false
+        },
+        "updated_at_end": {
+          "type": "string",
+          "required": false
+        }
+      }
+    },
+    {
+      "id": "info",
+      "label": "B2B询盘-详细",
+      "method": "GET",
+      "path": "/api/skill/shopb2b/info",
+      "params_query": {
+        "id": {
+          "type": "int",
+          "required": true
+        }
+      },
+      "note": "单条详情含info(基础+products关联商品)与client_details(浏览器/IP/地域来源)。",
+      "returns": "{ info:{...,products:[]}, client_details:{...} }",
+      "params": {}
+    },
+    {
+      "id": "save",
+      "label": "B2B询盘-保存",
+      "method": "POST",
+      "path": "/api/skill/shopb2b/save",
+      "params": {
+        "id": {
+          "type": "int",
+          "required": false
+        },
+        "product_ids": {
+          "type": "array",
+          "required": false
+        },
+        "customer_id": {
+          "type": "int",
+          "required": false
+        },
+        "name": {
+          "type": "string",
+          "required": true
+        },
+        "email": {
+          "type": "string",
+          "required": true
+        },
+        "phone": {
+          "type": "string",
+          "required": false
+        },
+        "message": {
+          "type": "string",
+          "required": false
+        },
+        "status": {
+          "type": "int",
+          "required": false
+        },
+        "remark": {
+          "type": "string",
+          "required": false
+        }
+      },
+      "note": "整条新增/编辑。传id更新不传id新增。仅改状态用change-status(批量)。",
+      "returns": "保存后的最新询盘记录对象",
+      "params_query": {}
+    },
+    {
+      "id": "change-status",
+      "label": "B2B询盘-更改状态",
+      "method": "POST",
+      "path": "/api/skill/shopb2b/change-status",
+      "params": {
+        "ids": {
+          "type": "array",
+          "required": true
+        },
+        "status": {
+          "type": "int",
+          "required": true
+        }
+      },
+      "note": "批量更新处理状态。仅改状态用本接口,编辑其他字段用save。",
+      "returns": {
+        "data": "空数组"
+      },
+      "params_query": {}
+    },
+    {
+      "id": "soft-delete",
+      "label": "B2B询盘-软删除",
+      "method": "POST",
+      "path": "/api/skill/shopb2b/soft-delete",
+      "params": {
+        "ids": {
+          "type": "array",
+          "required": true
+        }
+      },
+      "note": "软删除=移入回收站(is_deleted 2->1),可恢复,非物理删除。回收站列表list传is_deleted=1。",
+      "returns": {
+        "data": "空数组"
+      },
+      "params_query": {}
+    },
+    {
+      "id": "recover",
+      "label": "B2B询盘-软删除-恢复",
+      "method": "POST",
+      "path": "/api/skill/shopb2b/recover",
+      "params": {
+        "ids": {
+          "type": "array",
+          "required": true
+        }
+      },
+      "note": "恢复=移出回收站(is_deleted 1->2)。仅回收站询盘可恢复。与soft-delete配对。",
+      "returns": {
+        "data": "空数组"
+      },
+      "params_query": {}
+    }
+  ]
+}

@@ -1,0 +1,607 @@
+{
+  "name": {
+    "text": "热点图片",
+    "lang_params": {
+      "en": "Hotspots image",
+      "tw": "熱點圖片"
+    }
+  },
+  "class": "shopify-section-hotspots-image",
+  "disabled_on": {
+    "groups": [
+      "header",
+      "footer"
+    ]
+  },
+  "settings": [
+    {
+      "type": "header",
+      "content": {
+        "text": "常规",
+        "lang_params": {
+          "en": "General",
+          "tw": "常規"
+        }
+      }
+    },
+    {
+      "type": "select",
+      "id": "container",
+      "label": {
+        "text": "容器类型",
+        "lang_params": {
+          "en": "Container type",
+          "tw": "容器類型"
+        }
+      },
+      "default": "container-fluid",
+      "options": [
+        {
+          "value": "container-fluid",
+          "label": {
+            "text": "默认",
+            "lang_params": {
+              "en": "Default",
+              "tw": "默認"
+            }
+          }
+        },
+        {
+          "value": "container-full",
+          "label": {
+            "text": "全宽",
+            "lang_params": {
+              "en": "Full width",
+              "tw": "全寬"
+            }
+          }
+        },
+        {
+          "value": "container",
+          "label": {
+            "text": "使用容器盒",
+            "lang_params": {
+              "en": "Use container box",
+              "tw": "使用容器盒"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": {
+        "text": "配色方案",
+        "lang_params": {
+          "en": "Color scheme",
+          "tw": "配色方案"
+        }
+      }
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "设置",
+        "lang_params": {
+          "en": "Settings",
+          "tw": "設置"
+        }
+      }
+    },
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": {
+        "text": "图片",
+        "lang_params": {
+          "en": "Image",
+          "tw": "圖片"
+        }
+      },
+      "recommended_image_size": {
+        "width": 1920,
+        "height": 900
+      },
+      "info": {
+        "text": "建议使用 1920 x 900 像素",
+        "lang_params": {
+          "en": "1920 x 900 recommended",
+          "tw": "建議 1920 x 900 像素"
+        }
+      }
+    },
+    {
+      "type": "image_picker",
+      "id": "mobile_image",
+      "label": {
+        "text": "移动端图片",
+        "lang_params": {
+          "en": "Mobile Image",
+          "tw": "移動端圖片"
+        }
+      },
+      "recommended_image_size": {
+        "width": 600,
+        "height": 480
+      },
+      "info": {
+        "text": "建议使用 600 x 480 像素",
+        "lang_params": {
+          "en": "600 x 480 recommended",
+          "tw": "建議 600 x 480 像素"
+        }
+      }
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "热点设置",
+        "lang_params": {
+          "en": "Hotspot settings",
+          "tw": "熱點設置"
+        }
+      }
+    },
+    {
+      "type": "range",
+      "id": "image_max_width",
+      "label": {
+        "text": "图片宽度",
+        "lang_params": {
+          "en": "Image width",
+          "tw": "圖片寬度"
+        }
+      },
+      "min": 24,
+      "max": 120,
+      "unit": "px",
+      "step": 2,
+      "default": 32
+    },
+    {
+      "type": "select",
+      "id": "heading_size",
+      "label": {
+        "text": "标题大小",
+        "lang_params": {
+          "en": "Heading size",
+          "tw": "標題大小"
+        }
+      },
+      "default": "h4",
+      "options": [
+        {
+          "value": "h5",
+          "label": {
+            "text": "特小",
+            "lang_params": {
+              "en": "Extra small",
+              "tw": "特小"
+            }
+          }
+        },
+        {
+          "value": "h4",
+          "label": {
+            "text": "小",
+            "lang_params": {
+              "en": "Small",
+              "tw": "小"
+            }
+          }
+        },
+        {
+          "value": "h3",
+          "label": {
+            "text": "中等",
+            "lang_params": {
+              "en": "Medium",
+              "tw": "中等"
+            }
+          }
+        },
+        {
+          "value": "h2",
+          "label": {
+            "text": "大",
+            "lang_params": {
+              "en": "Large",
+              "tw": "大"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "部分内边距",
+        "lang_params": {
+          "en": "Section Padding",
+          "tw": "部分內邊距"
+        }
+      }
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": {
+        "text": "上内边距",
+        "lang_params": {
+          "en": "Padding Top",
+          "tw": "上內邊距"
+        }
+      },
+      "default": 50,
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": {
+        "text": "下内边距",
+        "lang_params": {
+          "en": "Padding Bottom",
+          "tw": "下內邊距"
+        }
+      },
+      "default": 50,
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "unit": "px"
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "动画",
+        "lang_params": {
+          "en": "Animations",
+          "tw": "動畫"
+        }
+      }
+    },
+    {
+      "type": "select",
+      "id": "animations",
+      "label": {
+        "text": "视图中的可见动画",
+        "lang_params": {
+          "en": "Visible in the view animation",
+          "tw": "視圖中的可見動畫"
+        }
+      },
+      "default": "inherit",
+      "options": [
+        {
+          "value": "inherit",
+          "label": {
+            "text": "继承全局设置",
+            "lang_params": {
+              "en": "Inherit global setting",
+              "tw": "繼承全局設置"
+            }
+          }
+        },
+        {
+          "value": "fade-in",
+          "label": {
+            "text": "淡入",
+            "lang_params": {
+              "en": "Fade in",
+              "tw": "淡入"
+            }
+          }
+        },
+        {
+          "value": "fade-in-up",
+          "label": {
+            "text": "向上淡入",
+            "lang_params": {
+              "en": "Fade in up",
+              "tw": "向上淡入"
+            }
+          }
+        },
+        {
+          "value": "fade-in-left",
+          "label": {
+            "text": "向左淡入",
+            "lang_params": {
+              "en": "Fade in left",
+              "tw": "向左淡入"
+            }
+          }
+        },
+        {
+          "value": "fade-in-right",
+          "label": {
+            "text": "向右淡入",
+            "lang_params": {
+              "en": "Fade in right",
+              "tw": "向右淡入"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "checkbox",
+      "id": "enable_bg_zoom_effect",
+      "label": {
+        "text": "启用背景缩放效果",
+        "lang_params": {
+          "en": "Enable background zoom effect",
+          "tw": "啟用背景縮放效果"
+        }
+      },
+      "default": true
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "高级",
+        "lang_params": {
+          "en": "Advanced",
+          "tw": "高級"
+        }
+      }
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "自定义属性",
+        "lang_params": {
+          "en": "Custom Attributes",
+          "tw": "自訂屬性"
+        }
+      }
+    },
+    {
+      "type": "text",
+      "id": "custom_class",
+      "label": {
+        "text": "自定义classes",
+        "lang_params": {
+          "en": "Custom classes",
+          "tw": "自訂classes"
+        }
+      }
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "自定义css代码",
+        "lang_params": {
+          "en": "Custom css code",
+          "tw": "自訂css程式碼"
+        }
+      }
+    },
+    {
+      "type": "text",
+      "id": "custom_css",
+      "input_type": "textarea",
+      "rows": 4,
+      "label": {
+        "text": "CSS仅限此卡片使用",
+        "lang_params": {
+          "en": "CSS is only used for this card",
+          "tw": "css僅此卡片使用"
+        }
+      },
+      "default": "",
+      "info": {
+        "text": "您可以在这里填写自定义css，譬如： h2 { font-size:20px }。若要将自定义样式添加到您的整个在线商店，请到全局配置里面添加css",
+        "lang_params": {
+          "en": "You can fill in custom CSS here, for example: h2 { font-size:20px }. To add custom styles to your entire online store, please add CSS in the global configuration",
+          "tw": "您可以在這裡填寫自訂css，譬如： h2 { font-size:20px }。若要將自訂樣式新增至您的整個線上商店，請到全域配置裡面新增css"
+        }
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "type": "hotspot",
+      "name": {
+        "text": "热点",
+        "lang_params": {
+          "en": "Hotspot",
+          "tw": "熱點"
+        }
+      },
+      "settings": [
+        {
+          "type": "header",
+          "content": {
+            "text": "位置",
+            "lang_params": {
+              "en": "Position",
+              "tw": "位置"
+            }
+          }
+        },
+        {
+          "type": "range",
+          "id": "top",
+          "label": {
+            "text": "垂直位置",
+            "lang_params": {
+              "en": "Vertical position",
+              "tw": "垂直位置"
+            }
+          },
+          "min": 10,
+          "max": 90,
+          "unit": "%",
+          "step": 1,
+          "default": 30
+        },
+        {
+          "type": "range",
+          "id": "left",
+          "label": {
+            "text": "水平位置",
+            "lang_params": {
+              "en": "Horizontal position",
+              "tw": "水平位置"
+            }
+          },
+          "min": 10,
+          "max": 90,
+          "unit": "%",
+          "step": 1,
+          "default": 48
+        },
+        {
+          "type": "range",
+          "id": "m_top",
+          "label": {
+            "text": "垂直位置(移动端图片)",
+            "lang_params": {
+              "en": "Vertical position (Mobile image)",
+              "tw": "垂直位置(移動端圖片)"
+            }
+          },
+          "min": 10,
+          "max": 90,
+          "unit": "%",
+          "step": 1,
+          "default": 30
+        },
+        {
+          "type": "range",
+          "id": "m_left",
+          "label": {
+            "text": "水平位置(移动端图片)",
+            "lang_params": {
+              "en": "Horizontal position (Mobile image)",
+              "tw": "水平位置(移動端圖片)"
+            }
+          },
+          "min": 10,
+          "max": 90,
+          "unit": "%",
+          "step": 1,
+          "default": 48
+        },
+        {
+          "type": "header",
+          "content": {
+            "text": "内容",
+            "lang_params": {
+              "en": "Content",
+              "tw": "內容"
+            }
+          }
+        },
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": {
+            "text": "图片",
+            "lang_params": {
+              "en": "Image",
+              "tw": "圖片"
+            }
+          },
+          "recommended_image_size": {
+            "width": 260,
+            "height": 260
+          },
+          "info": {
+            "text": "建议使用 260 x 260 像素",
+            "lang_params": {
+              "en": "260 x 260 recommended",
+              "tw": "建議 260 x 260 像素"
+            }
+          }
+        },
+        {
+          "type": "language_input",
+          "id": "heading",
+          "label": {
+            "text": "标题",
+            "lang_params": {
+              "en": "Heading",
+              "tw": "標題"
+            }
+          },
+          "default": {
+            "text": "Talk about your brand",
+            "lang_params": {}
+          }
+        },
+        {
+          "type": "language_input",
+          "id": "text",
+          "input_type": "textarea",
+          "rows": 4,
+          "label": {
+            "text": "文本",
+            "lang_params": {
+              "en": "Text",
+              "tw": "文本"
+            }
+          },
+          "default": {
+            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post.<br> Add details on availability, style, or even provide a review.</p>",
+            "lang_params": {}
+          }
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": {
+        "text": "热点图片",
+        "lang_params": {
+          "en": "Hotspots image",
+          "tw": "熱點圖片"
+        }
+      },
+      "card_type": "static",
+      "category": {
+        "text": "产品画册",
+        "lang_params": {
+          "en": "Lookbook",
+          "tw": "產品畫冊"
+        }
+      },
+      "blocks": [
+        {
+          "type": "hotspot",
+          "settings": {
+            "top": 30,
+            "left": 48,
+            "m_top": 13,
+            "m_left": 66
+          }
+        },
+        {
+          "type": "hotspot",
+          "settings": {
+            "top": 75,
+            "left": 40,
+            "m_top": 45,
+            "m_left": 75
+          }
+        },
+        {
+          "type": "hotspot",
+          "settings": {
+            "top": 60,
+            "left": 64,
+            "m_top": 80,
+            "m_left": 32
+          }
+        }
+      ]
+    }
+  ]
+}

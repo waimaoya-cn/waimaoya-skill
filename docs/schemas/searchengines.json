@@ -1,0 +1,358 @@
+{
+  "module": "searchengines",
+  "label": "搜索引擎",
+  "apis": [
+    {
+      "id": "add-sync-task",
+      "label": "搜索引擎-数据同步",
+      "method": "POST",
+      "path": "/api/skill/addons-searchengines/add-sync-task",
+      "note": "通过 task 脚本，将 mysql 的商品数据**批量同步到 typesense**。同步过程中需要下载图片、生成图片 base64 编码（用于图片搜索），且每个语言对应单独的搜索表，因此语言越多同步次数越多，过程比较慢。",
+      "returns": "code, data, message",
+      "params": {
+        "product_type": {
+          "type": "int",
+          "required": true,
+          "note": "选择同步商品：1全部商品，2商品专辑，3指定商品"
+        },
+        "product_value": {
+          "type": "Array",
+          "required": true,
+          "note": "同步商品值：当 product_type 为 1，则为空数组；当 product_type 为 2，则为商品专辑 id 数组；当 product_type 为 3，则为商品 id 数组"
+        }
+      }
+    },
+    {
+      "id": "advance-get",
+      "label": "搜索引擎-获取高级配置",
+      "method": "GET",
+      "path": "/api/skill/addons-searchengines/advance-get",
+      "note": "获取搜索引擎插件的**高级配置**（同步字段配置），即 mysql 中的商品字段同步到 typesense 的开启状态。",
+      "returns": "code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "advance-set",
+      "label": "搜索引擎-保存高级配置",
+      "method": "POST",
+      "path": "/api/skill/addons-searchengines/advance-set",
+      "note": "保存搜索引擎插件的**高级配置**（同步字段配置），决定 mysql 中的哪些商品字段同步到 typesense。post 字段都是必填。",
+      "returns": "code, data, message",
+      "params": {
+        "is_image": {
+          "type": "int",
+          "required": true,
+          "note": "同步图片：1开启，2关闭。关闭图片后将无法使用图片搜索"
+        },
+        "is_qty": {
+          "type": "int",
+          "required": true,
+          "note": "同步库存：1开启，2关闭"
+        },
+        "is_spu": {
+          "type": "int",
+          "required": true,
+          "note": "同步 SPU：1开启，2关闭"
+        },
+        "is_type": {
+          "type": "int",
+          "required": true,
+          "note": "同步商品规格类型：1开启，2关闭"
+        },
+        "is_virtual_sales_count": {
+          "type": "int",
+          "required": true,
+          "note": "同步虚拟销量：1开启，2关闭"
+        },
+        "is_sale_count": {
+          "type": "int",
+          "required": true,
+          "note": "同步真实销量：1开启，2关闭"
+        },
+        "is_variants": {
+          "type": "int",
+          "required": true,
+          "note": "同步 variants：1开启，2关闭"
+        },
+        "is_options": {
+          "type": "int",
+          "required": true,
+          "note": "同步专辑商品规格图：1开启，2关闭。关闭后搜索功能将无法同步专辑商品规格图"
+        },
+        "is_sub_title": {
+          "type": "int",
+          "required": true,
+          "note": "同步副标题：1开启，2关闭。关闭后搜索功能将无法搜索副标题"
+        },
+        "is_body_html": {
+          "type": "int",
+          "required": true,
+          "note": "同步商品描述：1开启，2关闭。关闭后搜索功能将无法搜索商品描述"
+        },
+        "is_short_description": {
+          "type": "int",
+          "required": true,
+          "note": "同步商品列表描述：1开启，2关闭。关闭后搜索功能将无法搜索商品列表描述"
+        }
+      }
+    },
+    {
+      "id": "create-product-collection",
+      "label": "搜索引擎-商品搜索表-创建",
+      "method": "POST",
+      "path": "/api/skill/addons-searchengines/create-product-collection",
+      "note": "创建**商品搜索表**（typesense collection）。搜索引擎的文本搜索，不同的语言分词不同，因此需要**每个语言对应一张表**。创建时需选择语言、勾选商品规格属性和附加属性（用于侧栏属性过滤）。",
+      "returns": "code, data, message",
+      "params": {
+        "language_codes": {
+          "type": "Array",
+          "required": true,
+          "note": "语言简码（如 `[\"fr\"]`），每个语言创建一个搜索表"
+        },
+        "variant_options": {
+          "type": "Array",
+          "required": true,
+          "note": "商品规格。如果是第一次创建，则通过 [搜索引擎-商品规格列表](docs/searchengines/get-variant-options.md) 进行勾选规格；如果是第二次创建其他语言的商品搜索表，则通过 [搜索引擎-商品搜索表-默认勾选规格](docs/searchengines/get-collection-default-variant-options.md) 得到商品规格值直接使用即可"
+        },
+        "additional_attrs": {
+          "type": "Array",
+          "required": true,
+          "note": "商品附加属性。如果是第一次创建，则通过 [搜索引擎-商品附加属性列表](docs/searchengines/get-addition-attrs.md) 进行勾选；如果是第二次创建其他语言的商品搜索表，则通过 [搜索引擎-商品搜索表-默认勾选附加属性](docs/searchengines/get-collection-default-addition-attrs.md) 得到商品附加属性值直接使用即可"
+        }
+      }
+    },
+    {
+      "id": "create-upload-image-collection",
+      "label": "搜索引擎-商品图搜索表-创建",
+      "method": "POST",
+      "path": "/api/skill/addons-searchengines/create-upload-image-collection",
+      "note": "创建**商品图搜索表**（typesense collection）。前台商城搜索栏，如果想要支持图片搜索（上传图片通过图片相似度搜索商品），需要创建图搜索表。",
+      "returns": "code, data, message",
+      "params": {}
+    },
+    {
+      "id": "delete-collections",
+      "label": "搜索引擎-商品搜索表-删除",
+      "method": "POST",
+      "path": "/api/skill/addons-searchengines/delete-collection",
+      "note": "删除搜索引擎插件的**商品搜索表**（collection）。删除后该搜索表及其中的数据将被移除，如需重新使用需再次创建。",
+      "returns": "code, data, message",
+      "params": {
+        "collectionName": {
+          "type": "string",
+          "required": true,
+          "note": "商品搜索表名称，通过 [搜索引擎-商品搜索表-列表](docs/searchengines/list-collections.md) 返回的 `name` 字段得到（即搜索表名称，如 `COLLECTION_NAME_FROM_LIST`，不是 fields 数组中的字段名）"
+        }
+      }
+    },
+    {
+      "id": "get-addition-attrs",
+      "label": "搜索引擎-商品附加属性列表",
+      "method": "GET",
+      "path": "/api/skill/addons-searchengines/get-addition-attrs",
+      "note": "得到店铺所有的**商品附加属性**。当商品搜索表创建（[搜索引擎-商品搜索表-创建](docs/searchengines/create-product-collection.md)）时，通过本 API 得到所有的商品附加属性，然后进行勾选商品附加属性字段，用于构建商品表结构字段。",
+      "returns": "code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "get-collection-data-info",
+      "label": "搜索引擎-搜索表数据-详情",
+      "method": "GET",
+      "path": "/api/skill/addons-searchengines/get-collection-data-info",
+      "note": "获取搜索引擎插件的**搜索表单个文档详情**（按搜索表名称 + 文档 ID）。返回商品同步到搜索表后的完整数据（含向量 embedding）。",
+      "returns": "code, data, message",
+      "params_query": {
+        "collectionName": {
+          "type": "string",
+          "required": true,
+          "note": "商品搜索表名称，通过 [搜索引擎-商品搜索表-列表](docs/searchengines/list-collections.md) 返回的 `name` 字段得到（如 `COLLECTION_NAME_FROM_LIST`）"
+        },
+        "id": {
+          "type": "string",
+          "required": true,
+          "note": "文档 ID（商品 ID）"
+        }
+      }
+    },
+    {
+      "id": "get-collection-data-list",
+      "label": "搜索引擎-搜索表数据-列表",
+      "method": "GET",
+      "path": "/api/skill/addons-searchengines/get-collection-data-list",
+      "note": "获取搜索引擎插件的**搜索表数据列表**（分页）。返回指定商品搜索表中的文档数据（商品同步到搜索表后的完整数据，含向量 embedding）。",
+      "returns": "code, data, message, id, handle, title, sub_title, body_html, short_description, spu",
+      "params_query": {
+        "collectionName": {
+          "type": "string",
+          "required": true,
+          "note": "商品搜索表名称，通过 [搜索引擎-商品搜索表-列表](docs/searchengines/list-collections.md) 返回的 `name` 字段得到（如 `COLLECTION_NAME_FROM_LIST`）"
+        },
+        "pageNum": {
+          "type": "int",
+          "required": false,
+          "note": "页码，默认 1"
+        },
+        "pageSize": {
+          "type": "int",
+          "required": false,
+          "note": "每页数量，默认 20"
+        }
+      }
+    },
+    {
+      "id": "get-collection-default-addition-attrs",
+      "label": "搜索引擎-商品搜索表-默认勾选附加属性",
+      "method": "GET",
+      "path": "/api/skill/addons-searchengines/get-collection-default-addition-attrs",
+      "note": "获取上一次创建商品搜索表时**勾选的商品附加属性**。waimaoya 是多语言商城系统，一个语言对应一个 typesense collection（搜索表）。多个搜索表结构要统一，因此通过该 API 记录前面创建搜索表勾选的商品附加属性，当下次创建新语言的搜索表时，可通过这里得到上一次创建搜索表使用的商品附加属性。",
+      "returns": "code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "get-collection-default-variant-options",
+      "label": "搜索引擎-商品搜索表-默认勾选规格",
+      "method": "GET",
+      "path": "/api/skill/addons-searchengines/get-collection-default-variant-options",
+      "note": "获取上一次创建商品搜索表时**勾选的商品规格字段**。waimaoya 是多语言商城系统，一个语言对应一个 typesense collection（搜索表），如 `COLLECTION_NAME_FROM_LIST`、`COLLECTION_NAME_FROM_LIST`。多个搜索表结构要统一，因此通过该 API 记录前面创建搜索表勾选的商品规格，当下次创建新语言的搜索表时，可通过这里得到上一次创建搜索表使用的商品规格。",
+      "returns": "code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "get-collection-exist-languages",
+      "label": "搜索引擎-商品搜索表-多语言集合存在查询",
+      "method": "POST",
+      "path": "/api/skill/addons-searchengines/get-collection-exist-languages",
+      "note": "查询**哪些语言的商品搜索表已创建**（按语言代码数组查询），以及默认语言搜索表是否已创建。",
+      "returns": "code, data, message",
+      "params": {
+        "language_codes": {
+          "type": "Array",
+          "required": true,
+          "note": "店铺支持的语言列表，通过 [店铺支持的多语言列表](docs/shop-info/languages.md) 获取"
+        }
+      }
+    },
+    {
+      "id": "get-variant-options",
+      "label": "搜索引擎-商品规格列表",
+      "method": "GET",
+      "path": "/api/skill/addons-searchengines/get-variant-options",
+      "note": "得到店铺所有的**商品规格名称**列表。当商品搜索表创建（[搜索引擎-商品搜索表-创建](docs/searchengines/create-product-collection.md)）时，通过本 API 得到所有的商品规格列表，然后进行勾选商品规格字段，用于构建商品表结构字段。",
+      "returns": "code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "get",
+      "label": "搜索引擎-获取配置",
+      "method": "GET",
+      "path": "/api/skill/addons-searchengines/get",
+      "note": "获取搜索引擎插件的配置信息（typesense 连接配置、文本搜索字段与权重、图片搜索配置、自动同步配置等）。",
+      "returns": "code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "list-collections",
+      "label": "搜索引擎-商品搜索表-列表",
+      "method": "GET",
+      "path": "/api/skill/addons-searchengines/list-collections",
+      "note": "获取搜索引擎插件的**搜索表（collection）列表**。搜索表基于 TypeSense 搜索引擎创建，本接口返回所有搜索表的字段定义（含商品搜索表和商品图搜索表）。",
+      "returns": "code, data, message, name, type, facet, index, optional, sort, infix",
+      "params_query": {}
+    },
+    {
+      "id": "set",
+      "label": "搜索引擎-保存配置",
+      "method": "POST",
+      "path": "/api/skill/addons-searchengines/set",
+      "note": "保存搜索引擎插件的配置信息（typesense 连接配置、文本搜索字段与权重、图片搜索配置、自动同步配置等）。",
+      "returns": "code, data, message",
+      "params": {
+        "protocol": {
+          "type": "string",
+          "required": true,
+          "note": "连接 typesense host 的协议，填写值：http、https，只能填写其中一个"
+        },
+        "host": {
+          "type": "string",
+          "required": true,
+          "note": "typesense host，可以是 ip，或者域名地址"
+        },
+        "port": {
+          "type": "string",
+          "required": true,
+          "note": "typesense 端口"
+        },
+        "api_key": {
+          "type": "string",
+          "required": true,
+          "note": "typesense api 的 key"
+        },
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "开启状态：1开启，2关闭"
+        },
+        "max_facet_values": {
+          "type": "int",
+          "required": true,
+          "note": "分面结果数。前台商城搜索页或专辑商品页，侧栏属性过滤每个属性有很多子项值（如 color 属性有 30 个颜色值），通过配置该值（如 20）决定显示的子项值最大数（30 个颜色值只会显示 20 个）"
+        },
+        "drop_tokens_threshold": {
+          "type": "int",
+          "required": true,
+          "note": "文字搜索商品最小结果数。当用户输入的关键词过长导致搜索结果不够，就会进行部分关键词删减，直到满足最小的搜索数"
+        },
+        "prod_alike_use_imgsearch": {
+          "type": "int",
+          "required": true,
+          "note": "商品详情页「商品推荐」使用图片搜索推荐：1开启，2关闭"
+        },
+        "image_search_max_count": {
+          "type": "int",
+          "required": false,
+          "note": "商品详情页「商品推荐」数量（通过商品主图进行图片搜索相关商品，返回商品的最大结果数）。当 prod_alike_use_imgsearch 值为 1 的时候有效（必填）"
+        },
+        "image_vector_search_status": {
+          "type": "int",
+          "required": true,
+          "note": "商品搜索页「搜索栏」使用图片搜索：1开启，2关闭。开启后前台商城搜索栏顾客可以上传图片进行结果搜索"
+        },
+        "image_vector_search_max_count": {
+          "type": "int",
+          "required": false,
+          "note": "图片搜索商品最大个数（搜索结果页用户上传图片搜索商品，返回商品的最大结果数）。当 image_vector_search_status 值为 1 的时候有效（必填）"
+        },
+        "product_save_auto_sync": {
+          "type": "int",
+          "required": true,
+          "note": "商品保存后自动同步数据更新到 Typesense：1开启，2关闭。条件：插件 status 开启 + 本配置开启，商品保存时才将商品数据同步到搜索表；插件 status 关闭则不会同步"
+        },
+        "text_search_column_and_weight": {
+          "type": "Object",
+          "required": true,
+          "note": "搜索词&权重。前台关键字搜索，对商品的标题、副标题、商品描述进行搜索，搜索字段对应的权重数字越大权重越高"
+        },
+        "cloud_type": {
+          "type": "int",
+          "required": true,
+          "note": "集群模式：1单节点，2集群模式"
+        },
+        "load_balancer_type": {
+          "type": "int",
+          "required": false,
+          "note": "集群-负载平衡器：1开启，2关闭（当 cloud_type 值为 2 集群模式则有效）"
+        },
+        "nodes": {
+          "type": "Array",
+          "required": false,
+          "note": "集群模式配置-集群节点配置（当 cloud_type 值为 2 集群模式则有效且必填）：每个节点含 host/port/protocol"
+        },
+        "nearest_node": {
+          "type": "Object",
+          "required": false,
+          "note": "集群模式配置-负载均衡器配置（当 cloud_type 值为 2 集群模式、load_balancer_type 值为 1 开启则有效且必填）：host/port/protocol"
+        }
+      }
+    }
+  ]
+}

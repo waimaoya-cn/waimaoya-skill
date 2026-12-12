@@ -1,0 +1,298 @@
+{
+  "module": "proddlfile",
+  "label": "商品说明文件下载",
+  "apis": [
+    {
+      "id": "list",
+      "label": "商品说明文件下载-列表",
+      "method": "GET",
+      "path": "/api/skill/addons-proddlfile/list",
+      "params": {},
+      "note": "分页查询下载文件。name模糊搜索；created_at区间。",
+      "returns": "{ list:[], total, pageSize, totalPage }；返回字段: code, message",
+      "params_query": {
+        "name": {
+          "type": "string",
+          "required": false,
+          "note": "下载文件名称，模糊搜索（只要名称里包含这个词就会匹配），如 `下载"
+        },
+        "created_at_begin": {
+          "type": "string",
+          "required": false,
+          "format": "datetime",
+          "note": "创建时间（开始），格式：`2020-01-01 00:00:00`，只查这个时间之后创建的"
+        },
+        "created_at_end": {
+          "type": "string",
+          "required": false,
+          "format": "datetime",
+          "note": "创建时间（结束），格式：`2027-01-01 00:00:00`，只查这个时间之前创建的"
+        },
+        "pageNum": {
+          "type": "int",
+          "required": false,
+          "note": "页码，从 1 开始，默认 1"
+        },
+        "pageSize": {
+          "type": "int",
+          "required": false,
+          "note": "每页数量，默认 20"
+        }
+      }
+    },
+    {
+      "id": "info",
+      "label": "商品说明文件下载-详细",
+      "method": "GET",
+      "path": "/api/skill/addons-proddlfile/info",
+      "params": {},
+      "note": "下载文件完整配置(含file_info数组)。更新前先info。",
+      "returns": "下载文件对象；返回字段: code, message, file_path, button, title, descrition, show_image, file_type, type, name, language",
+      "params_query": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "下载文件 id，从 [商品说明文件下载-列表](docs/proddlfile/list.md) 获取"
+        }
+      }
+    },
+    {
+      "id": "create",
+      "label": "商品说明文件下载-创建",
+      "method": "POST",
+      "path": "/api/skill/addons-proddlfile/create",
+      "params": {
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "状态：`1` 开启，`2` 关闭"
+        },
+        "name": {
+          "type": "string",
+          "required": true,
+          "note": "默认语言下的文字内容；下载文件名称（后台查看用）"
+        },
+        "tab_name": {
+          "type": "object",
+          "required": true,
+          "note": "标签页名称（前台商品详情页 tab 显示的文字），支持多语言；前台tab文字 {name,language}多语言"
+        },
+        "title": {
+          "type": "object",
+          "required": true,
+          "note": "这个文件的标题，支持多语言；内容部分的标题，支持多语言；内容标题多语言"
+        },
+        "description": {
+          "type": "object",
+          "required": true,
+          "note": "内容部分的描述，支持多语言；内容描述多语言"
+        },
+        "file_info": {
+          "type": "Array[Object]",
+          "required": true,
+          "note": "下载文件详细信息（可包含多个文件），见下方「file_info 字段说明」；下载文件数组，每项{file_path,button,title,descrition,show_image?,type}"
+        },
+        "file_path": {
+          "type": "string",
+          "required": true,
+          "note": "文件的路径。获取方式：先通过 [下载文件-上传文件](docs/base-download/upload.md) 上传文件，再通过 [下载文件-列表](docs/base-download/list.md) 拿到文件路径"
+        },
+        "button": {
+          "type": "Object",
+          "required": true,
+          "note": "下载按钮上显示的文字，支持多语言"
+        },
+        "descrition": {
+          "type": "Object",
+          "required": true,
+          "note": "这个文件的描述，支持多语言"
+        },
+        "show_image": {
+          "type": "string",
+          "required": false,
+          "note": "展示图片。通过 [图片-上传图片](base-images/upload.md) 上传得到图片 path，或直接填写 http 开头的网络图片地址；展示图片。通过 [图片-上传图片](../base-images/upload.md) 上传得到图片 path，或直接填写 http 开头的网络图片地址；展示图片。通过 [图片-上传图片](docs/base-images/upload.md) 上传得到图片 path，或直接填写 http 开头的网络图片地址"
+        },
+        "type": {
+          "type": "int",
+          "required": true,
+          "note": "文件类型，对应 [下载文件-列表](base-download/list.md) 返回的 `type` 字段；文件类型，对应 [下载文件-列表](../base-download/list.md) 返回的 `type` 字段；文件类型，对应 [下载文件-列表](docs/base-download/list.md) 返回的 `type` 字段"
+        },
+        "language": {
+          "type": "Object",
+          "required": false,
+          "note": "各语言的翻译文字。key 是语言代码（如 `cn` 简体中文），value 是对应语言的文字；没有翻译时是空对象 `{}"
+        }
+      },
+      "note": "创建下载文件。file_info文件来自base-download上传；多语言{name,language}。注意官方字段名descrition(少个p)。",
+      "returns": "创建的对象(含id)；返回字段: code, message, data",
+      "params_query": {}
+    },
+    {
+      "id": "update",
+      "label": "商品说明文件下载-更新",
+      "method": "POST",
+      "path": "/api/skill/addons-proddlfile/update",
+      "params": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "下载文件 id，从 [商品说明文件下载-列表](docs/proddlfile/list.md) 获取"
+        },
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "状态：`1` 开启，`2` 关闭"
+        },
+        "name": {
+          "type": "string",
+          "required": true,
+          "note": "默认语言下的文字内容；下载文件名称（后台查看用）"
+        },
+        "tab_name": {
+          "type": "Object",
+          "required": true,
+          "note": "标签页名称（前台商品详情页 tab 显示的文字），支持多语言"
+        },
+        "title": {
+          "type": "Object",
+          "required": true,
+          "note": "这个文件的标题，支持多语言；内容部分的标题，支持多语言"
+        },
+        "description": {
+          "type": "Object",
+          "required": true,
+          "note": "内容部分的描述，支持多语言"
+        },
+        "file_info": {
+          "type": "Array",
+          "required": true,
+          "note": "下载文件详细信息（可包含多个文件），见下方「file_info 字段说明」"
+        },
+        "file_path": {
+          "type": "string",
+          "required": true,
+          "note": "文件的路径。获取方式：先通过 [下载文件-上传文件](docs/base-download/upload.md) 上传文件，再通过 [下载文件-列表](docs/base-download/list.md) 拿到文件路径"
+        },
+        "button": {
+          "type": "Object",
+          "required": true,
+          "note": "下载按钮上显示的文字，支持多语言"
+        },
+        "descrition": {
+          "type": "Object",
+          "required": true,
+          "note": "这个文件的描述，支持多语言"
+        },
+        "show_image": {
+          "type": "string",
+          "required": false,
+          "note": "展示图片。通过 [图片-上传图片](base-images/upload.md) 上传得到图片 path，或直接填写 http 开头的网络图片地址；展示图片。通过 [图片-上传图片](../base-images/upload.md) 上传得到图片 path，或直接填写 http 开头的网络图片地址；展示图片。通过 [图片-上传图片](docs/base-images/upload.md) 上传得到图片 path，或直接填写 http 开头的网络图片地址"
+        },
+        "type": {
+          "type": "int",
+          "required": true,
+          "note": "文件类型，对应 [下载文件-列表](base-download/list.md) 返回的 `type` 字段；文件类型，对应 [下载文件-列表](../base-download/list.md) 返回的 `type` 字段；文件类型，对应 [下载文件-列表](docs/base-download/list.md) 返回的 `type` 字段"
+        },
+        "language": {
+          "type": "Object",
+          "required": false,
+          "note": "各语言的翻译文字。key 是语言代码（如 `cn` 简体中文），value 是对应语言的文字；没有翻译时是空对象 `{}"
+        }
+      },
+      "note": "更新下载文件。参数同create+id。先info拿完整数据。",
+      "returns": "更新后的对象；返回字段: code, message, data",
+      "params_query": {}
+    },
+    {
+      "id": "delete",
+      "label": "商品说明文件下载-删除",
+      "method": "POST",
+      "path": "/api/skill/addons-proddlfile/delete",
+      "params": {
+        "ids": {
+          "type": "Array[int]",
+          "required": true,
+          "note": "要删除的下载文件 id 数组，id 通过 [商品说明文件下载-列表](docs/proddlfile/list.md) 获取"
+        }
+      },
+      "note": "批量删除。不可逆。",
+      "returns": "[object Object]；返回字段: code, message, data",
+      "danger": true,
+      "warning": "删除不可恢复",
+      "params_query": {}
+    },
+    {
+      "id": "product-list",
+      "label": "商品说明文件下载-商品列表",
+      "method": "GET",
+      "path": "/api/skill/addons-proddlfile/get-group-product-list",
+      "params": {},
+      "note": "下载文件关联的商品列表。⚠参数是id(非group_id)。",
+      "returns": "{ list:[], total, pageSize, totalPage }；返回字段: code, message",
+      "params_query": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "下载文件 id，通过 [商品说明文件下载-列表](docs/proddlfile/list.md) 获取"
+        },
+        "pageNum": {
+          "type": "int",
+          "required": false,
+          "note": "页码，从 1 开始，默认 1"
+        },
+        "pageSize": {
+          "type": "int",
+          "required": false,
+          "note": "每页数量，默认 50"
+        }
+      }
+    },
+    {
+      "id": "add-and-delete-product",
+      "label": "商品说明文件下载-更新商品",
+      "method": "POST",
+      "path": "/api/skill/addons-proddlfile/update-group-product",
+      "params": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "下载文件 id，通过 [商品说明文件下载-列表](docs/proddlfile/list.md) 获取；下载文件id(非group_id)"
+        },
+        "add_product_ids": {
+          "type": "Array[int]",
+          "required": false,
+          "note": "要增加关联的商品 id 数组，商品 id 通过 [商品-列表](docs/products/api/product-list.md) 获取；与del至少传一"
+        },
+        "del_product_ids": {
+          "type": "Array[int]",
+          "required": false,
+          "note": "要取消关联的商品 id 数组，商品 id 通过 [商品说明文件下载-商品列表](docs/proddlfile/product-list.md) 获取；与add至少传一"
+        }
+      },
+      "note": "调整下载文件关联的商品。",
+      "returns": "[object Object]；返回字段: code, message, data",
+      "params_query": {}
+    },
+    {
+      "id": "delete-product",
+      "label": "商品说明文件下载-删除商品",
+      "method": "POST",
+      "path": "/api/skill/addons-proddlfile/unbind-group-product",
+      "params": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "下载文件 id，通过 [商品说明文件下载-列表](docs/proddlfile/list.md) 获取；下载文件id(非group_id)"
+        },
+        "product_id": {
+          "type": "int",
+          "required": true,
+          "note": "要取消关联的商品 id，通过 [商品说明文件下载-商品列表](docs/proddlfile/product-list.md) 获取"
+        }
+      },
+      "note": "解除单个商品关联。",
+      "returns": "[object Object]；返回字段: code, message, data",
+      "params_query": {}
+    }
+  ]
+}

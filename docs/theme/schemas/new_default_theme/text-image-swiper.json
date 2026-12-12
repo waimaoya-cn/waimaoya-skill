@@ -1,0 +1,699 @@
+{
+  "name": {
+    "text": "图文轮播",
+    "lang_params": {
+      "en": "Text Image Swiper",
+      "tw": "圖文輪播"
+    }
+  },
+  "class": "f-text-image-swiper",
+  "disabled_on": {
+    "groups": [
+      "header",
+      "footer"
+    ]
+  },
+  "settings": [
+    {
+      "type": "header",
+      "content": {
+        "text": "通用设置",
+        "lang_params": {
+          "en": "General",
+          "tw": "通用設置"
+        }
+      }
+    },
+    {
+      "type": "checkbox",
+      "id": "visibility",
+      "label": {
+        "text": "显示卡片",
+        "lang_params": {
+          "en": "Show section",
+          "tw": "顯示卡片"
+        }
+      },
+      "default": true
+    },
+    {
+      "type": "select",
+      "id": "container",
+      "label": {
+        "text": "容器类型",
+        "lang_params": {
+          "en": "Container type",
+          "tw": "容器類型"
+        }
+      },
+      "default": "container-fluid",
+      "options": [
+        {
+          "value": "container-fluid",
+          "label": {
+            "text": "默认",
+            "lang_params": {
+              "en": "Default",
+              "tw": "默認"
+            }
+          }
+        },
+        {
+          "value": "w-full",
+          "label": {
+            "text": "全宽",
+            "lang_params": {
+              "en": "Full width",
+              "tw": "全寬"
+            }
+          }
+        },
+        {
+          "value": "container",
+          "label": {
+            "text": "使用容器框",
+            "lang_params": {
+              "en": "Use container box",
+              "tw": "使用容器框"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": {
+        "text": "配色方案",
+        "lang_params": {
+          "en": "Color scheme",
+          "tw": "配色方案"
+        }
+      }
+    },
+    {
+      "type": "select",
+      "id": "image_position",
+      "label": {
+        "text": "图片位置",
+        "lang_params": {
+          "en": "Image position",
+          "tw": "圖片位置"
+        }
+      },
+      "default": "right",
+      "options": [
+        {
+          "value": "left",
+          "label": {
+            "text": "图片在左",
+            "lang_params": {
+              "en": "Image on the left",
+              "tw": "圖片在左"
+            }
+          }
+        },
+        {
+          "value": "right",
+          "label": {
+            "text": "图片在右",
+            "lang_params": {
+              "en": "Image on the right",
+              "tw": "圖片在右"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "select",
+      "id": "text_alignment",
+      "label": {
+        "text": "文字对齐方式",
+        "lang_params": {
+          "en": "Text alignment",
+          "tw": "文字對齊方式"
+        }
+      },
+      "default": "left",
+      "options": [
+        {
+          "value": "left",
+          "label": {
+            "text": "左对齐",
+            "lang_params": {
+              "en": "Left",
+              "tw": "左對齊"
+            }
+          }
+        },
+        {
+          "value": "center",
+          "label": {
+            "text": "居中对齐",
+            "lang_params": {
+              "en": "Center",
+              "tw": "居中對齊"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "select",
+      "id": "text_size",
+      "label": {
+        "text": "文本大小",
+        "lang_params": {
+          "en": "Text size",
+          "tw": "文本大小"
+        }
+      },
+      "default": "medium",
+      "options": [
+        {
+          "value": "medium",
+          "label": {
+            "text": "中等",
+            "lang_params": {
+              "en": "Medium",
+              "tw": "中等"
+            }
+          }
+        },
+        {
+          "value": "large",
+          "label": {
+            "text": "大号",
+            "lang_params": {
+              "en": "Large",
+              "tw": "大號"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "select",
+      "id": "media_height",
+      "label": {
+        "text": "PC端图片高度",
+        "lang_params": {
+          "en": "PC image height",
+          "tw": "PC端圖片高度"
+        }
+      },
+      "default": "medium",
+      "options": [
+        {
+          "value": "adapt",
+          "label": {
+            "text": "适应内容高度",
+            "lang_params": {
+              "en": "Adapt to content",
+              "tw": "適應內容高度"
+            }
+          }
+        },
+        {
+          "value": "small",
+          "label": {
+            "text": "小",
+            "lang_params": {
+              "en": "Small",
+              "tw": "小"
+            }
+          }
+        },
+        {
+          "value": "medium",
+          "label": {
+            "text": "中",
+            "lang_params": {
+              "en": "Medium",
+              "tw": "中"
+            }
+          }
+        },
+        {
+          "value": "large",
+          "label": {
+            "text": "大",
+            "lang_params": {
+              "en": "Large",
+              "tw": "大"
+            }
+          }
+        },
+        {
+          "value": "extra_large",
+          "label": {
+            "text": "加大",
+            "lang_params": {
+              "en": "Extra Large",
+              "tw": "加大"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "checkbox",
+      "id": "show_pc_nav",
+      "label": {
+        "text": "PC端切换箭头",
+        "lang_params": {
+          "en": "PC navigation arrows",
+          "tw": "PC端切換箭頭"
+        }
+      },
+      "default": true
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "轮播设置",
+        "lang_params": {
+          "en": "Slider settings",
+          "tw": "輪播設置"
+        }
+      }
+    },
+    {
+      "type": "checkbox",
+      "id": "autoplay",
+      "label": {
+        "text": "自动轮播",
+        "lang_params": {
+          "en": "Auto slide",
+          "tw": "自動輪播"
+        }
+      },
+      "default": true
+    },
+    {
+      "type": "range",
+      "id": "autoplay_speed",
+      "label": {
+        "text": "自动轮播间隔",
+        "lang_params": {
+          "en": "Auto slide every",
+          "tw": "自動輪播間隔"
+        }
+      },
+      "max": 10,
+      "min": 2,
+      "step": 1,
+      "unit": "s",
+      "default": 5
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "分区内边距",
+        "lang_params": {
+          "en": "Section Padding",
+          "tw": "分區內邊距"
+        }
+      }
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": {
+        "text": "上内边距",
+        "lang_params": {
+          "en": "Padding Top",
+          "tw": "上內邊距"
+        }
+      },
+      "default": 50,
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": {
+        "text": "下内边距",
+        "lang_params": {
+          "en": "Padding Bottom",
+          "tw": "下內邊距"
+        }
+      },
+      "default": 50,
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "unit": "px"
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "动画效果",
+        "lang_params": {
+          "en": "Animations",
+          "tw": "動畫效果"
+        }
+      }
+    },
+    {
+      "type": "select",
+      "id": "animations",
+      "label": {
+        "text": "视图中可见动画",
+        "lang_params": {
+          "en": "Visible in the view animation",
+          "tw": "視圖中可見動畫"
+        }
+      },
+      "default": "inherit",
+      "options": [
+        {
+          "value": "inherit",
+          "label": {
+            "text": "继承全局设置",
+            "lang_params": {
+              "en": "Inherit global setting",
+              "tw": "繼承全局設置"
+            }
+          }
+        },
+        {
+          "value": "fade-in",
+          "label": {
+            "text": "淡入",
+            "lang_params": {
+              "en": "Fade in",
+              "tw": "淡入"
+            }
+          }
+        },
+        {
+          "value": "fade-in-up",
+          "label": {
+            "text": "向上淡入",
+            "lang_params": {
+              "en": "Fade in up",
+              "tw": "向上淡入"
+            }
+          }
+        },
+        {
+          "value": "fade-in-left",
+          "label": {
+            "text": "向左淡入",
+            "lang_params": {
+              "en": "Fade in left",
+              "tw": "向左淡入"
+            }
+          }
+        },
+        {
+          "value": "fade-in-right",
+          "label": {
+            "text": "向右淡入",
+            "lang_params": {
+              "en": "Fade in right",
+              "tw": "向右淡入"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "自定义属性",
+        "lang_params": {
+          "en": "Custom attributes",
+          "tw": "自訂屬性"
+        }
+      }
+    },
+    {
+      "type": "text",
+      "id": "custom_class",
+      "label": {
+        "text": "自定义classes",
+        "lang_params": {
+          "en": "Custom classes",
+          "tw": "自訂classes"
+        }
+      }
+    },
+    {
+      "type": "text",
+      "id": "custom_css",
+      "input_type": "textarea",
+      "rows": 4,
+      "label": {
+        "text": "自定义css代码",
+        "lang_params": {
+          "en": "Custom css code",
+          "tw": "自訂css程式碼"
+        }
+      },
+      "default": ""
+    }
+  ],
+  "blocks": [
+    {
+      "type": "slide",
+      "name": {
+        "text": "轮播项",
+        "lang_params": {
+          "en": "Slide",
+          "tw": "輪播項"
+        }
+      },
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": {
+            "text": "图片",
+            "lang_params": {
+              "en": "Image",
+              "tw": "圖片"
+            }
+          },
+          "recommended_image_size": {
+            "width": 900,
+            "height": 700
+          },
+          "info": {
+            "text": "建议使用 900 x 700 像素，留空显示缺省图",
+            "lang_params": {
+              "en": "900 x 700px recommended. Leave empty to show the placeholder.",
+              "tw": "建議 900 x 700 像素，留空顯示缺省圖"
+            }
+          }
+        },
+        {
+          "type": "language_input",
+          "id": "subheading",
+          "label": {
+            "text": "副标题",
+            "lang_params": {
+              "en": "Subheading",
+              "tw": "副標題"
+            }
+          },
+          "default": ""
+        },
+        {
+          "type": "language_input",
+          "id": "title",
+          "input_type": "textarea",
+          "rows": 3,
+          "label": {
+            "text": "标题",
+            "lang_params": {
+              "en": "Heading",
+              "tw": "標題"
+            }
+          },
+          "default": ""
+        },
+        {
+          "type": "language_input",
+          "id": "description",
+          "input_type": "textarea",
+          "rows": 4,
+          "label": {
+            "text": "描述",
+            "lang_params": {
+              "en": "Description",
+              "tw": "描述"
+            }
+          },
+          "default": ""
+        },
+        {
+          "type": "language_input",
+          "id": "button_label",
+          "label": {
+            "text": "按钮文字",
+            "lang_params": {
+              "en": "Button text",
+              "tw": "按鈕文字"
+            }
+          },
+          "default": ""
+        },
+        {
+          "type": "url",
+          "id": "button_link",
+          "label": {
+            "text": "按钮链接",
+            "lang_params": {
+              "en": "Button link",
+              "tw": "按鈕鏈接"
+            }
+          }
+        },
+        {
+          "type": "select",
+          "id": "button_style",
+          "label": {
+            "text": "按钮样式",
+            "lang_params": {
+              "en": "Button style",
+              "tw": "按鈕樣式"
+            }
+          },
+          "default": "f-button--primary",
+          "options": [
+            {
+              "value": "f-button--primary",
+              "label": {
+                "text": "主要按钮",
+                "lang_params": {
+                  "en": "Primary button",
+                  "tw": "主要按鈕"
+                }
+              }
+            },
+            {
+              "value": "f-button--secondary",
+              "label": {
+                "text": "次要按钮",
+                "lang_params": {
+                  "en": "Secondary button",
+                  "tw": "次要按鈕"
+                }
+              }
+            },
+            {
+              "value": "f-button--white",
+              "label": {
+                "text": "白色按钮",
+                "lang_params": {
+                  "en": "White button",
+                  "tw": "白色按鈕"
+                }
+              }
+            },
+            {
+              "value": "f-button--link",
+              "label": {
+                "text": "下划线按钮",
+                "lang_params": {
+                  "en": "Underline button",
+                  "tw": "底線按鈕"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "select",
+          "id": "button_size",
+          "label": {
+            "text": "按钮尺寸",
+            "lang_params": {
+              "en": "Button size",
+              "tw": "按鈕尺寸"
+            }
+          },
+          "default": " ",
+          "options": [
+            {
+              "value": "f-button--small",
+              "label": {
+                "text": "小号",
+                "lang_params": {
+                  "en": "Small",
+                  "tw": "小號"
+                }
+              }
+            },
+            {
+              "value": " ",
+              "label": {
+                "text": "中号",
+                "lang_params": {
+                  "en": "Medium",
+                  "tw": "中號"
+                }
+              }
+            },
+            {
+              "value": "f-button--large",
+              "label": {
+                "text": "大号",
+                "lang_params": {
+                  "en": "Large",
+                  "tw": "大號"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "max_blocks": 10,
+  "presets": [
+    {
+      "name": {
+        "text": "图文轮播",
+        "lang_params": {
+          "en": "Text Image Swiper",
+          "tw": "圖文輪播"
+        }
+      },
+      "card_type": "static",
+      "category": {
+        "text": "图片",
+        "lang_params": {
+          "en": "Image",
+          "tw": "圖片"
+        }
+      },
+      "blocks": [
+        {
+          "type": "slide",
+          "settings": {
+            "subheading": "AUTOMATION INDUSTRY",
+            "title": "Unlocking Potential Of Industry 4.0",
+            "description": "<p>Our vans are fitted with high pressure jetting units and our engineers are fully trained and qualified.</p>",
+            "button_label": "SERVICES REQUEST"
+          }
+        },
+        {
+          "type": "slide",
+          "settings": {
+            "subheading": "QUALITY FIRST",
+            "title": "Precision Manufacturing For The Modern Industry",
+            "description": "<p>We deliver reliable industrial solutions with a multidimensional force of progress.</p>",
+            "button_label": "SERVICES REQUEST"
+          }
+        }
+      ]
+    }
+  ]
+}

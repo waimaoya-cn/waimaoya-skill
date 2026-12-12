@@ -1,0 +1,1478 @@
+{
+  "sections": {
+    "rich-text-a8MOKmyQDe": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_1": {
+          "name": {
+            "text": "标题",
+            "lang_params": {
+              "en": "Heading",
+              "tw": "標題"
+            }
+          },
+          "type": "heading",
+          "settings": {
+            "heading": {
+              "text": "See how the works\n",
+              "lang_params": {}
+            },
+            "heading_size": "h2"
+          }
+        },
+        "text_2": {
+          "name": {
+            "text": "文本",
+            "lang_params": {
+              "en": "Text",
+              "tw": "文本"
+            }
+          },
+          "type": "text",
+          "settings": {
+            "text": {
+              "text": "A connected system that works with any bed to maintain your ideal temperature and comfort all night long.\n",
+              "lang_params": {}
+            }
+          }
+        }
+      },
+      "block_order": [
+        "heading_1",
+        "text_2"
+      ],
+      "settings": {
+        "cardID": "rich-text-a8MOKmyQDe",
+        "visibility": true,
+        "container": "container-fluid",
+        "color_scheme": "default",
+        "content_alignment": "center",
+        "image_1": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": {}
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "image_2": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": {}
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "image_3": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": {}
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "padding_top": 52,
+        "padding_bottom": 10,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "富文本",
+        "lang_params": {
+          "en": "Rich text",
+          "tw": "富文本"
+        }
+      }
+    },
+    "video-o6HDCgkfsT": {
+      "type": "video",
+      "blocks": [],
+      "block_order": [],
+      "settings": {
+        "cardID": "video-o6HDCgkfsT",
+        "visibility": true,
+        "container": "container-fluid",
+        "color_scheme": null,
+        "video_type": "__THEME_NATIVE_VIDEO_TYPE__",
+        "__THEME_NATIVE_VIDEO_FIELD__": {
+          "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/sellingPoint/hiw_desktop_metric_h265_jv5ogk.mp4",
+          "alt": {
+            "text": "",
+            "lang_params": {}
+          }
+        },
+        "video_link": {
+          "id": "_9VUPq3SxOc",
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=_9VUPq3SxOc"
+        },
+        "ratio": "16:9",
+        "image": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": {}
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "video_title": {
+          "text": "",
+          "lang_params": {}
+        },
+        "text_size": "medium",
+        "text_color": "inherit",
+        "play_style": "solid",
+        "play_size": "medium",
+        "width": "650px",
+        "autoplay": true,
+        "loop": false,
+        "muted": true,
+        "show_controls": false,
+        "padding_top": 10,
+        "padding_bottom": 50,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "视频",
+        "lang_params": {
+          "en": "Video",
+          "tw": "視頻"
+        }
+      }
+    },
+    "rich-text-08XTTEMeHp": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_1": {
+          "name": {
+            "text": "标题",
+            "lang_params": {
+              "en": "Heading",
+              "tw": "標題"
+            }
+          },
+          "type": "heading",
+          "settings": {
+            "heading": {
+              "text": "Your whole bed, on Autopilot\n",
+              "lang_params": {}
+            },
+            "heading_size": "h2"
+          }
+        },
+        "text_2": {
+          "name": {
+            "text": "文本",
+            "lang_params": {
+              "en": "Text",
+              "tw": "文本"
+            }
+          },
+          "type": "text",
+          "settings": {
+            "text": {
+              "text": "From the Cover that adapts to your body, to the Blanket and Pillow Cover that extend comfort head-to-toe, to the Base that elevates you for zero-gravity rest —  transforms every layer of your sleep.\n\n",
+              "lang_params": {}
+            }
+          }
+        },
+        "subheading_uGY1nt": {
+          "name": {
+            "text": "副标题",
+            "lang_params": {
+              "en": "Subheading",
+              "tw": "副標題"
+            }
+          },
+          "type": "subheading",
+          "settings": {
+            "subheading": {
+              "text": "HOW IT WORKS",
+              "lang_params": {}
+            }
+          }
+        }
+      },
+      "block_order": [
+        "subheading_uGY1nt",
+        "heading_1",
+        "text_2"
+      ],
+      "settings": {
+        "cardID": "rich-text-08XTTEMeHp",
+        "visibility": true,
+        "container": "container-fluid",
+        "color_scheme": "default",
+        "content_alignment": "center",
+        "image_1": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": {}
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "image_2": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": {}
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "image_3": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": {}
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "padding_top": 52,
+        "padding_bottom": 52,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "富文本",
+        "lang_params": {
+          "en": "Rich text",
+          "tw": "富文本"
+        }
+      }
+    },
+    "hotspots-image-4PL81qGeTn": {
+      "type": "hotspots-image",
+      "blocks": {
+        "hotspot_1": {
+          "name": {
+            "text": "热点",
+            "lang_params": {
+              "en": "Hotspot",
+              "tw": "熱點"
+            }
+          },
+          "type": "hotspot",
+          "settings": {
+            "top": 31,
+            "left": 33,
+            "m_top": 34,
+            "m_left": 20,
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/sellingPoint/Pillow_Cover_Product_Breakdown_Desk_e2f5e5.webp",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": 2317,
+              "height": 2000,
+              "ratio": "1.16",
+              "type": ""
+            },
+            "heading": {
+              "text": "The Pillow Cover",
+              "lang_params": {}
+            },
+            "text": {
+              "text": "It cools down to as low as 12°C and heats as high as 43°C and requires a separate Hub.",
+              "lang_params": {}
+            }
+          }
+        },
+        "hotspot_2": {
+          "name": {
+            "text": "热点",
+            "lang_params": {
+              "en": "Hotspot",
+              "tw": "熱點"
+            }
+          },
+          "type": "hotspot",
+          "settings": {
+            "top": 35,
+            "left": 45,
+            "m_top": 35,
+            "m_left": 45,
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/sellingPoint/the-cover_jewrkn.webp",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": 998,
+              "height": 780,
+              "ratio": "1.28",
+              "type": ""
+            },
+            "heading": {
+              "text": "The Cover",
+              "lang_params": {}
+            },
+            "text": {
+              "text": "It cools down to as low as 12°C and heats as high as 43°C for each side of the bed.",
+              "lang_params": {}
+            }
+          }
+        },
+        "hotspot_3": {
+          "name": {
+            "text": "热点",
+            "lang_params": {
+              "en": "Hotspot",
+              "tw": "熱點"
+            }
+          },
+          "type": "hotspot",
+          "settings": {
+            "top": 55,
+            "left": 60,
+            "m_top": 55,
+            "m_left": 60,
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/sellingPoint/Blanket_Product_Breakdown_Desk_nmam6m.webp",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": 2317,
+              "height": 2000,
+              "ratio": "1.16",
+              "type": ""
+            },
+            "heading": {
+              "text": "The Blanket",
+              "lang_params": {}
+            },
+            "text": {
+              "text": "The Blanket mirrors the temperature of the Cover on each side of the bed. ",
+              "lang_params": {}
+            }
+          }
+        },
+        "hotspot_SnHbzA": {
+          "name": {
+            "text": "热点",
+            "lang_params": {
+              "en": "Hotspot",
+              "tw": "熱點"
+            }
+          },
+          "type": "hotspot",
+          "settings": {
+            "top": 85,
+            "left": 55,
+            "m_top": 80,
+            "m_left": 60,
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/sellingPoint/Base_Product_Breakdown_Desk_gvarfu.webp",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": 2317,
+              "height": 2000,
+              "ratio": "1.16",
+              "type": ""
+            },
+            "heading": {
+              "text": "The Base",
+              "lang_params": {}
+            },
+            "text": {
+              "text": "The Base can be added to any bed frame, or be free-standing with the optional leg-kit.\n\n",
+              "lang_params": {}
+            }
+          }
+        },
+        "hotspot_oW1Fvm": {
+          "name": {
+            "text": "热点",
+            "lang_params": {
+              "en": "Hotspot",
+              "tw": "熱點"
+            }
+          },
+          "type": "hotspot",
+          "settings": {
+            "top": 64,
+            "left": 23,
+            "m_top": 55,
+            "m_left": 10,
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/sellingPoint/Powered_by_AI_fbgi88.webp",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": 1000,
+              "height": 1000,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "heading": {
+              "text": "The Hub",
+              "lang_params": {}
+            },
+            "text": {
+              "text": "The Hub sits next to your bed and holds water for temperature regulation.\n\n",
+              "lang_params": {}
+            }
+          }
+        }
+      },
+      "block_order": [
+        "hotspot_1",
+        "hotspot_2",
+        "hotspot_3",
+        "hotspot_SnHbzA",
+        "hotspot_oW1Fvm"
+      ],
+      "settings": {
+        "cardID": "hotspots-image-4PL81qGeTn",
+        "visibility": true,
+        "container": "container-fluid",
+        "color_scheme": null,
+        "image": {
+          "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/sellingPoint/bedroom-pillows-blanket_reaqt3.webp",
+          "alt": {
+            "text": "",
+            "lang_params": {}
+          },
+          "width": 2620,
+          "height": 1400,
+          "ratio": "1.87",
+          "type": ""
+        },
+        "mobile_image": {
+          "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/sellingPoint/bedroom-pillows-blanket_reaqt3.webp",
+          "alt": {
+            "text": "",
+            "lang_params": {}
+          },
+          "width": 2620,
+          "height": 1400,
+          "ratio": "1.87",
+          "type": ""
+        },
+        "image_max_width": 120,
+        "heading_size": "h4",
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "animations": "inherit",
+        "enable_bg_zoom_effect": true,
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "热点图片",
+        "lang_params": {
+          "en": "Hotspots image",
+          "tw": "熱點圖片"
+        }
+      }
+    },
+    "collection-tabs-0IS7ioFe3M": {
+      "type": "collection-tabs",
+      "blocks": {
+        "collection_1": {
+          "name": {
+            "text": "专辑",
+            "lang_params": {
+              "en": "Collection",
+              "tw": "專輯"
+            }
+          },
+          "type": "collection",
+          "settings": {
+            "collection": {
+              "section_item_type": "product_collection",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            },
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/sellingPoint/Alarm_mwcalk.webp",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": 1000,
+              "height": 1000,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "heading": {
+              "text": "Control each bed side",
+              "lang_params": {}
+            },
+            "heading_size": "h4",
+            "text": {
+              "text": "Personalized cooling and heating independent for each side of the bed",
+              "lang_params": {}
+            },
+            "icon": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            }
+          }
+        },
+        "collection_2": {
+          "name": {
+            "text": "专辑",
+            "lang_params": {
+              "en": "Collection",
+              "tw": "專輯"
+            }
+          },
+          "type": "collection",
+          "settings": {
+            "collection": {
+              "section_item_type": "product_collection",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            },
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/sellingPoint/Blanket_tbetud.webp",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": 1000,
+              "height": 1000,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "heading": {
+              "text": "Full-body temperature coverage",
+              "lang_params": {}
+            },
+            "heading_size": "h4",
+            "text": {
+              "text": "Surround yourself in top-to-bottom cooling and heating, to your liking",
+              "lang_params": {}
+            },
+            "icon": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            }
+          }
+        },
+        "collection_3": {
+          "name": {
+            "text": "专辑",
+            "lang_params": {
+              "en": "Collection",
+              "tw": "專輯"
+            }
+          },
+          "type": "collection",
+          "settings": {
+            "collection": {
+              "section_item_type": "product_collection",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            },
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/sellingPoint/Clinical_grade_w6tlfs.webp",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": 1000,
+              "height": 1000,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "heading": {
+              "text": "Track sleep and health with precision",
+              "lang_params": {}
+            },
+            "heading_size": "h4",
+            "text": {
+              "text": "Clinical-grade sensors track nightly sleep and health data",
+              "lang_params": {}
+            },
+            "icon": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            }
+          }
+        },
+        "collection_W5oHty": {
+          "name": {
+            "text": "专辑",
+            "lang_params": {
+              "en": "Collection",
+              "tw": "專輯"
+            }
+          },
+          "type": "collection",
+          "settings": {
+            "collection": {
+              "section_item_type": "product_collection",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            },
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/sellingPoint/Cool-Pillow_brcqeb.webp",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": 1000,
+              "height": 1000,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "heading": {
+              "text": "Powered by AI",
+              "lang_params": {}
+            },
+            "heading_size": "h4",
+            "text": {
+              "text": "Adjustments to the bed temperature and body position based on what you need for optimal rest",
+              "lang_params": {}
+            },
+            "icon": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            }
+          }
+        }
+      },
+      "block_order": [
+        "collection_1",
+        "collection_2",
+        "collection_3",
+        "collection_W5oHty"
+      ],
+      "settings": {
+        "cardID": "collection-tabs-0IS7ioFe3M",
+        "visibility": true,
+        "container": "container-fluid",
+        "color_scheme": null,
+        "header_alignment": "left",
+        "heading": {
+          "text": "Transform your sleep with the ecosystem",
+          "lang_params": {}
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": {}
+        },
+        "description": {
+          "text": "",
+          "lang_params": {}
+        },
+        "image_position": "left",
+        "image_ratio": "1/1",
+        "prefix_header": "ordinal_number",
+        "trigger_behavior": "hover",
+        "autoplay": false,
+        "autoplay_duration": 5,
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "专辑Tab",
+        "lang_params": {
+          "en": "Collection tabs",
+          "tw": "專輯Tab"
+        }
+      }
+    },
+    "image-with-text-hp3wpCbZVY": {
+      "type": "image-with-text",
+      "blocks": [],
+      "block_order": [],
+      "settings": {
+        "cardID": "image-with-text-hp3wpCbZVY",
+        "visibility": true,
+        "heading": {
+          "text": "",
+          "lang_params": {}
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": {}
+        },
+        "container": "container-fluid",
+        "color_scheme": null,
+        "item_gap": 100,
+        "item_gap_mobile": 30,
+        "layout": "right",
+        "image_column_size": "6",
+        "image_overlap": null,
+        "show_image_reverse": null,
+        "hover_effect": false,
+        "image_animation": "none",
+        "image": {
+          "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/sellingPoint/Dual-zone_v6tbeu.webp",
+          "alt": {
+            "text": "",
+            "lang_params": {}
+          },
+          "width": 1000,
+          "height": 1000,
+          "ratio": "1.00",
+          "type": ""
+        },
+        "link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "image_2": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": {}
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "link_2": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "second_image_offset_top": 10,
+        "title": {
+          "text": "Control each bed side\n",
+          "lang_params": {}
+        },
+        "sub_title": {
+          "text": "",
+          "lang_params": {}
+        },
+        "text": {
+          "text": "Personalized cooling and heating independent for each side of the bed",
+          "lang_params": {}
+        },
+        "text_size": "medium",
+        "content_alignment": "left",
+        "button_label": {
+          "text": "Shop Collection",
+          "lang_params": {}
+        },
+        "button_link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "button_style": "f-button--link",
+        "button_size": " ",
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "图文模块",
+        "lang_params": {
+          "en": "Image with text",
+          "tw": "圖文模塊"
+        }
+      }
+    },
+    "image-with-text-LCuRILHzXl": {
+      "type": "image-with-text",
+      "blocks": [],
+      "block_order": [],
+      "settings": {
+        "cardID": "image-with-text-LCuRILHzXl",
+        "visibility": true,
+        "heading": {
+          "text": "",
+          "lang_params": {}
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": {}
+        },
+        "container": "container-fluid",
+        "color_scheme": null,
+        "item_gap": 100,
+        "item_gap_mobile": 30,
+        "layout": "left",
+        "image_column_size": "6",
+        "image_overlap": null,
+        "show_image_reverse": null,
+        "hover_effect": false,
+        "image_animation": "none",
+        "image": {
+          "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/sellingPoint/Immersive_temp_wdlfzw.webp",
+          "alt": {
+            "text": "",
+            "lang_params": {}
+          },
+          "width": 1000,
+          "height": 1000,
+          "ratio": "1.00",
+          "type": ""
+        },
+        "link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "image_2": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": {}
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "link_2": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "second_image_offset_top": 10,
+        "title": {
+          "text": "Full-body temperature coverage\n",
+          "lang_params": {}
+        },
+        "sub_title": {
+          "text": "",
+          "lang_params": {}
+        },
+        "text": {
+          "text": "Surround yourself in top-to-bottom cooling and heating, to your liking\n\n",
+          "lang_params": {}
+        },
+        "text_size": "medium",
+        "content_alignment": "left",
+        "button_label": {
+          "text": "",
+          "lang_params": {}
+        },
+        "button_link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "button_style": "f-button--link",
+        "button_size": " ",
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "图文模块",
+        "lang_params": {
+          "en": "Image with text",
+          "tw": "圖文模塊"
+        }
+      }
+    },
+    "image-with-text-1-AquuVrylzn": {
+      "type": "image-with-text-1",
+      "blocks": {
+        "item_1": {
+          "name": {
+            "text": "横幅",
+            "lang_params": {
+              "en": "Banner",
+              "tw": "橫幅"
+            }
+          },
+          "type": "item",
+          "settings": {
+            "color_scheme": null,
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/sellingPoint/Add_the_Blanket_enooly.webp",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": 720,
+              "height": 720,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "mobile_image": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "content_position": "bottom_left",
+            "content_alignment": "left",
+            "text_size": "small",
+            "text_color": "white",
+            "title": {
+              "text": "Cover",
+              "lang_params": {}
+            },
+            "subtitle": {
+              "text": "Goes on your mattress.<br>\nAdjusts temperature and tracks your sleep.",
+              "lang_params": {}
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": {}
+            },
+            "button_style": "f-button--primary",
+            "button_size": " ",
+            "button_fixed": false
+          }
+        },
+        "item_2": {
+          "name": {
+            "text": "横幅",
+            "lang_params": {
+              "en": "Banner",
+              "tw": "橫幅"
+            }
+          },
+          "type": "item",
+          "settings": {
+            "color_scheme": null,
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/sellingPoint/Base_Product_Breakdown_Desk_gvarfu.webp",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": 2317,
+              "height": 2000,
+              "ratio": "1.16",
+              "type": ""
+            },
+            "mobile_image": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "content_position": "bottom_left",
+            "content_alignment": "left",
+            "text_size": "small",
+            "text_color": "white",
+            "title": {
+              "text": "Base",
+              "lang_params": {}
+            },
+            "subtitle": {
+              "text": "Goes next to your bed or nightstand.<br>\nPowers and connects the whole system.",
+              "lang_params": {}
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": {}
+            },
+            "button_style": "f-button--primary",
+            "button_size": " ",
+            "button_fixed": false
+          }
+        },
+        "item_3": {
+          "name": {
+            "text": "横幅",
+            "lang_params": {
+              "en": "Banner",
+              "tw": "橫幅"
+            }
+          },
+          "type": "item",
+          "settings": {
+            "color_scheme": null,
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/sellingPoint/Blanket_Product_Breakdown_Desk_nmam6m.webp",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": 2317,
+              "height": 2000,
+              "ratio": "1.16",
+              "type": ""
+            },
+            "mobile_image": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "content_position": "bottom_left",
+            "content_alignment": "left",
+            "text_size": "small",
+            "text_color": "white",
+            "title": {
+              "text": "Blanket",
+              "lang_params": {}
+            },
+            "subtitle": {
+              "text": "Goes on your bed like a duvet insert.<br>\nDelivers full-body temperature control.",
+              "lang_params": {}
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": {}
+            },
+            "button_style": "f-button--primary",
+            "button_size": " ",
+            "button_fixed": false
+          }
+        },
+        "item_4": {
+          "name": {
+            "text": "横幅",
+            "lang_params": {
+              "en": "Banner",
+              "tw": "橫幅"
+            }
+          },
+          "type": "item",
+          "settings": {
+            "color_scheme": null,
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/sellingPoint/Pillow_Cover_Product_Breakdown_Desk_e2f5e5.webp",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": 2317,
+              "height": 2000,
+              "ratio": "1.16",
+              "type": ""
+            },
+            "mobile_image": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "content_position": "bottom_left",
+            "content_alignment": "left",
+            "text_size": "small",
+            "text_color": "white",
+            "title": {
+              "text": "Pillow Cover",
+              "lang_params": {}
+            },
+            "subtitle": {
+              "text": "Goes on your pillow.<br>\nKeeps your head cool all night.",
+              "lang_params": {}
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": {}
+            },
+            "button_style": "f-button--primary",
+            "button_size": " ",
+            "button_fixed": false
+          }
+        },
+        "item_5": {
+          "name": {
+            "text": "横幅",
+            "lang_params": {
+              "en": "Banner",
+              "tw": "橫幅"
+            }
+          },
+          "type": "item",
+          "settings": {
+            "color_scheme": null,
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/sellingPoint/Pod_Pillow_Cover_Materials_twwcgi.webp",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": 832,
+              "height": 720,
+              "ratio": "1.16",
+              "type": ""
+            },
+            "mobile_image": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "content_position": "bottom_left",
+            "content_alignment": "left",
+            "text_size": "small",
+            "text_color": "white",
+            "title": {
+              "text": "Pillow Cover",
+              "lang_params": {}
+            },
+            "subtitle": {
+              "text": "Waterproof Inner Fabric:89.3% Nylon, 10.7% Polyurethane",
+              "lang_params": {}
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": {}
+            },
+            "button_style": "f-button--primary",
+            "button_size": " ",
+            "button_fixed": false
+          }
+        }
+      },
+      "block_order": [
+        "item_2",
+        "item_1",
+        "item_3",
+        "item_4",
+        "item_5"
+      ],
+      "settings": {
+        "cardID": "image-with-text-1-AquuVrylzn",
+        "visibility": true,
+        "heading": {
+          "text": "Featured collection",
+          "lang_params": {}
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": {}
+        },
+        "description": {
+          "text": "",
+          "lang_params": {}
+        },
+        "header_alignment": "center",
+        "container": "container-fluid",
+        "color_scheme": null,
+        "layout": "layout_1",
+        "gap": 30,
+        "use_scroll_mobile": true,
+        "mobile_gap": 10,
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ".f-image-card__content-inner {\n    display: flex;\n    flex-direction: column;\n}\n\n.f-image-card__heading {\n    order: -1;\n    margin-bottom:15px;\n}\n.f-richtext .f-image-card__subheading{\n     margin-bottom:0;\n}\n.f-image-card__content{\n   padding:20px;\n}\n.f-richtext{\ntext-align:left;\n} "
+      },
+      "name": {
+        "text": "图片卡片",
+        "lang_params": {
+          "en": "Image cards",
+          "tw": "圖片卡片"
+        }
+      }
+    },
+    "collapsible-tabs-kjbwVY65xQ": {
+      "type": "collapsible-tabs",
+      "blocks": {
+        "item_1": {
+          "name": {
+            "text": "自定义内容",
+            "lang_params": {
+              "en": "Custom content",
+              "tw": "自訂內容"
+            }
+          },
+          "type": "item",
+          "settings": {
+            "header": {
+              "text": "Why do I need an Autopilot Plan?",
+              "lang_params": {}
+            },
+            "text_size": "h4",
+            "content": {
+              "text": "Autopilot is an intelligent sleep system that helps you sleep better and better each night by continuously learning from your sleep history, personal preferences and external factors.\n\nYour sleep journey is unique and the Autopilot's features work in harmony to give you the best sleep experience possible, every night. It learns about your preferences, your health and sleep habits and makes automatic temperature adjustments to improve your sleep over time. It also delivers on-going insights about your sleep to show how you've been progressing as well as tips to continue improving your sleep fitness.",
+              "lang_params": {}
+            },
+            "open": null
+          }
+        },
+        "item_2": {
+          "name": {
+            "text": "自定义内容",
+            "lang_params": {
+              "en": "Custom content",
+              "tw": "自訂內容"
+            }
+          },
+          "type": "item",
+          "settings": {
+            "header": {
+              "text": "Can I buy  without an Autopilot Plan?",
+              "lang_params": {}
+            },
+            "text_size": "h4",
+            "content": {
+              "text": "<p>Shipping cost is based on weight. Just add products to your cart and use the Shipping Calculator to see the shipping price.</p><p>We want you to be 100% satisfied with your purchase. Items can be returned or exchanged within 30 days of delivery.</p>",
+              "lang_params": {}
+            },
+            "open": null
+          }
+        },
+        "item_zGVCFU": {
+          "name": {
+            "text": "自定义内容",
+            "lang_params": {
+              "en": "Custom content",
+              "tw": "自訂內容"
+            }
+          },
+          "type": "item",
+          "settings": {
+            "header": {
+              "text": "What is the return policy and what gets refunded?",
+              "lang_params": {}
+            },
+            "text_size": "h4",
+            "content": {
+              "text": "If for any reason you are not happy with , you can return it within 30 days of delivery and we will fully refund both your membership purchases.",
+              "lang_params": {}
+            },
+            "open": null
+          }
+        },
+        "item_0P4t0C": {
+          "name": {
+            "text": "自定义内容",
+            "lang_params": {
+              "en": "Custom content",
+              "tw": "自訂內容"
+            }
+          },
+          "type": "item",
+          "settings": {
+            "header": {
+              "text": "What is the warranty of the product?",
+              "lang_params": {}
+            },
+            "text_size": "h4",
+            "content": {
+              "text": "Standard warranty<br>\nThe product designed to be slept on every night – and designed to last. We stand behind our product with a 2-year limited warranty, meaning if you have any issues or problems, our team will replace your Pod device as long as you purchased directly through Eight Sleep and have an active membership. (terms apply)\n<br>\n",
+              "lang_params": {}
+            },
+            "open": null
+          }
+        },
+        "item_UViu4s": {
+          "name": {
+            "text": "自定义内容",
+            "lang_params": {
+              "en": "Custom content",
+              "tw": "自訂內容"
+            }
+          },
+          "type": "item",
+          "settings": {
+            "header": {
+              "text": "Does the Base fit into my existing bed setup?",
+              "lang_params": {}
+            },
+            "text_size": "h4",
+            "content": {
+              "text": "Designed to fit between your current bed frame and your mattress, the Base does not replace your current setup. It is compatible with slatted and platform bed frames and foundations.",
+              "lang_params": {}
+            },
+            "open": null
+          }
+        }
+      },
+      "block_order": [
+        "item_1",
+        "item_2",
+        "item_zGVCFU",
+        "item_0P4t0C",
+        "item_UViu4s"
+      ],
+      "settings": {
+        "cardID": "collapsible-tabs-kjbwVY65xQ",
+        "visibility": true,
+        "container": "container-fluid",
+        "color_scheme": null,
+        "image": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": {}
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "image_position": null,
+        "column_gap": 100,
+        "heading": {
+          "text": "FAQs",
+          "lang_params": {}
+        },
+        "heading_size": "h2",
+        "subheading": {
+          "text": "",
+          "lang_params": {}
+        },
+        "description": {
+          "text": "",
+          "lang_params": {}
+        },
+        "title_position": "right",
+        "header_alignment": "center",
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "可折叠Tab",
+        "lang_params": {
+          "en": "Collapsible tabs",
+          "tw": "可折疊Tab"
+        }
+      }
+    }
+  },
+  "order": [
+    "rich-text-a8MOKmyQDe",
+    "video-o6HDCgkfsT",
+    "rich-text-08XTTEMeHp",
+    "hotspots-image-4PL81qGeTn",
+    "collection-tabs-0IS7ioFe3M",
+    "image-with-text-hp3wpCbZVY",
+    "image-with-text-LCuRILHzXl",
+    "image-with-text-1-AquuVrylzn",
+    "collapsible-tabs-kjbwVY65xQ"
+  ]
+}

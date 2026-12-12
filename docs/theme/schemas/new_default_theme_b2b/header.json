@@ -1,0 +1,2037 @@
+{
+  "name": {
+    "text": "页头",
+    "lang_params": {
+      "en": "Header",
+      "tw": "頁首"
+    }
+  },
+  "class": "f-section-header",
+  "settings": [
+    {
+      "type": "header",
+      "content": {
+        "text": "常规设置",
+        "lang_params": {
+          "en": "General",
+          "tw": "常規"
+        }
+      }
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": {
+        "text": "配色方案",
+        "lang_params": {
+          "en": "Color scheme",
+          "tw": "配色方案"
+        }
+      }
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme_menu",
+      "label": {
+        "text": "菜单栏配色方案",
+        "lang_params": {
+          "en": "Color scheme menu bar",
+          "tw": "菜單欄配色方案"
+        }
+      },
+      "info": {
+        "text": "适用于菜单和Logo分两行显示的页眉设计",
+        "lang_params": {
+          "en": "For header design where Menu and Logo are in 2 lines",
+          "tw": "適用於菜單和Logo分兩行顯示的頁首設計"
+        }
+      },
+      "default": "dark"
+    },
+    {
+      "type": "select",
+      "id": "header_design",
+      "label": {
+        "text": "页眉设计",
+        "lang_params": {
+          "en": "Header design",
+          "tw": "頁首設計"
+        }
+      },
+      "options": [
+        {
+          "group": {
+            "text": "Logo和菜单在同一行",
+            "lang_params": {
+              "en": "Logo and menu in 1 line",
+              "tw": "Logo和菜單在同一行"
+            }
+          },
+          "value": "logo-center-menu-left",
+          "label": {
+            "text": "Logo居中1",
+            "lang_params": {
+              "en": "Logo center 1",
+              "tw": "Logo居中1"
+            }
+          }
+        },
+        {
+          "group": {
+            "text": "Logo和菜单在同一行",
+            "lang_params": {
+              "en": "Logo and menu in 1 line",
+              "tw": "Logo和菜單在同一行"
+            }
+          },
+          "value": "both-center",
+          "label": {
+            "text": "Logo居中2(带第二菜单)",
+            "lang_params": {
+              "en": "Logo center 2 (with 2nd menu)",
+              "tw": "Logo居中2(帶第二菜單)"
+            }
+          }
+        },
+        {
+          "group": {
+            "text": "Logo和菜单在同一行",
+            "lang_params": {
+              "en": "Logo and menu in 1 line",
+              "tw": "Logo和菜單在同一行"
+            }
+          },
+          "value": "logo-left-menu-center",
+          "label": {
+            "text": "Logo靠左",
+            "lang_params": {
+              "en": "Logo left",
+              "tw": "Logo靠左"
+            }
+          }
+        },
+        {
+          "group": {
+            "text": "Logo和菜单分两行",
+            "lang_params": {
+              "en": "Logo and menu in 2 lines",
+              "tw": "Logo和菜單分兩行"
+            }
+          },
+          "value": "logo-center__2l",
+          "label": {
+            "text": "Logo居中（两行）",
+            "lang_params": {
+              "en": "Logo center（Two lines）",
+              "tw": "Logo居中（兩行）"
+            }
+          }
+        },
+        {
+          "group": {
+            "text": "Logo和菜单分两行",
+            "lang_params": {
+              "en": "Logo and menu in 2 lines",
+              "tw": "Logo和菜單分兩行"
+            }
+          },
+          "value": "logo-left__2l",
+          "label": {
+            "text": "Logo靠左（两行）",
+            "lang_params": {
+              "en": "Logo left（Two lines）",
+              "tw": "Logo靠左（兩行）"
+            }
+          }
+        }
+      ],
+      "default": "logo-left-menu-center"
+    },
+    {
+      "type": "select",
+      "id": "container",
+      "label": {
+        "text": "容器类型",
+        "lang_params": {
+          "en": "Container type",
+          "tw": "容器類型"
+        }
+      },
+      "default": "container-fluid",
+      "options": [
+        {
+          "value": "container-fluid",
+          "label": {
+            "text": "默认",
+            "lang_params": {
+              "en": "Default",
+              "tw": "默認"
+            }
+          }
+        },
+        {
+          "value": "w-full",
+          "label": {
+            "text": "全宽",
+            "lang_params": {
+              "en": "Full width",
+              "tw": "全寬"
+            }
+          }
+        },
+        {
+          "value": "container",
+          "label": {
+            "text": "使用容器框",
+            "lang_params": {
+              "en": "Use container box",
+              "tw": "使用容器框"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "select",
+      "id": "sticky_header",
+      "label": {
+        "text": "固定页头",
+        "lang_params": {
+          "en": "Sticky header",
+          "tw": "固定頁头"
+        }
+      },
+      "options": [
+        {
+          "value": "none",
+          "label": {
+            "text": "无",
+            "lang_params": {
+              "en": "None",
+              "tw": "無"
+            }
+          }
+        },
+        {
+          "value": "on_scroll_up",
+          "label": {
+            "text": "向上滚动时",
+            "lang_params": {
+              "en": "On scroll up",
+              "tw": "向上滾動時"
+            }
+          }
+        },
+        {
+          "value": "always",
+          "label": {
+            "text": "始终",
+            "lang_params": {
+              "en": "Always",
+              "tw": "始終"
+            }
+          }
+        }
+      ],
+      "default": "on_scroll_up"
+    },
+    {
+      "type": "checkbox",
+      "id": "transparent_on_top",
+      "label": {
+        "text": "顶部透明",
+        "lang_params": {
+          "en": "Transparent on top",
+          "tw": "頂部透明"
+        }
+      },
+      "default": false
+    },
+    {
+      "type": "select",
+      "id": "transparent_scope",
+      "label": {
+        "text": "顶部透明范围",
+        "lang_params": {
+          "en": "Transparent scope",
+          "tw": "頂部透明範圍"
+        }
+      },
+      "default": "only_homepage",
+      "options": [
+        {
+          "value": "only_homepage",
+          "label": {
+            "text": "仅首页透明",
+            "lang_params": {
+              "en": "Transparent on homepage only",
+              "tw": "僅首頁透明"
+            }
+          }
+        },
+        {
+          "value": "specified_pages",
+          "label": {
+            "text": "指定页面透明",
+            "lang_params": {
+              "en": "Transparent on specified pages",
+              "tw": "指定頁面透明"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "checkbox",
+      "id": "transparent_home",
+      "visible_if": "{transparent_scope} == {specified_pages}",
+      "label": {
+        "text": "首页透明",
+        "lang_params": {
+          "en": "Transparent home page",
+          "tw": "首頁透明"
+        }
+      },
+      "default": true
+    },
+    {
+      "type": "checkbox",
+      "id": "transparent_product",
+      "visible_if": "{transparent_scope} == {specified_pages}",
+      "label": {
+        "text": "商品页透明",
+        "lang_params": {
+          "en": "Transparent product page",
+          "tw": "商品頁透明"
+        }
+      },
+      "default": false
+    },
+    {
+      "type": "checkbox",
+      "id": "transparent_contacts",
+      "visible_if": "{transparent_scope} == {specified_pages}",
+      "label": {
+        "text": "联系我们透明",
+        "lang_params": {
+          "en": "Transparent contacts page",
+          "tw": "聯絡我們透明"
+        }
+      },
+      "default": false
+    },
+    {
+      "type": "checkbox",
+      "id": "transparent_blog_article",
+      "visible_if": "{transparent_scope} == {specified_pages}",
+      "label": {
+        "text": "博客文章透明",
+        "lang_params": {
+          "en": "Transparent blog article page",
+          "tw": "部落格文章透明"
+        }
+      },
+      "default": false
+    },
+    {
+      "type": "checkbox",
+      "id": "transparent_blog_collection",
+      "visible_if": "{transparent_scope} == {specified_pages}",
+      "label": {
+        "text": "博客专辑透明",
+        "lang_params": {
+          "en": "Transparent blog collection page",
+          "tw": "部落格專輯透明"
+        }
+      },
+      "default": false
+    },
+    {
+      "type": "checkbox",
+      "id": "transparent_collection",
+      "visible_if": "{transparent_scope} == {specified_pages}",
+      "label": {
+        "text": "商品专辑透明",
+        "lang_params": {
+          "en": "Transparent collection page",
+          "tw": "商品專輯透明"
+        }
+      },
+      "default": false
+    },
+    {
+      "type": "checkbox",
+      "id": "transparent_page",
+      "visible_if": "{transparent_scope} == {specified_pages}",
+      "label": {
+        "text": "自定义页面透明",
+        "lang_params": {
+          "en": "Transparent custom page",
+          "tw": "自訂頁面透明"
+        }
+      },
+      "default": false
+    },
+    {
+      "type": "checkbox",
+      "id": "transparent_search",
+      "visible_if": "{transparent_scope} == {specified_pages}",
+      "label": {
+        "text": "搜索页透明",
+        "lang_params": {
+          "en": "Transparent search page",
+          "tw": "搜尋頁透明"
+        }
+      },
+      "default": false
+    },
+    {
+      "type": "color",
+      "label": {
+        "text": "文字颜色",
+        "lang_params": {
+          "en": "Text color",
+          "tw": "文字顏色"
+        }
+      },
+      "id": "transparent_text_color",
+      "default": "#ffffff",
+      "info": {
+        "text": "页眉透明时的文字颜色",
+        "lang_params": {
+          "en": "The text color when the header is transparent",
+          "tw": "頁首透明時的文字顏色"
+        }
+      }
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "Logo设置",
+        "lang_params": {
+          "en": "Logos",
+          "tw": "Logo"
+        }
+      }
+    },
+    {
+      "type": "text",
+      "id": "logo_text",
+      "label": {
+        "text": "Logo文字",
+        "lang_params": {
+          "en": "Logo text",
+          "tw": "Logo文字"
+        }
+      },
+      "default": "SHOP NAME"
+    },
+    {
+      "type": "image_picker",
+      "id": "logo",
+      "label": {
+        "text": "默认Logo",
+        "lang_params": {
+          "en": "Default Logo",
+          "tw": "默認Logo"
+        }
+      },
+      "recommended_image_size": {
+        "width": 150,
+        "height": 60
+      },
+      "info": {
+        "text": "建议使用 150 x 60 像素",
+        "lang_params": {
+          "en": "150 x 60 recommended",
+          "tw": "建議 150 x 60 像素"
+        }
+      }
+    },
+    {
+      "type": "image_picker",
+      "id": "logo_mobile",
+      "label": {
+        "text": "移动端Logo",
+        "lang_params": {
+          "en": "Logo mobile",
+          "tw": "移動端Logo"
+        }
+      },
+      "recommended_image_size": {
+        "width": 150,
+        "height": 60
+      },
+      "info": {
+        "text": "建议使用 150 x 60 像素",
+        "lang_params": {
+          "en": "150 x 60 recommended",
+          "tw": "建議 150 x 60 像素"
+        }
+      }
+    },
+    {
+      "type": "image_picker",
+      "id": "logo_transparent",
+      "label": {
+        "text": "顶部透明Logo",
+        "lang_params": {
+          "en": "Logo for transparent header",
+          "tw": "透明頁首Logo"
+        }
+      },
+      "recommended_image_size": {
+        "width": 150,
+        "height": 60
+      },
+      "info": {
+        "text": "建议使用 150 x 60 像素",
+        "lang_params": {
+          "en": "150 x 60 recommended",
+          "tw": "建議 150 x 60 像素"
+        }
+      }
+    },
+    {
+      "type": "range",
+      "id": "logo_max_width",
+      "min": 30,
+      "max": 450,
+      "step": 5,
+      "unit": "px",
+      "label": {
+        "text": "Logo 宽度（默认）",
+        "lang_params": {
+          "tw": "Logo寬度（默認）",
+          "en": "Logo width (desktop)"
+        }
+      },
+      "default": 155
+    },
+    {
+      "type": "range",
+      "id": "sticky_logo_max_width",
+      "min": 30,
+      "max": 450,
+      "step": 5,
+      "unit": "px",
+      "label": {
+        "text": "Logo 宽度（吸顶）",
+        "lang_params": {
+          "tw": "Logo寬度（吸顶）",
+          "en": "Logo width (sticky)"
+        }
+      },
+      "default": 105
+    },
+    {
+      "type": "range",
+      "id": "mobile_logo_max_width",
+      "min": 30,
+      "max": 450,
+      "step": 5,
+      "unit": "px",
+      "label": {
+        "text": "Logo 宽度（移动端）",
+        "lang_params": {
+          "tw": "Logo寬度（移動端）",
+          "en": "Logo width (mobile)"
+        }
+      },
+      "default": 115
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "菜单设置",
+        "lang_params": {
+          "en": "Menu",
+          "tw": "菜單"
+        }
+      }
+    },
+    {
+      "type": "link_list",
+      "id": "main_menu",
+      "label": {
+        "text": "主菜单",
+        "lang_params": {
+          "en": "Main menu",
+          "tw": "主菜單"
+        }
+      },
+      "default": "main-menu"
+    },
+    {
+      "type": "link_list",
+      "id": "secondary_menu",
+      "label": {
+        "text": "次要菜单",
+        "lang_params": {
+          "en": "Secondary menu",
+          "tw": "次要菜單"
+        }
+      },
+      "info": {
+        "text": "适用于双菜单页头",
+        "lang_params": {
+          "en": "For header with 2 menus",
+          "tw": "適用於雙菜單頁头"
+        }
+      }
+    },
+    {
+      "type": "link_list",
+      "id": "mobile_menu",
+      "label": {
+        "text": "移动版菜单",
+        "lang_params": {
+          "en": "Mobile menu",
+          "tw": "移動版菜單"
+        }
+      },
+      "info": {
+        "text": "留空则使用主菜单",
+        "lang_params": {
+          "en": "Leave blank to use Main menu",
+          "tw": "留空則使用主菜單"
+        }
+      }
+    },
+    {
+      "type": "checkbox",
+      "id": "uppercase_parent_level",
+      "label": {
+        "text": "一级菜单大写",
+        "lang_params": {
+          "en": "Uppercase first level",
+          "tw": "首層大寫"
+        }
+      },
+      "default": false
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "巨型菜单",
+        "lang_params": {
+          "en": "Mega menu",
+          "tw": "巨型菜單"
+        }
+      }
+    },
+    {
+      "type": "checkbox",
+      "id": "show_menu_column_divider",
+      "label": {
+        "text": "显示菜单列分隔线",
+        "lang_params": {
+          "en": "Show menu column divider",
+          "tw": "顯示菜單列分隔線"
+        }
+      },
+      "default": false
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "附加功能",
+        "lang_params": {
+          "en": "Addons",
+          "tw": "附加功能"
+        }
+      }
+    },
+    {
+      "type": "select",
+      "id": "search",
+      "label": {
+        "text": "搜索功能",
+        "lang_params": {
+          "en": "Search",
+          "tw": "搜索"
+        }
+      },
+      "options": [
+        {
+          "value": "hide",
+          "label": {
+            "text": "隐藏",
+            "lang_params": {
+              "en": "Hide",
+              "tw": "隱藏"
+            }
+          }
+        },
+        {
+          "value": "show_icon",
+          "label": {
+            "text": "显示图标",
+            "lang_params": {
+              "en": "Show icon",
+              "tw": "顯示圖標"
+            }
+          }
+        },
+        {
+          "value": "show_full",
+          "label": {
+            "text": "显示完整搜索框",
+            "lang_params": {
+              "en": "Show full search box",
+              "tw": "顯示完整搜索框"
+            }
+          }
+        }
+      ],
+      "default": "show_icon"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_account_icon",
+      "label": {
+        "text": "显示账户图标",
+        "lang_params": {
+          "en": "Show account icon",
+          "tw": "顯示帳戶圖標"
+        }
+      },
+      "default": true
+    },
+    {
+      "type": "checkbox",
+      "id": "show_inquiry_icon",
+      "label": {
+        "text": "显示询盘图标",
+        "lang_params": {
+          "en": "Show inquiry icon",
+          "tw": "顯示詢價圖標"
+        }
+      },
+      "default": true,
+      "info": {
+        "text": "请确认询盘插件是否开启，点击前往[插件配置](/addons/inquire-sheet/config)",
+        "lang_params": {
+          "en": "Please confirm whether the inquiry plugin is enabled. Click \"Go to [Plugin Configuration] (/addons/inquire-sheet/config)\"",
+          "tw": "請確認詢價插件是否開啟，點擊前往[插件配置](/addons/inquire-sheet/config)"
+        }
+      }
+    },
+    {
+      "type": "checkbox",
+      "id": "show_currency_switcher",
+      "label": {
+        "text": "显示货币选择器",
+        "lang_params": {
+          "en": "Show currency selector",
+          "tw": "顯示貨幣選擇器"
+        }
+      },
+      "default": false
+    },
+    {
+      "type": "checkbox",
+      "id": "show_language_switcher",
+      "label": {
+        "text": "显示语言选择器",
+        "lang_params": {
+          "en": "Show language selector",
+          "tw": "顯示語言選擇器"
+        }
+      },
+      "default": false
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "使用说明",
+        "lang_params": {
+          "en": "Instructions",
+          "tw": "說明"
+        }
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "text": "添加货币，请前往[多货币设置](/addons/currency)",
+        "lang_params": {
+          "en": "To add a country/region, go to your [market settings.](/addons/currency)",
+          "tw": "添加貨幣，請前往[多貨幣設定](/addons/currency)"
+        }
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "text": "添加语言，请前往[多语言设置](/addons/language)",
+        "lang_params": {
+          "en": "To add currency, please go to [Multi Currency Settings](/addons/language)",
+          "tw": "添加語言，請前往[多語言設置](/addons/language)"
+        }
+      }
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "移动版菜单抽屉",
+        "lang_params": {
+          "en": "Mobile menu drawer",
+          "tw": "移動版菜單抽屜"
+        }
+      }
+    },
+    {
+      "type": "checkbox",
+      "id": "mb_show_currency_switcher",
+      "label": {
+        "text": "显示货币选择器",
+        "lang_params": {
+          "en": "Show currency selector",
+          "tw": "顯示貨幣選擇器"
+        }
+      },
+      "default": false
+    },
+    {
+      "type": "checkbox",
+      "id": "mb_show_language_switcher",
+      "label": {
+        "text": "显示语言选择器",
+        "lang_params": {
+          "en": "Show language selector",
+          "tw": "顯示語言選擇器"
+        }
+      },
+      "default": false
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "自定义属性",
+        "lang_params": {
+          "en": "Custom Attributes",
+          "tw": "自訂屬性"
+        }
+      }
+    },
+    {
+      "type": "text",
+      "id": "custom_class",
+      "label": {
+        "text": "自定义classes",
+        "lang_params": {
+          "en": "Custom classes",
+          "tw": "自訂classes"
+        }
+      }
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "自定义css代码",
+        "lang_params": {
+          "en": "Custom css code",
+          "tw": "自訂css程式碼"
+        }
+      }
+    },
+    {
+      "type": "text",
+      "id": "custom_css",
+      "input_type": "textarea",
+      "rows": 4,
+      "label": {
+        "text": "CSS仅限此卡片使用",
+        "lang_params": {
+          "en": "CSS is only used for this card",
+          "tw": "css僅此卡片使用"
+        }
+      },
+      "default": "",
+      "info": {
+        "text": "您可以在这里填写自定义css，譬如： h2 { font-size:20px }。若要将自定义样式添加到您的整个在线商店，请到全局配置里面添加css",
+        "lang_params": {
+          "en": "You can fill in custom CSS here, for example: h2 { font-size:20px }. To add custom styles to your entire online store, please add CSS in the global configuration",
+          "tw": "您可以在這裡填寫自訂css，譬如： h2 { font-size:20px }。若要將自訂樣式新增至您的整個線上商店，請到全域配置裡面新增css"
+        }
+      }
+    },
+    {
+      "type": "language",
+      "id": "wap_language"
+    },
+    {
+      "type": "currency",
+      "id": "wap_currency"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "topbar",
+      "name": {
+        "text": "顶部栏",
+        "lang_params": {
+          "en": "Top Bar",
+          "tw": "頂部欄"
+        }
+      },
+      "limit": 1,
+      "settings": [
+        {
+          "type": "header",
+          "content": {
+            "text": "常规设置",
+            "lang_params": {
+              "en": "General",
+              "tw": "常規"
+            }
+          }
+        },
+        {
+          "type": "color_scheme",
+          "id": "color_scheme",
+          "label": {
+            "text": "配色方案",
+            "lang_params": {
+              "en": "Color scheme",
+              "tw": "配色方案"
+            }
+          }
+        },
+        {
+          "type": "checkbox",
+          "id": "show_divider",
+          "label": {
+            "text": "显示分隔线",
+            "lang_params": {
+              "en": "Show divider",
+              "tw": "顯示分隔線"
+            }
+          },
+          "default": false
+        },
+        {
+          "type": "checkbox",
+          "id": "transparent_on_top",
+          "label": {
+            "text": "启用透明",
+            "lang_params": {
+              "en": "Enable transparent",
+              "tw": "啟用透明"
+            }
+          },
+          "default": false,
+          "info": {
+            "text": "「启用透明」开启后，配色方案将无效",
+            "lang_params": {
+              "en": "When \"Enable Transparency\" is turned on, the color scheme will be invalid",
+              "tw": "「啟用透明」開啟後，配色方案將失效"
+            }
+          }
+        },
+        {
+          "type": "header",
+          "content": {
+            "text": "附加功能",
+            "lang_params": {
+              "en": "Addons",
+              "tw": "附加功能"
+            }
+          }
+        },
+        {
+          "type": "checkbox",
+          "id": "show_phone_numb",
+          "label": {
+            "text": "显示电话号码",
+            "lang_params": {
+              "en": "Show phone number",
+              "tw": "顯示電話號碼"
+            }
+          },
+          "default": true
+        },
+        {
+          "type": "checkbox",
+          "id": "show_email",
+          "label": {
+            "text": "显示电子邮件",
+            "lang_params": {
+              "en": "Show email",
+              "tw": "顯示電子郵件"
+            }
+          },
+          "default": true
+        },
+        {
+          "type": "checkbox",
+          "id": "show_social_links",
+          "label": {
+            "text": "显示社交媒体链接",
+            "lang_params": {
+              "en": "Show social media links",
+              "tw": "顯示社交媒體鏈接"
+            }
+          },
+          "default": false
+        },
+        {
+          "type": "checkbox",
+          "id": "show_stores_page",
+          "label": {
+            "text": "显示查找商店页面",
+            "lang_params": {
+              "en": "Show find store page",
+              "tw": "顯示搜尋商店頁面"
+            }
+          },
+          "default": true
+        },
+        {
+          "type": "checkbox",
+          "id": "show_currency_switcher",
+          "label": {
+            "text": "显示货币选择器",
+            "lang_params": {
+              "en": "Show currency selector",
+              "tw": "顯示貨幣選擇器"
+            }
+          },
+          "default": true
+        },
+        {
+          "type": "checkbox",
+          "id": "show_language_switcher",
+          "label": {
+            "text": "显示语言选择器",
+            "lang_params": {
+              "en": "Show language selector",
+              "tw": "顯示語言選擇器"
+            }
+          },
+          "default": false
+        },
+        {
+          "type": "language_input",
+          "input_type": "textarea",
+          "rows": 4,
+          "id": "alert_message",
+          "label": {
+            "text": "消息通知",
+            "lang_params": {
+              "en": "Message",
+              "tw": "消息"
+            }
+          },
+          "info": {
+            "text": "留空则隐藏消息",
+            "lang_params": {
+              "en": "Leave blank to hide message",
+              "tw": "留空則隱藏消息"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "banner",
+      "name": {
+        "text": "横幅(巨型菜单)",
+        "lang_params": {
+          "en": "Banner (Mega menu)",
+          "tw": "橫幅(巨型菜單)"
+        }
+      },
+      "settings": [
+        {
+          "type": "number",
+          "id": "pc_index",
+          "label": {
+            "text": "针对索引(电脑)",
+            "lang_params": {
+              "en": "For index(PC)",
+              "tw": "針對索引(電腦)"
+            }
+          },
+          "info": {
+            "text": "输入纯数字以匹配对应第几个菜单（从左到右数）",
+            "lang_params": {
+              "en": "Enter a positive integer to match the corresponding menu (counted from left to right)",
+              "tw": "輸入純數字以匹配對應的第幾個選單（從左到右數）"
+            }
+          }
+        },
+        {
+          "type": "number",
+          "id": "wap_index",
+          "label": {
+            "text": "针对索引(移动端)",
+            "lang_params": {
+              "en": "For index(mobile)",
+              "tw": "針對索引(移動端)"
+            }
+          },
+          "info": {
+            "text": "输入纯数字以匹配对应第几个菜单（从上到下数）",
+            "lang_params": {
+              "en": "Enter a positive integer to match the corresponding menu (counted from top to bottom)",
+              "tw": "輸入純數字以匹配對應的第幾個選單（從上到下數）"
+            }
+          }
+        },
+        {
+          "type": "select",
+          "id": "container",
+          "label": {
+            "text": "容器",
+            "lang_params": {
+              "en": "Container",
+              "tw": "容器"
+            }
+          },
+          "default": "inherit",
+          "info": {
+            "text": "设置内容容器的宽度",
+            "lang_params": {
+              "en": "Set width for the content wrapper",
+              "tw": "設置內容容器的寬度"
+            }
+          },
+          "options": [
+            {
+              "value": "inherit",
+              "label": {
+                "text": "使用页眉容器",
+                "lang_params": {
+                  "en": "Use header's container",
+                  "tw": "使用頁首容器"
+                }
+              }
+            },
+            {
+              "value": "container-fluid",
+              "label": {
+                "text": "默认",
+                "lang_params": {
+                  "en": "Default",
+                  "tw": "默認"
+                }
+              }
+            },
+            {
+              "value": "w-full",
+              "label": {
+                "text": "全宽",
+                "lang_params": {
+                  "en": "Full width",
+                  "tw": "全寬"
+                }
+              }
+            },
+            {
+              "value": "container",
+              "label": {
+                "text": "使用容器框",
+                "lang_params": {
+                  "en": "Use container box",
+                  "tw": "使用容器框"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "content": {
+            "text": "设置",
+            "lang_params": {
+              "en": "Settings",
+              "tw": "設置"
+            }
+          }
+        },
+        {
+          "type": "select",
+          "id": "banner_style",
+          "label": {
+            "text": "横幅样式",
+            "lang_params": {
+              "en": "Banner style",
+              "tw": "橫幅樣式"
+            }
+          },
+          "default": "outside",
+          "options": [
+            {
+              "label": {
+                "text": "内容在外",
+                "lang_params": {
+                  "en": "Content outside",
+                  "tw": "內容在外"
+                }
+              },
+              "value": "outside"
+            },
+            {
+              "label": {
+                "text": "内容在内",
+                "lang_params": {
+                  "en": "Content inside",
+                  "tw": "內容在內"
+                }
+              },
+              "value": "inside"
+            }
+          ]
+        },
+        {
+          "type": "image_picker",
+          "id": "banner_image",
+          "label": {
+            "text": "横幅图片",
+            "lang_params": {
+              "en": "Banner image",
+              "tw": "橫幅圖片"
+            }
+          },
+          "recommended_image_size": {
+            "width": 1500,
+            "height": 769
+          },
+          "info": {
+            "text": "建议使用 1500 x 769 像素",
+            "lang_params": {
+              "en": "1500 x 769 recommended",
+              "tw": "建議 1500 x 769 像素"
+            }
+          }
+        },
+        {
+          "id": "banner_link",
+          "type": "url",
+          "label": {
+            "text": "横幅链接",
+            "lang_params": {
+              "en": "Banner link",
+              "tw": "橫幅鏈接"
+            }
+          }
+        },
+        {
+          "type": "language_input",
+          "id": "banner_title",
+          "label": {
+            "text": "标题",
+            "lang_params": {
+              "en": "Title",
+              "tw": "標題"
+            }
+          },
+          "default": "New collection"
+        },
+        {
+          "type": "language_input",
+          "id": "banner_desc",
+          "label": {
+            "text": "副标题",
+            "lang_params": {
+              "en": "Subtitle",
+              "tw": "副標題"
+            }
+          }
+        },
+        {
+          "type": "language_input",
+          "id": "banner_button_text",
+          "label": {
+            "text": "按钮标签",
+            "lang_params": {
+              "en": "Button label",
+              "tw": "按鈕標籤"
+            }
+          },
+          "default": "Get a Quote"
+        }
+      ]
+    },
+    {
+      "type": "product-list",
+      "name": {
+        "text": "产品列表(巨型菜单)",
+        "lang_params": {
+          "en": "Products list (Mega menu)",
+          "tw": "產品列表(巨型菜單)"
+        }
+      },
+      "settings": [
+        {
+          "type": "number",
+          "id": "pc_index",
+          "label": {
+            "text": "针对索引(电脑)",
+            "lang_params": {
+              "en": "For index(PC)",
+              "tw": "針對索引(電腦)"
+            }
+          },
+          "info": {
+            "text": "输入纯数字以匹配对应第几个菜单（从左到右数）",
+            "lang_params": {
+              "en": "Enter a positive integer to match the corresponding menu (counted from left to right)",
+              "tw": "輸入純數字以匹配對應的第幾個選單（從左到右數）"
+            }
+          }
+        },
+        {
+          "type": "number",
+          "id": "wap_index",
+          "label": {
+            "text": "针对索引(移动端)",
+            "lang_params": {
+              "en": "For index(mobile)",
+              "tw": "針對索引(移動端)"
+            }
+          },
+          "info": {
+            "text": "输入纯数字以匹配对应第几个菜单（从上到下数）",
+            "lang_params": {
+              "en": "Enter a positive integer to match the corresponding menu (counted from top to bottom)",
+              "tw": "輸入純數字以匹配對應的第幾個選單（從上到下數）"
+            }
+          }
+        },
+        {
+          "type": "select",
+          "id": "container",
+          "label": {
+            "text": "容器",
+            "lang_params": {
+              "en": "Container",
+              "tw": "容器"
+            }
+          },
+          "default": "inherit",
+          "info": {
+            "text": "设置内容容器的宽度",
+            "lang_params": {
+              "en": "Set width for the content wrapper",
+              "tw": "設置內容容器的寬度"
+            }
+          },
+          "options": [
+            {
+              "value": "inherit",
+              "label": {
+                "text": "使用页眉容器",
+                "lang_params": {
+                  "en": "Use header's container",
+                  "tw": "使用頁首容器"
+                }
+              }
+            },
+            {
+              "value": "container-fluid",
+              "label": {
+                "text": "默认",
+                "lang_params": {
+                  "en": "Default",
+                  "tw": "默認"
+                }
+              }
+            },
+            {
+              "value": "w-full",
+              "label": {
+                "text": "全宽",
+                "lang_params": {
+                  "en": "Full width",
+                  "tw": "全寬"
+                }
+              }
+            },
+            {
+              "value": "container",
+              "label": {
+                "text": "使用容器框",
+                "lang_params": {
+                  "en": "Use container box",
+                  "tw": "使用容器框"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "checkbox",
+          "id": "stretch_width",
+          "label": {
+            "text": "拉伸产品宽度",
+            "lang_params": {
+              "en": "Stretch product width",
+              "tw": "拉伸產品寬度"
+            }
+          },
+          "default": false
+        },
+        {
+          "type": "collection",
+          "id": "collection",
+          "label": {
+            "text": "选择专辑",
+            "lang_params": {
+              "en": "Select collection",
+              "tw": "選擇专辑"
+            }
+          }
+        },
+        {
+          "type": "header",
+          "content": {
+            "text": "滑块设置",
+            "lang_params": {
+              "en": "Slider settings",
+              "tw": "滑塊設置"
+            }
+          }
+        },
+        {
+          "type": "range",
+          "id": "limit",
+          "max": 12,
+          "min": 1,
+          "label": {
+            "text": "显示产品数量",
+            "lang_params": {
+              "en": "Number of products to show",
+              "tw": "顯示產品數量"
+            }
+          },
+          "default": 6
+        },
+        {
+          "type": "range",
+          "id": "columns",
+          "max": 6,
+          "min": 1,
+          "default": 2,
+          "label": {
+            "text": "列数",
+            "lang_params": {
+              "en": "Number of columns",
+              "tw": "列數"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "collection-list",
+      "name": {
+        "text": "专辑(巨型菜单)",
+        "lang_params": {
+          "en": "Collections (Mega menu)",
+          "tw": "专辑(巨型菜單)"
+        }
+      },
+      "settings": [
+        {
+          "type": "number",
+          "id": "pc_index",
+          "label": {
+            "text": "针对索引(电脑)",
+            "lang_params": {
+              "en": "For index(PC)",
+              "tw": "針對索引(電腦)"
+            }
+          },
+          "info": {
+            "text": "输入纯数字以匹配对应第几个菜单（从左到右数）",
+            "lang_params": {
+              "en": "Enter a positive integer to match the corresponding menu (counted from left to right)",
+              "tw": "輸入純數字以匹配對應的第幾個選單（從左到右數）"
+            }
+          }
+        },
+        {
+          "type": "number",
+          "id": "wap_index",
+          "label": {
+            "text": "针对索引(移动端)",
+            "lang_params": {
+              "en": "For index(mobile)",
+              "tw": "針對索引(移動端)"
+            }
+          },
+          "info": {
+            "text": "输入纯数字以匹配对应第几个菜单（从上到下数）",
+            "lang_params": {
+              "en": "Enter a positive integer to match the corresponding menu (counted from top to bottom)",
+              "tw": "輸入純數字以匹配對應的第幾個選單（從上到下數）"
+            }
+          }
+        },
+        {
+          "type": "select",
+          "id": "container",
+          "label": {
+            "text": "容器",
+            "lang_params": {
+              "en": "Container",
+              "tw": "容器"
+            }
+          },
+          "default": "inherit",
+          "info": {
+            "text": "设置内容容器的宽度",
+            "lang_params": {
+              "en": "Set width for the content wrapper",
+              "tw": "設置內容容器的寬度"
+            }
+          },
+          "options": [
+            {
+              "value": "inherit",
+              "label": {
+                "text": "使用页眉容器",
+                "lang_params": {
+                  "en": "Use header's container",
+                  "tw": "使用頁首容器"
+                }
+              }
+            },
+            {
+              "value": "container-fluid",
+              "label": {
+                "text": "默认",
+                "lang_params": {
+                  "en": "Default",
+                  "tw": "默認"
+                }
+              }
+            },
+            {
+              "value": "w-full",
+              "label": {
+                "text": "全宽",
+                "lang_params": {
+                  "en": "Full width",
+                  "tw": "全寬"
+                }
+              }
+            },
+            {
+              "value": "container",
+              "label": {
+                "text": "使用容器框",
+                "lang_params": {
+                  "en": "Use container box",
+                  "tw": "使用容器框"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "content": {
+            "text": "专辑列表",
+            "lang_params": {
+              "en": "Collection list",
+              "tw": "专辑列表"
+            }
+          }
+        },
+        {
+          "type": "header",
+          "content": {
+            "text": "专辑1",
+            "lang_params": {
+              "en": "Collection 1",
+              "tw": "专辑1"
+            }
+          }
+        },
+        {
+          "type": "section_item_type:product_collection",
+          "id": "collection_1",
+          "label": {
+            "text": "专辑",
+            "lang_params": {
+              "en": "Collection",
+              "tw": "专辑"
+            }
+          }
+        },
+        {
+          "type": "image_picker",
+          "id": "image_1",
+          "label": {
+            "text": "特色图片",
+            "lang_params": {
+              "en": "Featured image",
+              "tw": "特色圖片"
+            }
+          },
+          "recommended_image_size": {
+            "width": 350,
+            "height": 240
+          },
+          "info": {
+            "text": "建议使用 350 x 240 像素",
+            "lang_params": {
+              "en": "350 x 240 recommended",
+              "tw": "建議 350 x 240 像素"
+            }
+          }
+        },
+        {
+          "type": "header",
+          "content": {
+            "text": "专辑2",
+            "lang_params": {
+              "en": "Collection 2",
+              "tw": "专辑2"
+            }
+          }
+        },
+        {
+          "type": "section_item_type:product_collection",
+          "id": "collection_2",
+          "label": {
+            "text": "专辑",
+            "lang_params": {
+              "en": "Collection",
+              "tw": "专辑"
+            }
+          }
+        },
+        {
+          "type": "image_picker",
+          "id": "image_2",
+          "label": {
+            "text": "特色图片",
+            "lang_params": {
+              "en": "Featured image",
+              "tw": "特色圖片"
+            }
+          },
+          "recommended_image_size": {
+            "width": 350,
+            "height": 240
+          },
+          "info": {
+            "text": "建议使用 350 x 240 像素",
+            "lang_params": {
+              "en": "350 x 240 recommended",
+              "tw": "建議 350 x 240 像素"
+            }
+          }
+        },
+        {
+          "type": "header",
+          "content": {
+            "text": "专辑3",
+            "lang_params": {
+              "en": "Collection 3",
+              "tw": "专辑3"
+            }
+          }
+        },
+        {
+          "type": "section_item_type:product_collection",
+          "id": "collection_3",
+          "label": {
+            "text": "专辑",
+            "lang_params": {
+              "en": "Collection",
+              "tw": "专辑"
+            }
+          }
+        },
+        {
+          "type": "image_picker",
+          "id": "image_3",
+          "label": {
+            "text": "特色图片",
+            "lang_params": {
+              "en": "Featured image",
+              "tw": "特色圖片"
+            }
+          }
+        },
+        {
+          "type": "header",
+          "content": {
+            "text": "专辑4",
+            "lang_params": {
+              "en": "Collection 4",
+              "tw": "专辑4"
+            }
+          }
+        },
+        {
+          "type": "section_item_type:product_collection",
+          "id": "collection_4",
+          "label": {
+            "text": "专辑",
+            "lang_params": {
+              "en": "Collection",
+              "tw": "专辑"
+            }
+          }
+        },
+        {
+          "type": "image_picker",
+          "id": "image_4",
+          "label": {
+            "text": "特色图片",
+            "lang_params": {
+              "en": "Featured image",
+              "tw": "特色圖片"
+            }
+          },
+          "recommended_image_size": {
+            "width": 350,
+            "height": 240
+          },
+          "info": {
+            "text": "建议使用 350 x 240 像素",
+            "lang_params": {
+              "en": "350 x 240 recommended",
+              "tw": "建議 350 x 240 像素"
+            }
+          }
+        },
+        {
+          "type": "header",
+          "content": {
+            "text": "专辑5",
+            "lang_params": {
+              "en": "Collection 5",
+              "tw": "专辑5"
+            }
+          }
+        },
+        {
+          "type": "section_item_type:product_collection",
+          "id": "collection_5",
+          "label": {
+            "text": "专辑",
+            "lang_params": {
+              "en": "Collection",
+              "tw": "专辑"
+            }
+          }
+        },
+        {
+          "type": "image_picker",
+          "id": "image_5",
+          "label": {
+            "text": "特色图片",
+            "lang_params": {
+              "en": "Featured image",
+              "tw": "特色圖片"
+            }
+          },
+          "recommended_image_size": {
+            "width": 350,
+            "height": 240
+          },
+          "info": {
+            "text": "建议使用 350 x 240 像素",
+            "lang_params": {
+              "en": "350 x 240 recommended",
+              "tw": "建議 350 x 240 像素"
+            }
+          }
+        },
+        {
+          "type": "header",
+          "content": {
+            "text": "专辑6",
+            "lang_params": {
+              "en": "Collection 6",
+              "tw": "专辑6"
+            }
+          }
+        },
+        {
+          "type": "section_item_type:product_collection",
+          "id": "collection_6",
+          "label": {
+            "text": "专辑",
+            "lang_params": {
+              "en": "Collection",
+              "tw": "专辑"
+            }
+          }
+        },
+        {
+          "type": "image_picker",
+          "id": "image_6",
+          "label": {
+            "text": "特色图片",
+            "lang_params": {
+              "en": "Featured image",
+              "tw": "特色圖片"
+            }
+          },
+          "recommended_image_size": {
+            "width": 350,
+            "height": 240
+          },
+          "info": {
+            "text": "建议使用 350 x 240 像素",
+            "lang_params": {
+              "en": "350 x 240 recommended",
+              "tw": "建議 350 x 240 像素"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "bloglist",
+      "name": {
+        "text": "博客文章(巨型菜单)",
+        "lang_params": {
+          "en": "Blog posts (Mega menu)",
+          "tw": "博客文章(巨型菜單)"
+        }
+      },
+      "settings": [
+        {
+          "type": "number",
+          "id": "pc_index",
+          "label": {
+            "text": "针对索引(电脑)",
+            "lang_params": {
+              "en": "For index(PC)",
+              "tw": "針對索引(電腦)"
+            }
+          },
+          "info": {
+            "text": "输入纯数字以匹配对应第几个菜单（从左到右数）",
+            "lang_params": {
+              "en": "Enter a positive integer to match the corresponding menu (counted from left to right)",
+              "tw": "輸入純數字以匹配對應的第幾個選單（從左到右數）"
+            }
+          }
+        },
+        {
+          "type": "number",
+          "id": "wap_index",
+          "label": {
+            "text": "针对索引(移动端)",
+            "lang_params": {
+              "en": "For index(mobile)",
+              "tw": "針對索引(移動端)"
+            }
+          },
+          "info": {
+            "text": "输入纯数字以匹配对应第几个菜单（从上到下数）",
+            "lang_params": {
+              "en": "Enter a positive integer to match the corresponding menu (counted from top to bottom)",
+              "tw": "輸入純數字以匹配對應的第幾個選單（從上到下數）"
+            }
+          }
+        },
+        {
+          "type": "select",
+          "id": "container",
+          "label": {
+            "text": "容器",
+            "lang_params": {
+              "en": "Container",
+              "tw": "容器"
+            }
+          },
+          "default": "inherit",
+          "info": {
+            "text": "设置内容容器的宽度",
+            "lang_params": {
+              "en": "Set width for the content wrapper",
+              "tw": "設置內容容器的寬度"
+            }
+          },
+          "options": [
+            {
+              "value": "inherit",
+              "label": {
+                "text": "使用页眉容器",
+                "lang_params": {
+                  "en": "Use header's container",
+                  "tw": "使用頁首容器"
+                }
+              }
+            },
+            {
+              "value": "container-fluid",
+              "label": {
+                "text": "默认",
+                "lang_params": {
+                  "en": "Default",
+                  "tw": "默認"
+                }
+              }
+            },
+            {
+              "value": "w-full",
+              "label": {
+                "text": "全宽",
+                "lang_params": {
+                  "en": "Full width",
+                  "tw": "全寬"
+                }
+              }
+            },
+            {
+              "value": "container",
+              "label": {
+                "text": "使用容器框",
+                "lang_params": {
+                  "en": "Use container box",
+                  "tw": "使用容器框"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "section_item_type:blog_collection_articles",
+          "id": "blog",
+          "label": {
+            "text": "选择博客",
+            "lang_params": {
+              "en": "Select blog",
+              "tw": "選擇博客"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "custom_html",
+      "name": {
+        "text": "自定义HTML(巨型菜单)",
+        "lang_params": {
+          "en": "Custom HTML (Mega menu)",
+          "tw": "自定義HTML(巨型菜單)"
+        }
+      },
+      "settings": [
+        {
+          "type": "number",
+          "id": "pc_index",
+          "label": {
+            "text": "针对索引(电脑)",
+            "lang_params": {
+              "en": "For index(PC)",
+              "tw": "針對索引(電腦)"
+            }
+          },
+          "info": {
+            "text": "输入纯数字以匹配对应第几个菜单（从左到右数）",
+            "lang_params": {
+              "en": "Enter a positive integer to match the corresponding menu (counted from left to right)",
+              "tw": "輸入純數字以匹配對應的第幾個選單（從左到右數）"
+            }
+          }
+        },
+        {
+          "type": "number",
+          "id": "wap_index",
+          "label": {
+            "text": "针对索引(移动端)",
+            "lang_params": {
+              "en": "For index(mobile)",
+              "tw": "針對索引(移動端)"
+            }
+          },
+          "info": {
+            "text": "输入纯数字以匹配对应第几个菜单（从上到下数）",
+            "lang_params": {
+              "en": "Enter a positive integer to match the corresponding menu (counted from top to bottom)",
+              "tw": "輸入純數字以匹配對應的第幾個選單（從上到下數）"
+            }
+          }
+        },
+        {
+          "type": "select",
+          "id": "container",
+          "label": {
+            "text": "容器",
+            "lang_params": {
+              "en": "Container",
+              "tw": "容器"
+            }
+          },
+          "default": "inherit",
+          "info": {
+            "text": "设置内容容器的宽度",
+            "lang_params": {
+              "en": "Set width for the content wrapper",
+              "tw": "設置內容容器的寬度"
+            }
+          },
+          "options": [
+            {
+              "value": "inherit",
+              "label": {
+                "text": "使用页眉容器",
+                "lang_params": {
+                  "en": "Use header's container",
+                  "tw": "使用頁首容器"
+                }
+              }
+            },
+            {
+              "value": "container-fluid",
+              "label": {
+                "text": "默认",
+                "lang_params": {
+                  "en": "Default",
+                  "tw": "默認"
+                }
+              }
+            },
+            {
+              "value": "w-full",
+              "label": {
+                "text": "全宽",
+                "lang_params": {
+                  "en": "Full width",
+                  "tw": "全寬"
+                }
+              }
+            },
+            {
+              "value": "container",
+              "label": {
+                "text": "使用容器框",
+                "lang_params": {
+                  "en": "Use container box",
+                  "tw": "使用容器框"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "language_input",
+          "input_type": "textarea",
+          "rows": 4,
+          "id": "html",
+          "label": {
+            "text": "自定义HTML",
+            "lang_params": {
+              "en": "Custom HTML",
+              "tw": "自定義HTML"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

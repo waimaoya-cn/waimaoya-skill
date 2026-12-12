@@ -1,0 +1,66 @@
+{
+  "module": "fileupload",
+  "label": "文件上传助手",
+  "apis": [
+    {
+      "id": "list",
+      "label": "文件上传助手-列表",
+      "method": "GET",
+      "path": "/api/skill/addons-fileupload/list",
+      "params": {},
+      "note": "分页获取已上传文件列表，支持type过滤（如1=图片 6=pdf）。path为相对路径需拼接api_base_url。",
+      "returns": "{ list: [{id,name,type,ext,size,md5,path,group_type,width,height,ratio}], total, pageSize, totalPage }；返回字段: code, data, message",
+      "params_query": {
+        "pageNum": {
+          "type": "int",
+          "required": false,
+          "note": "页码，从 1 开始，默认 1；页码，默认1"
+        },
+        "pageSize": {
+          "type": "int",
+          "required": false,
+          "note": "每页数量，默认 20；每页数量，默认20"
+        },
+        "type": {
+          "type": "int",
+          "required": false,
+          "note": "文件类型过滤：按返回字段 `type` 值过滤，如 1=图片、6=pdf；文件类型过滤（按返回type值）"
+        }
+      }
+    },
+    {
+      "id": "upload",
+      "label": "文件上传助手-上传",
+      "method": "POST",
+      "path": "/api/skill/addons-fileupload/upload",
+      "params": {
+        "files": {
+          "type": "file",
+          "required": true,
+          "note": "要上传的文件（multipart/form-data 文件字段，字段名固定为 files）；multipart/form-data文件字段，字段名固定files；校验器不检查文件字段，调用时必须携带"
+        }
+      },
+      "note": "上传文件（multipart，仅files字段）。⚠️ files一次仅上传一个文件（实测：多文件只保存第一个）；不支持格式报103701001。上传后自动归入file_upload分组，文件名重命名为哈希名，通过list获取path。",
+      "returns": "[object Object]；返回字段: code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "delete",
+      "label": "文件上传助手-删除",
+      "method": "POST",
+      "path": "/api/skill/addons-fileupload/delete",
+      "params": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "文件 ID；文件ID"
+        }
+      },
+      "note": "删除已上传文件（不可恢复）。id缺失或不存在报103701002。",
+      "returns": "[object Object]；返回字段: code, data, message",
+      "danger": true,
+      "warning": "删除不可恢复",
+      "params_query": {}
+    }
+  ]
+}

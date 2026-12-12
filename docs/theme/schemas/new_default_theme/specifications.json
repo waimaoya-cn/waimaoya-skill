@@ -1,0 +1,447 @@
+{
+  "name": {
+    "text": "规格参数",
+    "lang_params": {
+      "en": "Specifications",
+      "tw": "規格參數"
+    }
+  },
+  "disabled_on": {
+    "groups": [
+      "header",
+      "footer"
+    ]
+  },
+  "settings": [
+    {
+      "type": "header",
+      "content": {
+        "text": "布局设置",
+        "lang_params": {
+          "en": "Layout Settings",
+          "tw": "佈局設置"
+        }
+      }
+    },
+    {
+      "type": "select",
+      "id": "container",
+      "label": {
+        "text": "容器类型",
+        "lang_params": {
+          "en": "Container type",
+          "tw": "容器類型"
+        }
+      },
+      "default": "container-fluid",
+      "options": [
+        {
+          "value": "container-fluid",
+          "label": {
+            "text": "默认",
+            "lang_params": {
+              "en": "Default",
+              "tw": "默認"
+            }
+          }
+        },
+        {
+          "value": "w-full",
+          "label": {
+            "text": "全宽",
+            "lang_params": {
+              "en": "Full width",
+              "tw": "全寬"
+            }
+          }
+        },
+        {
+          "value": "container",
+          "label": {
+            "text": "使用容器盒",
+            "lang_params": {
+              "en": "Use container box",
+              "tw": "使用容器盒"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": {
+        "text": "配色方案",
+        "lang_params": {
+          "en": "Color scheme",
+          "tw": "配色方案"
+        }
+      }
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "分组标题",
+        "lang_params": {
+          "en": "Group Title",
+          "tw": "分組標題"
+        }
+      }
+    },
+    {
+      "type": "language_input",
+      "id": "group_title",
+      "label": {
+        "text": "分组标题",
+        "lang_params": {
+          "en": "Group title",
+          "tw": "分組標題"
+        }
+      },
+      "default": "OUTPUT",
+      "info": {
+        "text": "可留空不显示",
+        "lang_params": {
+          "en": "Leave blank to hide",
+          "tw": "可留空不顯示"
+        }
+      }
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "展示模式",
+        "lang_params": {
+          "en": "Display Mode",
+          "tw": "展示模式"
+        }
+      }
+    },
+    {
+      "type": "range",
+      "id": "columns_pc",
+      "label": {
+        "text": "PC 列数",
+        "lang_params": {
+          "en": "PC columns",
+          "tw": "PC 列數"
+        }
+      },
+      "min": 1,
+      "max": 4,
+      "step": 1,
+      "default": 2
+    },
+    {
+      "type": "range",
+      "id": "gap_horizontal",
+      "label": {
+        "text": "列间距 (px)",
+        "lang_params": {
+          "en": "Column gap (px)",
+          "tw": "列間距 (px)"
+        }
+      },
+      "unit": "px",
+      "min": 16,
+      "max": 120,
+      "step": 4,
+      "default": 80
+    },
+    {
+      "type": "range",
+      "id": "gap_vertical",
+      "label": {
+        "text": "行间距 (px)",
+        "lang_params": {
+          "en": "Row gap (px)",
+          "tw": "行間距 (px)"
+        }
+      },
+      "unit": "px",
+      "min": 8,
+      "max": 64,
+      "step": 4,
+      "default": 18
+    },
+    {
+      "type": "checkbox",
+      "id": "group_top",
+      "label": {
+        "text": "分组标题在上（PC）",
+        "lang_params": {
+          "en": "Group titles are at the top (PC) ",
+          "tw": "分組標題在上（PC）"
+        }
+      },
+      "default": false
+    },
+    {
+      "type": "checkbox",
+      "id": "group_expanded",
+      "label": {
+        "text": "默认展开（仅移动端）",
+        "lang_params": {
+          "en": "Expanded by default (Mobile only)",
+          "tw": "默認展開（僅行動端）"
+        }
+      },
+      "default": false
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "区块内边距",
+        "lang_params": {
+          "en": "Section Padding",
+          "tw": "區塊內邊距"
+        }
+      }
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "动画效果",
+        "lang_params": {
+          "en": "Animations",
+          "tw": "動畫效果"
+        }
+      }
+    },
+    {
+      "type": "select",
+      "id": "animations",
+      "label": {
+        "text": "视图中可见动画",
+        "lang_params": {
+          "en": "Visible in the view animation",
+          "tw": "視圖中可見動畫"
+        }
+      },
+      "default": "inherit",
+      "options": [
+        {
+          "value": "inherit",
+          "label": {
+            "text": "继承全局设置",
+            "lang_params": {
+              "en": "Inherit global setting",
+              "tw": "繼承全局設置"
+            }
+          }
+        },
+        {
+          "value": "fade-in",
+          "label": {
+            "text": "淡入",
+            "lang_params": {
+              "en": "Fade in",
+              "tw": "淡入"
+            }
+          }
+        },
+        {
+          "value": "fade-in-up",
+          "label": {
+            "text": "向上淡入",
+            "lang_params": {
+              "en": "Fade in up",
+              "tw": "向上淡入"
+            }
+          }
+        },
+        {
+          "value": "fade-in-left",
+          "label": {
+            "text": "向左淡入",
+            "lang_params": {
+              "en": "Fade in left",
+              "tw": "向左淡入"
+            }
+          }
+        },
+        {
+          "value": "fade-in-right",
+          "label": {
+            "text": "向右淡入",
+            "lang_params": {
+              "en": "Fade in right",
+              "tw": "向右淡入"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "自定义属性",
+        "lang_params": {
+          "en": "Custom Attributes",
+          "tw": "自訂屬性"
+        }
+      }
+    },
+    {
+      "type": "text",
+      "id": "custom_class",
+      "label": {
+        "text": "自定义classes",
+        "lang_params": {
+          "en": "Custom classes",
+          "tw": "自訂classes"
+        }
+      }
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "自定义css代码",
+        "lang_params": {
+          "en": "Custom css code",
+          "tw": "自訂css程式碼"
+        }
+      }
+    },
+    {
+      "type": "text",
+      "id": "custom_css",
+      "input_type": "textarea",
+      "rows": 4,
+      "label": {
+        "text": "CSS仅限此卡片使用",
+        "lang_params": {
+          "en": "CSS is only used for this card",
+          "tw": "css僅此卡片使用"
+        }
+      },
+      "default": "",
+      "info": {
+        "text": "您可以在这里填写自定义css，譬如： h2 { font-size:20px }。若要将自定义样式添加到您的整个在线商店，请到全局配置里面添加css",
+        "lang_params": {
+          "en": "You can fill in custom CSS here, for example: h2 { font-size:20px }. To add custom styles to your entire online store, please add CSS in the global configuration",
+          "tw": "您可以在這裡填寫自訂css，譬如： h2 { font-size:20px }。若要將自訂樣式新增至您的整個線上商店，請到全域配置裡面新增css"
+        }
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "type": "spec",
+      "name": {
+        "text": "规格参数",
+        "lang_params": {
+          "en": "Specification",
+          "tw": "規格參數"
+        }
+      },
+      "limit": 50,
+      "settings": [
+        {
+          "type": "language_input",
+          "id": "label",
+          "label": {
+            "text": "参数名称",
+            "lang_params": {
+              "en": "Parameter name",
+              "tw": "參數名稱"
+            }
+          },
+          "default": "Output Power"
+        },
+        {
+          "type": "language_input",
+          "id": "value",
+          "label": {
+            "text": "参数数值",
+            "lang_params": {
+              "en": "Parameter value",
+              "tw": "參數數值"
+            }
+          },
+          "input_type": "textarea",
+          "rows": 2,
+          "default": "2,600 W"
+        },
+        {
+          "type": "text",
+          "id": "tooltip",
+          "label": {
+            "text": "提示信息 (可选)",
+            "lang_params": {
+              "en": "Tooltip (optional)",
+              "tw": "提示信息 (可選)"
+            }
+          },
+          "info": {
+            "text": "鼠标悬浮时显示",
+            "lang_params": {
+              "en": "Shows on hover",
+              "tw": "鼠標懸浮時顯示"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": {
+        "text": "规格参数",
+        "lang_params": {
+          "en": "Specifications",
+          "tw": "規格參數"
+        }
+      },
+      "card_type": "static",
+      "category": "",
+      "settings": {
+        "group_title": "OUTPUT"
+      },
+      "blocks": [
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Output Power",
+            "value": "2,600 W"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Capacity",
+            "value": "3,840 Wh（100 Ah）"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Lifting Power",
+            "value": "3,900 W"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Multiple Outlets",
+            "value": "4 × AC Outlets (2,600 W Max.)\n2 × USB-A（15 W Max. each, 30 W total）\n2 × USB-C（100 W Max.）\n1 × Cigarette Lighter Port（120 W Max.）"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Total Outlets",
+            "value": "9"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Surge Power",
+            "value": "5,200 W"
+          }
+        }
+      ]
+    }
+  ]
+}

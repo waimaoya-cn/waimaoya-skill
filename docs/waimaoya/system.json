@@ -1,0 +1,1154 @@
+{
+  "addons": {
+    "name": {
+      "text": "应用",
+      "lang_params": {
+        "en": "App",
+        "tw": "應用"
+      }
+    },
+    "is_b2c": true,
+    "is_b2b": true,
+    "pages": [
+      {
+        "path": "/addons/list",
+        "is_b2c": true,
+        "is_b2b": true,
+        "name": {
+          "text": "应用列表",
+          "lang_params": {
+            "en": "",
+            "tw": ""
+          }
+        }
+      }
+    ]
+  },
+  "ai_menu": {
+    "name": {
+      "text": "AI",
+      "lang_params": {
+        "en": "",
+        "tw": ""
+      }
+    },
+    "is_b2c": true,
+    "is_b2b": true,
+    "pages": [
+      {
+        "path": "/ai-config/agent",
+        "is_b2c": true,
+        "is_b2b": true,
+        "name": {
+          "text": "AI智能体",
+          "lang_params": {
+            "en": "",
+            "tw": ""
+          }
+        }
+      },
+	  {
+        "path": "/ai-config/geo",
+        "is_b2c": true,
+        "is_b2b": true,
+        "name": {
+          "text": "GEO",
+          "lang_params": {
+            "en": "",
+            "tw": ""
+          }
+        }
+      },
+      {
+        "path": "/ai-config/doctor",
+        "is_b2c": true,
+        "is_b2b": true,
+        "name": {
+          "text": "AI网站体检",
+          "lang_params": {
+            "en": "AI website health check",
+            "tw": "AI網站體檢"
+          }
+        }
+      },
+      {
+        "path": "/ai-config/set-model",
+        "is_b2c": true,
+        "is_b2b": true,
+        "name": {
+          "text": "自定义模型",
+          "lang_params": {
+            "en": "AI model configuration",
+            "tw": "自定义模型"
+          }
+        }
+      },
+      {
+        "path": "/ai-config/setting-model",
+        "is_b2c": true,
+        "is_b2b": true,
+        "name": {
+          "text": "AI模型配置",
+          "lang_params": {
+            "en": "AI model configuration",
+            "tw": "AI模型配置"
+          }
+        }
+      }
+    ]
+  },
+  "customer": {
+    "name": {
+      "text": "顾客",
+      "lang_params": {
+        "en": "customer",
+        "tw": "顧客"
+      }
+    },
+    "is_b2c": true,
+    "is_b2b": true,
+    "pages": [
+      {
+        "path": "/customer/list",
+        "is_b2c": true,
+        "is_b2b": true,
+        "name": {
+          "text": "顾客列表",
+          "lang_params": {
+            "en": "Customer list",
+            "tw": "顧客信息"
+          }
+        }
+      },
+      {
+        "path": "/customer/info",
+        "is_b2c": true,
+        "is_b2b": true,
+        "name": {
+          "text": "顾客信息",
+          "lang_params": {
+            "en": "Customer",
+            "tw": "顧客資訊"
+          }
+        }
+      },
+      {
+        "path": "/customer/message",
+        "is_b2c": true,
+        "is_b2b": true,
+        "name": {
+          "text": "顾客留言",
+          "lang_params": {
+            "en": "Customer Message",
+            "tw": "顧客留言"
+          }
+        }
+      },
+      {
+        "path": "/customer/message/info",
+        "is_b2c": true,
+        "is_b2b": true,
+        "name": {
+          "text": "顾客留言",
+          "lang_params": {
+            "en": "Customer Message",
+            "tw": "顧客留言"
+          }
+        }
+      },
+      {
+        "path": "/customer/contacts/info",
+        "is_b2c": true,
+        "is_b2b": true,
+        "name": {
+          "text": "顾客留言",
+          "lang_params": {
+            "en": "Customer Message",
+            "tw": "顧客留言"
+          }
+        }
+      },
+      {
+        "path": "/customer/contacts/message",
+        "is_b2c": true,
+        "is_b2b": true,
+        "name": {
+          "text": "顾客留言",
+          "lang_params": {
+            "en": "Customer Message",
+            "tw": "顧客留言"
+          }
+        }
+      }
+    ]
+  },
+  "discount": {
+    "name": {
+      "text": "折扣",
+      "lang_params": {
+        "en": "Discount",
+        "tw": "折扣"
+      }
+    },
+    "is_b2c": true,
+    "is_b2b": false,
+    "pages": [
+      {
+        "path": "/discount/coupon/list",
+        "is_b2c": true,
+        "is_b2b": false,
+        "name": {
+          "text": "优惠券",
+          "lang_params": {
+            "en": "coupons",
+            "tw": "優惠券"
+          }
+        }
+      },
+      {
+        "path": "/discount/coupon/info",
+        "is_b2c": true,
+        "is_b2b": false,
+        "name": {
+          "text": "添加优惠码",
+          "lang_params": {
+            "en": "Add discount code",
+            "tw": "新增優惠碼"
+          }
+        }
+      },
+      {
+        "path": "/discount/coupon/overview",
+        "is_b2c": true,
+        "is_b2b": false,
+        "name": {
+          "text": "概览",
+          "lang_params": {
+            "en": "Overview",
+            "tw": "概覽"
+          }
+        }
+      },
+      {
+        "path": "/discount/coupon/overviewItem",
+        "is_b2c": true,
+        "is_b2b": false,
+        "name": {
+          "text": "数据明细",
+          "lang_params": {
+            "en": "Data details",
+            "tw": "數據明細"
+          }
+        }
+      }
+    ]
+  },
+  "finance": {
+    "name": {
+      "text": "财务",
+      "lang_params": {
+        "en": "finance",
+        "tw": "財務"
+      }
+    },
+    "is_b2c": true,
+    "is_b2b": true,
+    "pages": [
+      {
+        "path": "/finance/package",
+        "is_b2c": true,
+        "is_b2b": true,
+        "name": {
+          "text": "店铺套餐",
+          "lang_params": {
+            "en": "Package",
+            "tw": "套餐續費"
+          }
+        }
+      },
+      {
+        "path": "/finance/order/list",
+        "is_b2c": true,
+        "is_b2b": true,
+        "name": {
+          "text": "订单管理",
+          "lang_params": {
+            "en": "Order list",
+            "tw": "訂單管理"
+          }
+        }
+      },
+      {
+        "path": "/finance/order/detail",
+        "is_b2c": true,
+        "is_b2b": true,
+        "name": {
+          "text": "订单详情",
+          "lang_params": {
+            "en": "Order Details",
+            "tw": "訂單詳情"
+          }
+        }
+      }
+    ]
+  },
+  "order": {
+    "name": {
+      "text": "订单",
+      "lang_params": {
+        "en": "Order",
+        "tw": "訂單"
+      }
+    },
+    "is_b2c": true,
+    "is_b2b": false,
+    "pages": [
+      {
+        "path": "/order/audit/list",
+        "is_b2c": true,
+        "is_b2b": false,
+        "name": {
+          "text": "待审核订单",
+          "lang_params": {
+            "en": "Waiting review",
+            "tw": "待審核訂單"
+          }
+        }
+      },
+      {
+        "path": "/order/dealing/list",
+        "is_b2c": true,
+        "is_b2b": false,
+        "name": {
+          "text": "待处理订单",
+          "lang_params": {
+            "en": "Unfulfilled",
+            "tw": "待處理訂單"
+          }
+        }
+      },
+      {
+        "path": "/order/undealt/list",
+        "is_b2c": true,
+        "is_b2b": false,
+        "name": {
+          "text": "未完成订单",
+          "lang_params": {
+            "en": "Abandoned",
+            "tw": "未完成訂單"
+          }
+        }
+      },
+      {
+        "path": "/order/refund/list",
+        "is_b2c": true,
+        "is_b2b": false,
+        "name": {
+          "text": "售后订单",
+          "lang_params": {
+            "en": "After sales",
+            "tw": "售後訂單"
+          }
+        }
+      },
+      {
+        "path": "/order/create",
+        "is_b2c": true,
+        "is_b2b": false,
+        "name": {
+          "text": "创建订单",
+          "lang_params": {
+            "en": "Create an order",
+            "tw": "建立訂單"
+          }
+        }
+      },
+      {
+        "path": "/order/detail/:type",
+        "is_b2c": true,
+        "is_b2b": false,
+        "name": {
+          "text": "订单详情",
+          "lang_params": {
+            "en": "Order Details",
+            "tw": "訂單詳情"
+          }
+        }
+      },
+      {
+        "path": "/order/refund",
+        "is_b2c": true,
+        "is_b2b": false,
+        "name": {
+          "text": "退货&退款",
+          "lang_params": {
+            "en": "Returns & Refunds",
+            "tw": "退貨&退款"
+          }
+        }
+      }
+    ]
+  },
+  "products": {
+    "name": {
+      "text": "商品",
+      "lang_params": {
+        "en": "Product",
+        "tw": "商品"
+      }
+    },
+    "is_b2c": true,
+    "is_b2b": true,
+    "pages": [
+      {
+        "path": "/products/sku",
+        "is_b2c": true,
+        "is_b2b": true,
+        "name": {
+          "text": "SKU自动生成功能",
+          "lang_params": {
+            "en": "Sku Auto generate",
+            "tw": "SKU自動生成功能"
+          }
+        }
+      },
+      {
+        "path": "/products/list",
+        "is_b2c": true,
+        "is_b2b": true,
+        "name": {
+          "text": "商品管理",
+          "lang_params": {
+            "en": "Product Management",
+            "tw": "商品管理"
+          }
+        }
+      },
+      {
+        "path": "/products/category/list",
+        "is_b2c": true,
+        "is_b2b": true,
+        "name": {
+          "text": "商品专辑",
+          "lang_params": {
+            "en": "Collections",
+            "tw": "商品專輯"
+          }
+        }
+      },
+      {
+        "path": "/products/category/add",
+        "is_b2c": true,
+        "is_b2b": true,
+        "name": {
+          "text": "新建专辑",
+          "lang_params": {
+            "en": "New Album",
+            "tw": "新建專輯"
+          }
+        }
+      },
+      {
+        "path": "/products/category/edit",
+        "is_b2c": true,
+        "is_b2b": true,
+        "name": {
+          "text": "编辑专辑",
+          "lang_params": {
+            "en": "Edit album",
+            "tw": "編輯專輯"
+          }
+        }
+      },
+      {
+        "path": "/products/recycle",
+        "is_b2c": true,
+        "is_b2b": true,
+        "name": {
+          "text": "商品回收站",
+          "lang_params": {
+            "en": "Recycle",
+            "tw": "商品回收站"
+          }
+        }
+      },
+      {
+        "path": "/products/reviews",
+        "is_b2c": true,
+        "is_b2b": false,
+        "name": {
+          "text": "商品评论",
+          "lang_params": {
+            "en": "Reviews",
+            "tw": "商品評論"
+          }
+        }
+      },
+      {
+        "path": "/products/reviews/info",
+        "is_b2c": true,
+        "is_b2b": false,
+        "name": {
+          "text": "评论信息",
+          "lang_params": {
+            "en": "Comment information",
+            "tw": "評論訊息"
+          }
+        }
+      },
+      {
+        "path": "/products/reviews/setting",
+        "is_b2c": true,
+        "is_b2b": false,
+        "name": {
+          "text": "评论设置",
+          "lang_params": {
+            "en": "Comment settings",
+            "tw": "評論設定"
+          }
+        }
+      },
+      {
+        "path": "/products/add",
+        "is_b2c": true,
+        "is_b2b": true,
+        "name": {
+          "text": "添加商品",
+          "lang_params": {
+            "en": "Add product",
+            "tw": "添加商品"
+          }
+        }
+      },
+      {
+        "path": "/products/edit",
+        "is_b2c": true,
+        "is_b2b": true,
+        "name": {
+          "text": "编辑商品",
+          "lang_params": {
+            "en": "Edit product",
+            "tw": "編輯商品"
+          }
+        }
+      },
+      {
+        "path": "/products/bulk-edit",
+        "is_b2c": true,
+        "is_b2b": true,
+        "name": {
+          "text": "表格批量编辑",
+          "lang_params": {
+            "en": "Batch editing of tables",
+            "tw": "表格批次編輯"
+          }
+        }
+      }
+    ]
+  },
+  "quote": {
+    "name": {
+      "text": "询盘",
+      "lang_params": {
+        "en": "Inquiry",
+        "tw": "詢磁碟"
+      }
+    },
+    "is_b2c": false,
+    "is_b2b": true,
+    "pages": [
+      {
+        "path": "/quote/list",
+        "is_b2c": false,
+        "is_b2b": true,
+        "name": {
+          "text": "询盘",
+          "lang_params": {
+            "en": "Inquiry",
+            "tw": "詢磁碟"
+          }
+        }
+      },
+      {
+        "path": "/quote/recyclebin",
+        "is_b2c": false,
+        "is_b2b": true,
+        "name": {
+          "text": "回收站",
+          "lang_params": {
+            "en": "Recycling Station",
+            "tw": "回收站"
+          }
+        }
+      },
+      {
+        "path": "/quote/detail",
+        "is_b2c": false,
+        "is_b2b": true,
+        "name": {
+          "text": "询盘详情",
+          "lang_params": {
+            "en": "Inquiry Details",
+            "tw": "詢盤詳情"
+          }
+        }
+      }
+    ]
+  },
+  "setting": {
+    "name": {
+      "text": "设置",
+      "lang_params": {
+        "en": "Settings",
+        "tw": "設置"
+      }
+    },
+    "is_b2c": true,
+    "is_b2b": true,
+    "pages": [
+      {
+        "path": "/setting/shopInfo/base",
+        "is_b2c": true,
+        "is_b2b": true,
+        "name": {
+          "text": "基础设置",
+          "lang_params": {
+            "en": "Basic",
+            "tw": "基礎設置"
+          }
+        }
+      },
+      {
+        "path": "/setting/shopInfo/advanced",
+        "is_b2c": true,
+        "is_b2b": true,
+        "name": {
+          "text": "高级设置",
+          "lang_params": {
+            "en": "Advanced settings",
+            "tw": "進階設定"
+          }
+        }
+      },
+      {
+        "path": "/setting/shopInfo/base-B2B",
+        "is_b2c": false,
+        "is_b2b": true,
+        "name": {
+          "text": "B2B设置",
+          "lang_params": {
+            "en": "B2B Setup",
+            "tw": "B2B設定"
+          }
+        }
+      },
+      {
+        "path": "/setting/shipping/list",
+        "is_b2c": true,
+        "is_b2b": false,
+        "name": {
+          "text": "物流设置",
+          "lang_params": {
+            "en": "Shipping",
+            "tw": "物流設置"
+          }
+        }
+      },
+      {
+        "path": "/setting/shipping/add",
+        "is_b2c": true,
+        "is_b2b": false,
+        "name": {
+          "text": "添加运费",
+          "lang_params": {
+            "en": "Add shipping fee",
+            "tw": "新增運費"
+          }
+        }
+      },
+      {
+        "path": "/setting/system/role",
+        "is_b2c": true,
+        "is_b2b": true,
+        "name": {
+          "text": "角色管理",
+          "lang_params": {
+            "en": "Role",
+            "tw": "角色管理"
+          }
+        }
+      },
+      {
+        "path": "/setting/system/add-role",
+        "is_b2c": true,
+        "is_b2b": true,
+        "name": {
+          "text": "添加角色",
+          "lang_params": {
+            "en": "Add a character",
+            "tw": "添加角色"
+          }
+        }
+      },
+      {
+        "path": "/setting/system/operator-list",
+        "is_b2c": true,
+        "is_b2b": true,
+        "name": {
+          "text": "操作员管理",
+          "lang_params": {
+            "en": "Users",
+            "tw": "操作员"
+          }
+        }
+      },
+      {
+        "path": "/setting/system/operator-add",
+        "is_b2c": true,
+        "is_b2b": true,
+        "name": {
+          "text": "添加操作员",
+          "lang_params": {
+            "en": "Add operator",
+            "tw": "新增操作員"
+          }
+        }
+      },
+      {
+        "path": "/setting/system/operator-detail",
+        "is_b2c": true,
+        "is_b2b": true,
+        "name": {
+          "text": "操作员详情",
+          "lang_params": {
+            "en": "Operator Details",
+            "tw": "操作員詳情"
+          }
+        }
+      },
+      {
+        "path": "/setting/system/log",
+        "is_b2c": true,
+        "is_b2b": true,
+        "name": {
+          "text": "设置",
+          "lang_params": {
+            "en": "",
+            "tw": ""
+          }
+        }
+      },
+      {
+        "path": "/setting/task",
+        "is_b2c": true,
+        "is_b2b": true,
+        "name": {
+          "text": "TASK管理",
+          "lang_params": {
+            "en": "Tasks",
+            "tw": "TASK管理"
+          }
+        }
+      },
+      {
+        "path": "/setting/captcha",
+        "is_b2c": true,
+        "is_b2b": true,
+        "name": {
+          "text": "验证码设置",
+          "lang_params": {
+            "en": "Captcha",
+            "tw": "驗證碼設置"
+          }
+        }
+      },
+      {
+        "path": "/setting/payment/list",
+        "is_b2c": true,
+        "is_b2b": false,
+        "name": {
+          "text": "支付设置",
+          "lang_params": {
+            "en": "Payment settings",
+            "tw": "支付設定"
+          }
+        }
+      },
+      {
+        "path": "/setting/trade/config",
+        "is_b2c": true,
+        "is_b2b": false,
+        "name": {
+          "text": "交易设置",
+          "lang_params": {
+            "en": "Checkout",
+            "tw": "交易設置"
+          }
+        }
+      },
+      {
+        "path": "/setting/country/config",
+        "is_b2c": true,
+        "is_b2b": false,
+        "name": {
+          "text": "国家设置",
+          "lang_params": {
+            "en": "Countrys",
+            "tw": "國家設置"
+          }
+        }
+      },
+      {
+        "path": "/setting/domain",
+        "is_b2c": true,
+        "is_b2b": true,
+        "name": {
+          "text": "域名设置",
+          "lang_params": {
+            "en": "Domains",
+            "tw": "域名設置"
+          }
+        }
+      },
+      {
+        "path": "/setting/domain/info",
+        "is_b2c": true,
+        "is_b2b": true,
+        "name": {
+          "text": "域名详情",
+          "lang_params": {
+            "en": "Domain details",
+            "tw": "域名詳情"
+          }
+        }
+      },
+      {
+        "path": "/setting/domain/cf-info",
+        "is_b2c": true,
+        "is_b2b": true,
+        "name": {
+          "text": "域名详情",
+          "lang_params": {
+            "en": "Domain details",
+            "tw": "域名詳情"
+          }
+        }
+      },
+      {
+        "path": "/setting/payment/detail",
+        "is_b2c": true,
+        "is_b2b": false,
+        "name": {
+          "text": "编辑",
+          "lang_params": {
+            "en": "edit",
+            "tw": "編輯"
+          }
+        }
+      },
+      {
+        "path": "/account/changePassword",
+        "is_b2c": true,
+        "is_b2b": true,
+        "name": {
+          "text": "修改密码",
+          "lang_params": {
+            "en": "Change password",
+            "tw": "修改密碼"
+          }
+        }
+      },
+      {
+        "path": "/setting/cache/config",
+        "is_b2c": true,
+        "is_b2b": true,
+        "name": {
+          "text": "缓存配置",
+          "lang_params": {
+            "en": "Config",
+            "tw": "緩存配置"
+          }
+        }
+      },
+      {
+        "path": "/setting/cache/refresh",
+        "is_b2c": true,
+        "is_b2b": true,
+        "name": {
+          "text": "缓存刷新",
+          "lang_params": {
+            "en": "Refresh",
+            "tw": "緩存刷新"
+          }
+        }
+      },
+      {
+        "path": "/setting/tax/config",
+        "is_b2c": true,
+        "is_b2b": false,
+        "name": {
+          "text": "税费设置",
+          "lang_params": {
+            "en": "Taxes",
+            "tw": "稅費設置"
+          }
+        }
+      },
+      {
+        "path": "/setting/tax/basic",
+        "is_b2c": true,
+        "is_b2b": false,
+        "name": {
+          "text": "基础税费方案",
+          "lang_params": {
+            "en": "Basic tax and fee scheme",
+            "tw": "基礎稅費方案"
+          }
+        }
+      },
+      {
+        "path": "/setting/tax/basic/country",
+        "is_b2c": true,
+        "is_b2b": false,
+        "name": {
+          "text": "国家/地区",
+          "lang_params": {
+            "en": "Country/Region",
+            "tw": "國家/地區"
+          }
+        }
+      },
+      {
+        "path": "/setting/tax/custom",
+        "is_b2c": true,
+        "is_b2b": false,
+        "name": {
+          "text": "自定义税费方案",
+          "lang_params": {
+            "en": "Customized tax scheme",
+            "tw": "自訂稅費方案"
+          }
+        }
+      }
+    ]
+  },
+  "shop": {
+    "name": {
+      "text": "店铺",
+      "lang_params": {
+        "en": "Store",
+        "tw": "店鋪"
+      }
+    },
+    "is_b2c": true,
+    "is_b2b": true,
+    "pages": [
+      {
+        "path": "/shop/theme",
+        "is_b2c": true,
+        "is_b2b": true,
+        "name": {
+          "text": "主题装修",
+          "lang_params": {
+            "en": "Themes Decoration",
+            "tw": "主題裝修"
+          }
+        }
+      },
+      {
+        "path": "/shop/theme/languages",
+        "is_b2c": true,
+        "is_b2b": true,
+        "name": {
+          "text": "编辑语言",
+          "lang_params": {
+            "en": "Editing Language",
+            "tw": "編輯語言"
+          }
+        }
+      },
+      {
+        "path": "/shop/theme/editor",
+        "is_b2c": true,
+        "is_b2b": true,
+        "name": {
+          "text": "编辑语言",
+          "lang_params": {
+            "en": "Editing Language",
+            "tw": "編輯語言"
+          }
+        }
+      },
+      {
+        "path": "/shop/menus",
+        "is_b2c": true,
+        "is_b2b": true,
+        "name": {
+          "text": "菜单导航",
+          "lang_params": {
+            "en": "Navigation",
+            "tw": "菜單導航"
+          }
+        }
+      },
+      {
+        "path": "/shop/menus/:type",
+        "is_b2c": true,
+        "is_b2b": true,
+        "name": {
+          "text": "菜单详情",
+          "lang_params": {
+            "en": "Menu details",
+            "tw": "菜單詳情"
+          }
+        }
+      },
+      {
+        "path": "/shop/redirect/list",
+        "is_b2c": true,
+        "is_b2b": true,
+        "name": {
+          "text": "URL重定向",
+          "lang_params": {
+            "en": "URL redirects",
+            "tw": "URL重定向"
+          }
+        }
+      },
+      {
+        "path": "/shop/redirect/:type",
+        "is_b2c": true,
+        "is_b2b": true,
+        "name": {
+          "text": "URL重定向",
+          "lang_params": {
+            "en": "URL redirects",
+            "tw": "URL重定向"
+          }
+        }
+      },
+      {
+        "path": "/shop/page/list",
+        "is_b2c": true,
+        "is_b2b": true,
+        "name": {
+          "text": "自定义列表",
+          "lang_params": {
+            "en": "Custom list",
+            "tw": "自訂列表"
+          }
+        }
+      },
+      {
+        "path": "/shop/page/:type",
+        "is_b2c": true,
+        "is_b2b": true,
+        "name": {
+          "text": "自定义页详情",
+          "lang_params": {
+            "en": "Custom page details",
+            "tw": "自訂頁詳情"
+          }
+        }
+      }
+    ]
+  },
+  "statistics": {
+    "name": {
+      "text": "数据",
+      "lang_params": {
+        "en": "Analytics",
+        "tw": "數據"
+      }
+    },
+    "is_b2c": true,
+    "is_b2b": true,
+    "pages": [
+      {
+        "path": "/statistics/order",
+        "is_b2c": true,
+        "is_b2b": false,
+        "name": {
+          "text": "订单分析",
+          "lang_params": {
+            "en": "Order Analysis",
+            "tw": "訂單分析"
+          }
+        }
+      },
+      {
+        "path": "/statistics/product",
+        "is_b2c": true,
+        "is_b2b": true,
+        "name": {
+          "text": "商品统计",
+          "lang_params": {
+            "en": "Product Statistics",
+            "tw": "商品統計"
+          }
+        }
+      },
+      {
+        "path": "/statistics/product/data",
+        "is_b2c": true,
+        "is_b2b": false,
+        "name": {
+          "text": "商品数据",
+          "lang_params": {
+            "en": "Data",
+            "tw": "商品數據"
+          }
+        }
+      },
+      {
+        "path": "/statistics/customer",
+        "is_b2c": true,
+        "is_b2b": true,
+        "name": {
+          "text": "顾客统计",
+          "lang_params": {
+            "en": "Customer Statistics",
+            "tw": "顧客統計"
+          }
+        }
+      }
+    ]
+  },
+  "themeConfig": {
+    "name": {
+      "text": "装修配置",
+      "lang_params": {
+        "en": "",
+        "tw": ""
+      }
+    },
+    "is_b2c": true,
+    "is_b2b": true,
+    "pages": [
+      {
+        "path": "/shop/theme/decoration",
+        "is_b2c": true,
+        "is_b2b": true,
+        "name": {
+          "text": "装修配置页 走自己的单独路由  用自己的layout",
+          "lang_params": {
+            "en": "",
+            "tw": ""
+          }
+        }
+      },
+      {
+        "path": "/shop/theme/new-decoration",
+        "is_b2c": true,
+        "is_b2b": true,
+        "name": {
+          "text": "装修配置页 走自己的单独路由  用自己的layout",
+          "lang_params": {
+            "en": "",
+            "tw": ""
+          }
+        }
+      }
+    ]
+  }
+}

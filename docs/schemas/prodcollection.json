@@ -1,0 +1,416 @@
+{
+  "module": "prodcollection",
+  "label": "商品专辑列表",
+  "apis": [
+    {
+      "id": "get",
+      "label": "商品专辑列表-获取配置",
+      "method": "GET",
+      "path": "/api/skill/addons-prodcollection/get",
+      "params": {},
+      "note": "获取插件配置(自定义专辑过滤+商品专辑页+专辑列表页)。先get再set。",
+      "returns": "3部分配置对象；返回字段: is_show_collection_list, show_collection_position, is_show_collection_all, collections_status, collections_title, collections_body_html, collections_image, collections_meta_title, collections_meta_keywords, collections_meta_description, collections_list_status, collections_list_title",
+      "params_query": {}
+    },
+    {
+      "id": "set",
+      "label": "商品专辑列表-保存配置",
+      "method": "POST",
+      "path": "/api/skill/addons-prodcollection/set",
+      "params": {
+        "is_show_collection_list": {
+          "type": "int",
+          "required": true,
+          "note": "是否显示专辑过滤列表：`1` 开启显示，`2` 关闭。开启后，前台商城专辑商品列表页面的过滤部分，将会看到自定义的专辑过滤列表（即 [自定义专辑过滤-列表](docs/prodcollection/custom-filter-list.md) 中的数据）；1=显示专辑过滤 2=关闭"
+        },
+        "show_collection_position": {
+          "type": "int",
+          "required": true,
+          "note": "专辑数组列表显示位置：`1` 头部，`2` 尾部。当 `is_show_collection_list` 的值为 `1`（开启）时有效；1=头部 2=尾部"
+        },
+        "is_show_collection_all": {
+          "type": "int",
+          "required": true,
+          "note": "自定义专辑过滤下拉选择配置：`1` 显示商品专辑（所有商品），`2` 隐藏商品专辑（所有商品）。开启后，在专辑过滤下拉条里面，将会加入「商品专辑(所有商品)」；1=显示\"所有商品\" 2=隐藏"
+        },
+        "collections_status": {
+          "type": "int",
+          "required": true,
+          "note": "商品专辑页（商品专辑-所有商品）状态：`1` 开启，`2` 关闭；商品专辑页(/collections/all) 1=开 2=关"
+        },
+        "collections_title": {
+          "type": "object",
+          "required": false,
+          "note": "商品专辑页标题，支持多语言。当 `collections_status` 值为 `1` 时有效且**必填**；当 `collections_status` 值为 `2` 时不需要填写；status=1时必填；{name,language_name}多语言"
+        },
+        "collections_body_html": {
+          "type": "object",
+          "required": false,
+          "note": "商品专辑页描述，支持多语言。当 `collections_status` 值为 `1` 时有效且**必填**；当 `collections_status` 值为 `2` 时不需要填写"
+        },
+        "collections_image": {
+          "type": "string",
+          "required": false,
+          "note": "商品专辑页图片。当 `collections_status` 值为 `1` 时有效且**必填**；当 `collections_status` 值为 `2` 时不需要填写。如果图片值不是 http 开头，可以通过 [得到网站基础URL](docs/shop-info/site_base_url.md) 返回值 `api_base_url` 拼接得到图片的完整 url；想要图片上传，可以通过 [图片-上传图片](docs/base-images/upload.md)；status=1时必填"
+        },
+        "collections_meta_title": {
+          "type": "object",
+          "required": false,
+          "note": "商品专辑页 meta title，支持多语言。当 `collections_status` 值为 `1` 时有效且**必填**；当 `collections_status` 值为 `2` 时不需要填写"
+        },
+        "collections_meta_keywords": {
+          "type": "object",
+          "required": false,
+          "note": "商品专辑页 meta keywords，支持多语言。当 `collections_status` 值为 `1` 时有效且**必填**；当 `collections_status` 值为 `2` 时不需要填写"
+        },
+        "collections_meta_description": {
+          "type": "object",
+          "required": false,
+          "note": "商品专辑页 meta description，支持多语言。当 `collections_status` 值为 `1` 时有效且**必填**；当 `collections_status` 值为 `2` 时不需要填写"
+        },
+        "collections_list_status": {
+          "type": "int",
+          "required": true,
+          "note": "专辑列表页（指定专辑）状态：`1` 开启，`2` 关闭；专辑列表页(/collections) 1=开 2=关"
+        },
+        "collections_list_title": {
+          "type": "object",
+          "required": false,
+          "note": "专辑列表页标题，支持多语言。当 `collections_list_status` 值为 `1` 时有效且**必填**；当 `collections_list_status` 值为 `2` 时不需要填写"
+        },
+        "collections_list_body_html": {
+          "type": "object",
+          "required": false,
+          "note": "专辑列表页描述，支持多语言。当 `collections_list_status` 值为 `1` 时有效且**必填**；当 `collections_list_status` 值为 `2` 时不需要填写"
+        },
+        "collections_list_image": {
+          "type": "string",
+          "required": false,
+          "note": "专辑列表页图片。当 `collections_list_status` 值为 `1` 时有效且**必填**；当 `collections_list_status` 值为 `2` 时不需要填写。如果图片值不是 http 开头，可以通过 [得到网站基础URL](docs/shop-info/site_base_url.md) 返回值 `api_base_url` 拼接得到图片的完整 url；想要图片上传，可以通过 [图片-上传图片](docs/base-images/upload.md)"
+        },
+        "collections_list_meta_title": {
+          "type": "object",
+          "required": false,
+          "note": "专辑列表页 meta title，支持多语言。当 `collections_list_status` 值为 `1` 时有效且**必填**；当 `collections_list_status` 值为 `2` 时不需要填写"
+        },
+        "collections_list_meta_keywords": {
+          "type": "object",
+          "required": false,
+          "note": "专辑列表页 meta keywords，支持多语言。当 `collections_list_status` 值为 `1` 时有效且**必填**；当 `collections_list_status` 值为 `2` 时不需要填写"
+        },
+        "collections_list_meta_description": {
+          "type": "object",
+          "required": false,
+          "note": "专辑列表页 meta description，支持多语言。当 `collections_list_status` 值为 `1` 时有效且**必填**；当 `collections_list_status` 值为 `2` 时不需要填写"
+        },
+        "name": {
+          "type": "string",
+          "required": false,
+          "note": "默认语言下的文字内容"
+        },
+        "language_name": {
+          "type": "Object",
+          "required": false,
+          "note": "各语言的翻译文字。key 是语言代码（如 `cn` 简体中文、`ja` 日文、`tw` 繁体中文、`it` 意大利文、`de` 德文、`fr` 法文），value 是对应语言的文字"
+        }
+      },
+      "note": "保存配置。按字段更新，未提交字段保持原值（实测确认）。3部分：自定义专辑过滤+商品专辑页(collections_*)+专辑列表页(collections_list_*)。配置多语言用{name,language_name}。",
+      "returns": "[object Object]；返回字段: code, message, data",
+      "params_query": {}
+    },
+    {
+      "id": "custom-filter-list",
+      "label": "自定义专辑过滤-列表",
+      "method": "GET",
+      "path": "/api/skill/addons-prodcollection/list",
+      "params": {},
+      "note": "分页列表。",
+      "returns": "{ list:[], total, pageSize, totalPage }；返回字段: code, message, name, lang_params",
+      "params_query": {
+        "pageNum": {
+          "type": "int",
+          "required": false,
+          "note": "页码，从 `1` 开始，默认 `1`；页码，从 `1` 开始，默认 `1"
+        },
+        "pageSize": {
+          "type": "int",
+          "required": false,
+          "note": "每页条数，默认由系统决定"
+        }
+      }
+    },
+    {
+      "id": "custom-filter-info",
+      "label": "自定义专辑过滤-详细",
+      "method": "GET",
+      "path": "/api/skill/addons-prodcollection/info",
+      "params": {},
+      "note": "详情。更新前先info。",
+      "returns": "记录对象(直接返回，含collection_id/position/is_custom_name/custom_name)；返回字段: code, message, name, lang_params",
+      "params_query": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "记录 ID，从 [自定义专辑过滤-列表](docs/prodcollection/custom-filter-list.md) 获取"
+        }
+      }
+    },
+    {
+      "id": "custom-filter-create",
+      "label": "自定义专辑过滤-创建",
+      "method": "POST",
+      "path": "/api/skill/addons-prodcollection/create",
+      "params": {
+        "collection_id": {
+          "type": "int",
+          "required": true,
+          "note": "专辑 ID，通过 [商品专辑-列表](collections/list.md) 获取；专辑 ID，通过 [商品专辑-列表](../collections/list.md) 获取；专辑 ID，通过 [商品专辑-列表](docs/collections/list.md) 获取；专辑ID(唯一，来自专辑列表)"
+        },
+        "position": {
+          "type": "int",
+          "required": true,
+          "note": "排序"
+        },
+        "is_custom_name": {
+          "type": "int",
+          "required": true,
+          "note": "是否使用自定义专辑名称（前台商城展示专辑列表时显示的专辑名称）：`1` 是，`2` 否；1=自定义名称 2=否"
+        },
+        "custom_name": {
+          "type": "object",
+          "required": false,
+          "note": "自定义专辑名称，支持多语言，前台商城展示专辑列表时显示的专辑名称。当 `is_custom_name` 值为 `1` 时有效且**必填**；当 `is_custom_name` 值为 `2` 时不需要填写；is_custom_name=1时必填；{name,lang_params}多语言"
+        },
+        "name": {
+          "type": "string",
+          "required": false,
+          "note": "默认语言下的文字内容"
+        },
+        "lang_params": {
+          "type": "Object",
+          "required": false,
+          "note": "各语言的翻译文字。key 是语言代码（如 `cn`、`en`），value 是对应语言的文字"
+        }
+      },
+      "note": "创建自定义专辑过滤。collection_id唯一(不能重复出现)。数据多语言用{name,lang_params}。",
+      "returns": "创建的对象(含id)；返回字段: code, message, data",
+      "params_query": {}
+    },
+    {
+      "id": "custom-filter-update",
+      "label": "自定义专辑过滤-更新",
+      "method": "POST",
+      "path": "/api/skill/addons-prodcollection/update",
+      "params": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "记录 ID，从 [自定义专辑过滤-列表](docs/prodcollection/custom-filter-list.md) 获取。创建不需要，更新必填"
+        },
+        "collection_id": {
+          "type": "int",
+          "required": true,
+          "note": "专辑 ID，通过 [商品专辑-列表](collections/list.md) 获取；专辑 ID，通过 [商品专辑-列表](../collections/list.md) 获取；专辑 ID，通过 [商品专辑-列表](docs/collections/list.md) 获取"
+        },
+        "position": {
+          "type": "int",
+          "required": true,
+          "note": "排序"
+        },
+        "is_custom_name": {
+          "type": "int",
+          "required": true,
+          "note": "是否使用自定义专辑名称（前台商城展示专辑列表时显示的专辑名称）：`1` 是，`2` 否"
+        },
+        "custom_name": {
+          "type": "object",
+          "required": false,
+          "note": "自定义专辑名称，支持多语言，前台商城展示专辑列表时显示的专辑名称。当 `is_custom_name` 值为 `1` 时有效且**必填**；当 `is_custom_name` 值为 `2` 时不需要填写"
+        },
+        "name": {
+          "type": "string",
+          "required": false,
+          "note": "默认语言下的文字内容"
+        },
+        "lang_params": {
+          "type": "Object",
+          "required": false,
+          "note": "各语言的翻译文字。key 是语言代码（如 `cn`、`en`），value 是对应语言的文字"
+        }
+      },
+      "note": "更新。先info。",
+      "returns": "更新后的对象；返回字段: code, message, data",
+      "params_query": {}
+    },
+    {
+      "id": "custom-filter-delete",
+      "label": "自定义专辑过滤-删除",
+      "method": "POST",
+      "path": "/api/skill/addons-prodcollection/delete",
+      "params": {
+        "ids": {
+          "type": "Array[int]",
+          "required": true,
+          "note": "要删除的记录 ID 数组，从 [自定义专辑过滤-列表](docs/prodcollection/custom-filter-list.md) 获取"
+        }
+      },
+      "note": "批量删除。不可逆。",
+      "returns": "[object Object]；返回字段: code, message, data",
+      "danger": true,
+      "warning": "删除不可恢复",
+      "params_query": {}
+    },
+    {
+      "id": "collections-list",
+      "label": "专辑列表页-列表",
+      "method": "GET",
+      "path": "/api/skill/addons-prodcollection/page-list",
+      "params": {},
+      "note": "专辑列表页数据分页。",
+      "returns": "{ list:[], total, pageSize, totalPage }；返回字段: code, message, name, lang_params",
+      "params_query": {
+        "pageNum": {
+          "type": "int",
+          "required": false,
+          "note": "页码，从 `1` 开始，默认 `1`；页码，从 `1` 开始，默认 `1"
+        },
+        "pageSize": {
+          "type": "int",
+          "required": false,
+          "note": "每页条数，默认由系统决定"
+        }
+      }
+    },
+    {
+      "id": "collections-info",
+      "label": "专辑列表页-详细",
+      "method": "GET",
+      "path": "/api/skill/addons-prodcollection/page-info",
+      "params": {},
+      "note": "详情。更新前先info。",
+      "returns": "记录对象(直接返回，含collection_id/position/image/is_custom_name/custom_name)；返回字段: code, message, name, lang_params",
+      "params_query": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "记录 ID，从 [专辑列表页-列表](prodcollection/collections-list.md) 获取；记录 ID，从 [专辑列表页-列表](../prodcollection/collections-list.md) 获取；记录 ID，从 [专辑列表页-列表](docs/prodcollection/collections-list.md) 获取"
+        }
+      }
+    },
+    {
+      "id": "collections-create",
+      "label": "专辑列表页-创建",
+      "method": "POST",
+      "path": "/api/skill/addons-prodcollection/page-create",
+      "params": {
+        "collection_id": {
+          "type": "int",
+          "required": true,
+          "note": "商品专辑 ID；专辑ID(唯一)"
+        },
+        "position": {
+          "type": "int",
+          "required": true,
+          "note": "排序"
+        },
+        "image": {
+          "type": "string",
+          "required": false,
+          "note": "封面图（选填）；封面图(选填)"
+        },
+        "is_custom_name": {
+          "type": "int",
+          "required": true,
+          "note": "是否使用自定义专辑名称（前台商城展示专辑列表时显示的专辑名称）：`1` 是，`2` 否"
+        },
+        "custom_name": {
+          "type": "object",
+          "required": false,
+          "note": "自定义专辑名称，支持多语言，前台商城展示专辑列表时显示的专辑名称。当 `is_custom_name` 值为 `1` 时有效且**必填**；当 `is_custom_name` 值为 `2` 时不需要填写；is_custom_name=1时必填；{name,lang_params}"
+        },
+        "name": {
+          "type": "string",
+          "required": false,
+          "note": "默认语言下的文字内容"
+        },
+        "lang_params": {
+          "type": "Object",
+          "required": false,
+          "note": "各语言的翻译文字。key 是语言代码（如 `cn`、`en`），value 是对应语言的文字"
+        }
+      },
+      "note": "专辑列表页添加专辑。collection_id唯一。",
+      "returns": "创建的对象(含id)；返回字段: code, message, data",
+      "params_query": {}
+    },
+    {
+      "id": "collections-update",
+      "label": "专辑列表页-更新",
+      "method": "POST",
+      "path": "/api/skill/addons-prodcollection/page-update",
+      "params": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "记录 ID，从 [专辑列表页-列表](prodcollection/collections-list.md) 获取。创建不需要，更新必填；记录 ID，从 [专辑列表页-列表](../prodcollection/collections-list.md) 获取。创建不需要，更新必填；记录 ID，从 [专辑列表页-列表](docs/prodcollection/collections-list.md) 获取。创建不需要，更新必填"
+        },
+        "collection_id": {
+          "type": "int",
+          "required": true,
+          "note": "商品专辑 ID"
+        },
+        "position": {
+          "type": "int",
+          "required": true,
+          "note": "排序"
+        },
+        "image": {
+          "type": "string",
+          "required": false,
+          "note": "封面图（选填）"
+        },
+        "is_custom_name": {
+          "type": "int",
+          "required": true,
+          "note": "是否使用自定义专辑名称（前台商城展示专辑列表时显示的专辑名称）：`1` 是，`2` 否"
+        },
+        "custom_name": {
+          "type": "object",
+          "required": false,
+          "note": "自定义专辑名称，支持多语言，前台商城展示专辑列表时显示的专辑名称。当 `is_custom_name` 值为 `1` 时有效且**必填**；当 `is_custom_name` 值为 `2` 时不需要填写"
+        },
+        "name": {
+          "type": "string",
+          "required": false,
+          "note": "默认语言下的文字内容"
+        },
+        "lang_params": {
+          "type": "Object",
+          "required": false,
+          "note": "各语言的翻译文字。key 是语言代码（如 `cn`、`en`），value 是对应语言的文字"
+        }
+      },
+      "note": "更新。先info。",
+      "returns": "更新后的对象；返回字段: code, message, data",
+      "params_query": {}
+    },
+    {
+      "id": "collections-delete",
+      "label": "专辑列表页-删除",
+      "method": "POST",
+      "path": "/api/skill/addons-prodcollection/page-delete",
+      "params": {
+        "ids": {
+          "type": "Array[int]",
+          "required": true,
+          "note": "要删除的记录 ID 数组，从 [专辑列表页-列表](docs/prodcollection/collections-list.md) 获取"
+        }
+      },
+      "note": "批量删除。不可逆。",
+      "returns": "[object Object]；返回字段: code, message, data",
+      "danger": true,
+      "warning": "删除不可恢复",
+      "params_query": {}
+    }
+  ]
+}

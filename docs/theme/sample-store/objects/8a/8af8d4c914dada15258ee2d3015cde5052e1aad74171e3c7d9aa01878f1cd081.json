@@ -1,0 +1,779 @@
+{
+  "sections": {
+    "main": {
+      "type": "page-about-us",
+      "settings": {
+        "cardID": "main",
+        "visibility": true,
+        "container": "container-fluid",
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "blocks": [],
+      "block_order": [],
+      "name": {
+        "text": "Page about us",
+        "lang_params": {
+          "en": "Page about us",
+          "tw": "Page about us"
+        }
+      }
+    },
+    "image-with-text-2-ztRKo8qsR2": {
+      "type": "image-with-text-2",
+      "blocks": [],
+      "block_order": [],
+      "settings": {
+        "cardID": "image-with-text-2-ztRKo8qsR2",
+        "visibility": true,
+        "color_scheme": "default",
+        "container": "container-fluid",
+        "hero_size": "medium",
+        "show_overlay": true,
+        "image": {
+          "src": "https://cdn.shopify.com/s/files/1/2348/0105/files/about-us-1.webp?v=1709198568&width=1500",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": 1500,
+          "height": 769,
+          "ratio": "1.95",
+          "type": ""
+        },
+        "image_link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "parallax": false,
+        "parallax_direction": "vertical",
+        "content_in_container": false,
+        "content_position": "center middle",
+        "text_alignment": "center",
+        "text_size": "medium",
+        "text_color": "white",
+        "title": {
+          "text": "We are proudly\nAustralian.",
+          "lang_params": []
+        },
+        "subtitle": {
+          "text": "",
+          "lang_params": []
+        },
+        "text": {
+          "text": "The world needs to move fast to make a meaningful\ndifference in the fight against climate change.",
+          "lang_params": []
+        },
+        "button_label": {
+          "text": "Shop now",
+          "lang_params": []
+        },
+        "button_link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "button_style": "f-button--link",
+        "button_size": " ",
+        "text_alignment_mobile": "center",
+        "mb_image": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "use_content_above": false,
+        "animations": "inherit",
+        "enable_bg_zoom_effect": true,
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "图文叠加",
+        "lang_params": {
+          "en": "Image with text overlay",
+          "tw": "圖文疊加"
+        }
+      }
+    },
+    "rich-text-70us0dBgqd": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_1": {
+          "name": {
+            "text": "标题",
+            "lang_params": {
+              "en": "Heading",
+              "tw": "標題"
+            }
+          },
+          "type": "heading",
+          "settings": {
+            "heading": {
+              "text": "It pains me physically to see woman victimized",
+              "lang_params": []
+            },
+            "heading_size": "h2"
+          }
+        },
+        "text_2": {
+          "name": {
+            "text": "文本",
+            "lang_params": {
+              "en": "Text",
+              "tw": "文本"
+            }
+          },
+          "type": "text",
+          "settings": {
+            "text": {
+              "text": "A girl should be two things: classy and fabulous. I am convinced that there can be luxury in simplicity. I wanted to dress the woman who lives and works, not the woman in a painting. It’s hard to balance everything. It’s always challenging. My relationships with producers or photographers – these are relationships that took years. I can’t get sucked into that celebrity thing, because I think it’s just crass. My aim is to make the poor look rich and the rich look poor. Vanity is the healthiest thing in life. I believe that my clothes can give people a better image of themselves – that it can increase their feelings of confidence and happiness. You can hide so much behind theatrics, and I don’t need to do that any more. I don’t really know how to do casual clothes.",
+              "lang_params": []
+            }
+          }
+        },
+        "button_3": {
+          "name": {
+            "text": "按钮",
+            "lang_params": {
+              "en": "Button",
+              "tw": "按鈕"
+            }
+          },
+          "type": "button",
+          "settings": {
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        }
+      },
+      "block_order": [
+        "heading_1",
+        "text_2",
+        "button_3"
+      ],
+      "settings": {
+        "cardID": "rich-text-70us0dBgqd",
+        "visibility": true,
+        "container": "container-fluid",
+        "color_scheme": "default",
+        "content_alignment": "center",
+        "image_1": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "image_2": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "image_3": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "padding_top": 40,
+        "padding_bottom": 104,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "富文本",
+        "lang_params": {
+          "en": "Rich text",
+          "tw": "富文本"
+        }
+      }
+    },
+    "multiple-image-with-text-FNYVN6SuOj": {
+      "type": "multiple-image-with-text",
+      "blocks": {
+        "image_with_text_1": {
+          "name": {
+            "text": "图文组合",
+            "lang_params": {
+              "en": "Image with text",
+              "tw": "圖文組合"
+            }
+          },
+          "type": "image_with_text",
+          "settings": {
+            "color_scheme": null,
+            "image": {
+              "src": "https://cdn.shopify.com/s/files/1/2348/0105/files/about-us-2.webp?v=1709198568&width=720",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 248,
+              "height": 331,
+              "ratio": "0.75",
+              "type": ""
+            },
+            "title": {
+              "text": "Talk about your brand",
+              "lang_params": []
+            },
+            "sub_title": {
+              "text": "",
+              "lang_params": []
+            },
+            "text": {
+              "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+              "lang_params": []
+            },
+            "text_size": "medium",
+            "text_alignment": "left",
+            "button_label": {
+              "text": "Button label",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        },
+        "image_with_text_2": {
+          "name": {
+            "text": "图文组合",
+            "lang_params": {
+              "en": "Image with text",
+              "tw": "圖文組合"
+            }
+          },
+          "type": "image_with_text",
+          "settings": {
+            "color_scheme": null,
+            "image": {
+              "src": "https://cdn.shopify.com/s/files/1/2348/0105/files/testimonial-1_0739c288-233e-4f0e-820a-34c03892cc33.jpg?v=1709523729",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 248,
+              "height": 331,
+              "ratio": "0.75",
+              "type": ""
+            },
+            "title": {
+              "text": "Talk about your brand",
+              "lang_params": []
+            },
+            "sub_title": {
+              "text": "",
+              "lang_params": []
+            },
+            "text": {
+              "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+              "lang_params": []
+            },
+            "text_size": "medium",
+            "text_alignment": "left",
+            "button_label": {
+              "text": "Button label",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        },
+        "image_with_text_3": {
+          "name": {
+            "text": "图文组合",
+            "lang_params": {
+              "en": "Image with text",
+              "tw": "圖文組合"
+            }
+          },
+          "type": "image_with_text",
+          "settings": {
+            "color_scheme": null,
+            "image": {
+              "src": "https://cdn.shopify.com/s/files/1/2348/0105/files/testimonial-2_2a6dbecc-7427-4866-bf55-6b79c779225a.jpg?v=1709523808",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 248,
+              "height": 331,
+              "ratio": "0.75",
+              "type": ""
+            },
+            "title": {
+              "text": "Talk about your brand",
+              "lang_params": []
+            },
+            "sub_title": {
+              "text": "",
+              "lang_params": []
+            },
+            "text": {
+              "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+              "lang_params": []
+            },
+            "text_size": "medium",
+            "text_alignment": "left",
+            "button_label": {
+              "text": "Button label",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        },
+        "image_with_text_ZieC5l": {
+          "name": {
+            "text": "图文组合",
+            "lang_params": {
+              "en": "Image with text",
+              "tw": "圖文組合"
+            }
+          },
+          "type": "image_with_text",
+          "settings": {
+            "color_scheme": null,
+            "image": {
+              "src": "https://cdn.shopify.com/s/files/1/2348/0105/files/about-us-6.webp?v=1709198693&width=2000",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 248,
+              "height": 330,
+              "ratio": "0.75",
+              "type": ""
+            },
+            "title": {
+              "text": "Talk about your brand",
+              "lang_params": []
+            },
+            "sub_title": {
+              "text": "",
+              "lang_params": []
+            },
+            "text": {
+              "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+              "lang_params": []
+            },
+            "text_size": "medium",
+            "text_alignment": "left",
+            "button_label": {
+              "text": "Button label",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        }
+      },
+      "block_order": [
+        "image_with_text_1",
+        "image_with_text_2",
+        "image_with_text_3",
+        "image_with_text_ZieC5l"
+      ],
+      "settings": {
+        "cardID": "multiple-image-with-text-FNYVN6SuOj",
+        "visibility": true,
+        "heading": {
+          "text": "",
+          "lang_params": []
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "header_alignment": "center",
+        "container": "container-fluid",
+        "color_scheme": null,
+        "column_gap": 92,
+        "column_gap_mobile": 16,
+        "show_pagination": false,
+        "show_navigation": true,
+        "autorotate": false,
+        "autorotate_speed": 5,
+        "padding_top": 0,
+        "padding_bottom": 50,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "多图文组合",
+        "lang_params": {
+          "en": "Multiple image with text",
+          "tw": "多圖文組合"
+        }
+      }
+    },
+    "rich-text-EvowuiPk7R": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_1": {
+          "name": {
+            "text": "标题",
+            "lang_params": {
+              "en": "Heading",
+              "tw": "標題"
+            }
+          },
+          "type": "heading",
+          "settings": {
+            "heading": {
+              "text": "It pains me physically to see woman victimized,\nrendered pathetic by fashion.",
+              "lang_params": []
+            },
+            "heading_size": "h2"
+          }
+        },
+        "text_2": {
+          "name": {
+            "text": "文本",
+            "lang_params": {
+              "en": "Text",
+              "tw": "文本"
+            }
+          },
+          "type": "text",
+          "settings": {
+            "text": {
+              "text": "A girl should be two things: classy and fabulous. I am convinced that there can be luxury in simplicity. I wanted to dress the woman who lives and works, not the woman in a painting. It’s hard to balance everything. It’s always challenging. My relationships with producers or photographers – these are relationships that took years. I can’t get sucked into that celebrity thing, because I think it’s just crass. My aim is to make the poor look rich and the rich look poor. Vanity is the healthiest thing in life. I believe that my clothes can give people a better image of themselves – that it can increase their feelings of confidence and happiness. You can hide so much behind theatrics, and I don’t need to do that any more. I don’t really know how to do casual clothes.",
+              "lang_params": []
+            }
+          }
+        },
+        "button_3": {
+          "name": {
+            "text": "按钮",
+            "lang_params": {
+              "en": "Button",
+              "tw": "按鈕"
+            }
+          },
+          "type": "button",
+          "settings": {
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        }
+      },
+      "block_order": [
+        "heading_1",
+        "text_2",
+        "button_3"
+      ],
+      "settings": {
+        "cardID": "rich-text-EvowuiPk7R",
+        "visibility": true,
+        "container": "container-fluid",
+        "color_scheme": "default",
+        "content_alignment": "center",
+        "image_1": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "image_2": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "image_3": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "padding_top": 96,
+        "padding_bottom": 8,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "富文本",
+        "lang_params": {
+          "en": "Rich text",
+          "tw": "富文本"
+        }
+      }
+    },
+    "gallery-NiP5nymWO5": {
+      "type": "gallery",
+      "blocks": {
+        "image_1": {
+          "name": {
+            "text": "图片",
+            "lang_params": {
+              "en": "Image",
+              "tw": "圖片"
+            }
+          },
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "https://cdn.shopify.com/s/files/1/2348/0105/files/about-us-4.webp?v=1709198568&width=2000",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 1110,
+              "height": 720,
+              "ratio": "1.54",
+              "type": ""
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            }
+          }
+        },
+        "image_2": {
+          "name": {
+            "text": "图片",
+            "lang_params": {
+              "en": "Image",
+              "tw": "圖片"
+            }
+          },
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "https://cdn.shopify.com/s/files/1/2348/0105/files/about-us-6.webp?v=1709198693&width=2000",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 1110,
+              "height": 720,
+              "ratio": "1.54",
+              "type": ""
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            }
+          }
+        },
+        "image_3": {
+          "name": {
+            "text": "图片",
+            "lang_params": {
+              "en": "Image",
+              "tw": "圖片"
+            }
+          },
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "https://cdn.shopify.com/s/files/1/2348/0105/files/about-us-5.webp?v=1709198568&width=2000",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 1110,
+              "height": 720,
+              "ratio": "1.54",
+              "type": ""
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            }
+          }
+        },
+        "image_5uSdNw": {
+          "name": {
+            "text": "图片",
+            "lang_params": {
+              "en": "Image",
+              "tw": "圖片"
+            }
+          },
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "https://cdn.shopify.com/s/files/1/0591/1350/4958/files/mega-menu-banner.jpg?v=1628329052&width=720",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 720,
+              "height": 418,
+              "ratio": "1.72",
+              "type": ""
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            }
+          }
+        }
+      },
+      "block_order": [
+        "image_1",
+        "image_3",
+        "image_2",
+        "image_5uSdNw"
+      ],
+      "settings": {
+        "cardID": "gallery-NiP5nymWO5",
+        "visibility": true,
+        "heading": {
+          "text": "<span>Our Team</span>",
+          "lang_params": []
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "description": {
+          "text": "",
+          "lang_params": []
+        },
+        "button_label": {
+          "text": "",
+          "lang_params": []
+        },
+        "button_link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "button_style": "f-button--primary",
+        "header_alignment": "center",
+        "container": "container-fluid",
+        "color_scheme": null,
+        "color_scheme_content": null,
+        "icon": "none",
+        "layout": "grid",
+        "grid_columns": 4,
+        "column_gap": 30,
+        "row_gap": 30,
+        "columns_mobile": "2",
+        "mobile_gap": 10,
+        "use_scroll_mobile": true,
+        "padding_top": 20,
+        "padding_bottom": 88,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "图库图片",
+        "lang_params": {
+          "en": "Gallery images",
+          "tw": "圖庫圖片"
+        }
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image-with-text-2-ztRKo8qsR2",
+    "rich-text-70us0dBgqd",
+    "multiple-image-with-text-FNYVN6SuOj",
+    "rich-text-EvowuiPk7R",
+    "gallery-NiP5nymWO5"
+  ]
+}

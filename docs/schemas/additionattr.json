@@ -1,0 +1,291 @@
+{
+  "module": "additionattr",
+  "label": "商品自定义属性",
+  "apis": [
+    {
+      "id": "list",
+      "label": "商品自定义属性-列表",
+      "method": "GET",
+      "path": "/api/skill/addons-additionattr/list",
+      "note": "分页查询属性组。title 模糊搜索；created_at_begin/end 需同时提交才生效。",
+      "returns": "{ list: [{id, shop_id, status, title, description, created_at, updated_at}], total, pageSize, totalPage }；返回字段: code, message",
+      "params_query": {
+        "title": {
+          "type": "string",
+          "required": false,
+          "note": "自定义属性组名称，模糊搜索，如 `copy`"
+        },
+        "pageNum": {
+          "type": "int",
+          "required": false,
+          "note": "页码，从 1 开始，默认 1"
+        },
+        "pageSize": {
+          "type": "int",
+          "required": false,
+          "note": "每页数量，默认 20"
+        },
+        "created_at_begin": {
+          "type": "string",
+          "required": false,
+          "format": "datetime",
+          "note": "创建时间开始，格式：`2023-01-01 00:00:00`"
+        },
+        "created_at_end": {
+          "type": "string",
+          "required": false,
+          "format": "datetime",
+          "note": "创建时间结束，格式：`2026-11-11 00:00:00`"
+        }
+      }
+    },
+    {
+      "id": "info",
+      "label": "商品自定义属性-详细",
+      "method": "GET",
+      "path": "/api/skill/addons-additionattr/info",
+      "note": "属性组详情，含 attr_info 完整 JSON 配置。更新前先 info 获取完整数据。",
+      "returns": "{ id, shop_id, status, type, title, description, attr_info, created_at, updated_at, remote_id }；返回字段: code, message",
+      "params_query": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "自定义属性组 id，从 [商品自定义属性-列表](docs/additionattr/list.md) 或 [商品自定义属性-下拉条列表](docs/additionattr/select-list.md) 获取"
+        }
+      }
+    },
+    {
+      "id": "save",
+      "label": "商品自定义属性-保存",
+      "method": "POST",
+      "path": "/api/skill/addons-additionattr/save",
+      "note": "创建或更新属性组：不带 id 为创建，携带 id 为更新（更新时 attr_info 为完整替换）。attr_info 为复杂 JSON，6 种类型 select/checkbox/file_upload/image_options/input_text/text_options，结构见 docs/additionattr/save.md。",
+      "returns": "保存成功后的属性组对象（含 id、type=1、attr_info 等）；返回字段: code, message",
+      "params": {
+        "id": {
+          "type": "int",
+          "required": false,
+          "note": "属性组 id，更新时必填；从 [商品自定义属性-列表](docs/additionattr/list.md) 或 [商品自定义属性-下拉条列表](docs/additionattr/select-list.md) 获取"
+        },
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "状态：1 开启，2 关闭"
+        },
+        "title": {
+          "type": "string",
+          "required": true,
+          "note": "自定义属性组名称"
+        },
+        "description": {
+          "type": "string",
+          "required": false,
+          "note": "属性组描述"
+        },
+        "attr_info": {
+          "type": "Array[Object]",
+          "required": true,
+          "note": "自定义属性配置数组，不能为空；每个元素为一个属性对象，含通用字段与类型专属字段",
+          "items": {
+            "type": {
+              "type": "string",
+              "required": true,
+              "note": "属性类型：select/checkbox/file_upload/image_options/input_text/text_options"
+            },
+            "title": {
+              "type": "Object",
+              "required": true,
+              "note": "属性名称，多语言对象：`{\"value\": \"属性名\", \"language\": {}}`"
+            },
+            "remark": {
+              "type": "Object",
+              "required": false,
+              "note": "属性说明/备注，结构同 title"
+            },
+            "required": {
+              "type": "boolean",
+              "required": true,
+              "note": "是否必填：true/false"
+            },
+            "id": {
+              "type": "string",
+              "required": true,
+              "note": "属性唯一 ID（由前端生成）"
+            },
+            "select_show_text": {
+              "type": "Object",
+              "required": false,
+              "note": "下拉框提示文字，结构同 title（select 类型）"
+            },
+            "items": {
+              "type": "Array",
+              "required": false,
+              "note": "选项数组（select/checkbox/text_options/image_options 类型），结构见 items 子字段"
+            },
+            "mutil_select": {
+              "type": "boolean",
+              "required": false,
+              "note": "是否多选（select/checkbox/image_options/text_options 类型）"
+            },
+            "mutil_select_min": {
+              "type": "int",
+              "required": false,
+              "note": "多选最少选择数（多选时必填，≥1）"
+            },
+            "mutil_select_max": {
+              "type": "int",
+              "required": false,
+              "note": "多选最多选择数（未勾选不限时必填）"
+            },
+            "mutil_select_max_no_limit": {
+              "type": "boolean",
+              "required": false,
+              "note": "是否不限制最大选择数"
+            },
+            "price": {
+              "type": "number",
+              "required": false,
+              "note": "附加价格（file_upload/input_text），可为小数，不填或 ≤0 按 0 保存"
+            },
+            "max_upload_file_count": {
+              "type": "int",
+              "required": false,
+              "note": "最大上传文件数，必须 ≥1（file_upload 类型必填）"
+            },
+            "img_size": {
+              "type": "string",
+              "required": false,
+              "note": "色卡尺寸，如 `\"80\"` 数字字符串（image_options 类型必填）"
+            },
+            "default_value": {
+              "type": "string",
+              "required": false,
+              "note": "默认值（input_text 类型）"
+            },
+            "input_show_text": {
+              "type": "Object",
+              "required": false,
+              "note": "输入框提示文字，结构同 title（input_text 类型）"
+            },
+            "max_character_count": {
+              "type": "int",
+              "required": false,
+              "note": "最大输入字符数（input_text 类型）"
+            },
+            "item_value": {
+              "type": "Object",
+              "required": false,
+              "note": "选项显示文字，多语言对象（items 子字段）"
+            },
+            "image": {
+              "type": "string",
+              "required": false,
+              "note": "图片路径，type=image 时必填；type=color 时为空字符串（image_options 的 items）"
+            },
+            "color_value": {
+              "type": "string",
+              "required": false,
+              "note": "色卡颜色值，如 `#FAFBFB`；type=color 时必填（image_options 的 items）"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "delete",
+      "label": "商品自定义属性-删除",
+      "method": "POST",
+      "path": "/api/skill/addons-additionattr/delete",
+      "params": {
+        "ids": {
+          "type": "Array[int]",
+          "required": true,
+          "note": "要删除的自定义属性组 id 数组，如 `[71]`；id 从 [商品自定义属性-列表](docs/additionattr/list.md) 获取"
+        }
+      },
+      "note": "批量删除属性组。删除后该组与商品的绑定关系一并解除，不可恢复。",
+      "returns": "返回字段: code, message, data（删除成功时 data 为空数组 []）",
+      "danger": true,
+      "warning": "删除不可恢复"
+    },
+    {
+      "id": "select-list",
+      "label": "商品自定义属性-下拉列表",
+      "method": "GET",
+      "path": "/api/skill/addons-additionattr/get-group-select",
+      "params": {},
+      "note": "仅返回状态开启（status=1）的属性组，用于商品创建/编辑时选择自定义属性。",
+      "returns": "属性组数组 [{id, title}]；返回字段: code, message, data"
+    },
+    {
+      "id": "products",
+      "label": "商品自定义属性-商品列表",
+      "method": "GET",
+      "path": "/api/skill/addons-additionattr/get-group-product-list",
+      "note": "属性组绑定的商品分页列表。返回的 id 用于 [商品自定义属性-更新商品](docs/additionattr/add-and-delete-products.md) 的 del_product_ids 与 [商品自定义属性-删除商品](docs/additionattr/delete-products.md) 的 product_id。",
+      "returns": "{ list: [{id, shop_id, product_id, product}], total, pageSize, totalPage }；返回字段: code, message",
+      "params_query": {
+        "group_id": {
+          "type": "int",
+          "required": true,
+          "note": "自定义属性组 id，从 [商品自定义属性-下拉条列表](docs/additionattr/select-list.md) 或 [商品自定义属性-列表](docs/additionattr/list.md) 获取"
+        },
+        "pageNum": {
+          "type": "int",
+          "required": false,
+          "note": "页码，从 1 开始，默认 1"
+        },
+        "pageSize": {
+          "type": "int",
+          "required": false,
+          "note": "每页数量，默认 20"
+        }
+      }
+    },
+    {
+      "id": "add-and-delete-products",
+      "label": "商品自定义属性-更新商品",
+      "method": "POST",
+      "path": "/api/skill/addons-additionattr/update-group-product",
+      "params": {
+        "group_id": {
+          "type": "int",
+          "required": true,
+          "note": "自定义属性组 id，从 [商品自定义属性-下拉条列表](docs/additionattr/select-list.md) 或 [商品自定义属性-列表](docs/additionattr/list.md) 获取"
+        },
+        "add_product_ids": {
+          "type": "Array[int]",
+          "required": false,
+          "note": "增加的商品 id 数组，来自 [商品-列表](docs/products/api/product-list.md)；add 与 del 可同时或只传其一"
+        },
+        "del_product_ids": {
+          "type": "Array[int]",
+          "required": false,
+          "note": "删除的商品 id 数组，来自 [商品自定义属性-商品列表](docs/additionattr/products.md)"
+        }
+      },
+      "note": "批量增删属性组绑定的商品。",
+      "returns": "返回字段: code, message, data（成功时 data 为空数组 []）"
+    },
+    {
+      "id": "delete-products",
+      "label": "商品自定义属性-删除商品",
+      "method": "POST",
+      "path": "/api/skill/addons-additionattr/unbind-group-product",
+      "params": {
+        "group_id": {
+          "type": "int",
+          "required": true,
+          "note": "自定义属性组 id，从 [商品自定义属性-下拉条列表](docs/additionattr/select-list.md) 或 [商品自定义属性-列表](docs/additionattr/list.md) 获取"
+        },
+        "product_id": {
+          "type": "int",
+          "required": true,
+          "note": "删除的商品 id，来自 [商品自定义属性-商品列表](docs/additionattr/products.md)；一次只能删除一个商品"
+        }
+      },
+      "note": "解除单个商品与属性组的绑定。",
+      "returns": "返回字段: code, message, data（成功时 data 为空数组 []）"
+    }
+  ]
+}

@@ -1,0 +1,2620 @@
+{
+  "sections": {
+    "slider-video-Ao7uIMgx89": {
+      "type": "slider-video",
+      "blocks": {
+        "slider_item_1": {
+          "name": {
+            "text": "图片幻灯片",
+            "lang_params": {
+              "en": "Image slide",
+              "tw": "圖片幻燈片"
+            }
+          },
+          "type": "slider_item",
+          "settings": {
+            "background": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/multipage/bg/banner-bg-18.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 1920,
+              "height": 850,
+              "ratio": "2.26",
+              "type": ""
+            },
+            "mb_background": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            },
+            "content_in_container": false,
+            "content_position": "left middle",
+            "text_alignment": "left",
+            "text_size": "large",
+            "text_color": "white",
+            "subheading": {
+              "text": "",
+              "lang_params": []
+            },
+            "title": {
+              "text": "We're in Business <br> to Make Industrial  <br> Factory\n                                                    ",
+              "lang_params": []
+            },
+            "description": {
+              "text": "At the heart of the global landscape the industry  <br> stands as\n                                                            multidimensional force of progress. ",
+              "lang_params": []
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_text": {
+              "text": "Explore More →",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--primary",
+            "button_size": "f-button--large",
+            "show_video_button": true,
+            "video_url": "https://www.youtube.com/watch?v=ScMzIvxBSi4",
+            "second_button_text": {
+              "text": "",
+              "lang_params": []
+            },
+            "second_button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "second_button_style": "f-button--primary",
+            "second_button_size": " ",
+            "show_footer": false,
+            "footer_alignment": "end",
+            "footer_text": {
+              "text": "New Collection",
+              "lang_params": []
+            },
+            "footer_button": {
+              "text": "Get a Quote",
+              "lang_params": []
+            },
+            "footer_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "enable_preload_image": null
+          }
+        },
+        "slider_item_2": {
+          "name": {
+            "text": "图片幻灯片",
+            "lang_params": {
+              "en": "Image slide",
+              "tw": "圖片幻燈片"
+            }
+          },
+          "type": "slider_item",
+          "settings": {
+            "background": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/multipage/bg/banner-bg-19.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 1920,
+              "height": 850,
+              "ratio": "2.26",
+              "type": ""
+            },
+            "mb_background": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            },
+            "content_in_container": false,
+            "content_position": "left middle",
+            "text_alignment": "left",
+            "text_size": "large",
+            "text_color": "white",
+            "subheading": {
+              "text": "",
+              "lang_params": []
+            },
+            "title": {
+              "text": "Architecture For <br> manufacturing  <br> factories\n                                                    ",
+              "lang_params": []
+            },
+            "description": {
+              "text": "At the heart of the global landscape the industry  <br> stands as\n                                                            multidimensional force of progress. ",
+              "lang_params": []
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_text": {
+              "text": "Explore More →",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--primary",
+            "button_size": "f-button--large",
+            "show_video_button": true,
+            "video_url": "https://www.youtube.com/watch?v=ScMzIvxBSi4",
+            "second_button_text": {
+              "text": "",
+              "lang_params": []
+            },
+            "second_button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "second_button_style": "f-button--primary",
+            "second_button_size": " ",
+            "show_footer": false,
+            "footer_alignment": "end",
+            "footer_text": {
+              "text": "New Collection",
+              "lang_params": []
+            },
+            "footer_button": {
+              "text": "Get a Quote",
+              "lang_params": []
+            },
+            "footer_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "enable_preload_image": null
+          }
+        }
+      },
+      "block_order": [
+        "slider_item_1",
+        "slider_item_2"
+      ],
+      "settings": {
+        "cardID": "slider-video-Ao7uIMgx89",
+        "visibility": true,
+        "container": "w-full",
+        "slideshow_height": "extra_large",
+        "show_overlay": false,
+        "dots_position": "bottom",
+        "dots_color": "dark",
+        "show_dots": true,
+        "show_arrows": true,
+        "autorotate": false,
+        "effect": "fade",
+        "autorotate_speed": 5,
+        "use_content_above": true,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "弹窗视频幻灯片",
+        "lang_params": {
+          "en": "Popup Video Slideshow",
+          "tw": "彈窗視頻幻燈片"
+        }
+      }
+    },
+    "custom-content-XvOC4AZ0PF": {
+      "type": "custom-content",
+      "blocks": {
+        "text_card_with_image_LXwqpv": {
+          "name": {
+            "text": "带图片的文本卡片",
+            "lang_params": {
+              "en": "Text card with image",
+              "tw": "帶圖片的文本卡片"
+            }
+          },
+          "type": "text_card_with_image",
+          "settings": {
+            "width": "25%",
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "text_alignment": "center",
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/multipage/icon/award-icon-01.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 198,
+              "height": 163,
+              "ratio": "1.21",
+              "type": ""
+            },
+            "title": {
+              "text": "We're Award Winning Company",
+              "lang_params": []
+            },
+            "text": {
+              "text": "",
+              "lang_params": []
+            },
+            "text_size": "small",
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_style": "f-button--link",
+            "button_size": " ",
+            "animations": "inherit"
+          }
+        },
+        "text_card_with_image_XZ0sOk": {
+          "name": {
+            "text": "带图片的文本卡片",
+            "lang_params": {
+              "en": "Text card with image",
+              "tw": "帶圖片的文本卡片"
+            }
+          },
+          "type": "text_card_with_image",
+          "settings": {
+            "width": "25%",
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "text_alignment": "center",
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/multipage/icon/contact-icon-01.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 54,
+              "height": 54,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "title": {
+              "text": "Working Hour",
+              "lang_params": []
+            },
+            "text": {
+              "text": "",
+              "lang_params": []
+            },
+            "text_size": "small",
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_style": "f-button--link",
+            "button_size": " ",
+            "animations": "inherit"
+          }
+        },
+        "text_card_with_image_rtHrQo": {
+          "name": {
+            "text": "带图片的文本卡片",
+            "lang_params": {
+              "en": "Text card with image",
+              "tw": "帶圖片的文本卡片"
+            }
+          },
+          "type": "text_card_with_image",
+          "settings": {
+            "width": "25%",
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "text_alignment": "center",
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/multipage/icon/contact-icon-02.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 45,
+              "height": 46,
+              "ratio": "0.98",
+              "type": ""
+            },
+            "title": {
+              "text": "Talk about your brand",
+              "lang_params": []
+            },
+            "text": {
+              "text": "",
+              "lang_params": []
+            },
+            "text_size": "small",
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_style": "f-button--link",
+            "button_size": " ",
+            "animations": "inherit"
+          }
+        },
+        "text_card_with_image_VtqAqZ": {
+          "name": {
+            "text": "带图片的文本卡片",
+            "lang_params": {
+              "en": "Text card with image",
+              "tw": "帶圖片的文本卡片"
+            }
+          },
+          "type": "text_card_with_image",
+          "settings": {
+            "width": "25%",
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "text_alignment": "center",
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/multipage/icon/contact-icon-03.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 45,
+              "height": 45,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "title": {
+              "text": "Talk about your brand",
+              "lang_params": []
+            },
+            "text": {
+              "text": "",
+              "lang_params": []
+            },
+            "text_size": "small",
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_style": "f-button--link",
+            "button_size": " ",
+            "animations": "inherit"
+          }
+        }
+      },
+      "block_order": [
+        "text_card_with_image_LXwqpv",
+        "text_card_with_image_XZ0sOk",
+        "text_card_with_image_rtHrQo",
+        "text_card_with_image_VtqAqZ"
+      ],
+      "settings": {
+        "cardID": "custom-content-XvOC4AZ0PF",
+        "visibility": true,
+        "heading": {
+          "text": "",
+          "lang_params": []
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "description": {
+          "text": "",
+          "lang_params": []
+        },
+        "header_alignment": "center",
+        "container": "container-fluid",
+        "color_scheme": "badge-hot",
+        "content_color_scheme": "badge-hot",
+        "background_image": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "background_image_mobile": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "enable_parallax": false,
+        "parallax_direction": "vertical",
+        "gap": 30,
+        "gap_mobile": 16,
+        "use_scroll_mobile": false,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "custom_class": null,
+        "custom_css": ".f-custom-content__block-inner{\ndisplay:flex;\nalign-items: center;\njustify-content:center;\n}\n.f-richtext__title.h3{\nfont-size:24px;\n}\n/* 选择第 1 个卡片 */\n.f-custom-content__wrapper .f-custom-content__block:nth-child(1) .text-card-with-image__media {\n  width: 140px;\n  margin: 0 auto;\n}\n\n/* 选择第 2 个卡片 */\n.f-custom-content__wrapper .f-custom-content__block:nth-child(2) .text-card-with-image__media {\n  width: 72px;\n  margin: 0 auto;\n}\n\n/* 选择第 3 个卡片 */\n.f-custom-content__wrapper .f-custom-content__block:nth-child(3) .text-card-with-image__media {\n  width: 72px;\n  margin: 0 auto;\n}\n\n/* 选择第 4 个卡片 */\n.f-custom-content__wrapper .f-custom-content__block:nth-child(4) .text-card-with-image__media {\n  width: 72px;\n  margin: 0 auto;\n}\n.f-custom-content__block {\n\npadding-top:60px;\npadding-bottom:60px;\n}\n.f-gradient {\nbackground:rgba(255,255,255,0);\n}\n.f-custom-content__block :nth-child(1) {\n background-color:rgb(var(--color-button));\n}\n.f-section{\n\n   background-size: 80% 100%;\n    background-image: url(\"__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/multipage/bg/contact-bg-08.webp\");\n    background-repeat: no-repeat;\n    background-position: right bottom;\n}\n@media(max-width:769px){\n.f-section{\nbackground-color:#1C3040;\n}\n.f-custom-content__block {\n\npadding-top:30px;\npadding-bottom:30px;\n}\n}\n"
+      },
+      "name": {
+        "text": "自定义版块",
+        "lang_params": {
+          "en": "Custom content",
+          "tw": "自定義板塊"
+        }
+      }
+    },
+    "icon-box-Q6nKvZ0E70": {
+      "type": "icon-box",
+      "blocks": {
+        "iconbox_1": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": null,
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/multipage/icon/feature-icon-10.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 512,
+              "height": 512,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "image_by_url": null,
+            "title": {
+              "text": "Buildings",
+              "lang_params": []
+            },
+            "description": {
+              "text": "Many desktop publishing packages and web page editors now use Lorem as their default model text.",
+              "lang_params": []
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        },
+        "iconbox_2": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": null,
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/multipage/icon/feature-icon-11.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 512,
+              "height": 512,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "image_by_url": null,
+            "title": {
+              "text": "Civil Infrastructure",
+              "lang_params": []
+            },
+            "description": {
+              "text": "Many desktop publishing packages and web page editors now use Lorem as their default model text.\n\n",
+              "lang_params": []
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        },
+        "iconbox_3": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": null,
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/multipage/icon/feature-icon-12.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 512,
+              "height": 512,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "image_by_url": null,
+            "title": {
+              "text": "Multipurpose",
+              "lang_params": []
+            },
+            "description": {
+              "text": "Many desktop publishing packages and web page editors now use Lorem as their default model text.\n\n",
+              "lang_params": []
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        }
+      },
+      "block_order": [
+        "iconbox_1",
+        "iconbox_2",
+        "iconbox_3"
+      ],
+      "settings": {
+        "cardID": "icon-box-Q6nKvZ0E70",
+        "visibility": true,
+        "container": "container-fluid",
+        "color_scheme": null,
+        "heading": {
+          "text": "",
+          "lang_params": []
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "description": {
+          "text": "",
+          "lang_params": []
+        },
+        "header_alignment": "left",
+        "button_label": {
+          "text": "",
+          "lang_params": []
+        },
+        "button_link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "button_style": "f-button--primary",
+        "button_size": "f-button--small",
+        "item_per_row": 3,
+        "item_gap": 30,
+        "item_gap_mobile": 10,
+        "pcard_image_ratio": "1/1",
+        "card_style": "vertical",
+        "image_max_width": "80",
+        "content_alignment": "start",
+        "hover_effect": "scaling-up",
+        "enable_slider": false,
+        "show_pagination": false,
+        "show_navigation": false,
+        "use_scroll_mobile": false,
+        "use_grid_column_mb": false,
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "特色卡片",
+        "lang_params": {
+          "en": "Featured  card",
+          "tw": "特色卡片"
+        }
+      }
+    },
+    "image-with-text-tab-1DgtRtxn2F": {
+      "type": "image-with-text-tab",
+      "blocks": {
+        "tab_yoGS36": {
+          "name": {
+            "text": "Tab",
+            "lang_params": {
+              "en": "Tab",
+              "tw": "標籤"
+            }
+          },
+          "type": "tab",
+          "settings": {
+            "tab_name": {
+              "text": "Our History",
+              "lang_params": []
+            },
+            "tab_content": {
+              "text": "<p>Welcome to Industrie, a leading industry innovator with a rich history of excellence with a passion make also for precision we have been empowering industries and driving progress for.</p>\n<br>\n<ul>\n<li>Quality Control System</li>\n<li>Building Quality Industrial</li>\n<li>Quality Control System</li>\n</ul>",
+              "lang_params": []
+            },
+            "button_label": {
+              "text": "Explore More",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            }
+          }
+        },
+        "tab_Q0KnGc": {
+          "name": {
+            "text": "Tab",
+            "lang_params": {
+              "en": "Tab",
+              "tw": "標籤"
+            }
+          },
+          "type": "tab",
+          "settings": {
+            "tab_name": {
+              "text": "Our Mission",
+              "lang_params": []
+            },
+            "tab_content": {
+              "text": "<p>Welcome to Industrie, a leading industry innovator with a rich history of excellence with a passion make also for precision we have been empowering industries and driving progress for.</p>\n<br>\n<ul>\n<li>Quality Control System</li>\n<li>Building Quality Industrial</li>\n<li>Quality Control System</li>\n</ul>",
+              "lang_params": []
+            },
+            "button_label": {
+              "text": "Explore More",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            }
+          }
+        },
+        "tab_JCE7tK": {
+          "name": {
+            "text": "Tab",
+            "lang_params": {
+              "en": "Tab",
+              "tw": "標籤"
+            }
+          },
+          "type": "tab",
+          "settings": {
+            "tab_name": {
+              "text": "Our Vision",
+              "lang_params": []
+            },
+            "tab_content": {
+              "text": "<p>Welcome to Industrie, a leading industry innovator with a rich history of excellence with a passion make also for precision we have been empowering industries and driving progress for.</p>\n<br>\n<ul>\n<li>Quality Control System</li>\n<li>Building Quality Industrial</li>\n<li>Quality Control System</li>\n</ul>",
+              "lang_params": []
+            },
+            "button_label": {
+              "text": "Explore More",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            }
+          }
+        }
+      },
+      "block_order": [
+        "tab_yoGS36",
+        "tab_Q0KnGc",
+        "tab_JCE7tK"
+      ],
+      "settings": {
+        "cardID": "image-with-text-tab-1DgtRtxn2F",
+        "visibility": true,
+        "heading": {
+          "text": "",
+          "lang_params": []
+        },
+        "heading_size": "h2",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "container": "container-fluid",
+        "color_scheme": null,
+        "item_gap": 100,
+        "item_gap_mobile": 30,
+        "layout": "right",
+        "image_column_size": "6",
+        "image_overlap": true,
+        "show_image_reverse": true,
+        "hover_effect": false,
+        "image_animation": "none",
+        "image": {
+          "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/multipage/about/about-thumb-14.webp",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": 550,
+          "height": 589,
+          "ratio": "0.93",
+          "type": ""
+        },
+        "link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "image_2": {
+          "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/multipage/about/about-thumb-15.webp",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": 237,
+          "height": 238,
+          "ratio": "1.00",
+          "type": ""
+        },
+        "link_2": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "second_image_offset_top": 62,
+        "title": {
+          "text": "We have working for <span style=\"color:rgb(var(--color-button));\">25</span>years around the worldwide",
+          "lang_params": []
+        },
+        "sub_title": {
+          "text": "<span style=\"color:rgb(var(--color-button));\">Welcome to industrie</span>",
+          "lang_params": []
+        },
+        "text": {
+          "text": "Welcome to Industrie, a leading industry innovator with a rich history of excellence.\n\n",
+          "lang_params": []
+        },
+        "text_size": "medium",
+        "content_alignment": "left",
+        "button_style": "f-button--primary",
+        "button_size": "f-button--large",
+        "padding_top": 80,
+        "padding_bottom": 100,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ".f-image-with-text--right.f-image-with-text--layer .f-image-with-text__image-first{\npadding-left:14px;\n}\n\n.f-image-with-text__inner .f-tabs .tab-panel ul li::before {\n    content: \"\";\n    position: absolute;\n    left: 0;\n    top: 1px;\n    width: 22px;\n    height: 22px;\n    border-radius: 50%;\n    background-color:rgb(var(--color-button));\n    background-image: url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none'%3E%3Cpath d='M3.5 8.5L6.8 11.8L12.5 5' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E\");\n    background-repeat: no-repeat;\n    background-position: center;\n    background-size: 12px;\n}",
+        "video_url": "https://www.youtube.com/watch?v=ScMzIvxBSi4"
+      },
+      "name": {
+        "text": "图文模块Tab",
+        "lang_params": {
+          "en": "Image with text tab",
+          "tw": "圖文模塊 Tab"
+        }
+      }
+    },
+    "custom-content-f9ijfVmkVd": {
+      "type": "custom-content",
+      "blocks": {
+        "text_1": {
+          "name": {
+            "text": "文本",
+            "lang_params": {
+              "en": "Text",
+              "tw": "文字"
+            }
+          },
+          "type": "text",
+          "settings": {
+            "title": {
+              "text": "We provide our services all <br> over world",
+              "lang_params": []
+            },
+            "subheading": {
+              "text": "<span style=\"color:rgb(var(--color-button));\">What We Do</span>",
+              "lang_params": []
+            },
+            "text": {
+              "text": "",
+              "lang_params": []
+            },
+            "width": "100%",
+            "alignment": "center",
+            "align_text": "center",
+            "text_size": "large",
+            "text_color": "inherit",
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--primary",
+            "button_size": " ",
+            "animations": "inherit"
+          }
+        }
+      },
+      "block_order": [
+        "text_1"
+      ],
+      "settings": {
+        "cardID": "custom-content-f9ijfVmkVd",
+        "visibility": true,
+        "heading": {
+          "text": "",
+          "lang_params": []
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "description": {
+          "text": "",
+          "lang_params": []
+        },
+        "header_alignment": "center",
+        "container": "container-fluid",
+        "color_scheme": null,
+        "content_color_scheme": null,
+        "background_image": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "background_image_mobile": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "enable_parallax": false,
+        "parallax_direction": "vertical",
+        "gap": 30,
+        "gap_mobile": 16,
+        "use_scroll_mobile": false,
+        "padding_top": 20,
+        "padding_bottom": 0,
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "自定义版块",
+        "lang_params": {
+          "en": "Custom content",
+          "tw": "自定義板塊"
+        }
+      }
+    },
+    "collection-tabs-PQKCUzg5R2": {
+      "type": "collection-tabs",
+      "blocks": {
+        "collection_1": {
+          "name": {
+            "text": "专辑",
+            "lang_params": {
+              "en": "Collection",
+              "tw": "專輯"
+            }
+          },
+          "type": "collection",
+          "settings": {
+            "collection": {
+              "section_item_type": "product_collection",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            },
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/multipage/services/services-thumb-27.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 898,
+              "height": 404,
+              "ratio": "2.22",
+              "type": ""
+            },
+            "heading": {
+              "text": "Architecture",
+              "lang_params": []
+            },
+            "heading_size": "h4",
+            "text": {
+              "text": " ",
+              "lang_params": []
+            },
+            "icon": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            }
+          }
+        },
+        "collection_2": {
+          "name": {
+            "text": "专辑",
+            "lang_params": {
+              "en": "Collection",
+              "tw": "專輯"
+            }
+          },
+          "type": "collection",
+          "settings": {
+            "collection": {
+              "section_item_type": "product_collection",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            },
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/multipage/services/services-thumb-28.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 898,
+              "height": 404,
+              "ratio": "2.22",
+              "type": ""
+            },
+            "heading": {
+              "text": "Construction",
+              "lang_params": []
+            },
+            "heading_size": "h4",
+            "text": {
+              "text": " ",
+              "lang_params": []
+            },
+            "icon": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            }
+          }
+        },
+        "collection_3": {
+          "name": {
+            "text": "专辑",
+            "lang_params": {
+              "en": "Collection",
+              "tw": "專輯"
+            }
+          },
+          "type": "collection",
+          "settings": {
+            "collection": {
+              "section_item_type": "product_collection",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            },
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/multipage/services/services-thumb-29.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 898,
+              "height": 404,
+              "ratio": "2.22",
+              "type": ""
+            },
+            "heading": {
+              "text": "Interior design",
+              "lang_params": []
+            },
+            "heading_size": "h4",
+            "text": {
+              "text": " ",
+              "lang_params": []
+            },
+            "icon": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            }
+          }
+        },
+        "collection_qMKOT1": {
+          "name": {
+            "text": "专辑",
+            "lang_params": {
+              "en": "Collection",
+              "tw": "專輯"
+            }
+          },
+          "type": "collection",
+          "settings": {
+            "collection": {
+              "section_item_type": "product_collection",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            },
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/multipage/services/services-thumb-30.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 898,
+              "height": 404,
+              "ratio": "2.22",
+              "type": ""
+            },
+            "heading": {
+              "text": "Consultancy",
+              "lang_params": []
+            },
+            "heading_size": "h4",
+            "text": {
+              "text": " ",
+              "lang_params": []
+            },
+            "icon": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            }
+          }
+        }
+      },
+      "block_order": [
+        "collection_1",
+        "collection_2",
+        "collection_3",
+        "collection_qMKOT1"
+      ],
+      "settings": {
+        "cardID": "collection-tabs-PQKCUzg5R2",
+        "visibility": true,
+        "container": "container-fluid",
+        "color_scheme": null,
+        "header_alignment": "left",
+        "heading": {
+          "text": "",
+          "lang_params": []
+        },
+        "heading_size": "h2",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "description": {
+          "text": "",
+          "lang_params": []
+        },
+        "image_position": "right",
+        "image_ratio": "adapt",
+        "prefix_header": "ordinal_number",
+        "trigger_behavior": "hover",
+        "autoplay": true,
+        "autoplay_duration": 5,
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ".f-collection-tabs .collapsible__item{\npadding-bottom:0}"
+      },
+      "name": {
+        "text": "专辑Tab",
+        "lang_params": {
+          "en": "Collection tabs",
+          "tw": "專輯Tab"
+        }
+      }
+    },
+    "image-with-text-tab-e6xH9RsOHJ": {
+      "type": "image-with-text-tab",
+      "blocks": {
+        "tab_yoGS36": {
+          "name": {
+            "text": "Tab",
+            "lang_params": {
+              "en": "Tab",
+              "tw": "標籤"
+            }
+          },
+          "type": "tab",
+          "settings": {
+            "tab_name": {
+              "text": "Our History",
+              "lang_params": []
+            },
+            "tab_content": {
+              "text": "<p>Welcome to Industrie, a leading industry innovator with a rich history of excellence with a passion make also for precision we have been empowering industries and driving progress for.</p>\n",
+              "lang_params": []
+            },
+            "button_label": {
+              "text": "Explore More",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            }
+          }
+        },
+        "tab_Q0KnGc": {
+          "name": {
+            "text": "Tab",
+            "lang_params": {
+              "en": "Tab",
+              "tw": "標籤"
+            }
+          },
+          "type": "tab",
+          "settings": {
+            "tab_name": {
+              "text": "Our Mission",
+              "lang_params": []
+            },
+            "tab_content": {
+              "text": "<p>Welcome to Industrie, a leading industry innovator with a rich history of excellence with a passion make also for precision we have been empowering industries and driving progress for.</p>\n",
+              "lang_params": []
+            },
+            "button_label": {
+              "text": "Explore More",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            }
+          }
+        },
+        "tab_JCE7tK": {
+          "name": {
+            "text": "Tab",
+            "lang_params": {
+              "en": "Tab",
+              "tw": "標籤"
+            }
+          },
+          "type": "tab",
+          "settings": {
+            "tab_name": {
+              "text": "Our Vision",
+              "lang_params": []
+            },
+            "tab_content": {
+              "text": "<p>Welcome to Industrie, a leading industry innovator with a rich history of excellence with a passion make also for precision we have been empowering industries and driving progress for.</p>\n",
+              "lang_params": []
+            },
+            "button_label": {
+              "text": "Explore More",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            }
+          }
+        }
+      },
+      "block_order": [
+        "tab_yoGS36",
+        "tab_Q0KnGc",
+        "tab_JCE7tK"
+      ],
+      "settings": {
+        "cardID": "image-with-text-tab-e6xH9RsOHJ",
+        "visibility": true,
+        "heading": {
+          "text": "",
+          "lang_params": []
+        },
+        "heading_size": "h2",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "container": "container-fluid",
+        "color_scheme": "badge-hot",
+        "item_gap": 100,
+        "item_gap_mobile": 30,
+        "layout": "right",
+        "image_column_size": "6",
+        "image_overlap": true,
+        "show_image_reverse": true,
+        "hover_effect": false,
+        "image_animation": "none",
+        "image": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "image_2": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "link_2": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "second_image_offset_top": 62,
+        "title": {
+          "text": "Solution that inspire progress",
+          "lang_params": []
+        },
+        "sub_title": {
+          "text": "Why Choose Us",
+          "lang_params": []
+        },
+        "text": {
+          "text": "Welcome to Industrie, a leading industry innovator with a rich history of excellence.\n\n",
+          "lang_params": []
+        },
+        "text_size": "medium",
+        "content_alignment": "left",
+        "button_style": "f-button--primary",
+        "button_size": "f-button--large",
+        "padding_top": 80,
+        "padding_bottom": 80,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ".f-image-with-text__image{\ndisplay:none;\n}\n.f-image-with-text__content{\nwidth:55%;\n}\n@media(max-width:1200px){\n.f-image-with-text__content{\nwidth:70%\n}\n}\n@media(max-width:769px){\n.f-image-with-text__content{\nwidth:100%\n}\n}\n\n.f-image-with-text--right.f-image-with-text--layer .f-image-with-text__image-first{\npadding-left:14px;\n}\n\n.f-image-with-text__inner .f-tabs .tab-panel ul li::before {\n    content: \"\";\n    position: absolute;\n    left: 0;\n    top: 1px;\n    width: 22px;\n    height: 22px;\n    border-radius: 50%;\n    background-color:rgb(var(--color-button));\n    background-image: url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none'%3E%3Cpath d='M3.5 8.5L6.8 11.8L12.5 5' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E\");\n    background-repeat: no-repeat;\n    background-position: center;\n    background-size: 12px;\n}\n\n.f-section{\n\n   background-size: cover ;\n    background-image: url(\"__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/multipage/bg/why-choose-bg-02.webp\");\n    background-repeat: no-repeat;\n    background-position: right bottom;\n}\n\n.f-tabs .tab-labels label{\ncolor:#616161;\n}\n",
+        "video_url": ""
+      },
+      "name": {
+        "text": "图文模块Tab",
+        "lang_params": {
+          "en": "Image with text tab",
+          "tw": "圖文模塊 Tab"
+        }
+      }
+    },
+    "hover-image-slider-pTS6d5T02z": {
+      "type": "hover-image-slider",
+      "blocks": {
+        "slide_1": {
+          "name": {
+            "text": "轮播项",
+            "lang_params": {
+              "en": "Slide",
+              "tw": "輪播項"
+            }
+          },
+          "type": "slide",
+          "settings": {
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/multipage/portfolio/portfolio-thumb-32.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 768,
+              "height": 884,
+              "ratio": "0.87",
+              "type": ""
+            },
+            "text_size": "medium",
+            "title": {
+              "text": "Food Factory",
+              "lang_params": []
+            },
+            "content": {
+              "text": "Construction",
+              "lang_params": []
+            },
+            "button_label": {
+              "text": "Read Details",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            }
+          }
+        },
+        "slide_2": {
+          "name": {
+            "text": "轮播项",
+            "lang_params": {
+              "en": "Slide",
+              "tw": "輪播項"
+            }
+          },
+          "type": "slide",
+          "settings": {
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/multipage/portfolio/portfolio-thumb-33.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 768,
+              "height": 884,
+              "ratio": "0.87",
+              "type": ""
+            },
+            "text_size": "medium",
+            "title": {
+              "text": "Food Factory",
+              "lang_params": []
+            },
+            "content": {
+              "text": "Construction",
+              "lang_params": []
+            },
+            "button_label": {
+              "text": "Read Details",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            }
+          }
+        },
+        "slide_3": {
+          "name": {
+            "text": "轮播项",
+            "lang_params": {
+              "en": "Slide",
+              "tw": "輪播項"
+            }
+          },
+          "type": "slide",
+          "settings": {
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/multipage/portfolio/portfolio-thumb-34.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 768,
+              "height": 884,
+              "ratio": "0.87",
+              "type": ""
+            },
+            "text_size": "medium",
+            "title": {
+              "text": "Food Factory",
+              "lang_params": []
+            },
+            "content": {
+              "text": "Construction",
+              "lang_params": []
+            },
+            "button_label": {
+              "text": "Read Details",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            }
+          }
+        },
+        "slide_4": {
+          "name": {
+            "text": "轮播项",
+            "lang_params": {
+              "en": "Slide",
+              "tw": "輪播項"
+            }
+          },
+          "type": "slide",
+          "settings": {
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/multipage/portfolio/portfolio-thumb-33.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 768,
+              "height": 884,
+              "ratio": "0.87",
+              "type": ""
+            },
+            "text_size": "medium",
+            "title": {
+              "text": "Food Factory",
+              "lang_params": []
+            },
+            "content": {
+              "text": "Construction",
+              "lang_params": []
+            },
+            "button_label": {
+              "text": "Read Details",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            }
+          }
+        }
+      },
+      "block_order": [
+        "slide_1",
+        "slide_2",
+        "slide_3",
+        "slide_4"
+      ],
+      "settings": {
+        "cardID": "hover-image-slider-pTS6d5T02z",
+        "visibility": true,
+        "color_scheme": null,
+        "container": "container-fluid",
+        "subheading": {
+          "text": "<span style=\"color:rgb(var(--color-button));\">RECENT WORK</span>",
+          "lang_params": []
+        },
+        "heading": {
+          "text": "Explore Large-Scale Projects",
+          "lang_params": []
+        },
+        "heading_link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "text_size": "medium",
+        "item_per_row": 3,
+        "autoplay": true,
+        "autoplay_speed": 3,
+        "show_arrows": true,
+        "padding_top": 80,
+        "padding_bottom": 50,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": null
+      },
+      "name": {
+        "text": "悬停图文轮播",
+        "lang_params": {
+          "en": "Hover Image Slider",
+          "tw": "懸停圖文輪播"
+        }
+      }
+    },
+    "about-counter-cdDWcS1e3T": {
+      "type": "about-counter",
+      "blocks": {
+        "counter_1": {
+          "name": {
+            "text": "统计项",
+            "lang_params": {
+              "en": "Counter Item",
+              "tw": "統計項"
+            }
+          },
+          "type": "counter",
+          "settings": {
+            "number": "50",
+            "suffix": "+",
+            "title": {
+              "text": "Drilling Fields",
+              "lang_params": []
+            }
+          }
+        },
+        "counter_2": {
+          "name": {
+            "text": "统计项",
+            "lang_params": {
+              "en": "Counter Item",
+              "tw": "統計項"
+            }
+          },
+          "type": "counter",
+          "settings": {
+            "number": "49",
+            "suffix": "%",
+            "title": {
+              "text": "Crane Equipment",
+              "lang_params": []
+            }
+          }
+        },
+        "counter_3": {
+          "name": {
+            "text": "统计项",
+            "lang_params": {
+              "en": "Counter Item",
+              "tw": "統計項"
+            }
+          },
+          "type": "counter",
+          "settings": {
+            "number": "20",
+            "suffix": "m",
+            "title": {
+              "text": "Metal Factory",
+              "lang_params": []
+            }
+          }
+        },
+        "counter_o1f4Il": {
+          "name": {
+            "text": "统计项",
+            "lang_params": {
+              "en": "Counter Item",
+              "tw": "統計項"
+            }
+          },
+          "type": "counter",
+          "settings": {
+            "number": "25",
+            "suffix": "K",
+            "title": {
+              "text": "Drilling Fields",
+              "lang_params": []
+            }
+          }
+        }
+      },
+      "block_order": [
+        "counter_1",
+        "counter_2",
+        "counter_3",
+        "counter_o1f4Il"
+      ],
+      "settings": {
+        "cardID": "about-counter-cdDWcS1e3T",
+        "visibility": true,
+        "color_scheme": null,
+        "container": "container-fluid",
+        "section_title": {
+          "text": "",
+          "lang_params": []
+        },
+        "section_description": {
+          "text": "",
+          "lang_params": []
+        },
+        "item_per_row": 4,
+        "item_gap": 30,
+        "padding_top": 20,
+        "padding_bottom": 80,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ".f-about-content>div{\nwidth:100%;\n\n}\n.f-counter-number{\n    font-size: 115px;\n    position: relative;\n    -webkit-text-fill-color: transparent;\n    color: transparent;\n    -webkit-text-stroke-width: 2px;\n    stroke-width: 2px;\n    -webkit-text-stroke-color: rgba(31, 31, 31, 0.6);\n    stroke: rgba(31, 31, 31, 0.6);\n    font-weight: 500;\n    line-height: 0.8;\n    padding-bottom: 25px;\n    margin-bottom: 20px;\n    border-bottom: 1px solid rgba(31, 31, 31, 0.16);\n}"
+      },
+      "name": {
+        "text": "关于我们统计",
+        "lang_params": {
+          "en": "About Counter",
+          "tw": "關於我們統計"
+        }
+      }
+    },
+    "accordion-reviews-af9UXU9lgZ": {
+      "type": "accordion-reviews",
+      "blocks": {
+        "accordion_1": {
+          "name": {
+            "text": "折叠Tab",
+            "lang_params": {
+              "en": "Collapsible tab",
+              "tw": "摺疊Tab"
+            }
+          },
+          "type": "accordion",
+          "settings": {
+            "title": {
+              "text": "Why is sand important for industry?",
+              "lang_params": []
+            },
+            "content": {
+              "text": "<p>Randomised words which don't look even slightly believable. If you are going to use a passage of Lorem Ipsum, you need to be sure there isn't anything.</p>",
+              "lang_params": []
+            }
+          }
+        },
+        "accordion_2": {
+          "name": {
+            "text": "折叠Tab",
+            "lang_params": {
+              "en": "Collapsible tab",
+              "tw": "摺疊Tab"
+            }
+          },
+          "type": "accordion",
+          "settings": {
+            "title": {
+              "text": "Why is sand important for industry?",
+              "lang_params": []
+            },
+            "content": {
+              "text": "<p>Randomised words which don't look even slightly believable. If you are going to use a passage of Lorem Ipsum, you need to be sure there isn't anything.</p>",
+              "lang_params": []
+            }
+          }
+        },
+        "accordion_3": {
+          "name": {
+            "text": "折叠Tab",
+            "lang_params": {
+              "en": "Collapsible tab",
+              "tw": "摺疊Tab"
+            }
+          },
+          "type": "accordion",
+          "settings": {
+            "title": {
+              "text": "Why is sand important for industry?",
+              "lang_params": []
+            },
+            "content": {
+              "text": "<p>Randomised words which don't look even slightly believable. If you are going to use a passage of Lorem Ipsum, you need to be sure there isn't anything.</p>",
+              "lang_params": []
+            }
+          }
+        },
+        "accordion_4": {
+          "name": {
+            "text": "折叠Tab",
+            "lang_params": {
+              "en": "Collapsible tab",
+              "tw": "摺疊Tab"
+            }
+          },
+          "type": "accordion",
+          "settings": {
+            "title": {
+              "text": "Why is sand important for industry?",
+              "lang_params": []
+            },
+            "content": {
+              "text": "<p>Randomised words which don't look even slightly believable. If you are going to use a passage of Lorem Ipsum, you need to be sure there isn't anything.</p>",
+              "lang_params": []
+            }
+          }
+        },
+        "review_5": {
+          "name": {
+            "text": "客户评价",
+            "lang_params": {
+              "en": "Customer review",
+              "tw": "客戶評價"
+            }
+          },
+          "type": "review",
+          "settings": {
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/multipage/user/user-thumb-02.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 300,
+              "height": 300,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "title": {
+              "text": "Best Company",
+              "lang_params": []
+            },
+            "description": {
+              "text": "<p>Podcasting operational change management inside of workflows to establish a framework. Taking seamless key performance indicators.</p>",
+              "lang_params": []
+            },
+            "company": {
+              "text": "Tom Hanks",
+              "lang_params": []
+            },
+            "position": {
+              "text": "Customer",
+              "lang_params": []
+            }
+          }
+        },
+        "review_6": {
+          "name": {
+            "text": "客户评价",
+            "lang_params": {
+              "en": "Customer review",
+              "tw": "客戶評價"
+            }
+          },
+          "type": "review",
+          "settings": {
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/multipage/user/user-thumb-01.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 300,
+              "height": 300,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "title": {
+              "text": "Best Company",
+              "lang_params": []
+            },
+            "description": {
+              "text": "<p>Podcasting operational change management inside of workflows to establish a framework. Taking seamless key performance indicators.</p>",
+              "lang_params": []
+            },
+            "company": {
+              "text": "Tom Hanks",
+              "lang_params": []
+            },
+            "position": {
+              "text": "Customer",
+              "lang_params": []
+            }
+          }
+        }
+      },
+      "block_order": [
+        "accordion_1",
+        "accordion_2",
+        "accordion_3",
+        "accordion_4",
+        "review_5",
+        "review_6"
+      ],
+      "settings": {
+        "cardID": "accordion-reviews-af9UXU9lgZ",
+        "visibility": true,
+        "container": "container-fluid",
+        "color_scheme": "footer",
+        "tab_subheading": {
+          "text": "FAQ'S",
+          "lang_params": []
+        },
+        "tab_heading": {
+          "text": "General Questions",
+          "lang_params": []
+        },
+        "tab_description": {
+          "text": "Find answers to common questions about our products and services.",
+          "lang_params": []
+        },
+        "review_subheading": {
+          "text": "REVIEWS",
+          "lang_params": []
+        },
+        "review_heading": {
+          "text": "Customer Feedback",
+          "lang_params": []
+        },
+        "review_description": {
+          "text": "See what our clients say about working with us.",
+          "lang_params": []
+        },
+        "padding_top": 80,
+        "padding_bottom": 80,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "折叠Tab客户评价",
+        "lang_params": {
+          "en": "Accordion & Reviews",
+          "tw": "摺疊Tab客戶評價"
+        }
+      }
+    },
+    "services-style-P6aZV6x5ga": {
+      "type": "services-style",
+      "blocks": {
+        "image_with_text_1": {
+          "name": {
+            "text": "图文",
+            "lang_params": {
+              "en": "Image with text",
+              "tw": "圖文"
+            }
+          },
+          "type": "image_with_text",
+          "settings": {
+            "color_scheme": "footer",
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/multipage/blog/blog-thumb-19.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 500,
+              "height": 500,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "title": {
+              "text": "Interactive technologies in factories and plants",
+              "lang_params": []
+            },
+            "sub_title": {
+              "text": "",
+              "lang_params": []
+            },
+            "text": {
+              "text": "By Nayeem\nFeb 8, 2024",
+              "lang_params": []
+            },
+            "text_size": "medium",
+            "text_alignment": "left",
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            }
+          }
+        },
+        "image_with_text_2": {
+          "name": {
+            "text": "图文",
+            "lang_params": {
+              "en": "Image with text",
+              "tw": "圖文"
+            }
+          },
+          "type": "image_with_text",
+          "settings": {
+            "color_scheme": "footer",
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/multipage/blog/blog-thumb-20.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 500,
+              "height": 500,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "title": {
+              "text": "Construction of a new high tech plant in Washington",
+              "lang_params": []
+            },
+            "sub_title": {
+              "text": "",
+              "lang_params": []
+            },
+            "text": {
+              "text": "By Nayeem Feb 8, 2024",
+              "lang_params": []
+            },
+            "text_size": "medium",
+            "text_alignment": "left",
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            }
+          }
+        },
+        "image_with_text_4": {
+          "name": {
+            "text": "图文",
+            "lang_params": {
+              "en": "Image with text",
+              "tw": "圖文"
+            }
+          },
+          "type": "image_with_text",
+          "settings": {
+            "color_scheme": "footer",
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/multipage/blog/blog-thumb-21.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 500,
+              "height": 500,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "title": {
+              "text": "Building resilient supply for industries and factorie",
+              "lang_params": []
+            },
+            "sub_title": {
+              "text": "",
+              "lang_params": []
+            },
+            "text": {
+              "text": "By Nayeem\nFeb 8, 2024",
+              "lang_params": []
+            },
+            "text_size": "medium",
+            "text_alignment": "left",
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            }
+          }
+        }
+      },
+      "block_order": [
+        "image_with_text_1",
+        "image_with_text_2",
+        "image_with_text_4"
+      ],
+      "settings": {
+        "cardID": "services-style-P6aZV6x5ga",
+        "visibility": true,
+        "heading": {
+          "text": "Discover the future of factories <br> and <span style=\"color:rgb(var(--color-button));\"> industries </span>",
+          "lang_params": []
+        },
+        "heading_size": "h2",
+        "subheading": {
+          "text": "<span style=\"color:rgb(var(--color-button));\">News & Blog</span>",
+          "lang_params": []
+        },
+        "header_alignment": "center",
+        "layout": "standard",
+        "description": {
+          "text": "",
+          "lang_params": []
+        },
+        "header_link_text": {
+          "text": "",
+          "lang_params": []
+        },
+        "header_link_url": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "container": "container-fluid",
+        "color_scheme": "default",
+        "enable_sorting": false,
+        "card_layout": "layout_1",
+        "pcard_image_ratio": "original",
+        "image_max_width": "",
+        "item_per_row": 3,
+        "column_gap": 30,
+        "row_gap": 30,
+        "row_gap_mobile": 16,
+        "enable_slider": false,
+        "show_pagination": false,
+        "show_navigation": true,
+        "autorotate": true,
+        "autorotate_speed": 5,
+        "padding_top": 100,
+        "padding_bottom": 50,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "服务风格轮播",
+        "lang_params": {
+          "en": "Services Style Slider",
+          "tw": "服務風格轮播"
+        }
+      }
+    },
+    "brand-list-ttg5FCrETc": {
+      "type": "brand-list",
+      "blocks": {
+        "image_1": {
+          "name": {
+            "text": "图片",
+            "lang_params": {
+              "en": "Image",
+              "tw": "圖片"
+            }
+          },
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/multipage/brand/brand-thumb-44.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 181,
+              "height": 97,
+              "ratio": "1.87",
+              "type": ""
+            },
+            "image_by_url": null,
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "max_width": "95px"
+          }
+        },
+        "image_2": {
+          "name": {
+            "text": "图片",
+            "lang_params": {
+              "en": "Image",
+              "tw": "圖片"
+            }
+          },
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/multipage/brand/brand-thumb-46.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 231,
+              "height": 92,
+              "ratio": "2.51",
+              "type": ""
+            },
+            "image_by_url": null,
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "max_width": "110px"
+          }
+        },
+        "image_3": {
+          "name": {
+            "text": "图片",
+            "lang_params": {
+              "en": "Image",
+              "tw": "圖片"
+            }
+          },
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/multipage/brand/brand-thumb-43.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 150,
+              "height": 111,
+              "ratio": "1.35",
+              "type": ""
+            },
+            "image_by_url": null,
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "max_width": "90px"
+          }
+        },
+        "image_4": {
+          "name": {
+            "text": "图片",
+            "lang_params": {
+              "en": "Image",
+              "tw": "圖片"
+            }
+          },
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/multipage/brand/brand-thumb-41.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 150,
+              "height": 106,
+              "ratio": "1.42",
+              "type": ""
+            },
+            "image_by_url": null,
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "max_width": "90px"
+          }
+        },
+        "image_ctyeZT": {
+          "name": {
+            "text": "图片",
+            "lang_params": {
+              "en": "Image",
+              "tw": "圖片"
+            }
+          },
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/multipage/brand/brand-thumb-42.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 120,
+              "height": 117,
+              "ratio": "1.03",
+              "type": ""
+            },
+            "image_by_url": null,
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "max_width": "90px"
+          }
+        },
+        "image_6X0Qqr": {
+          "name": {
+            "text": "图片",
+            "lang_params": {
+              "en": "Image",
+              "tw": "圖片"
+            }
+          },
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/multipage/brand/brand-thumb-45.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 150,
+              "height": 150,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "image_by_url": null,
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "max_width": "90px"
+          }
+        }
+      },
+      "block_order": [
+        "image_1",
+        "image_2",
+        "image_3",
+        "image_4",
+        "image_ctyeZT",
+        "image_6X0Qqr"
+      ],
+      "settings": {
+        "cardID": "brand-list-ttg5FCrETc",
+        "visibility": true,
+        "heading": {
+          "text": "",
+          "lang_params": []
+        },
+        "heading_size": "h2",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "description": {
+          "text": "",
+          "lang_params": []
+        },
+        "header_alignment": "center",
+        "container": "container-fluid",
+        "color_scheme": "footer",
+        "item_per_row": 6,
+        "column_gap": 30,
+        "row_gap": 30,
+        "column_gap_mobile": 10,
+        "row_gap_mobile": 10,
+        "enable_slider": true,
+        "slides_center": false,
+        "show_nav": false,
+        "show_pagination": false,
+        "autorotate": true,
+        "autorotate_speed": 3,
+        "padding_top": 80,
+        "padding_bottom": 80,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ".f-image img{\nobject-fit: contain;\n}\n.f-brands-list__logo{\n aspect-ratio: 1 / 1;\nbackground:#F5F5F5;\n   \n}\n.f-section{\n\n   background-size: cover ;\n    background-image: url(\"__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/multipage/bg/brand-bg-03.webp\");\n    background-repeat: no-repeat;\n    background-position: right bottom;\n}\n\n",
+        "item_per_row_mobile": 2
+      },
+      "name": {
+        "text": "品牌列表",
+        "lang_params": {
+          "en": "Brands list",
+          "tw": "品牌列表"
+        }
+      }
+    },
+    "custom-content-gZ8ugNcZsT": {
+      "type": "custom-content",
+      "blocks": {
+        "newsletter_3ryqCf": {
+          "name": {
+            "text": "新闻订阅表单",
+            "lang_params": {
+              "en": "Newsletter form",
+              "tw": "新聞訂閱表單"
+            }
+          },
+          "type": "newsletter",
+          "settings": {
+            "heading": {
+              "text": "Sign up to get the latest updates!",
+              "lang_params": []
+            },
+            "text_size": "h3",
+            "description": {
+              "text": "",
+              "lang_params": []
+            },
+            "form_design": "1",
+            "placeholder": {
+              "text": "Enter Your Email",
+              "lang_params": []
+            },
+            "submit_button": {
+              "text": "Subscribe",
+              "lang_params": []
+            },
+            "alignment": "center",
+            "align_text": "left",
+            "width": "66%",
+            "animations": "inherit"
+          }
+        },
+        "image_JNRLHp": {
+          "name": {
+            "text": "图片",
+            "lang_params": {
+              "en": "Image",
+              "tw": "圖片"
+            }
+          },
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/multipage/cta/cta-thumb-02.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 1050,
+              "height": 700,
+              "ratio": "1.50",
+              "type": ""
+            },
+            "mb_background": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "width": "33%",
+            "alignment": "center",
+            "animations": "inherit",
+            "block_custom_class": null
+          }
+        }
+      },
+      "block_order": [
+        "image_JNRLHp",
+        "newsletter_3ryqCf"
+      ],
+      "settings": {
+        "cardID": "custom-content-gZ8ugNcZsT",
+        "visibility": true,
+        "heading": {
+          "text": "",
+          "lang_params": []
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "description": {
+          "text": "",
+          "lang_params": []
+        },
+        "header_alignment": "center",
+        "container": "container-fluid",
+        "color_scheme": "scheme-kPxFk27qtn6l",
+        "content_color_scheme": "badge-hot",
+        "background_image": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "background_image_mobile": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "enable_parallax": false,
+        "parallax_direction": "vertical",
+        "gap": 30,
+        "gap_mobile": 16,
+        "use_scroll_mobile": false,
+        "padding_top": 65,
+        "padding_bottom": 65,
+        "custom_class": null,
+        "custom_css": ".f-section {\n  background: linear-gradient(to bottom, #ffffff 50%, #0C0C18 50%);\n}\n.f-custom-content__wrapper .f-newsletter-form__input-wrapper{\n    background: #FFFFFF;\n    height: 70px;\nborder-radius:50px;\n    color: var(--rs-white);\n    width: 100%;\n}\n.f-custom-content__wrapper  .f-newsletter-form__input::placeholder{\ncolor:#616161;\n}\n.f-custom-content__wrapper  .f-newsletter-form__input{\n  width: 100%;\nbackground-color: transparent;\nborder:none;\npadding-left:20px;\n}\n\n.f-custom-content__wrapper .f-newsletter-form__button--text{\n    position: absolute;\n    inset-inline-end: 7px;\n    top: 5px;\n    height: 60px;\n    background-color: #142340;\nborder-radius:50px;\n    border-color: rgb(var(--color-button));\n    color: rgb(var(--color-button-text));\n}\n\n.f-custom-content__wrapper  .f-custom-content__block-newsletter{\npadding-left:0;\n}\n\n.f-custom-content__wrapper img{\nmax-width:340px;\n}\n.f-custom-content__block-newsletter .newsletter-form__form{\nmargin-top:0;\n}\n.f-custom-content__boxed{\nbackground-position: center center;\n    background-repeat: no-repeat;\n    background-size: 100% 100%;\n  padding:20px 15px 0 50px;\nbackground-image: url(\"__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/multipage/bg/cta-bg-07.webp\");\n    background-color: rgba(255, 255, 255, 0);\n}\n@media (max-width:769px){\n.f-custom-content__boxed{\npadding-left:31px;\n}\npicture{\ndisplay:none;\n\n}\n.f-custom-content__boxed{\npadding-top:15px;\npadding-bottom:30px;\n}\n.f-custom-content__block{\nmargin-top:0;\npadding-top:0;\n}\n}\n"
+      },
+      "name": {
+        "text": "自定义版块",
+        "lang_params": {
+          "en": "Custom content",
+          "tw": "自定義板塊"
+        }
+      }
+    }
+  },
+  "order": [
+    "slider-video-Ao7uIMgx89",
+    "custom-content-XvOC4AZ0PF",
+    "icon-box-Q6nKvZ0E70",
+    "image-with-text-tab-1DgtRtxn2F",
+    "custom-content-f9ijfVmkVd",
+    "collection-tabs-PQKCUzg5R2",
+    "image-with-text-tab-e6xH9RsOHJ",
+    "hover-image-slider-pTS6d5T02z",
+    "about-counter-cdDWcS1e3T",
+    "accordion-reviews-af9UXU9lgZ",
+    "services-style-P6aZV6x5ga",
+    "brand-list-ttg5FCrETc",
+    "custom-content-gZ8ugNcZsT"
+  ]
+}

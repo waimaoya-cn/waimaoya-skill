@@ -1,0 +1,82 @@
+{
+  "module": "currency",
+  "label": "多货币",
+  "apis": [
+    {
+      "id": "get",
+      "label": "多货币-获取配置",
+      "method": "GET",
+      "path": "/api/skill/addons-currency/get-currency",
+      "params": {},
+      "note": "获取店铺已配置货币列表(含汇率/排序/符号位)。返回全部已配置货币（关闭后仍保留）,非全量池。先get再set。⚠get返回enable/list,set要改名为currency_enable/currency_list。",
+      "returns": "{ list:[], shop_base_currency_code, enable, front_show_position }；返回字段: code, message, id, shop_id, name, title, code, symbol, rate, position, rate_updated_at, flag；SaaS额外返回currency_max和currency_used（integer，含默认）；私有部署不返回",
+      "params_query": {}
+    },
+    {
+      "id": "set",
+      "label": "多货币-保存配置",
+      "method": "POST",
+      "path": "/api/skill/addons-currency/save-currency",
+      "params": {
+        "currency_enable": {
+          "type": "int",
+          "required": true,
+          "note": "多货币开关：`1` 开启，`2` 关闭；1=开启 2=关闭；服务端必填，缺失报错"
+        },
+        "front_show_position": {
+          "type": "int",
+          "required": false,
+          "note": "货币切换下拉条显示位置：`1` 页面顶部，`2` 页面底部，`3` 顶部和底部；1=顶部 2=底部 3=顶部和底部；缺失时服务端保持原值"
+        },
+        "currency_list": {
+          "type": "Array[Object]",
+          "required": true,
+          "note": "货币列表；完整列表，全量覆盖；每项只需 code/rate/position",
+          "items": {
+            "code": {
+              "type": "string",
+              "required": true
+            },
+            "rate": {
+              "type": "number",
+              "required": true
+            },
+            "position": {
+              "type": "int",
+              "required": true
+            }
+          }
+        }
+      },
+      "note": "currency_list全量覆盖。currency_enable/currency_list服务端必填(缺失报错)，front_show_position缺失保持原值。列表项只需code/rate/position。⚠get→set改名:enable→currency_enable、list→currency_list。 SaaS默认货币占额度，关闭插件不释放名额；100407012超额、100407011额度异常，停止写入。见docs/currency/saas-limits.md。",
+      "returns": "[object Object]；返回字段: code, message, data",
+      "params_query": {}
+    },
+    {
+      "id": "all-currencies",
+      "label": "多货币-所有货币列表",
+      "method": "GET",
+      "path": "/api/skill/addons-currency/get-all-currencys",
+      "params": {},
+      "note": "系统全部可用货币池(130+种)。用于添加新货币时选择。与get-currency(仅已配置)不同。",
+      "returns": "{ base_currencys: [{code,title,name,symbol,flag,currency_symbol_pos}], shop_base_currency_code }；返回字段: code, message",
+      "params_query": {}
+    },
+    {
+      "id": "get-rate",
+      "label": "多货币-获取实时货币汇率",
+      "method": "POST",
+      "path": "/api/skill/addons-currency/init-currency-rate",
+      "params": {
+        "currency_codes": {
+          "type": "array",
+          "required": true,
+          "note": "需要查询汇率的货币代码列表，如 `[\"EUR\",\"USD\",\"CNY\"]"
+        }
+      },
+      "note": "传入货币代码列表获取实时汇率。基础货币率=1。",
+      "returns": "{ \"EUR\": 1, \"USD\": 1.14, ... }；返回字段: code, message",
+      "params_query": {}
+    }
+  ]
+}

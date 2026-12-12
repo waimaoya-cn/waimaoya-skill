@@ -1,0 +1,32 @@
+{
+  "module": "prodtwoimage",
+  "label": "商品移入换图",
+  "apis": [
+    {
+      "id": "get",
+      "label": "商品移入换图-获取配置",
+      "method": "GET",
+      "path": "/api/skill/addons-prodtwoimage/get",
+      "params": {},
+      "note": "获取移入换图开关状态。先get再set。",
+      "returns": "{ status: 1/2 }；返回字段: code, message",
+      "params_query": {}
+    },
+    {
+      "id": "set",
+      "label": "商品移入换图-保存配置",
+      "method": "POST",
+      "path": "/api/skill/addons-prodtwoimage/set",
+      "params": {
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "功能开关：`1` 开启，`2` 关闭；1=开启，2=关闭；未提交会被重置为2（关闭）"
+        }
+      },
+      "note": "保存移入换图开关。status未提交会被重置为默认2（关闭，实测确认），必须完整提交。先get再set。",
+      "returns": "[object Object]；返回字段: code, message, data",
+      "params_query": {}
+    }
+  ]
+}

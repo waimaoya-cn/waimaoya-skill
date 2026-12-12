@@ -1,0 +1,2699 @@
+{
+  "schema_version": "1.0",
+  "theme": {
+    "identity": "new_default_theme_b2b",
+    "display_name": "Birox（B2B 新架构模版）",
+    "shop_type": "B2B",
+    "source_theme_id": 1106,
+    "section_list_api": "get-diy-navigation-add-sections",
+    "note": "同 identity 的主题实例可添加卡片集合一致；API 返回的所有卡片均适用于当前店铺。"
+  },
+  "width_modes": {
+    "container-fluid": {
+      "label": "默认",
+      "desc": "使用全局容器流式宽度与偏移，左右留白，适合大多数内容型卡片"
+    },
+    "w-full": {
+      "label": "全宽",
+      "desc": "映射为 container-full 通栏铺满，适合 Hero/大图/促销横幅等视觉冲击卡片"
+    },
+    "container": {
+      "label": "容器盒",
+      "desc": "使用容器盒宽度，内容居中收窄，适合文字/表单/阅读型卡片"
+    }
+  },
+  "cards": [
+    {
+      "type": "about-counter",
+      "name_zh": "关于我们统计",
+      "name_en": "About Counter",
+      "card_type": "static",
+      "category": "",
+      "structure": "数字统计（counter 子块：h3 大数字+说明），常配背景色",
+      "usage": "公司实力数据（成立年数、客户数、出货量）",
+      "position": "About 页/首页品牌区",
+      "blocks": {
+        "count": "3~4",
+        "types": [
+          "counter"
+        ],
+        "note": "数字+标签"
+      },
+      "width_modes": {
+        "default": "container-fluid",
+        "recommend": "container",
+        "note": "container 聚焦"
+      },
+      "seo": "数字文本（10+ 年经验等）增强可信度",
+      "geo": "Organization 实力实体",
+      "combine": {
+        "with": [
+          "services-style",
+          "testimonials"
+        ],
+        "avoid": [
+          "与 brand-list 连续"
+        ],
+        "repeat": "单页 ≤1 次"
+      },
+      "notes": "数据要真实"
+    },
+    {
+      "type": "accordion-reviews",
+      "name_zh": "折叠Tab客户评价",
+      "name_en": "Accordion & Reviews",
+      "card_type": "static",
+      "category": "服务",
+      "structure": "折叠式手风琴（accordion 子块）+ 客户评价（review 子块）组合，区块标题/描述可配置",
+      "usage": "FAQ 折叠 + 客户评价聚合，B2B 信任背书与服务说明",
+      "position": "首页信任/服务区（中后段）",
+      "blocks": {
+        "count": "4~6",
+        "types": [
+          "accordion",
+          "review"
+        ],
+        "note": "accordion 放 FAQ/服务项，review 放评价"
+      },
+      "width_modes": {
+        "default": "container-fluid",
+        "recommend": "container",
+        "note": "container 收窄更聚焦"
+      },
+      "seo": "折叠标题可承载 FAQ 长尾词；评价内容含行业关键词",
+      "geo": "FAQ/评价结构化，AI 可直接引用",
+      "combine": {
+        "with": [
+          "testimonials",
+          "icon-box"
+        ],
+        "avoid": [
+          "多个折叠类卡片"
+        ],
+        "repeat": "单页 ≤2 次"
+      },
+      "notes": "手风琴默认展开第一个；评价需真实数据"
+    },
+    {
+      "type": "aliylbb-recommend-common",
+      "name_zh": "1688商品推荐",
+      "name_en": "1688 Product Slider Recommendations",
+      "card_type": "addon",
+      "category": "插件",
+      "structure": "1688 商品推荐滑动（Swiper 商品卡）",
+      "usage": "1688 供货商品推荐（供应链场景）",
+      "position": "可选",
+      "blocks": {
+        "count": "无 block",
+        "types": [],
+        "note": "数据来自 1688 插件"
+      },
+      "width_modes": {
+        "default": "container-fluid",
+        "recommend": "container-fluid",
+        "note": "默认宽度即可"
+      },
+      "seo": "商品标题/价格文本",
+      "geo": "商品实体",
+      "combine": {
+        "with": [
+          "featured-collection"
+        ],
+        "avoid": [
+          "多插件卡堆叠"
+        ],
+        "repeat": "单页 ≤1 次"
+      },
+      "notes": "插件存在才可用"
+    },
+    {
+      "type": "background-slider",
+      "name_zh": "背景幻灯片",
+      "name_en": "Background Slideshow",
+      "card_type": "static",
+      "category": "图片",
+      "structure": "全宽背景轮播（slider_item 子块：背景图 + 标题/描述/按钮），支持叠加层、左右卡片、视频背景与自动播放",
+      "usage": "首页主视觉/活动大横幅，B2B 工厂实力/主打产品展示",
+      "position": "首页第 1 个 section（Hero 区）",
+      "blocks": {
+        "count": "2~5",
+        "types": [
+          "slider_item"
+        ],
+        "note": "每张 slide 建议独立背景图 + 一个 CTA"
+      },
+      "width_modes": {
+        "default": "w-full",
+        "recommend": "w-full",
+        "note": "全宽背景轮播需 w-full"
+      },
+      "seo": "主标题含核心关键词 + 按钮内链到核心专辑/询盘页",
+      "geo": "结构化 Hero（标题/描述/CTA），AI 可提取站点定位",
+      "combine": {
+        "with": [
+          "featured-collection",
+          "icon-box"
+        ],
+        "avoid": [
+          "连续两个轮播"
+        ],
+        "repeat": "单页 ≤1 次"
+      },
+      "notes": "图片建议 1920×800；开启预加载与 overlay 保证文字对比"
+    },
+    {
+      "type": "banner-with-slider",
+      "name_zh": "带滑块的图像-1",
+      "name_en": "Image with slider 1",
+      "card_type": "static",
+      "category": "",
+      "structure": "左侧 1-4 张固定 banner 图 + 右侧文字滑动卡片（layout-1/layout-2 两种布局）；item_slide 子块含标题与按钮",
+      "usage": "需要同时展示多个 banner 与一段文案的场景，如活动专区、品类入口组合",
+      "position": "首页中段（商品展示区之间）",
+      "blocks": {
+        "count": "3",
+        "types": [
+          "item_slide"
+        ],
+        "note": "每个 slide 建议绑定不同专辑/页面链接"
+      },
+      "width_modes": {
+        "default": "container-fluid",
+        "recommend": "container-fluid",
+        "note": "通栏时左右结构拉伸明显，container 更精致"
+      },
+      "seo": "banner 图与按钮链接均为内链，可集中引导到核心专辑；标题文字补充长尾词",
+      "geo": "组合式信息架构（分类图+说明），AI 可理解栏目间关系",
+      "combine": {
+        "with": [
+          "featured-collection",
+          "collection-list"
+        ],
+        "avoid": [
+          "slider（同为轮播类）"
+        ],
+        "repeat": "单页 ≤1 次"
+      },
+      "notes": "图片建议 3:2 或 4:3；layout 由 settings.layout 决定"
+    },
+    {
+      "type": "blog-posts",
+      "name_zh": "博客文章",
+      "name_en": "Blog posts",
+      "card_type": "dynamic",
+      "category": "博客",
+      "structure": "按博客专辑拉取文章卡片网格（article-card），标题 h3 + 摘要 + 发布日期 + 阅读更多按钮，支持每行文章数与横向滚动",
+      "usage": "行业知识库 / 博客内容聚合展示，配合内容策略输出行业文章（GEO 内容出口）",
+      "position": "首页内容区中后段（品牌内容 / 知识区）",
+      "blocks": {
+        "count": "3~6",
+        "types": [],
+        "note": "文章由博客专辑自动拉取；显示文章数与每行文章数由 limit 控制"
+      },
+      "width_modes": {
+        "default": "container-fluid",
+        "recommend": "container-fluid",
+        "note": "默认宽度即可"
+      },
+      "seo": "文章标题/摘要/日期天然含长尾词，是 SEO 内容出口；博客专辑需真实存在",
+      "geo": "文章实体丰富，AI 可抓取行业知识/FAQ 等结构化信息；建议配标题明确主题",
+      "combine": {
+        "with": [
+          "featured-collection",
+          "rich-text"
+        ],
+        "avoid": [
+          "连续两个博客类卡片"
+        ],
+        "repeat": "单页 ≤2 次"
+      },
+      "notes": "正文生成遵循 site-builder 内容规范（正文 ≥1500 英文词，禁止 H1）"
+    },
+    {
+      "type": "brand-grid-list",
+      "name_zh": "宫格品牌列表",
+      "name_en": "Brand Grid List",
+      "card_type": "static",
+      "category": "图片",
+      "structure": "品牌 Logo 宫格（brand 子块：图片/名称/链接），支持每行列数与网格/列表切换",
+      "usage": "合作品牌 / 认证 / 客户 Logo 墙（信任背书）",
+      "position": "页面中后段（信任区）",
+      "blocks": {
+        "count": "4~12",
+        "types": [
+          "brand"
+        ],
+        "note": "建议 6~8 个，每图配 alt"
+      },
+      "width_modes": {
+        "default": "container-fluid",
+        "recommend": "container-fluid",
+        "note": "默认宽度即可"
+      },
+      "seo": "Logo alt 写品牌词；避免外链权重问题",
+      "geo": "品牌实体关联，增强站点权威性",
+      "combine": {
+        "with": [
+          "brand-list",
+          "testimonials"
+        ],
+        "avoid": [
+          "与 brand-list 连续重复"
+        ],
+        "repeat": "单页 ≤1 次"
+      },
+      "notes": "Logo 建议 400×200 透明背景"
+    },
+    {
+      "type": "brand-list",
+      "name_zh": "品牌列表",
+      "name_en": "Brands list",
+      "card_type": "static",
+      "category": "图片",
+      "structure": "一行品牌 Logo（image 子块），支持网格/Swiper，可配链接",
+      "usage": "合作品牌/认证/媒体 Logo 墙（信任背书）",
+      "position": "页面中后段",
+      "blocks": {
+        "count": "4~10",
+        "types": [
+          "image"
+        ],
+        "note": "建议 6 个左右"
+      },
+      "width_modes": {
+        "default": "container-fluid",
+        "recommend": "container-fluid",
+        "note": "默认宽度即可；6 列密集可用 w-full"
+      },
+      "seo": "Logo 图片 alt 可写品牌词（注意避免外链权重问题）",
+      "geo": "品牌实体关联，增强站点权威性",
+      "combine": {
+        "with": [
+          "testimonials"
+        ],
+        "avoid": [
+          "testimonials 连续"
+        ],
+        "repeat": "单页 ≤1 次"
+      },
+      "notes": "Logo 建议 400x200 透明背景"
+    },
+    {
+      "type": "cascading-collection",
+      "name_zh": "级联专辑",
+      "name_en": "Cascading collection",
+      "card_type": "dynamic",
+      "category": "",
+      "structure": "错落级联布局的专辑展示（瀑布式），每个子块绑定专辑；标题支持 h1/h2/h3",
+      "usage": "设计感强的分类展示（时尚/生活方式行业）",
+      "position": "首页中段",
+      "blocks": {
+        "count": "5",
+        "types": [
+          "collection"
+        ],
+        "note": "5 个左右专辑形成错落节奏"
+      },
+      "width_modes": {
+        "default": "container-fluid",
+        "recommend": "container-fluid",
+        "note": "级联布局需要宽度容纳"
+      },
+      "seo": "专辑标题+链接内链",
+      "geo": "视觉化分类，AI 可理解栏目",
+      "combine": {
+        "with": [
+          "featured-collection"
+        ],
+        "avoid": [
+          "与 collection-list 重复"
+        ],
+        "repeat": "单页 ≤1 次"
+      },
+      "notes": "适合图片质量高的行业"
+    },
+    {
+      "type": "cascading-product",
+      "name_zh": "级联商品",
+      "name_en": "Cascading product",
+      "card_type": "dynamic",
+      "category": "",
+      "structure": "错落级联布局的商品展示（瀑布式），按专辑拉取商品；标题 h1/h2/h3",
+      "usage": "设计感强的商品陈列（时尚/家居）",
+      "position": "首页中段",
+      "blocks": {
+        "count": "无 block",
+        "types": [],
+        "note": "绑定一个专辑，product_to_show 控制数量"
+      },
+      "width_modes": {
+        "default": "container-fluid",
+        "recommend": "container-fluid",
+        "note": "需要宽度容纳级联"
+      },
+      "seo": "商品标题/alt 丰富",
+      "geo": "商品实体集中",
+      "combine": {
+        "with": [
+          "collection-list"
+        ],
+        "avoid": [
+          "cascading-collection 连续"
+        ],
+        "repeat": "单页 ≤1 次"
+      },
+      "notes": "适合商品图统一的行业"
+    },
+    {
+      "type": "collage-tabs",
+      "name_zh": "组合Tab",
+      "name_en": "Collage tabs",
+      "card_type": "static",
+      "category": "",
+      "structure": "Tab 切换的图文组合页（tab 子块：heading h2 + description + button）",
+      "usage": "多主题内容切换（系列介绍/多卖点）",
+      "position": "首页中段",
+      "blocks": {
+        "count": "2~3",
+        "types": [
+          "tab"
+        ],
+        "note": "每个 tab 有导航标题+内容"
+      },
+      "width_modes": {
+        "default": "container-fluid",
+        "recommend": "container-fluid",
+        "note": "默认宽度即可"
+      },
+      "seo": "Tab 标题长尾词",
+      "geo": "主题实体",
+      "combine": {
+        "with": [
+          "featured-collection"
+        ],
+        "avoid": [
+          "collapsible-tabs 连续（Tab 交互重复）"
+        ],
+        "repeat": "单页 ≤1 次"
+      },
+      "notes": "默认 tab 内容要完整"
+    },
+    {
+      "type": "collapsible-tabs",
+      "name_zh": "可折叠Tab",
+      "name_en": "Collapsible tabs",
+      "card_type": "static",
+      "category": "",
+      "structure": "折叠问答（FAQ 型）：item 子块为问题（h3）+答案，支持展开动画与默认展开",
+      "usage": "FAQ 页面/商品常见问题/服务条款",
+      "position": "FAQ 页主体；首页可选做 FAQ 区",
+      "blocks": {
+        "count": "5~10",
+        "types": [
+          "item"
+        ],
+        "note": "问题+答案结构化"
+      },
+      "width_modes": {
+        "default": "container-fluid",
+        "recommend": "container",
+        "note": "container 或 container-narrow 提升阅读"
+      },
+      "seo": "FAQ 问答文本是长尾词与 Featured Snippet 的最佳来源",
+      "geo": "FAQ 结构是 AI 引用核心（Question-Answer 实体）",
+      "combine": {
+        "with": [
+          "rich-text",
+          "contact-form"
+        ],
+        "avoid": [
+          "与 affiliate-questions-card 重复"
+        ],
+        "repeat": "单页 ≤1 次"
+      },
+      "notes": "10 问以上+500 词正文是质量线（site-builder 规范）"
+    },
+    {
+      "type": "collection-image-showcase",
+      "name_zh": "专辑图片展示",
+      "name_en": "Collection image showcase",
+      "card_type": "dynamic",
+      "category": "",
+      "structure": "专辑封面大图展示（3 张一组），点击进入专辑；h2 标题",
+      "usage": "突出专辑视觉封面（3 个主打分类）",
+      "position": "首页中段",
+      "blocks": {
+        "count": "3",
+        "types": [
+          "collection"
+        ],
+        "note": "每块 title 自定义展示名"
+      },
+      "width_modes": {
+        "default": "container-fluid",
+        "recommend": "container-fluid",
+        "note": "大图展示建议 w-full 提升视觉"
+      },
+      "seo": "专辑链接内链+标题关键词",
+      "geo": "分类实体清晰",
+      "combine": {
+        "with": [
+          "featured-collection"
+        ],
+        "avoid": [
+          "collection-showcase 重复"
+        ],
+        "repeat": "单页 ≤1 次"
+      },
+      "notes": "封面图质量直接影响点击率"
+    },
+    {
+      "type": "collection-list",
+      "name_zh": "专辑列表",
+      "name_en": "Collection list",
+      "card_type": "dynamic",
+      "category": "专辑",
+      "structure": "专辑封面网格（3-6 列，方形/圆形可选），每个子块绑定一个专辑并可自定义封面图；支持 Swiper 滑动",
+      "usage": "首页品类导航（Shop by Category），引导用户按分类浏览",
+      "position": "featured-collection 之前或之后",
+      "blocks": {
+        "count": "3~6",
+        "types": [
+          "collection_block"
+        ],
+        "note": "collection 选择器 section_item_type 为 product_collection"
+      },
+      "width_modes": {
+        "default": "container-fluid",
+        "recommend": "container-fluid",
+        "note": "6 列密集导航可用 w-full"
+      },
+      "seo": "专辑标题+链接形成清晰的分类内链结构，利于爬虫理解站点架构",
+      "geo": "分类体系即信息架构，AI 可据此理解商品组织方式",
+      "combine": {
+        "with": [
+          "slider",
+          "featured-collection"
+        ],
+        "avoid": [
+          "两个 collection-list 紧邻"
+        ],
+        "repeat": "单页 ≤2 次（可按品类分组）"
+      },
+      "notes": "3-5 个专辑最佳；可自定义 item_image 封面"
+    },
+    {
+      "type": "collection-showcase",
+      "name_zh": "专辑展示",
+      "name_en": "Collection showcase",
+      "card_type": "dynamic",
+      "category": "",
+      "structure": "混合布局商品展示（网格/Swiper），每个子块绑定专辑并展示专辑内商品",
+      "usage": "以专辑为主线的商品展示（大图+商品混合）",
+      "position": "首页中段",
+      "blocks": {
+        "count": "3",
+        "types": [
+          "collection"
+        ],
+        "note": "绑定 3 个左右专辑"
+      },
+      "width_modes": {
+        "default": "container-fluid",
+        "recommend": "container-fluid",
+        "note": "默认宽度即可"
+      },
+      "seo": "专辑+商品双层内链，SEO 友好",
+      "geo": "商品实体集中展示",
+      "combine": {
+        "with": [
+          "featured-collection"
+        ],
+        "avoid": [
+          "与 collection-image-showcase 重复"
+        ],
+        "repeat": "单页 ≤1 次"
+      },
+      "notes": "enable_slider 自动按商品数切换"
+    },
+    {
+      "type": "collection-tabs",
+      "name_zh": "专辑Tab",
+      "name_en": "Collection tabs",
+      "card_type": "dynamic",
+      "category": "",
+      "structure": "左侧标题+大图、右侧商品 Tab 切换（带序号前缀），每个 tab 绑定一个专辑；支持 hover 切换",
+      "usage": "产品线丰富的综合性商城（多子类目一屏展示）",
+      "position": "首页中段",
+      "blocks": {
+        "count": "3",
+        "types": [
+          "collection"
+        ],
+        "note": "每个 tab 绑定不同专辑"
+      },
+      "width_modes": {
+        "default": "container-fluid",
+        "recommend": "container-fluid",
+        "note": "双栏布局，container 更精致"
+      },
+      "seo": "Tab 标题含分类词，但 Tab 内内容需 JS 交互，注意确保默认 tab 有完整文本",
+      "geo": "清晰的多分类结构便于 AI 理解产品线",
+      "combine": {
+        "with": [
+          "product-tabs",
+          "featured-collection"
+        ],
+        "avoid": [
+          "collection-tabs 与 product-tabs 连续（两个 Tab 交互）"
+        ],
+        "repeat": "单页 ≤1 次"
+      },
+      "notes": "trigger_behavior hover 切换；image_position 控制大图左右"
+    },
+    {
+      "type": "compare-highlight",
+      "name_zh": "对比卡片",
+      "name_en": "Compare Card",
+      "card_type": "static",
+      "category": "",
+      "structure": "两张对比卡片（item 子块：图+h3 标题+描述+按钮，target=_blank）",
+      "usage": "A/B 对比（旧 vs 新、方案对比、材质对比）",
+      "position": "商品/方案说明区",
+      "blocks": {
+        "count": "2",
+        "types": [
+          "item"
+        ],
+        "note": "固定 2 张"
+      },
+      "width_modes": {
+        "default": "container-fluid",
+        "recommend": "container",
+        "note": "container-narrow 也可"
+      },
+      "seo": "对比标题承载对比型长尾词（X vs Y），GEO 价值高",
+      "geo": "对比型内容是 AI 推荐答案高频来源",
+      "combine": {
+        "with": [
+          "specifications",
+          "featured-collection"
+        ],
+        "avoid": [
+          "与规格卡重复"
+        ],
+        "repeat": "单页 ≤1 次"
+      },
+      "notes": "对比维度要真实清晰"
+    },
+    {
+      "type": "contact-form",
+      "name_zh": "Contact表单",
+      "name_en": "Contact form",
+      "card_type": "form",
+      "category": "",
+      "structure": "联系表单（姓名/邮箱/电话/留言），可配左侧信息块（textblock/socialmedia 子块）与地图",
+      "usage": "联系页/询盘入口（B2C 客服、B2B 询盘）",
+      "position": "Contact 页面主体；首页一般不使用",
+      "blocks": {
+        "count": "0~4",
+        "types": [
+          "textblock",
+          "socialmedia"
+        ],
+        "note": "子块为左侧附加信息"
+      },
+      "width_modes": {
+        "default": "container-fluid",
+        "recommend": "container",
+        "note": "container 聚焦表单"
+      },
+      "seo": "页面含邮箱/电话等联系实体（注意脱敏策略）；表单本身无 SEO 文本",
+      "geo": "联系信息实体（LocalBusiness 信号）",
+      "combine": {
+        "with": [
+          "maps",
+          "rich-text"
+        ],
+        "avoid": [
+          "首页堆积表单"
+        ],
+        "repeat": "单页 ≤1 次"
+      },
+      "notes": "show_signup_email 可选"
+    },
+    {
+      "type": "contact-form-2",
+      "name_zh": "Contact表单-2",
+      "name_en": "Contact form-2",
+      "card_type": "form",
+      "category": "",
+      "structure": "联系表单（姓名/电话/邮箱字段可开关）+ 信息栏（textblock/socialmedia 子块：地址/社媒），支持双栏布局",
+      "usage": "B2B 询盘入口（RFQ/Contact），收集销售线索",
+      "position": "首页末尾 / 联系页复用",
+      "blocks": {
+        "count": "1~3",
+        "types": [
+          "textblock",
+          "socialmedia"
+        ],
+        "note": "textblock 放联系信息，socialmedia 放社媒"
+      },
+      "width_modes": {
+        "default": "container-fluid",
+        "recommend": "container",
+        "note": "container 聚焦表单"
+      },
+      "seo": "联系信息结构化；表单页独立 URL 便于收录",
+      "geo": "表单+联系信息让 AI 明确询盘路径",
+      "combine": {
+        "with": [
+          "contact-form",
+          "featured-collection"
+        ],
+        "avoid": [
+          "与 contact-form 重复"
+        ],
+        "repeat": "单页 ≤1 次"
+      },
+      "notes": "建议与 B2B 询盘插件联动"
+    },
+    {
+      "type": "countdown-timer",
+      "name_zh": "倒计时器",
+      "name_en": "Countdown timer",
+      "card_type": "static",
+      "category": "服务",
+      "structure": "倒计时+标题（h2）+按钮，支持背景图与视差；background_in_container 控制背景范围",
+      "usage": "限时促销/节日活动（制造紧迫感）",
+      "position": "Hero 之后或促销专区",
+      "blocks": {
+        "count": "无 block",
+        "types": [],
+        "note": "所有配置在 settings"
+      },
+      "width_modes": {
+        "default": "container-fluid",
+        "recommend": "w-full",
+        "note": "背景图全宽效果佳"
+      },
+      "seo": "促销文案+按钮内链",
+      "geo": "促销实体（价格/时效）",
+      "combine": {
+        "with": [
+          "slider",
+          "featured-collection",
+          "promotion-countdown-timer"
+        ],
+        "avoid": [
+          "两个倒计时卡重复"
+        ],
+        "repeat": "单页 ≤1 次"
+      },
+      "notes": "结束时间要真实有效"
+    },
+    {
+      "type": "custom-code",
+      "name_zh": "自定义CSS代码",
+      "name_en": "Custom css code",
+      "card_type": "css",
+      "category": "高级",
+      "structure": "纯 CSS 代码块（页面级注入）",
+      "usage": "页面级自定义样式（配合装修微调）",
+      "position": "任意位置（代码全局生效）",
+      "blocks": {
+        "count": "无",
+        "types": [],
+        "note": "一般不加子块"
+      },
+      "width_modes": {
+        "default": "不适用",
+        "recommend": "不适用",
+        "note": "CSS 无容器概念"
+      },
+      "seo": "可微调 SEO 相关样式（如标题字号），不新增内容",
+      "geo": "无直接作用",
+      "combine": {
+        "with": [
+          "任意卡片"
+        ],
+        "avoid": [
+          "大量覆盖全局样式"
+        ],
+        "repeat": "单页 ≤1 次"
+      },
+      "notes": "CSS 仅作用于本卡片上下文"
+    },
+    {
+      "type": "custom-content",
+      "name_zh": "自定义版块",
+      "name_en": "Custom content",
+      "card_type": "static",
+      "category": "高级布局",
+      "structure": "万能组装修：子块类型极多（text/html/image/image_card/video/countdown/image_with_text 等），每块可独立宽度与对齐",
+      "usage": "模板卡片无法满足时的自由排版（节日专题、特殊布局、HTML 嵌入）",
+      "position": "任意位置",
+      "blocks": {
+        "count": "2~5",
+        "types": [
+          "html",
+          "image",
+          "image_card",
+          "text",
+          "image_with_text",
+          "video",
+          "countdown"
+        ],
+        "note": "不同 block 的 settings 完全不同"
+      },
+      "width_modes": {
+        "default": "container-fluid",
+        "recommend": "container-fluid",
+        "note": "按需；HTML 块可自行控制宽度"
+      },
+      "seo": "自由 HTML 可嵌入结构化内容/FAQ；注意语义化标签",
+      "geo": "可嵌入 FAQ/知识块/对比表等 AI 友好内容",
+      "combine": {
+        "with": [
+          "rich-text"
+        ],
+        "avoid": [
+          "过度使用导致结构失控"
+        ],
+        "repeat": "单页 ≤2 次"
+      },
+      "notes": "优先用模板卡片，custom-content 兜底"
+    },
+    {
+      "type": "elements-pricing-card",
+      "name_zh": "定价卡片",
+      "name_en": "Pricing Card",
+      "card_type": "static",
+      "category": "",
+      "structure": "价格方案卡片（pricing_item 子块：图+方案名 h3+描述+价格+按钮），一般 3 列",
+      "usage": "套餐/服务/订阅定价展示（B2B 或高客单 B2C）",
+      "position": "服务/方案页",
+      "blocks": {
+        "count": "3",
+        "types": [
+          "pricing_item"
+        ],
+        "note": "3 个方案对比"
+      },
+      "width_modes": {
+        "default": "container-fluid",
+        "recommend": "container",
+        "note": "container 聚焦方案"
+      },
+      "seo": "方案名+价格文本（结构化价格信息）",
+      "geo": "Offer/Price 实体",
+      "combine": {
+        "with": [
+          "compare-highlight",
+          "contact-form"
+        ],
+        "avoid": [
+          "首页使用（除非纯服务站）"
+        ],
+        "repeat": "单页 ≤1 次"
+      },
+      "notes": "价格信息要真实"
+    },
+    {
+      "type": "empty-space",
+      "name_zh": "空白区域",
+      "name_en": "Empty space",
+      "card_type": "static",
+      "category": "",
+      "structure": "纯空白间距（高度可调）",
+      "usage": "页面节奏控制（视觉留白）",
+      "position": "任意位置",
+      "blocks": {
+        "count": "无",
+        "types": [],
+        "note": "简单留白"
+      },
+      "width_modes": {
+        "default": "container-fluid",
+        "recommend": "不适用",
+        "note": "无内容无宽度影响"
+      },
+      "seo": "无",
+      "geo": "无",
+      "combine": {
+        "with": [
+          "任意"
+        ],
+        "avoid": [
+          "滥用导致页面过长"
+        ],
+        "repeat": "按需"
+      },
+      "notes": "间距建议用 padding 控制，少用空卡"
+    },
+    {
+      "type": "favorite-product-slider",
+      "name_zh": "推荐商品轮播",
+      "name_en": "Favorite product slider",
+      "card_type": "dynamic",
+      "category": "",
+      "structure": "以单品为数据源的商品媒体轮播（多图展示），突出商品图片与卖点",
+      "usage": "单品深度展示（多角度图轮播）",
+      "position": "首页中段或商品详情页外",
+      "blocks": {
+        "count": "无 block",
+        "types": [],
+        "note": "绑定 featured_product 单品"
+      },
+      "width_modes": {
+        "default": "container-fluid",
+        "recommend": "container",
+        "note": "container 聚焦单品视觉"
+      },
+      "seo": "商品图片 alt 与信息",
+      "geo": "单品实体突出",
+      "combine": {
+        "with": [
+          "image-with-text"
+        ],
+        "avoid": [
+          "featured-product-slider 重复"
+        ],
+        "repeat": "单页 ≤1 次"
+      },
+      "notes": "适合主推爆品"
+    },
+    {
+      "type": "feature-hero",
+      "name_zh": "功能卖点",
+      "name_en": "Feature Hero",
+      "card_type": "static",
+      "category": "图片",
+      "structure": "左侧主图/副图 + 右侧统计数字与功能卖点（feature 子块：图标+数字+标题），支持图片叠加",
+      "usage": "B2B 工厂实力展示（产能/年出货/认证数量等数字背书）",
+      "position": "首页 Hero 后第 2-3 个 section",
+      "blocks": {
+        "count": "2~6",
+        "types": [
+          "feature"
+        ],
+        "note": "每个 feature 配 icon+stat_number+stat_title"
+      },
+      "width_modes": {
+        "default": "container-fluid",
+        "recommend": "container-fluid",
+        "note": "默认宽度即可"
+      },
+      "seo": "数字/卖点词承载行业关键词",
+      "geo": "结构化数字与能力，AI 可提取企业实力",
+      "combine": {
+        "with": [
+          "slider",
+          "about-counter"
+        ],
+        "avoid": [
+          "与 about-counter 数字重复"
+        ],
+        "repeat": "单页 ≤1 次"
+      },
+      "notes": "图片建议 900×900；副图小图叠加"
+    },
+    {
+      "type": "featured-collection",
+      "name_zh": "精选商品系列",
+      "name_en": "Featured collection",
+      "card_type": "dynamic",
+      "category": "专辑",
+      "structure": "按专辑拉取商品网格（2-6 列），支持横向滑动、限时倒计时、按钮；商品卡复用全局商品卡样式",
+      "usage": "首页核心商品展示（热销/新品/主推专辑），全行业通用",
+      "position": "首页第 3-4 个 section（商品选择区）",
+      "blocks": {
+        "count": "无 block，绑定一个 collection",
+        "types": [],
+        "note": "collection 选择器 type 必须是 product_collection_products；container 默认 container-fluid"
+      },
+      "width_modes": {
+        "default": "container-fluid",
+        "recommend": "container-fluid",
+        "note": "w-full 适合 5 列密集展示；container 适合 3 列大图"
+      },
+      "seo": "商品标题/价格/图片 alt 均由商品数据输出，天然富含长尾词；专辑绑定需真实存在",
+      "geo": "商品实体丰富，AI 可抓取品类、属性、价格信息；建议配 heading 明确专辑主题",
+      "combine": {
+        "with": [
+          "icon-box",
+          "collection-list",
+          "image-with-text"
+        ],
+        "avoid": [
+          "两个 featured-collection 紧邻（中间需插入 collection-list/icon-box）"
+        ],
+        "repeat": "单页 ≤3 次（热销/新品/推荐各一）"
+      },
+      "notes": "items_per_row 3=大图高端、4=标准、5=密集；enable_slider 适合移动端"
+    },
+    {
+      "type": "featured-collection-banner",
+      "name_zh": "商品列表横幅",
+      "name_en": "Product list banner",
+      "card_type": "dynamic",
+      "category": "专辑",
+      "structure": "专辑商品网格 + 图片横幅（image_card 子块），图片可叠加文字/按钮，商品卡复用全局样式",
+      "usage": "专辑主推 + 促销横幅组合展示，突出核心专辑与活动入口",
+      "position": "首页商品区（与 featured-collection 相邻增强主推）",
+      "blocks": {
+        "count": "1~2",
+        "types": [
+          "image_card"
+        ],
+        "note": "至少一个 image_card 且绑定真实专辑"
+      },
+      "width_modes": {
+        "default": "container-fluid",
+        "recommend": "container-fluid",
+        "note": "默认宽度即可"
+      },
+      "seo": "专辑标题 + 图片 alt + 内链集中引导核心专辑",
+      "geo": "专辑实体 + 图片横幅，AI 可理解商品主题关系",
+      "combine": {
+        "with": [
+          "featured-collection"
+        ],
+        "avoid": [
+          "与 collection-list 紧邻"
+        ],
+        "repeat": "单页 ≤1 次"
+      },
+      "notes": "图片建议 16:9"
+    },
+    {
+      "type": "featured-product-slider",
+      "name_zh": "特色产品滑块",
+      "name_en": "Featured products slider",
+      "card_type": "dynamic",
+      "category": "产品",
+      "structure": "手动挑选商品做 Swiper 轮播（product 子块），支持多种图片位置布局",
+      "usage": "精选单品/明星产品轮播",
+      "position": "首页中段",
+      "blocks": {
+        "count": "3",
+        "types": [
+          "product"
+        ],
+        "note": "每个子块绑定具体商品"
+      },
+      "width_modes": {
+        "default": "container-fluid",
+        "recommend": "container-fluid",
+        "note": "默认宽度即可"
+      },
+      "seo": "单品链接+商品信息",
+      "geo": "明星单品实体突出",
+      "combine": {
+        "with": [
+          "featured-collection",
+          "collection-list"
+        ],
+        "avoid": [
+          "与 favorite-product-slider 重复"
+        ],
+        "repeat": "单页 ≤1 次"
+      },
+      "notes": "绑定有代表性的热销商品"
+    },
+    {
+      "type": "gallery",
+      "name_zh": "图库图片",
+      "name_en": "Gallery images",
+      "card_type": "static",
+      "category": "图片",
+      "structure": "图片网格（默认 5 列无缝拼接），每张图可独立设链接；h2 标题",
+      "usage": "Instagram 风格生活方式图墙、产品实拍展示",
+      "position": "页面偏后（social proof 区）",
+      "blocks": {
+        "count": "4~8",
+        "types": [
+          "image"
+        ],
+        "note": "每张图可配链接"
+      },
+      "width_modes": {
+        "default": "container-fluid",
+        "recommend": "w-full",
+        "note": "w-full 无缝拼接效果最佳"
+      },
+      "seo": "图片 alt 承载关键词；建议每图配 alt",
+      "geo": "生活方式场景图增强品牌实体认知",
+      "combine": {
+        "with": [
+          "testimonials",
+          "lookbook"
+        ],
+        "avoid": [
+          "与 lookbook 连续（都是图墙）"
+        ],
+        "repeat": "单页 ≤1 次"
+      },
+      "notes": "grid_columns 控制列数"
+    },
+    {
+      "type": "gallery-lightbox",
+      "name_zh": "图片画廊",
+      "name_en": "Image Gallery",
+      "card_type": "static",
+      "category": "图片",
+      "structure": "图片网格 + 点击放大灯箱（gallery_item 子块：图片/标签/链接），支持每行列数与显示上限",
+      "usage": "产品实拍/案例/工厂实景画廊（lightbox 查看大图）",
+      "position": "页面偏后（案例/实力展示区）",
+      "blocks": {
+        "count": "4~12",
+        "types": [
+          "gallery_item"
+        ],
+        "note": "每图可配 tag 与链接"
+      },
+      "width_modes": {
+        "default": "container-fluid",
+        "recommend": "container-fluid",
+        "note": "默认宽度即可"
+      },
+      "seo": "图片 alt 承载关键词；每图配 alt",
+      "geo": "场景图增强品牌实体认知",
+      "combine": {
+        "with": [
+          "portfolio-grid",
+          "gallery"
+        ],
+        "avoid": [
+          "与 gallery 连续（都是图墙）"
+        ],
+        "repeat": "单页 ≤1 次"
+      },
+      "notes": "建议 4:3；display_limit 控制首屏数量"
+    },
+    {
+      "type": "hotspots-image",
+      "name_zh": "热点图片",
+      "name_en": "Hotspots image",
+      "card_type": "static",
+      "category": "产品画册",
+      "structure": "单张大图+多个热点标记（hotspot 子块），点击/悬停展示商品；h2 标题",
+      "usage": "单场景多商品标注（居家场景、办公场景、穿搭场景）",
+      "position": "首页中段",
+      "blocks": {
+        "count": "3",
+        "types": [
+          "hotspot"
+        ],
+        "note": "每个热点含 top/left/m_top/m_left 定位"
+      },
+      "width_modes": {
+        "default": "container-fluid",
+        "recommend": "container-fluid",
+        "note": "默认宽度即可"
+      },
+      "seo": "场景图 alt+热点商品链接",
+      "geo": "场景-商品实体关系，GEO 价值高",
+      "combine": {
+        "with": [
+          "featured-collection"
+        ],
+        "avoid": [
+          "lookbook 连续（同为热点）"
+        ],
+        "repeat": "单页 ≤1 次"
+      },
+      "notes": "图片需高清且场景明确"
+    },
+    {
+      "type": "hover-image-slider",
+      "name_zh": "悬停图文轮播",
+      "name_en": "Hover Image Slider",
+      "card_type": "static",
+      "category": "图片",
+      "structure": "图文卡片轮播（slide 子块：图片+标题+内容+按钮），悬停显示更多内容，支持自动播放与箭头",
+      "usage": "产品/服务分类入口轮播，B2B 分业务线展示",
+      "position": "首页中段（业务线/产品分类区）",
+      "blocks": {
+        "count": "4~8",
+        "types": [
+          "slide"
+        ],
+        "note": "每张 slide 一个业务/产品入口"
+      },
+      "width_modes": {
+        "default": "container-fluid",
+        "recommend": "container-fluid",
+        "note": "默认宽度即可"
+      },
+      "seo": "标题承载业务关键词；图片 alt",
+      "geo": "分类结构清晰，AI 可理解业务线",
+      "combine": {
+        "with": [
+          "service-swiper",
+          "featured-collection"
+        ],
+        "avoid": [
+          "连续两个轮播"
+        ],
+        "repeat": "单页 ≤2 次"
+      },
+      "notes": "item_per_row 3~4；autoplay 建议开启"
+    },
+    {
+      "type": "icon-box",
+      "name_zh": "特色卡片",
+      "name_en": "Featured  card",
+      "card_type": "static",
+      "category": "服务",
+      "structure": "一行图标+标题+描述（iconbox 子块），支持网格或 Swiper 滑动，可自定义 color_scheme 底色",
+      "usage": "品牌核心卖点/信任理由（免运费、安全支付、24/7 支持、轻松退货）；Hero 之后的信任区",
+      "position": "首页第 2 个 section（Hero 之后）",
+      "blocks": {
+        "count": "3~4",
+        "types": [
+          "iconbox"
+        ],
+        "note": "字段是 image（非 icon）、description（非 content）、title（非 heading）"
+      },
+      "width_modes": {
+        "default": "container-fluid",
+        "recommend": "container-fluid",
+        "note": "默认宽度即可；全宽时可用 color_scheme 做通栏底色"
+      },
+      "seo": "短文本卖点支持页面关键词密度；建议每个卖点含行业信任词（secure/shipping/returns）",
+      "geo": "信任信号（支付/物流/售后实体）帮助 AI 评估站点可信度，提升被推荐概率",
+      "combine": {
+        "with": [
+          "slider",
+          "image-with-text-2",
+          "featured-collection"
+        ],
+        "avoid": [
+          "icon-box 连续两个（卖点重复）"
+        ],
+        "repeat": "单页 ≤2 次（可一个讲产品特性、一个讲服务保障）"
+      },
+      "notes": "图标建议 200x200 透明 PNG；卖点之间要差异化"
+    },
+    {
+      "type": "image-and-text-tab",
+      "name_zh": "图文Tab",
+      "name_en": "Image Text tabs",
+      "card_type": "static",
+      "category": "",
+      "structure": "Tab 切换图文内容（与 image-with-text-tab 类似，布局略不同），支持图片 srcset 响应式",
+      "usage": "多主题图文展示",
+      "position": "首页中段",
+      "blocks": {
+        "count": "2",
+        "types": [
+          "tab"
+        ],
+        "note": "每个 tab 含图与文案"
+      },
+      "width_modes": {
+        "default": "container-fluid",
+        "recommend": "container-fluid",
+        "note": "默认宽度即可"
+      },
+      "seo": "Tab 标题+图片 alt",
+      "geo": "主题实体",
+      "combine": {
+        "with": [
+          "collection-list"
+        ],
+        "avoid": [
+          "image-with-text-tab 重复"
+        ],
+        "repeat": "单页 ≤1 次"
+      },
+      "notes": "与 image-with-text-tab 二选一"
+    },
+    {
+      "type": "image-comparison",
+      "name_zh": "之前/之后图像滑块",
+      "name_en": "Before/after image slider",
+      "card_type": "static",
+      "category": "",
+      "structure": "Before/After 对比滑块（两张图片 + 拖动条），支持水平/垂直布局与图片预加载",
+      "usage": "产品效果对比（清洗/修复/升级前后）、材质/尺寸对比场景",
+      "position": "产品详情或首页效果展示区",
+      "blocks": {
+        "count": "2",
+        "types": [
+          "image"
+        ],
+        "note": "两张图片分别为 Before/After"
+      },
+      "width_modes": {
+        "default": "container-fluid",
+        "recommend": "container",
+        "note": "container 收窄更聚焦"
+      },
+      "seo": "图片 alt 描述对比内容，围绕 before/after 关键词",
+      "geo": "对比语义清晰，AI 可理解效果差异",
+      "combine": {
+        "with": [
+          "specifications",
+          "testimonials"
+        ],
+        "avoid": [
+          "与 compare-highlight 重复"
+        ],
+        "repeat": "单页 ≤1 次"
+      },
+      "notes": "图片建议 1500×769"
+    },
+    {
+      "type": "image-overlay-content-1",
+      "name_zh": "图片叠加图文-1",
+      "name_en": "Image Overlay Content-1",
+      "card_type": "static",
+      "category": "图片",
+      "structure": "主图/视频 + 叠加图文（feature 子块：图片+标题+文字），支持进度条与按钮、图片叠加布局",
+      "usage": "产品特性/工艺对比展示（图文叠加高亮）",
+      "position": "首页中段（产品实力区）",
+      "blocks": {
+        "count": "1~4",
+        "types": [
+          "feature"
+        ],
+        "note": "feature 叠加在图片上"
+      },
+      "width_modes": {
+        "default": "container-fluid",
+        "recommend": "container-fluid",
+        "note": "默认宽度即可"
+      },
+      "seo": "叠加标题含关键词；图片 alt",
+      "geo": "图文结构化，AI 可提取卖点",
+      "combine": {
+        "with": [
+          "feature-hero",
+          "image-with-text"
+        ],
+        "avoid": [
+          "与 image-with-text 重复"
+        ],
+        "repeat": "单页 ≤2 次"
+      },
+      "notes": "叠加内容放图片空白区，保证文字对比度"
+    },
+    {
+      "type": "image-with-text",
+      "name_zh": "图文模块",
+      "name_en": "Image with text",
+      "card_type": "static",
+      "category": "图片",
+      "structure": "左图右文/右图左文（layout 控制），image_column_size 控制图片占比（6-8/12），可配双图与链接",
+      "usage": "品牌故事、单品深度展示、功能点说明",
+      "position": "商品展示区之后（第 5-6 个 section）",
+      "blocks": {
+        "count": "无 block",
+        "types": [],
+        "note": "图片与文案都在 section settings"
+      },
+      "width_modes": {
+        "default": "container-fluid",
+        "recommend": "container-fluid",
+        "note": "默认宽度即可；全宽时双栏拉伸"
+      },
+      "seo": "标题+描述承载品牌/品类词；图片 alt 与内链",
+      "geo": "品牌故事与卖点实体（材质/工艺/服务），AI 信任度来源",
+      "combine": {
+        "with": [
+          "featured-collection",
+          "testimonials"
+        ],
+        "avoid": [
+          "两个 image-with-text 紧邻（需错开方向）"
+        ],
+        "repeat": "单页 ≤3 次（故事/卖点/服务各一）"
+      },
+      "notes": "layout right+image_column_size 8 更抢眼"
+    },
+    {
+      "type": "image-with-text-1",
+      "name_zh": "图片卡片",
+      "name_en": "Image cards",
+      "card_type": "static",
+      "category": "图片",
+      "structure": "每行一张图文卡片（item 子块），多卡片横向排列或滑动，每卡含图、标题、链接",
+      "usage": "多卖点/多场景卡片组（材质、工艺、服务）",
+      "position": "首页中段",
+      "blocks": {
+        "count": "1~4",
+        "types": [
+          "item"
+        ],
+        "note": "每卡 image + mobile_image"
+      },
+      "width_modes": {
+        "default": "container-fluid",
+        "recommend": "container-fluid",
+        "note": "默认宽度即可"
+      },
+      "seo": "卡片标题+链接内链",
+      "geo": "卖点实体列表",
+      "combine": {
+        "with": [
+          "icon-box",
+          "featured-collection"
+        ],
+        "avoid": [
+          "与 multiple-image-with-text 重复"
+        ],
+        "repeat": "单页 ≤1 次"
+      },
+      "notes": "图片需统一比例"
+    },
+    {
+      "type": "image-with-text-2",
+      "name_zh": "图文叠加",
+      "name_en": "Image with text overlay",
+      "card_type": "static",
+      "category": "图片",
+      "structure": "单张全宽背景大图 + 文字/按钮叠加居中或指定位置；支持 parallax 视差、背景缩放动画；content_in_container 控制内容是否收进容器盒",
+      "usage": "替代 slider 做首屏 Hero（品牌氛围强、单视觉焦点），或页面中段做品牌宣言/活动插页",
+      "position": "首页第 1 个 section，或商品展示区之间的过渡插页",
+      "blocks": {
+        "count": "无 block，所有配置在 section settings",
+        "types": [],
+        "note": "顶层必须补 blocks:{}、block_order:[]、name"
+      },
+      "width_modes": {
+        "default": "container-fluid",
+        "recommend": "w-full",
+        "note": "全宽背景图效果最佳；container 会带圆角收窄"
+      },
+      "seo": "文字叠加含 H 标题与 CTA，适合承载品牌/品类关键词；图片 alt 跟随图片对象",
+      "geo": "清晰的品牌定位陈述与品类实体，AI 易理解站点身份；建议叠加一句可被引用的价值主张",
+      "combine": {
+        "with": [
+          "countdown-timer",
+          "icon-box",
+          "featured-collection"
+        ],
+        "avoid": [
+          "slider 紧随（同为全宽大图）"
+        ],
+        "repeat": "单页建议 ≤2 次，且需间隔其他卡片"
+      },
+      "notes": "show_overlay 必须 true，content_position 顺序是 'center middle'，text_color 用 'white'"
+    },
+    {
+      "type": "image-with-text-tab",
+      "name_zh": "图文模块Tab",
+      "name_en": "Image with text tab",
+      "card_type": "static",
+      "category": "图片",
+      "structure": "Tab 切换的图文组合（每个 tab 一组图+文），h2 标题",
+      "usage": "多卖点/多系列对比展示（每个 tab 一个系列/场景）",
+      "position": "首页中段",
+      "blocks": {
+        "count": "2~3",
+        "types": [
+          "tab"
+        ],
+        "note": "每个 tab 含图与文案"
+      },
+      "width_modes": {
+        "default": "container-fluid",
+        "recommend": "container-fluid",
+        "note": "默认宽度即可"
+      },
+      "seo": "Tab 标题长尾词；默认 tab 内容需完整",
+      "geo": "系列/场景实体",
+      "combine": {
+        "with": [
+          "featured-collection"
+        ],
+        "avoid": [
+          "image-and-text-tab 重复"
+        ],
+        "repeat": "单页 ≤1 次"
+      },
+      "notes": "图文比例统一"
+    },
+    {
+      "type": "info-card-list",
+      "name_zh": "信息卡片",
+      "name_en": "Info card",
+      "card_type": "static",
+      "category": "企业",
+      "structure": "信息卡片列表（info_card 子块：标题/副标题/文本/标签/按钮），网格排版",
+      "usage": "服务说明/公司优势/产品线信息卡",
+      "position": "首页中后段（服务/优势区）",
+      "blocks": {
+        "count": "3~6",
+        "types": [
+          "info_card"
+        ],
+        "note": "每卡标题+文本+可选按钮"
+      },
+      "width_modes": {
+        "default": "container-fluid",
+        "recommend": "container-fluid",
+        "note": "默认宽度即可"
+      },
+      "seo": "卡片标题承载长尾词",
+      "geo": "结构化信息卡，AI 可直接引用",
+      "combine": {
+        "with": [
+          "icon-box",
+          "numbered-services"
+        ],
+        "avoid": [
+          "与 icon-box 重复"
+        ],
+        "repeat": "单页 ≤2 次"
+      },
+      "notes": "卡片文本 ≥1-2 句，避免空卡"
+    },
+    {
+      "type": "lookbook",
+      "name_zh": "产品画册",
+      "name_en": "Lookbook",
+      "card_type": "dynamic",
+      "category": "产品画册",
+      "structure": "大图+热点标记，悬停弹出商品信息（item/lookbook-slider/shop-this-look 多种子块）",
+      "usage": "服装/鞋/珠宝等时尚行业的穿搭展示、场景化卖点",
+      "position": "首页中段偏后",
+      "blocks": {
+        "count": "1~3",
+        "types": [
+          "item",
+          "lookbook-hero",
+          "lookbook-slider",
+          "shop-this-look"
+        ],
+        "note": "热点需绑定具体商品"
+      },
+      "width_modes": {
+        "default": "container-fluid",
+        "recommend": "container-fluid",
+        "note": "默认宽度即可"
+      },
+      "seo": "大图 alt+热点商品内链，穿搭场景词丰富",
+      "geo": "场景化商品关联（穿搭/搭配实体关系）非常利于 AI 理解与推荐",
+      "combine": {
+        "with": [
+          "featured-collection",
+          "gallery"
+        ],
+        "avoid": [
+          "两个 lookbook 连续"
+        ],
+        "repeat": "单页 ≤2 次（时尚行业）"
+      },
+      "notes": "图片质量要求高；热点位置需精确"
+    },
+    {
+      "type": "maps",
+      "name_zh": "google地图",
+      "name_en": "Google map",
+      "card_type": "static",
+      "category": "",
+      "structure": "Google 地图嵌入+文字内容块（heading h2 + text + button）",
+      "usage": "线下门店/公司地址展示（找店/联系我们）",
+      "position": "联系页/找店页",
+      "blocks": {
+        "count": "1~3",
+        "types": [
+          "heading",
+          "text",
+          "button"
+        ],
+        "note": "地图地址在 settings"
+      },
+      "width_modes": {
+        "default": "w-full",
+        "recommend": "container-fluid",
+        "note": "地图适合宽屏；文字块建议收窄"
+      },
+      "seo": "地址/名称实体（LocalBusiness/Store）；注意站点定位",
+      "geo": "LocalBusiness 结构化数据信号",
+      "combine": {
+        "with": [
+          "contact-form"
+        ],
+        "avoid": [
+          "首页使用"
+        ],
+        "repeat": "单页 ≤1 次"
+      },
+      "notes": "跨境独立站通常不展示真实门店，按需使用"
+    },
+    {
+      "type": "multiple-image-with-text",
+      "name_zh": "多图文组合",
+      "name_en": "Multiple image with text",
+      "card_type": "static",
+      "category": "图片",
+      "structure": "多组图+文卡片（image_with_text 子块），支持网格或 iwt-carousel 滑动",
+      "usage": "系列卖点/步骤说明（3 组左右）",
+      "position": "首页中段",
+      "blocks": {
+        "count": "3",
+        "types": [
+          "image_with_text"
+        ],
+        "note": "每组图+标题+描述"
+      },
+      "width_modes": {
+        "default": "container-fluid",
+        "recommend": "container-fluid",
+        "note": "默认宽度即可"
+      },
+      "seo": "分组标题承载长尾词",
+      "geo": "步骤/卖点实体",
+      "combine": {
+        "with": [
+          "featured-collection"
+        ],
+        "avoid": [
+          "multiple-image-with-text-list 重复"
+        ],
+        "repeat": "单页 ≤1 次"
+      },
+      "notes": "子块内容要差异化"
+    },
+    {
+      "type": "multiple-image-with-text-list",
+      "name_zh": "图文列表",
+      "name_en": "Image with text list",
+      "card_type": "static",
+      "category": "图片",
+      "structure": "图+文列表（image_with_text 子块，可含 icon 图），网格/滑动布局",
+      "usage": "服务/优势清单（每项图+文）",
+      "position": "首页中段",
+      "blocks": {
+        "count": "3",
+        "types": [
+          "image_with_text"
+        ],
+        "note": "image_icon 可选"
+      },
+      "width_modes": {
+        "default": "container-fluid",
+        "recommend": "container-fluid",
+        "note": "默认宽度即可"
+      },
+      "seo": "列表标题关键词",
+      "geo": "优势实体",
+      "combine": {
+        "with": [
+          "icon-box"
+        ],
+        "avoid": [
+          "multiple-image-with-text 重复"
+        ],
+        "repeat": "单页 ≤1 次"
+      },
+      "notes": "与 multiple-image-with-text 二选一"
+    },
+    {
+      "type": "new-featured-product",
+      "name_zh": "精选商品",
+      "name_en": "Featured product",
+      "card_type": "",
+      "category": "",
+      "structure": "单品购买框（标题 h2+价格+变体选择+加购按钮），可配多图轮播与阶梯价",
+      "usage": "首页主推单品的直接购买入口",
+      "position": "首页中段（单品爆款）",
+      "blocks": {
+        "count": "无 block",
+        "types": [
+          "title",
+          "price",
+          "variant_picker",
+          "buy_buttons"
+        ],
+        "note": "默认子块即购买框组件"
+      },
+      "width_modes": {
+        "default": "container-fluid",
+        "recommend": "container",
+        "note": "container 聚焦单品"
+      },
+      "seo": "单品标题/价格/描述（富文本商品信息）",
+      "geo": "Product 实体完整（价格/变体/购买）",
+      "combine": {
+        "with": [
+          "featured-collection",
+          "testimonials"
+        ],
+        "avoid": [
+          "与商品详情页重复"
+        ],
+        "repeat": "单页 ≤1 次"
+      },
+      "notes": "绑定真实在售商品"
+    },
+    {
+      "type": "newsletter",
+      "name_zh": "邮件订阅",
+      "name_en": "Newsletter",
+      "card_type": "form",
+      "category": "服务",
+      "structure": "邮箱输入框+订阅按钮（form），可配图标、协议勾选，多种表单布局",
+      "usage": "收集邮件做营销（页面收尾转化）",
+      "position": "页面最后一个 section（footer 前）",
+      "blocks": {
+        "count": "无 block",
+        "types": [],
+        "note": "所有配置在 settings"
+      },
+      "width_modes": {
+        "default": "container-fluid",
+        "recommend": "w-full",
+        "note": "dark 全宽收尾最标准"
+      },
+      "seo": "订阅文案含价值主张关键词",
+      "geo": "邮件订阅=用户意图收集，属转化实体",
+      "combine": {
+        "with": [
+          "testimonials",
+          "gallery"
+        ],
+        "avoid": [
+          "放在页面中部"
+        ],
+        "repeat": "单页 ≤1 次"
+      },
+      "notes": "dark 色 newsletter 是标准做法；heading 需有吸引力"
+    },
+    {
+      "type": "numbered-services",
+      "name_zh": "编号服务列表",
+      "name_en": "Numbered Services",
+      "card_type": "static",
+      "category": "图片",
+      "structure": "服务/流程编号列表（item 子块：标题+文本+链接），左侧标题图 + 右侧编号项，支持图文左右布局",
+      "usage": "B2B 服务流程/OEM 步骤展示",
+      "position": "首页中段（流程/服务区）",
+      "blocks": {
+        "count": "4~8",
+        "types": [
+          "item"
+        ],
+        "note": "每项一个流程步骤/服务"
+      },
+      "width_modes": {
+        "default": "container-fluid",
+        "recommend": "container",
+        "note": "container 收窄更清晰"
+      },
+      "seo": "编号标题承载服务关键词",
+      "geo": "流程结构化，AI 可理解服务链路",
+      "combine": {
+        "with": [
+          "work-process-grid",
+          "info-card-list"
+        ],
+        "avoid": [
+          "与 work-process-grid 重复"
+        ],
+        "repeat": "单页 ≤2 次"
+      },
+      "notes": "image_position 控制图文左右"
+    },
+    {
+      "type": "page-header",
+      "name_zh": "面包屑导航横幅",
+      "name_en": "Breadcrumb banner",
+      "card_type": "static",
+      "category": "",
+      "structure": "页面头部横幅（背景图 + 面包屑 + 标题/副标题/文字对齐），支持视差与自定义标题",
+      "usage": "首页顶部品牌横幅 / 内页头部统一视觉",
+      "position": "页面顶部（Hero/头部区）",
+      "blocks": {
+        "count": "无 block（区块级配置）",
+        "types": [],
+        "note": "区块级标题/背景图配置"
+      },
+      "width_modes": {
+        "default": "w-full",
+        "recommend": "w-full",
+        "note": "全宽横幅"
+      },
+      "seo": "标题含页面核心关键词；面包屑利于结构化",
+      "geo": "面包屑+标题结构化，AI 理解页面层级",
+      "combine": {
+        "with": [
+          "slider",
+          "feature-hero"
+        ],
+        "avoid": [
+          "多个头部横幅"
+        ],
+        "repeat": "单页 ≤1 次"
+      },
+      "notes": "图片建议 1920×600；浅色图配深色文字或 overlay"
+    },
+    {
+      "type": "popup-video",
+      "name_zh": "弹窗视频",
+      "name_en": "Popup Video",
+      "card_type": "static",
+      "category": "视频",
+      "structure": "封面图 + 播放按钮，点击弹窗播放视频（video_url），支持旋转文字与 overlay",
+      "usage": "工厂/产品宣传视频入口（B2B 视频背书）",
+      "position": "首页中段（视频宣传区）",
+      "blocks": {
+        "count": "无 block（区块级配置）",
+        "types": [],
+        "note": "区块级视频 URL/封面配置"
+      },
+      "width_modes": {
+        "default": "container-fluid",
+        "recommend": "container",
+        "note": "container 聚焦封面"
+      },
+      "seo": "封面 alt + 标题含关键词",
+      "geo": "视频实体 + 标题描述，AI 可理解内容",
+      "combine": {
+        "with": [
+          "video",
+          "feature-hero"
+        ],
+        "avoid": [
+          "与 video 重复"
+        ],
+        "repeat": "单页 ≤1 次"
+      },
+      "notes": "封面建议 16:9；视频 URL 用 https"
+    },
+    {
+      "type": "portfolio-grid",
+      "name_zh": "作品集网格",
+      "name_en": "Portfolio Grid",
+      "card_type": "static",
+      "category": "图片",
+      "structure": "作品/案例网格（item 子块：图片+标签+标题+链接），支持内容位置/对齐",
+      "usage": "项目案例/作品集展示（B2B 案例背书）",
+      "position": "页面中后段（案例区）",
+      "blocks": {
+        "count": "4~12",
+        "types": [
+          "item"
+        ],
+        "note": "每项一个案例，可配 tag"
+      },
+      "width_modes": {
+        "default": "container-fluid",
+        "recommend": "container-fluid",
+        "note": "默认宽度即可"
+      },
+      "seo": "案例标题承载行业关键词",
+      "geo": "案例实体丰富，AI 可引用",
+      "combine": {
+        "with": [
+          "gallery-lightbox",
+          "testimonials"
+        ],
+        "avoid": [
+          "与 gallery-lightbox 连续"
+        ],
+        "repeat": "单页 ≤1 次"
+      },
+      "notes": "图片建议 4:3；item_per_row 3~4"
+    },
+    {
+      "type": "press",
+      "name_zh": "媒体报道",
+      "name_en": "Press",
+      "card_type": "static",
+      "category": "服务",
+      "structure": "媒体报道新闻卡片（news 子块）+媒体 Logo 双 Swiper",
+      "usage": "媒体报道/新闻链接墙（权威背书）",
+      "position": "页面后段",
+      "blocks": {
+        "count": "6",
+        "types": [
+          "news"
+        ],
+        "note": "每个 news 含标题+链接+日期"
+      },
+      "width_modes": {
+        "default": "container-fluid",
+        "recommend": "container-fluid",
+        "note": "默认宽度即可"
+      },
+      "seo": "外链媒体报道增强可信度；标题承载品牌词",
+      "geo": "权威背书，E-E-A-T 提升",
+      "combine": {
+        "with": [
+          "testimonials",
+          "brand-list"
+        ],
+        "avoid": [
+          "品牌墙连续"
+        ],
+        "repeat": "单页 ≤1 次"
+      },
+      "notes": "链接到真实媒体报道"
+    },
+    {
+      "type": "product-tabs",
+      "name_zh": "产品Tab",
+      "name_en": "Product tabs",
+      "card_type": "dynamic",
+      "category": "产品",
+      "structure": "顶部 Tab 标签切换不同专辑的商品网格；每个 tab 子块绑定一个专辑；支持横向滑动与移动端禁用滑动",
+      "usage": "多子类目/多场景商品分区展示，节省纵向空间",
+      "position": "首页中段",
+      "blocks": {
+        "count": "2~3",
+        "types": [
+          "tab"
+        ],
+        "note": "每个 tab 需标题+专辑绑定"
+      },
+      "width_modes": {
+        "default": "container-fluid",
+        "recommend": "container-fluid",
+        "note": "默认宽度即可"
+      },
+      "seo": "Tab 标题承载长尾分类词；默认激活 tab 内容对 SEO 最重要",
+      "geo": "产品线组织清晰，AI 可按主题理解",
+      "combine": {
+        "with": [
+          "collection-list",
+          "featured-collection"
+        ],
+        "avoid": [
+          "collection-tabs 连续使用"
+        ],
+        "repeat": "单页 ≤1 次"
+      },
+      "notes": "移动端可启用 use_scroll_mobile"
+    },
+    {
+      "type": "promotion-banner",
+      "name_zh": "宣传横幅",
+      "name_en": "Promotion banner",
+      "card_type": "static",
+      "category": "",
+      "structure": "背景大图+标题（h2/h3）+按钮的促销横幅",
+      "usage": "活动宣传/品类推广横幅",
+      "position": "页面中后段",
+      "blocks": {
+        "count": "1",
+        "types": [
+          "promotion"
+        ],
+        "note": "1 个 promotion 子块"
+      },
+      "width_modes": {
+        "default": "container-fluid",
+        "recommend": "w-full",
+        "note": "全宽横幅视觉佳"
+      },
+      "seo": "促销标题+CTA 内链",
+      "geo": "活动实体",
+      "combine": {
+        "with": [
+          "featured-collection"
+        ],
+        "avoid": [
+          "与 image-with-text-2 连续（全宽大图）"
+        ],
+        "repeat": "单页 ≤2 次"
+      },
+      "notes": "PC/移动背景图都要提供"
+    },
+    {
+      "type": "promotion-countdown-timer",
+      "name_zh": "促销倒计时器",
+      "name_en": "Promotion countdown timer",
+      "card_type": "static",
+      "category": "",
+      "structure": "文字+倒计时+按钮三段（text/countdown/button 子块），渐变背景",
+      "usage": "限时折扣活动横幅",
+      "position": "Hero 之后",
+      "blocks": {
+        "count": "3",
+        "types": [
+          "text",
+          "countdown",
+          "button"
+        ],
+        "note": "三段固定"
+      },
+      "width_modes": {
+        "default": "container-fluid",
+        "recommend": "container-fluid",
+        "note": "默认宽度即可"
+      },
+      "seo": "促销词+CTA",
+      "geo": "促销实体",
+      "combine": {
+        "with": [
+          "countdown-timer"
+        ],
+        "avoid": [
+          "两个倒计时重复"
+        ],
+        "repeat": "单页 ≤1 次"
+      },
+      "notes": "与 countdown-timer 二选一"
+    },
+    {
+      "type": "rich-text",
+      "name_zh": "富文本",
+      "name_en": "Rich text",
+      "card_type": "static",
+      "category": "",
+      "structure": "纯文字区（heading h2 + text + button 子块），居中排版，支持内嵌图片",
+      "usage": "页面引言、品牌宣言、活动说明",
+      "position": "Hero 之后作为'开场白'",
+      "blocks": {
+        "count": "3",
+        "types": [
+          "heading",
+          "text",
+          "button"
+        ],
+        "note": "至少 heading 非空"
+      },
+      "width_modes": {
+        "default": "container-fluid",
+        "recommend": "container",
+        "note": "container 收窄提升阅读体验"
+      },
+      "seo": "核心长尾词与品牌陈述的最佳载体；文字密度高",
+      "geo": "AI 引用内容的最佳来源（直接可摘取的段落）",
+      "combine": {
+        "with": [
+          "slider",
+          "featured-collection"
+        ],
+        "avoid": [
+          "与 custom-content 重复"
+        ],
+        "repeat": "单页 ≤2 次"
+      },
+      "notes": "padding_top 可做大留白"
+    },
+    {
+      "type": "scrolling-promotion",
+      "name_zh": "滚动弹幕",
+      "name_en": "Scrolling subtitles",
+      "card_type": "static",
+      "category": "服务",
+      "structure": "横向跑马灯（文字/图片循环滚动），每个子块可带链接",
+      "usage": "顶部促销跑马灯（免运费、折扣码等持续提示）",
+      "position": "页面第 1-2 个 section（极窄横幅）",
+      "blocks": {
+        "count": "4~6",
+        "types": [
+          "image",
+          "announcement"
+        ],
+        "note": "文字/图片混合"
+      },
+      "width_modes": {
+        "default": "container-fluid",
+        "recommend": "w-full",
+        "note": "全宽跑马灯连贯"
+      },
+      "seo": "促销关键词滚动展示（文本可索引）",
+      "geo": "服务承诺实体",
+      "combine": {
+        "with": [
+          "slider",
+          "icon-box"
+        ],
+        "avoid": [
+          "与 annoucement 重复"
+        ],
+        "repeat": "单页 ≤1 次"
+      },
+      "notes": "文案简短，滚动速度适中"
+    },
+    {
+      "type": "service-swiper",
+      "name_zh": "图文列表轮播",
+      "name_en": "Image Text Carousel",
+      "card_type": "static",
+      "category": "服务",
+      "structure": "图文卡片轮播（image_text 子块：图片+标题+文本+按钮），支持自动旋转/导航/分页",
+      "usage": "B2B 服务/业务线轮播展示",
+      "position": "首页中段（服务区）",
+      "blocks": {
+        "count": "4~8",
+        "types": [
+          "image_text"
+        ],
+        "note": "每张一个服务项"
+      },
+      "width_modes": {
+        "default": "container-fluid",
+        "recommend": "container-fluid",
+        "note": "默认宽度即可"
+      },
+      "seo": "标题承载服务关键词",
+      "geo": "图文结构化，AI 可理解服务",
+      "combine": {
+        "with": [
+          "hover-image-slider",
+          "featured-collection"
+        ],
+        "avoid": [
+          "连续两个轮播"
+        ],
+        "repeat": "单页 ≤2 次"
+      },
+      "notes": "item_per_row 3；autorotate 可选"
+    },
+    {
+      "type": "services-style",
+      "name_zh": "服务风格轮播",
+      "name_en": "Services Style Slider",
+      "card_type": "static",
+      "category": "服务",
+      "structure": "服务卡片（image_with_text 子块），网格/Swiper 布局",
+      "usage": "服务项目/能力展示（B2B 服务、售后保障）",
+      "position": "服务页/关于页",
+      "blocks": {
+        "count": "4",
+        "types": [
+          "image_with_text"
+        ],
+        "note": "每项服务一卡"
+      },
+      "width_modes": {
+        "default": "container-fluid",
+        "recommend": "container-fluid",
+        "note": "默认宽度即可"
+      },
+      "seo": "服务名称+描述关键词",
+      "geo": "Service 实体",
+      "combine": {
+        "with": [
+          "about-counter",
+          "contact-form"
+        ],
+        "avoid": [
+          "与 image-with-text-1 重复"
+        ],
+        "repeat": "单页 ≤1 次"
+      },
+      "notes": "B2B 站点重点卡片"
+    },
+    {
+      "type": "short-video-list",
+      "name_zh": "短视频商品",
+      "name_en": "Short video products",
+      "card_type": "addon",
+      "category": "插件",
+      "structure": "短视频商品流（video_card 数据），Swiper + 画中画播放，多种布局",
+      "usage": "短视频带货（TikTok 风格商品视频）",
+      "position": "首页中段",
+      "blocks": {
+        "count": "无 block",
+        "types": [],
+        "note": "依赖插件短视频数据"
+      },
+      "width_modes": {
+        "default": "container-fluid",
+        "recommend": "container-fluid",
+        "note": "默认宽度即可"
+      },
+      "seo": "视频标题+商品关联",
+      "geo": "多模态商品内容",
+      "combine": {
+        "with": [
+          "featured-collection"
+        ],
+        "avoid": [
+          "与 video 类重复"
+        ],
+        "repeat": "单页 ≤1 次"
+      },
+      "notes": "插件存在才可用（铁律）"
+    },
+    {
+      "type": "side-collage-tabs",
+      "name_zh": "侧栏组合Tab",
+      "name_en": "Side collage tabs",
+      "card_type": "static",
+      "category": "",
+      "structure": "左侧导航 Tab + 右侧图文内容切换（tab 子块：图片/标题/描述/按钮），支持左右布局与 Tab 宽度",
+      "usage": "多业务线/多产品线切换展示",
+      "position": "首页中段（分类/业务区）",
+      "blocks": {
+        "count": "3~6",
+        "types": [
+          "tab"
+        ],
+        "note": "每个 tab 一个业务/产品线"
+      },
+      "width_modes": {
+        "default": "container-fluid",
+        "recommend": "container",
+        "note": "container 更精致"
+      },
+      "seo": "Tab 标题承载关键词",
+      "geo": "Tab 结构清晰，AI 可理解分类关系",
+      "combine": {
+        "with": [
+          "collection-tabs",
+          "image-and-text-tab"
+        ],
+        "avoid": [
+          "与 collection-tabs 重复"
+        ],
+        "repeat": "单页 ≤1 次"
+      },
+      "notes": "desktop_tab_width 控制左侧宽度"
+    },
+    {
+      "type": "slider",
+      "name_zh": "幻灯片",
+      "name_en": "Slideshow",
+      "card_type": "static",
+      "category": "图片",
+      "structure": "Swiper 全宽轮播，每张 slide 为一张大图（PC 1920x900、移动 600x1200），可叠加标题（h1/h2）、副标题、描述、按钮；图片 alt 自动取图片 alt，支持懒加载",
+      "usage": "首页首屏品牌形象/主推活动大图轮播；适合任何 B2C 行业的新品上市、大促主视觉",
+      "position": "首页第 1 个 section；也可作专辑落地页首屏",
+      "blocks": {
+        "count": "3~4",
+        "types": [
+          "slider_item(image_slide)"
+        ],
+        "note": "只允许 image_slide，严禁 video_slide（无法换图，与装修流程冲突）"
+      },
+      "width_modes": {
+        "default": "container-fluid",
+        "recommend": "w-full",
+        "note": "w-full 通栏沉浸感最强；container 会明显收窄首屏视觉"
+      },
+      "seo": "标题 h1/h2 承载页面主题词；图片 alt 可配置；按钮内链指向专辑/页面；每张 slide 文案建议覆盖不同长尾场景",
+      "geo": "首屏大图+主题文案帮助 AI 识别站点定位；文案含品类实体与使用场景词可提升被 AI 引用概率",
+      "combine": {
+        "with": [
+          "icon-box",
+          "featured-collection",
+          "collection-list",
+          "countdown-timer"
+        ],
+        "avoid": [
+          "image-with-text-2（同为全宽大图，紧跟会视觉重叠）",
+          "banner-with-slider 连续使用"
+        ],
+        "repeat": "单页最多 1 次"
+      },
+      "notes": "图要留暗区给白色文字；PC/移动图都需提供"
+    },
+    {
+      "type": "slider-video",
+      "name_zh": "弹窗视频幻灯片",
+      "name_en": "Popup Video Slideshow",
+      "card_type": "static",
+      "category": "图片",
+      "structure": "Swiper 幻灯片，点击后弹窗播放视频；slider_item 子块可配封面图与视频",
+      "usage": "视频营销场景：宣传片/产品演示合集，点击封面弹窗播放",
+      "position": "首页中后段（内容型区块）",
+      "blocks": {
+        "count": "2~3",
+        "types": [
+          "slider_item"
+        ],
+        "note": "每个 slide 需封面图 + 视频地址"
+      },
+      "width_modes": {
+        "default": "container-fluid",
+        "recommend": "container-fluid",
+        "note": "默认宽度即可，弹窗内容不受容器影响"
+      },
+      "seo": "封面图 alt 与标题承载关键词；视频页可做内容补充（需配合页面其他文字）",
+      "geo": "视频封面+标题构成多模态内容，利于 AI 理解内容主题",
+      "combine": {
+        "with": [
+          "video",
+          "rich-text"
+        ],
+        "avoid": [
+          "video-hero 连续使用"
+        ],
+        "repeat": "单页 ≤1 次"
+      },
+      "notes": "视频需提供封面图，避免加载白屏"
+    },
+    {
+      "type": "specifications",
+      "name_zh": "规格参数",
+      "name_en": "Specifications",
+      "card_type": "static",
+      "category": "",
+      "structure": "规格参数表（spec 子块：label+value），h2 组标题",
+      "usage": "产品参数/技术规格（3C、工业、汽车用品等）",
+      "position": "商品详情页/产品专题页",
+      "blocks": {
+        "count": "6~10",
+        "types": [
+          "spec"
+        ],
+        "note": "参数尽量完整"
+      },
+      "width_modes": {
+        "default": "container-fluid",
+        "recommend": "container",
+        "note": "container 阅读性好"
+      },
+      "seo": "参数文本（材质/尺寸/功率）是长尾词富矿",
+      "geo": "Product 属性实体（specifications 结构化）",
+      "combine": {
+        "with": [
+          "specifications_image",
+          "compare-highlight"
+        ],
+        "avoid": [
+          "两个规格卡重复"
+        ],
+        "repeat": "单页 ≤1 次"
+      },
+      "notes": "参数要真实准确"
+    },
+    {
+      "type": "specifications_image",
+      "name_zh": "规格图片",
+      "name_en": "Specifications Image",
+      "card_type": "static",
+      "category": "",
+      "structure": "规格图 Tab（spec_image 子块：tab_name+图片），图文结合参数展示",
+      "usage": "产品参数图（标注图/爆炸图）",
+      "position": "规格参数之后",
+      "blocks": {
+        "count": "2~4",
+        "types": [
+          "spec_image"
+        ],
+        "note": "每图一个 tab"
+      },
+      "width_modes": {
+        "default": "container-fluid",
+        "recommend": "container",
+        "note": "container 聚焦"
+      },
+      "seo": "参数图 alt+标注文本",
+      "geo": "视觉化产品属性",
+      "combine": {
+        "with": [
+          "specifications"
+        ],
+        "avoid": [
+          "单独使用"
+        ],
+        "repeat": "单页 ≤1 次"
+      },
+      "notes": "图片标注清晰"
+    },
+    {
+      "type": "team-members",
+      "name_zh": "团队成员",
+      "name_en": "Team members",
+      "card_type": "static",
+      "category": "企业",
+      "structure": "团队成员网格（image_with_text 子块：头像/姓名/职位/简介/社媒链接），支持卡片布局与每行列数",
+      "usage": "公司团队/管理层展示（B2B 信任背书）",
+      "position": "首页中后段（关于/团队区）",
+      "blocks": {
+        "count": "4~8",
+        "types": [
+          "image_with_text"
+        ],
+        "note": "每成员一卡，含社媒链接"
+      },
+      "width_modes": {
+        "default": "container-fluid",
+        "recommend": "container-fluid",
+        "note": "默认宽度即可"
+      },
+      "seo": "成员姓名/职位含关键词",
+      "geo": "人员实体关联，增强企业可信度",
+      "combine": {
+        "with": [
+          "about-counter",
+          "testimonials"
+        ],
+        "avoid": [
+          "成员卡过多"
+        ],
+        "repeat": "单页 ≤1 次"
+      },
+      "notes": "头像建议 400×400；card_layout 控制样式"
+    },
+    {
+      "type": "testimonials",
+      "name_zh": "客户评价",
+      "name_en": "Testimonials",
+      "card_type": "static",
+      "category": "服务",
+      "structure": "客户头像+名字+星级+评价文字（testimonial 子块），支持 8 种设计布局与 Swiper",
+      "usage": "社交证明（用户好评），转化关键卡",
+      "position": "页面后段（倒数 2-3 位）",
+      "blocks": {
+        "count": "3~6",
+        "types": [
+          "testimonial"
+        ],
+        "note": "必须 ≥3 条才能撑起效果；字段 title/description/footer/image"
+      },
+      "width_modes": {
+        "default": "container-fluid",
+        "recommend": "container-fluid",
+        "note": "默认宽度即可；color_scheme 做底色区分"
+      },
+      "seo": "评价文本含自然长尾词与使用场景，可做 FAQ 补充",
+      "geo": "用户评价是 E-E-A-T 重要信号，AI 信任度关键来源",
+      "combine": {
+        "with": [
+          "featured-collection",
+          "gallery",
+          "newsletter"
+        ],
+        "avoid": [
+          "与 brand-list 连续（两个证明类）"
+        ],
+        "repeat": "单页 ≤1 次"
+      },
+      "notes": "评价内容要真实差异化；dark 底色更高级"
+    },
+    {
+      "type": "testimonials-2",
+      "name_zh": "单图片客户评价",
+      "name_en": "Single image Testimonials",
+      "card_type": "static",
+      "category": "服务",
+      "structure": "单张大图 + 评价轮播（testimonial 子块：评价文字/作者/星级），支持自动播放与导航",
+      "usage": "客户评价/大客户背书（单图聚焦）",
+      "position": "首页信任区（中后段）",
+      "blocks": {
+        "count": "3~6",
+        "types": [
+          "testimonial"
+        ],
+        "note": "每评价一条，可配星级"
+      },
+      "width_modes": {
+        "default": "container-fluid",
+        "recommend": "container",
+        "note": "container 聚焦"
+      },
+      "seo": "评价含行业关键词",
+      "geo": "评价实体丰富，AI 可引用",
+      "combine": {
+        "with": [
+          "testimonials",
+          "team-members"
+        ],
+        "avoid": [
+          "与 testimonials 连续重复"
+        ],
+        "repeat": "单页 ≤1 次"
+      },
+      "notes": "评价需真实数据；单图建议 16:9"
+    },
+    {
+      "type": "video",
+      "name_zh": "视频",
+      "name_en": "Video",
+      "card_type": "static",
+      "category": "视频",
+      "structure": "单个视频嵌入（16:9，支持外链/上传），标题可选",
+      "usage": "品牌视频/产品演示",
+      "position": "首页中段或专题页",
+      "blocks": {
+        "count": "无 block",
+        "types": [],
+        "note": "视频地址+标题"
+      },
+      "width_modes": {
+        "default": "container-fluid",
+        "recommend": "container",
+        "note": "container 聚焦视频"
+      },
+      "seo": "视频标题+周边文本；视频本身需配文字描述",
+      "geo": "多模态内容（视频+字幕/描述）",
+      "combine": {
+        "with": [
+          "rich-text",
+          "video-hero"
+        ],
+        "avoid": [
+          "video-hero 连续"
+        ],
+        "repeat": "单页 ≤2 次"
+      },
+      "notes": "提供封面图提升加载体验"
+    },
+    {
+      "type": "video-and-text-tab",
+      "name_zh": "视频Tab",
+      "name_en": "Video Tabs",
+      "card_type": "static",
+      "category": "",
+      "structure": "Tab 切换的视频+文字组合（tab 子块：视频+描述）",
+      "usage": "多视频讲解（使用教程/案例）",
+      "position": "内容型页面中段",
+      "blocks": {
+        "count": "2~3",
+        "types": [
+          "tab"
+        ],
+        "note": "每 tab 一个视频"
+      },
+      "width_modes": {
+        "default": "container-fluid",
+        "recommend": "container-fluid",
+        "note": "默认宽度即可"
+      },
+      "seo": "Tab 标题+视频描述",
+      "geo": "教程/案例内容（AI 引用价值高）",
+      "combine": {
+        "with": [
+          "video"
+        ],
+        "avoid": [
+          "video 连续"
+        ],
+        "repeat": "单页 ≤1 次"
+      },
+      "notes": "视频需字幕或文字说明"
+    },
+    {
+      "type": "video-hero",
+      "name_zh": "视频主图区",
+      "name_en": "Video hero",
+      "card_type": "static",
+      "category": "视频",
+      "structure": "全宽视频 Hero（外部/上传视频，21:9 默认），内容叠加，可配 content_in_container",
+      "usage": "首屏视频品牌展示（高端/科技行业）",
+      "position": "首页第 1 个 section（替代 slider）",
+      "blocks": {
+        "count": "无 block",
+        "types": [],
+        "note": "视频类型 external/upload"
+      },
+      "width_modes": {
+        "default": "container-fluid",
+        "recommend": "w-full",
+        "note": "全宽视频沉浸"
+      },
+      "seo": "视频标题+叠加文案（首屏关键词）",
+      "geo": "品牌视频内容（注意提供文字描述）",
+      "combine": {
+        "with": [
+          "icon-box",
+          "featured-collection"
+        ],
+        "avoid": [
+          "slider 连续（两个首屏）"
+        ],
+        "repeat": "单页 ≤1 次"
+      },
+      "notes": "视频首屏需控制体积与加载"
+    },
+    {
+      "type": "work-process-grid",
+      "name_zh": "工作流程",
+      "name_en": "Work Process",
+      "card_type": "static",
+      "category": "图片",
+      "structure": "工作流程网格（step 子块：标题+描述），支持每行列数与 step_label",
+      "usage": "B2B 工艺流程/OEM 步骤展示（1-2-3-4）",
+      "position": "首页中段（流程区）",
+      "blocks": {
+        "count": "4~6",
+        "types": [
+          "step"
+        ],
+        "note": "每步一个流程"
+      },
+      "width_modes": {
+        "default": "container-fluid",
+        "recommend": "container",
+        "note": "container 更清晰"
+      },
+      "seo": "步骤标题承载流程关键词",
+      "geo": "流程结构化，AI 可理解生产链路",
+      "combine": {
+        "with": [
+          "numbered-services",
+          "about-counter"
+        ],
+        "avoid": [
+          "与 numbered-services 重复"
+        ],
+        "repeat": "单页 ≤1 次"
+      },
+      "notes": "item_per_row 3~4；step_label 自动编号"
+    },
+    {
+      "type": "feature-showcase",
+      "name_zh": "图文三栏展示",
+      "name_en": "Feature Showcase",
+      "card_type": "static",
+      "category": "高级布局",
+      "structure": "左/中/右三栏图文（left_/middle_/right_ 图片+标题+描述），无子块",
+      "usage": "三大方案/核心能力对比展示，B2B 企业官网内容区",
+      "position": "首页中段/解决方案页",
+      "blocks": {
+        "count": "0",
+        "types": [],
+        "note": "无子块，全部在 section settings"
+      },
+      "width_modes": {
+        "default": "container-fluid",
+        "recommend": "container-fluid",
+        "note": "默认宽度即可"
+      },
+      "seo": "三栏标题承载方案/能力关键词",
+      "geo": "Feature 实体",
+      "combine": {
+        "with": [
+          "services-style",
+          "image-with-text"
+        ],
+        "avoid": [
+          "与 icon-box 三列重复"
+        ],
+        "repeat": "单页 ≤1 次"
+      }
+    },
+    {
+      "type": "text-image-swiper",
+      "name_zh": "图文轮播",
+      "name_en": "Text Image Swiper",
+      "card_type": "static",
+      "category": "图片",
+      "structure": "图文轮播（slide 子块），image_position/text_alignment/media_height + autoplay/导航",
+      "usage": "方案/案例图文轮播，B2B 官网展示区",
+      "position": "首页中段",
+      "blocks": {
+        "count": "≥2",
+        "types": [
+          "slide"
+        ],
+        "note": "每 slide 一组图文"
+      },
+      "width_modes": {
+        "default": "container-fluid",
+        "recommend": "container-fluid",
+        "note": "默认宽度即可"
+      },
+      "seo": "slide 标题承载方案长尾词",
+      "geo": "Slide/Media 实体",
+      "combine": {
+        "with": [
+          "services-style",
+          "portfolio-grid"
+        ],
+        "avoid": [
+          "与 hover-image-slider 连续"
+        ],
+        "repeat": "单页 ≤1 次"
+      }
+    },
+    {
+      "type": "video-feature-list",
+      "name_zh": "图文视频列表",
+      "name_en": "Video Feature List",
+      "card_type": "static",
+      "category": "视频",
+      "structure": "视频（video_url/video_cover/show_play_button）+ 特性列表（feature 子块），标题/描述区",
+      "usage": "产品/产线视频 + 卖点列表，B2B 能力展示",
+      "position": "首页/产品页",
+      "blocks": {
+        "count": "≥1",
+        "types": [
+          "feature"
+        ],
+        "note": "每 feature 一条特性"
+      },
+      "width_modes": {
+        "default": "container-fluid",
+        "recommend": "container-fluid",
+        "note": "默认宽度即可"
+      },
+      "seo": "标题承载产品/能力关键词",
+      "geo": "Video + Feature 实体",
+      "combine": {
+        "with": [
+          "popup-video",
+          "icon-box"
+        ],
+        "avoid": [
+          "与 video-and-text-tab 重复"
+        ],
+        "repeat": "单页 ≤1 次"
+      }
+    }
+  ],
+  "combinations": {
+    "formula_standard": [
+      "slider",
+      "icon-box",
+      "featured-collection",
+      "collection-list",
+      "image-with-text",
+      "testimonials",
+      "newsletter"
+    ],
+    "formula_minimal": [
+      "rich-text",
+      "featured-collection",
+      "collection-list",
+      "custom-content"
+    ],
+    "formula_rich": [
+      "slider",
+      "collection-list",
+      "product-tabs",
+      "lookbook",
+      "scrolling-promotion",
+      "collection-tabs",
+      "brand-list",
+      "image-comparison",
+      "featured-collection",
+      "testimonials",
+      "gallery",
+      "icon-box"
+    ],
+    "rules": [
+      "全宽大图卡（slider / image-with-text-2 / video-hero / promotion-banner / banner-with-slider）不应相邻连用",
+      "同类型 Tab 卡（collection-tabs / product-tabs / collage-tabs / image-and-text-tab / image-with-text-tab / video-and-text-tab）每页最多选 1~2 种且不相邻",
+      "证明类卡（testimonials / brand-list / press / custom-review）不相邻，中间插入内容卡",
+      "两个 featured-collection 之间必须插入非商品展示卡（collection-list / icon-box / image-with-text）",
+      "倒计时类（countdown-timer / promotion-countdown-timer）与滚动促销只选其一为主",
+      "表单卡（contact-form / newsletter）每页最多各 1 个；newsletter 固定收尾",
+      "FAQ 卡（collapsible-tabs / affiliate-questions-card）每页 ≤1 个，放在页面后段",
+      "首页卡片总数按内容密度：极简 4~5、标准 7~8、丰富 9~10、超丰富 12+",
+      "宽度模式：Hero/大图/横幅用 w-full；正文/表单/FAQ/规格用 container；商品网格/图墙用 container-fluid"
+    ]
+  }
+}

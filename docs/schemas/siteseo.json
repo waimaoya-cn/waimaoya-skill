@@ -1,0 +1,42 @@
+{
+  "module": "siteseo",
+  "label": "网站首页SEO",
+  "apis": [
+    {
+      "id": "get",
+      "label": "网站首页SEO-获取",
+      "method": "GET",
+      "path": "/api/skill/addons-siteseo/get",
+      "params": {},
+      "note": "获取网站首页SEO信息（title/description/keywords+站点URL）。先get再set。",
+      "returns": "{ url, seo: { seo_title, seo_description, seo_keywords } }；返回字段: code, message",
+      "params_query": {}
+    },
+    {
+      "id": "set",
+      "label": "网站首页SEO-保存",
+      "method": "POST",
+      "path": "/api/skill/addons-siteseo/set",
+      "params": {
+        "seo_title": {
+          "type": "string",
+          "required": true,
+          "note": "首页 SEO 标题（用于 `<title>` 标签）"
+        },
+        "seo_description": {
+          "type": "string",
+          "required": true,
+          "note": "首页 SEO 描述（用于 `<meta name=\"description\">`）"
+        },
+        "seo_keywords": {
+          "type": "string",
+          "required": true,
+          "note": "首页 SEO 关键词，英文逗号 `,` 分隔（用于 `<meta name=\"keywords\">`）"
+        }
+      },
+      "note": "按字段更新，未提交字段保持原值（实测确认）。⚠get返回嵌套{url,seo:{...}},set要扁平顶层三字段(拆出data.seo,不传url)。先get再set,建议完整提交三字段。",
+      "returns": "[object Object]；返回字段: code, message, data",
+      "params_query": {}
+    }
+  ]
+}

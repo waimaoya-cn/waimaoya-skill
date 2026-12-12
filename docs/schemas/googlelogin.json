@@ -1,0 +1,40 @@
+{
+  "module": "googlelogin",
+  "label": "google登录",
+  "apis": [
+    {
+      "id": "get",
+      "label": "google登录-获取配置",
+      "method": "GET",
+      "path": "/api/skill/addons-googlelogin/get",
+      "note": "获取 google 登录插件的配置信息（开启状态、Google OAuth Client ID、脱敏后的 Client Secret）。",
+      "returns": "code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "set",
+      "label": "google登录-保存配置",
+      "method": "POST",
+      "path": "/api/skill/addons-googlelogin/set",
+      "note": "保存 google 登录插件的配置信息（开启状态、Google OAuth Client ID、Client Secret）。",
+      "returns": "code, data, message",
+      "params": {
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "开启状态：1开启，2关闭"
+        },
+        "client_id": {
+          "type": "string",
+          "required": true,
+          "note": "Google OAuth Client ID"
+        },
+        "client_secret": {
+          "type": "string",
+          "required": true,
+          "note": "Google OAuth Client Secret。回传获取接口返回的脱敏值（含 `*`）时保留原密钥；填写新值（不含 `*`）时覆盖原密钥"
+        }
+      }
+    }
+  ]
+}

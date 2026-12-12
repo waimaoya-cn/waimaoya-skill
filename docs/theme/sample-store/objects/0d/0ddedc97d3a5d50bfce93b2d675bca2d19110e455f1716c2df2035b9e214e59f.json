@@ -1,0 +1,220 @@
+{
+  "name": {
+    "text": "页脚",
+    "lang_params": {
+      "tw": "Footer",
+      "en": "頁尾"
+    }
+  },
+  "type": "footer",
+  "order": [
+    "footer-8AEwQXdYo2"
+  ],
+  "sections": {
+    "footer-8AEwQXdYo2": {
+      "type": "footer",
+      "blocks": {
+        "our_store_Ptu4UY": {
+          "name": {
+            "text": "关于",
+            "lang_params": {
+              "en": "About",
+              "tw": "關於"
+            }
+          },
+          "type": "our_store",
+          "settings": {
+            "title": {
+              "text": "COMPANY",
+              "lang_params": {}
+            },
+            "description": {
+              "text": "184 Main Rd E, St AlbansVIC 3021, Australia",
+              "lang_params": []
+            },
+            "show_email": true,
+            "show_phone": true,
+            "show_socials_link": false,
+            "width": "25%",
+            "order_first": false,
+            "open_default": false
+          }
+        },
+        "menu_Zujf6E": {
+          "name": {
+            "text": "菜单",
+            "lang_params": {
+              "en": "Menu",
+              "tw": "菜單"
+            }
+          },
+          "type": "menu",
+          "settings": {
+            "menu": {
+              "section_item_type": "menu",
+              "section_item_param": {
+                "id": 2,
+                "editId": "",
+                "title": "Footer menu"
+              },
+              "section_item_data": ""
+            },
+            "title": {
+              "text": "INFORMATION",
+              "lang_params": { }
+            },
+            "width": "25%",
+            "order_first": false,
+            "open_default": false
+          }
+        },
+        "menu_uNPeLb": {
+          "name": {
+            "text": "菜单",
+            "lang_params": {
+              "en": "Menu",
+              "tw": "菜單"
+            }
+          },
+          "type": "menu",
+          "settings": {
+            "menu": {
+              "section_item_type": "menu",
+              "section_item_param": {
+                "id": 2,
+                "editId": "",
+                "title": "Footer menu"
+              },
+              "section_item_data": ""
+            },
+            "title": {
+              "text": "CONTACT",
+              "lang_params": { }
+            },
+            "width": "25%",
+            "order_first": false,
+            "open_default": false
+          }
+        },
+        "custom_text_EGWirt": {
+          "name": {
+            "text": "自定义内容",
+            "lang_params": {
+              "en": "Custom content",
+              "tw": "自定義內容"
+            }
+          },
+          "type": "custom_text",
+          "settings": {
+            "title": {
+              "text": "",
+              "lang_params": []
+            },
+            "image": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            },
+            "image_max": "200px",
+            "description": {
+              "text": "Super class, cute, comfortable. You can wear them with just about anything.Super class, cute, comfortable. You can wear them with just about anything.",
+              "lang_params": []
+            },
+            "width": "33%",
+            "order_first": false,
+            "open_default": false
+          }
+        },
+        "spacing_1cbTXc": {
+          "name": {
+            "text": "间距",
+            "lang_params": {
+              "en": "Spacing",
+              "tw": "間距"
+            }
+          },
+          "type": "spacing",
+          "settings": {
+            "width": "16%"
+          }
+        }
+      },
+      "block_order": [
+        "custom_text_EGWirt",
+        "spacing_1cbTXc",
+        "our_store_Ptu4UY",
+        "menu_Zujf6E",
+        "menu_uNPeLb"
+      ],
+      "settings": {
+        "cardID": "footer-8AEwQXdYo2",
+        "visibility": true,
+        "color_scheme": "dark",
+        "design": "footer-1",
+        "container": "container-fluid",
+        "bordered": false,
+        "copyright": "&copy; Shop name 2025",
+        "show_country_selector": false,
+        "show_currency_selector": false,
+        "show_language_selector": false,
+        "show_social_links": false,
+        "enable_follow_on_shop": true,
+        "show_payment_icons": true,
+        "image_custom_payment": {
+          "image_src": "",
+          "image_alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "image_data": [],
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "payment_icons_width": 300,
+        "footer_bottom_color_scheme": "default",
+        "footer_bottom_menu": {
+          "section_item_type": "menu",
+          "section_item_param": {
+            "id": "",
+            "editId": "",
+            "title": "",
+            "handle": ""
+          },
+          "section_item_data": ""
+        },
+        "show_menu_item_divider": false,
+        "custom_css": ".f-footer {\n    border: 1px solid #2C2C2C;\n}",
+        "wap_language": {
+          "section_item_type": "language",
+          "section_item_param": "",
+          "section_item_data": ""
+        },
+        "wap_currency": {
+          "section_item_type": "currency",
+          "section_item_param": "",
+          "section_item_data": ""
+        }
+      },
+      "name": {
+        "text": "页脚",
+        "lang_params": {
+          "en": "Footer",
+          "tw": "頁腳"
+        }
+      }
+    }
+  }
+}

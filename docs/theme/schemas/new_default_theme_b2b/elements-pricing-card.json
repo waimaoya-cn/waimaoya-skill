@@ -1,0 +1,707 @@
+{
+  "name": {
+    "text": "定价卡片",
+    "lang_params": {
+      "en": "Pricing Card",
+      "tw": "定價卡片"
+    }
+  },
+  "disabled_on": {
+    "groups": [
+      "header",
+      "footer"
+    ]
+  },
+  "settings": [
+    {
+      "type": "select",
+      "id": "container",
+      "label": {
+        "text": "容器类型",
+        "lang_params": {
+          "en": "Container type",
+          "tw": "容器類型"
+        }
+      },
+      "default": "container-fluid",
+      "options": [
+        {
+          "value": "container-fluid",
+          "label": {
+            "text": "默认",
+            "lang_params": {
+              "en": "Default",
+              "tw": "默認"
+            }
+          }
+        },
+        {
+          "value": "container-narrow",
+          "label": {
+            "text": "窄宽度",
+            "lang_params": {
+              "en": "Narrow width",
+              "tw": "窄寬度"
+            }
+          }
+        },
+        {
+          "value": "w-full",
+          "label": {
+            "text": "全宽",
+            "lang_params": {
+              "en": "Full width",
+              "tw": "全寬"
+            }
+          }
+        },
+        {
+          "value": "container",
+          "label": {
+            "text": "使用容器盒",
+            "lang_params": {
+              "en": "Use container box",
+              "tw": "使用容器盒"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": {
+        "text": "配色方案",
+        "lang_params": {
+          "en": "Color scheme",
+          "tw": "配色方案"
+        }
+      }
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "区块标题",
+        "lang_params": {
+          "en": "Section header",
+          "tw": "區塊標題"
+        }
+      }
+    },
+    {
+      "type": "language_input",
+      "id": "heading",
+      "label": {
+        "text": "主标题",
+        "lang_params": {
+          "en": "Heading",
+          "tw": "主標題"
+        }
+      },
+      "default": "Choose Your Plan"
+    },
+    {
+      "type": "language_input",
+      "input_type": "textarea",
+      "rows": 3,
+      "id": "subheading",
+      "label": {
+        "text": "副标题",
+        "lang_params": {
+          "en": "Subheading",
+          "tw": "副標題"
+        }
+      }
+    },
+    {
+      "type": "language_input",
+      "input_type": "textarea",
+      "rows": 3,
+      "id": "description",
+      "label": {
+        "text": "描述内容",
+        "lang_params": {
+          "en": "Description",
+          "tw": "描述內容"
+        }
+      }
+    },
+    {
+      "type": "select",
+      "id": "header_alignment",
+      "label": {
+        "text": "标题对齐方式",
+        "lang_params": {
+          "en": "Header alignment",
+          "tw": "標題對齊方式"
+        }
+      },
+      "default": "center",
+      "options": [
+        {
+          "value": "left",
+          "label": {
+            "text": "左对齐",
+            "lang_params": {
+              "en": "Left",
+              "tw": "左對齊"
+            }
+          }
+        },
+        {
+          "value": "center",
+          "label": {
+            "text": "居中",
+            "lang_params": {
+              "en": "Center",
+              "tw": "居中"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "language_input",
+      "id": "popular_badge",
+      "label": {
+        "text": "“主推方案”标签文字",
+        "lang_params": {
+          "en": "Recommended plan badge text",
+          "tw": "「主推方案」標籤文字"
+        }
+      },
+      "info": {
+        "text": "使用布局1时生效",
+        "lang_params": {
+          "en": "Effective when using Layout 1",
+          "tw": "使用布局1時生效"
+        }
+      },
+      "default": "Most Popular"
+    },
+    {
+      "type": "select",
+      "id": "layout",
+      "label": {
+        "text": "布局",
+        "lang_params": {
+          "en": "Layout",
+          "tw": "佈局"
+        }
+      },
+      "options": [
+        {
+          "value": "layout-1",
+          "label": {
+            "text": "布局1",
+            "lang_params": {
+              "en": "Layout 1",
+              "tw": "佈局1"
+            }
+          }
+        },
+        {
+          "value": "layout-2",
+          "label": {
+            "text": "布局2",
+            "lang_params": {
+              "en": "Layout 2",
+              "tw": "佈局2"
+            }
+          }
+        }
+      ],
+      "default": "layout-1"
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "显示选项",
+        "lang_params": {
+          "en": "Display options",
+          "tw": "顯示選項"
+        }
+      }
+    },
+    {
+      "type": "range",
+      "id": "desktop_columns",
+      "visible_if": "{layout} == {layout-1}",
+      "label": {
+        "text": "桌面端每行卡片数",
+        "lang_params": {
+          "en": "Desktop columns",
+          "tw": "桌面端每行卡片數"
+        }
+      },
+      "default": 3,
+      "min": 1,
+      "max": 4,
+      "step": 1
+    },
+    {
+      "type": "range",
+      "visible_if": "{layout} == {layout-2}",
+      "id": "desktop_left_width",
+      "label": {
+        "text": "桌面端左侧宽度",
+        "lang_params": {
+          "en": "Desktop left width",
+          "tw": "桌面端左側寬度"
+        }
+      },
+      "default": 40,
+      "min": 25,
+      "max": 55,
+      "step": 1,
+      "unit": "%"
+    },
+    {
+      "type": "range",
+      "id": "desktop_columns_layout_2",
+      "visible_if": "{layout} == {layout-2}",
+      "label": {
+        "text": "桌面端每行功能数",
+        "lang_params": {
+          "en": "Desktop columns",
+          "tw": "桌面端每行功能數"
+        }
+      },
+      "default": 1,
+      "min": 1,
+      "max": 2,
+      "step": 2
+    },
+    {
+      "type": "range",
+      "id": "card_gap",
+      "label": {
+        "text": "卡片间距 (px)",
+        "lang_params": {
+          "en": "Card gap (px)",
+          "tw": "卡片間距 (px)"
+        }
+      },
+      "default": 30,
+      "min": 10,
+      "max": 60,
+      "step": 2,
+      "unit": "px"
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "内边距",
+        "lang_params": {
+          "en": "Section Padding",
+          "tw": "內邊距"
+        }
+      }
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": {
+        "text": "顶部内边距 (px)",
+        "lang_params": {
+          "en": "Padding Top (px)",
+          "tw": "頂部內邊距 (px)"
+        }
+      },
+      "default": 50,
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": {
+        "text": "底部内边距 (px)",
+        "lang_params": {
+          "en": "Padding Bottom (px)",
+          "tw": "底部內邊距 (px)"
+        }
+      },
+      "default": 50,
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "unit": "px"
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "高级设置",
+        "lang_params": {
+          "en": "Advanced",
+          "tw": "高級設置"
+        }
+      }
+    },
+    {
+      "type": "select",
+      "id": "animations",
+      "label": {
+        "text": "视图中可见动画",
+        "lang_params": {
+          "en": "Visible in the view animation",
+          "tw": "視圖中可見動畫"
+        }
+      },
+      "default": "inherit",
+      "options": [
+        {
+          "value": "inherit",
+          "label": {
+            "text": "继承全局设置",
+            "lang_params": {
+              "en": "Inherit global setting",
+              "tw": "繼承全局設置"
+            }
+          }
+        },
+        {
+          "value": "fade-in",
+          "label": {
+            "text": "淡入",
+            "lang_params": {
+              "en": "Fade in",
+              "tw": "淡入"
+            }
+          }
+        },
+        {
+          "value": "fade-in-up",
+          "label": {
+            "text": "向上淡入",
+            "lang_params": {
+              "en": "Fade in up",
+              "tw": "向上淡入"
+            }
+          }
+        },
+        {
+          "value": "fade-in-left",
+          "label": {
+            "text": "向左淡入",
+            "lang_params": {
+              "en": "Fade in left",
+              "tw": "向左淡入"
+            }
+          }
+        },
+        {
+          "value": "fade-in-right",
+          "label": {
+            "text": "向右淡入",
+            "lang_params": {
+              "en": "Fade in right",
+              "tw": "向右淡入"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "custom_class",
+      "label": {
+        "text": "自定义 classes",
+        "lang_params": {
+          "en": "Custom classes",
+          "tw": "自訂 classes"
+        }
+      }
+    },
+    {
+      "type": "text",
+      "id": "custom_css",
+      "input_type": "textarea",
+      "rows": 4,
+      "label": {
+        "text": "自定义 CSS（仅此卡片）",
+        "lang_params": {
+          "en": "Custom CSS (only for this card)",
+          "tw": "自訂 CSS（僅此卡片）"
+        }
+      },
+      "default": "",
+      "info": {
+        "text": "例如：.f-pricing-card { border-radius: 24px; }",
+        "lang_params": {
+          "en": "e.g.: .f-pricing-card { border-radius: 24px; }",
+          "tw": "例如：.f-pricing-card { border-radius: 24px; }"
+        }
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "type": "pricing_item",
+      "name": {
+        "text": "定价方案",
+        "lang_params": {
+          "en": "Pricing plan",
+          "tw": "定價方案"
+        }
+      },
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": {
+            "text": "方案图标（可选）",
+            "lang_params": {
+              "en": "Plan icon (optional)",
+              "tw": "方案圖標（可選）"
+            }
+          },
+          "recommended_image_size": {
+            "width": 120,
+            "height": 120
+          },
+          "info": {
+            "text": "建议 120x120px",
+            "lang_params": {
+              "en": "Recommended 120x120px",
+              "tw": "建議 120x120px"
+            }
+          }
+        },
+        {
+          "type": "header",
+          "content": {
+            "text": "配色方案",
+            "lang_params": {
+              "en": "Color scheme",
+              "tw": "配色方案"
+            }
+          }
+        },
+        {
+          "type": "color_scheme",
+          "id": "color_scheme",
+          "label": {
+            "text": "配色方案",
+            "lang_params": {
+              "en": "Color scheme",
+              "tw": "配色方案"
+            }
+          },
+          "default": "default"
+        },
+        {
+          "type": "language_input",
+          "id": "plan_title",
+          "label": {
+            "text": "套餐名称",
+            "lang_params": {
+              "en": "Plan name",
+              "tw": "套餐名稱"
+            }
+          },
+          "default": "Basic"
+        },
+        {
+          "type": "language_input",
+          "id": "plan_description",
+          "label": {
+            "text": "套餐描述",
+            "lang_params": {
+              "en": "Package Description",
+              "tw": "套餐描述"
+            }
+          },
+          "default": "What you will get in this plan"
+        },
+        {
+          "type": "language_input",
+          "id": "price",
+          "label": {
+            "text": "价格",
+            "lang_params": {
+              "en": "Price",
+              "tw": "價格"
+            }
+          },
+          "default": "$29.00"
+        },
+        {
+          "type": "language_input",
+          "id": "duration",
+          "label": {
+            "text": "周期",
+            "lang_params": {
+              "en": "Duration",
+              "tw": "週期"
+            }
+          },
+          "default": "Monthly"
+        },
+        {
+          "type": "language_input",
+          "input_type": "textarea",
+          "rows": 3,
+          "id": "description",
+          "label": {
+            "text": "简短描述",
+            "lang_params": {
+              "en": "Short description",
+              "tw": "簡短描述"
+            }
+          },
+          "default": "This plan includes online consultation options for all users"
+        },
+        {
+          "type": "language_input",
+          "input_type": "textarea",
+          "rows": 8,
+          "id": "features",
+          "label": {
+            "text": "功能列表（每行一个）",
+            "lang_params": {
+              "en": "Feature list (one per line)",
+              "tw": "功能列表（每行一個）"
+            }
+          },
+          "default": "${4K/60fps video},\n${Dual-axis gimbal},\n${151g lightweight},\n${24h battery life}",
+          "info": {
+            "text": "每行一个功能。可用 ${功能描述}, 包裹，系统自动提取内部文字作为列表项。",
+            "lang_params": {
+              "en": "One feature per line. Use ${description}, to wrap, system will extract inner text as list item.",
+              "tw": "每行一個功能。可用 ${功能描述}, 包裹，系統自動提取內部文字作為列表項。"
+            }
+          }
+        },
+        {
+          "type": "language_input",
+          "id": "button_text",
+          "label": {
+            "text": "按钮文字",
+            "lang_params": {
+              "en": "Button text",
+              "tw": "按鈕文字"
+            }
+          },
+          "default": "Get Started"
+        },
+        {
+          "type": "url",
+          "id": "button_url",
+          "label": {
+            "text": "按钮链接",
+            "lang_params": {
+              "en": "Button URL",
+              "tw": "按鈕連結"
+            }
+          },
+          "default": ""
+        },
+        {
+          "type": "header",
+          "content": {
+            "text": "高亮设置",
+            "lang_params": {
+              "en": "Highlight settings",
+              "tw": "高亮設置"
+            }
+          }
+        },
+        {
+          "type": "checkbox",
+          "id": "highlight_enabled",
+          "label": {
+            "text": "启用高亮（作为主推方案）",
+            "lang_params": {
+              "en": "Enable highlight (as featured plan)",
+              "tw": "啟用高亮（作為主推方案）"
+            }
+          },
+          "default": false
+        },
+        {
+          "type": "color",
+          "id": "highlight_bg_color",
+          "label": {
+            "text": "高亮背景色",
+            "lang_params": {
+              "en": "Highlight background color",
+              "tw": "高亮背景顏色"
+            }
+          },
+          "default": "#F9F5F5"
+        },
+        {
+          "type": "select",
+          "id": "text_size",
+          "label": {
+            "text": "文字大小",
+            "lang_params": {
+              "en": "Text size",
+              "tw": "文字大小"
+            }
+          },
+          "default": "medium",
+          "options": [
+            {
+              "value": "small",
+              "label": {
+                "text": "小",
+                "lang_params": {
+                  "en": "Small",
+                  "tw": "小"
+                }
+              }
+            },
+            {
+              "value": "medium",
+              "label": {
+                "text": "中等",
+                "lang_params": {
+                  "en": "Medium",
+                  "tw": "中等"
+                }
+              }
+            },
+            {
+              "value": "large",
+              "label": {
+                "text": "大号",
+                "lang_params": {
+                  "en": "Large",
+                  "tw": "大號"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": {
+        "text": "定价卡片",
+        "lang_params": {
+          "en": "Pricing Card",
+          "tw": "定價卡片"
+        }
+      },
+      "card_type": "static",
+      "category": "",
+      "blocks": [
+        {
+          "type": "pricing_item"
+        },
+        {
+          "type": "pricing_item"
+        },
+        {
+          "type": "pricing_item"
+        }
+      ]
+    }
+  ]
+}

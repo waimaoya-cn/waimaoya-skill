@@ -1,0 +1,970 @@
+{
+  "sections": {
+    "custom-code-JtGQ6WKXZM": {
+      "type": "custom-code",
+      "blocks": [],
+      "block_order": [],
+      "settings": {
+        "cardID": "custom-code-JtGQ6WKXZM",
+        "visibility": true,
+        "custom_css": ".f-richtext__subtitle {\n  letter-spacing: 1px;\n  font-weight: 600;\n}\n.f-icon-box--home .f-icon-box__heading {\n  font-size: 20px;\n  margin-bottom: 15px;\n}\n.f-video--home .f-video__inner {\n  border-radius: 10px;\n}\n\nbody .f-testimonial--home .f-testimonial__wrapper {\n  background-color: transparent;\n  font-size: 18px;\n  padding-top: 0;\n  padding-bottom: 0;\n}\nbody .f-testimonial--home .f-testimonial__description {\n  color: rgba(255,255,255, .8);\n}\n.f-testimonial--home .f-testimonial__name {\n  color: var(--color-primary);\n  font-weight: 600;\n}\n.sf-custom__product-form .main-product__block-vendor {\n  font-size: 15px;\n  letter-spacing: 1px;\n  text-transform: uppercase;\n}\n.sf-custom__product-form .f-product-title { \n  text-transform: uppercase; \n  font-weight: 600; \n}\n.sf-custom__product-form .f-custom-content__wrapper {\n  background-image: url('https://cdn.shopify.com/s/files/1/0147/0962/0800/files/kb_image_3.png?v=1660186193');\n  background-size: cover;\n  background-repeat: no-repeat;\n  background-position: center;\n  padding: 30px 15px;\n  border-radius: 10px;\n}\n\n.f-newsletter--home {\n  --color-border: #4B4B4B;\n}\n.f-newsletter--home .f-newsletter-section__description {\n  opacity: 1;\n}\n\n@media (min-width:1280px) {\n  .f-richtext__subtitle {\n    font-size: 18px;\n  }\n  .sf-custom__product-form .f-product-title {\n    font-size: 42px;\n  }\n  .sf-custom__product-form .f-custom-content__wrapper {\n    padding: 100px;\n    border-radius: 40px;\n  }\n  .f-video--home .f-video__inner {\n    border-radius: 40px;\n  }\n}\n\n@media (max-width: 767px) {\n  br {\n    display: none !important;\n  }\n}"
+      },
+      "name": {
+        "text": "自定义CSS代码",
+        "lang_params": {
+          "en": "Custom css code",
+          "tw": "自定義CSS代碼"
+        }
+      }
+    },
+    "rich-text-kVtUkV0oEF": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_1": {
+          "name": {
+            "text": "标题",
+            "lang_params": {
+              "en": "Heading",
+              "tw": "標題"
+            }
+          },
+          "type": "heading",
+          "settings": {
+            "heading": {
+              "text": "THE POWER OF <br>OUR COMMUNITY",
+              "lang_params": []
+            },
+            "heading_size": "h2"
+          }
+        },
+        "button_3": {
+          "name": {
+            "text": "按钮",
+            "lang_params": {
+              "en": "Button",
+              "tw": "按鈕"
+            }
+          },
+          "type": "button",
+          "settings": {
+            "button_label": {
+              "text": "Shop Now",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--primary",
+            "button_size": " "
+          }
+        },
+        "subheading_ISrDcb": {
+          "name": {
+            "text": "副标题",
+            "lang_params": {
+              "en": "Subheading",
+              "tw": "副標題"
+            }
+          },
+          "type": "subheading",
+          "settings": {
+            "subheading": {
+              "text": "CREATOR BOARD",
+              "lang_params": []
+            }
+          }
+        }
+      },
+      "block_order": [
+        "subheading_ISrDcb",
+        "heading_1",
+        "button_3"
+      ],
+      "settings": {
+        "cardID": "rich-text-kVtUkV0oEF",
+        "visibility": true,
+        "container": "container-fluid",
+        "color_scheme": "dark",
+        "content_alignment": "center",
+        "image_1": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "image_2": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "image_3": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "padding_top": 52,
+        "padding_bottom": 52,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "富文本",
+        "lang_params": {
+          "en": "Rich text",
+          "tw": "富文本"
+        }
+      }
+    },
+    "slider-GaSMg0nxAV": {
+      "type": "slider",
+      "blocks": {
+        "slider_item_1": {
+          "name": {
+            "text": "图片幻灯片",
+            "lang_params": {
+              "en": "Image slide",
+              "tw": "圖片幻燈片"
+            }
+          },
+          "type": "slider_item",
+          "settings": {
+            "background": {
+              "src": "/diy/129/image/2025/11/12/def8ba4398e62a9aa31d24c41700af3f.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 1348,
+              "height": 644,
+              "ratio": "2.09",
+              "type": ""
+            },
+            "mb_background": {
+              "src": "/diy/129/image/2025/11/12/def8ba4398e62a9aa31d24c41700af3f.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 1348,
+              "height": 644,
+              "ratio": "2.09",
+              "type": ""
+            },
+            "content_in_container": false,
+            "content_position": "left middle",
+            "text_alignment": "left",
+            "text_size": "large",
+            "text_color": "black",
+            "subheading": {
+              "text": "",
+              "lang_params": { }
+            },
+            "title": {
+              "text": "",
+              "lang_params": []
+            },
+            "description": {
+              "text": "",
+              "lang_params": []
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_text": {
+              "text": "Shop now",
+              "lang_params": { }
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--secondary",
+            "button_size": " ",
+            "second_button_text": {
+              "text": "",
+              "lang_params": []
+            },
+            "second_button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "second_button_style": "f-button--primary",
+            "second_button_size": " ",
+            "show_footer": false,
+            "footer_alignment": "end",
+            "footer_text": {
+              "text": "New Collection",
+              "lang_params": []
+            },
+            "footer_button": {
+              "text": "Shop Now",
+              "lang_params": []
+            },
+            "footer_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "enable_preload_image": null
+          }
+        }
+      },
+      "block_order": [
+        "slider_item_1"
+      ],
+      "settings": {
+        "cardID": "slider-GaSMg0nxAV",
+        "visibility": true,
+        "container": "container-fluid",
+        "slideshow_height": "adapt",
+        "show_overlay": false,
+        "dots_position": "right",
+        "dots_color": "dark",
+        "show_dots": true,
+        "show_arrows": false,
+        "autorotate": true,
+        "autorotate_speed": 5,
+        "use_content_above": false,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "幻灯片",
+        "lang_params": {
+          "en": "Slideshow",
+          "tw": "幻燈片"
+        }
+      }
+    },
+    "icon-box-JdFEwdn5GF": {
+      "type": "icon-box",
+      "blocks": {
+        "iconbox_1": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": "default",
+            "image": {
+              "src": "/diy/129/image/2025/11/12/ff35d14db7e55bfd166630feb1f134e3.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 108,
+              "height": 92,
+              "ratio": "1.17",
+              "type": ""
+            },
+            "image_by_url": null,
+            "title": {
+              "text": "Free Shipping",
+              "lang_params": { }
+            },
+            "description": {
+              "text": "Free Shipping for orders over £130",
+              "lang_params": { }
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--primary",
+            "button_size": " "
+          }
+        },
+        "iconbox_2": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": "default",
+            "image": {
+              "src": "/diy/129/image/2025/11/12/de93979717eb4836a8dd34de82f981b3.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 108,
+              "height": 92,
+              "ratio": "1.17",
+              "type": ""
+            },
+            "image_by_url": null,
+            "title": {
+              "text": "Money Guarantee",
+              "lang_params": {}
+            },
+            "description": {
+              "text": "Within 30 days for an exchange.",
+              "lang_params": { }
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        },
+        "iconbox_3": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": "default",
+            "image": {
+              "src": "/diy/129/image/2025/11/12/cdc3b6258e6dbb67e4d0671bdb7cf7eb.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 108,
+              "height": 92,
+              "ratio": "1.17",
+              "type": ""
+            },
+            "image_by_url": null,
+            "title": {
+              "text": "Online Support",
+              "lang_params": { }
+            },
+            "description": {
+              "text": "24 hours a day, 7 days a week",
+              "lang_params": { }
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        },
+        "iconbox_qzQSlx": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": null,
+            "image": {
+              "src": "/diy/129/image/2025/11/12/36aa07f3d1f227871f6d76ad3b909b34.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 108,
+              "height": 92,
+              "ratio": "1.17",
+              "type": ""
+            },
+            "image_by_url": null,
+            "title": {
+              "text": "Flexible Payment",
+              "lang_params": { }
+            },
+            "description": {
+              "text": "Pay with Multiple Credit Cards",
+              "lang_params": { }
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        }
+      },
+      "block_order": [
+        "iconbox_1",
+        "iconbox_2",
+        "iconbox_3",
+        "iconbox_qzQSlx"
+      ],
+      "settings": {
+        "cardID": "icon-box-JdFEwdn5GF",
+        "visibility": true,
+        "container": "container",
+        "color_scheme": "dark",
+        "heading": {
+          "text": "CREATIVE. VERSATILE. POWERFUL.",
+          "lang_params": []
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "description": {
+          "text": "",
+          "lang_params": []
+        },
+        "header_alignment": "center",
+        "item_per_row": 4,
+        "item_gap": 30,
+        "item_gap_mobile": 10,
+        "pcard_image_ratio": "1/1",
+        "card_style": "vertical",
+        "image_max_width": "54px",
+        "content_alignment": "center",
+        "hover_effect": "scaling-up",
+        "enable_slider": false,
+        "show_pagination": true,
+        "show_navigation": true,
+        "use_scroll_mobile": false,
+        "use_grid_column_mb": false,
+        "padding_top": 0,
+        "padding_bottom": 72,
+        "animations": "inherit",
+        "custom_class": "f-icon-box--small",
+        "custom_css": ".f-icon-box__icon {\n  margin-right: 12px;\n}\n.f-icon-box--small {\n  border-top-width: 0;\n}"
+      },
+      "name": {
+        "text": "特色促销",
+        "lang_params": {
+          "en": "Featured promotion",
+          "tw": "特色促銷"
+        }
+      }
+    },
+    "image-with-text-ecb1ErdwoE": {
+      "type": "image-with-text",
+      "blocks": [],
+      "block_order": [],
+      "settings": {
+        "cardID": "image-with-text-ecb1ErdwoE",
+        "visibility": true,
+        "heading": {
+          "text": "",
+          "lang_params": []
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "container": "container-fluid",
+        "color_scheme": null,
+        "item_gap": 100,
+        "item_gap_mobile": 30,
+        "layout": "left",
+        "image_column_size": "6",
+        "image_overlap": null,
+        "show_image_reverse": null,
+        "hover_effect": false,
+        "image_animation": "none",
+        "image": {
+          "src": "/diy/129/image/2025/11/12/2b0f99d3abf0990368fd0317304d23f5.webp",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": 685,
+          "height": 685,
+          "ratio": "1.00",
+          "type": ""
+        },
+        "link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "image_2": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "link_2": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "second_image_offset_top": 10,
+        "title": {
+          "text": "HARNESS THE POWER OF<br/>\nYOU INNER SHORT-CUT",
+          "lang_params": { }
+        },
+        "sub_title": {
+          "text": "CREATOR BOARD",
+          "lang_params": []
+        },
+        "text": {
+          "text": "Blaze through design iterations by easily assigning a completely custom\nkeyboard layout for your short-cuts and macros, or modify an existing\ndefault layout for any of our supported software.",
+          "lang_params": { }
+        },
+        "text_size": "medium",
+        "content_alignment": "left",
+        "button_label": {
+          "text": "Shop Now",
+          "lang_params": { }
+        },
+        "button_link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "button_style": "f-button--primary",
+        "button_size": " ",
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "图文模块",
+        "lang_params": {
+          "en": "Image with text",
+          "tw": "圖文模塊"
+        }
+      }
+    },
+    "video-C3kP2JC4eM": {
+      "type": "video",
+      "blocks": [],
+      "block_order": [],
+      "settings": {
+        "cardID": "video-C3kP2JC4eM",
+        "visibility": true,
+        "container": "container-fluid",
+        "color_scheme": "dark",
+        "video_type": "external",
+        "__THEME_NATIVE_VIDEO_FIELD__": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          }
+        },
+        "video_link": {
+          "id": "_9VUPq3SxOc",
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=_9VUPq3SxOc"
+        },
+        "ratio": "21:9",
+        "image": {
+          "src": "/diy/129/image/2025/11/12/e1f1e1d88fb7b84ac2c82ad63b79071e.webp",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": 1400,
+          "height": 750,
+          "ratio": "1.87",
+          "type": ""
+        },
+        "video_title": {
+          "text": "",
+          "lang_params": []
+        },
+        "text_size": "medium",
+        "text_color": "white",
+        "play_style": "solid",
+        "play_size": "medium",
+        "width": "",
+        "autoplay": false,
+        "loop": false,
+        "muted": false,
+        "show_controls": false,
+        "padding_top": 82,
+        "padding_bottom": 50,
+        "animations": "inherit",
+        "custom_class": "f-video--home",
+        "custom_css": ""
+      },
+      "name": {
+        "text": "视频",
+        "lang_params": {
+          "en": "Video",
+          "tw": "視頻"
+        }
+      }
+    },
+    "testimonials-3NvENPCqYf": {
+      "type": "testimonials",
+      "blocks": {
+        "testimonial_1": {
+          "name": {
+            "text": "客户评价",
+            "lang_params": {
+              "en": "Testimonial",
+              "tw": "客戶評價"
+            }
+          },
+          "type": "testimonial",
+          "settings": {
+            "title": {
+              "text": "I like it very much.",
+              "lang_params": { }
+            },
+            "description": {
+              "text": "Was I in Hawaii?! No. Did I feel like I was in Hawaii?! No, because it’s snowing outside. But, would I wear this in Hawaii ❤️",
+              "lang_params": { }
+            },
+            "footer": {
+              "text": "@ADILSULTAN",
+              "lang_params": []
+            },
+            "image": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            },
+            "image_text": {
+              "text": "",
+              "lang_params": []
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "product": {
+              "section_item_type": "product",
+              "section_item_param": {
+                "id": "",
+                "title": "",
+                "img_url": "/product/129/image/2025/10/29/27f767d73571c39700941b9a54567073.webp"
+              },
+              "section_item_data": ""
+            }
+          }
+        },
+        "testimonial_2": {
+          "name": {
+            "text": "客户评价",
+            "lang_params": {
+              "en": "Testimonial",
+              "tw": "客戶評價"
+            }
+          },
+          "type": "testimonial",
+          "settings": {
+            "title": {
+              "text": "I like it very much.",
+              "lang_params": { }
+            },
+            "description": {
+              "text": "\"Just received the board and wanted to say that from the packaging to the keyboard itself everything is super high quality. Well done!\" 🤗 🙌",
+              "lang_params": { }
+            },
+            "footer": {
+              "text": "@ADILSULTAN",
+              "lang_params": []
+            },
+            "image": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            },
+            "image_text": {
+              "text": "",
+              "lang_params": []
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "product": {
+              "section_item_type": "product",
+              "section_item_param": {
+                "id": "",
+                "title": "",
+                "img_url": "/product/129/image/2025/10/29/fcd9e6d92ee96d2c65b8098298bdbc6a.webp"
+              },
+              "section_item_data": ""
+            }
+          }
+        },
+        "testimonial_3": {
+          "name": {
+            "text": "客户评价",
+            "lang_params": {
+              "en": "Testimonial",
+              "tw": "客戶評價"
+            }
+          },
+          "type": "testimonial",
+          "settings": {
+            "title": {
+              "text": "I like it very much.",
+              "lang_params": { }
+            },
+            "description": {
+              "text": "Hands down one of the best shirts I’ve ever owned.  Fits great, feels amazing, seems to stay cool and is somewhat water resistant. ",
+              "lang_params": { }
+            },
+            "footer": {
+              "text": "@ADILSULTAN",
+              "lang_params": []
+            },
+            "image": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            },
+            "image_text": {
+              "text": "",
+              "lang_params": []
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "product": {
+              "section_item_type": "product",
+              "section_item_param": {
+                "id": 2257,
+                "title": "The Cocoa Shirt",
+                "img_url": "/product/129/image/2025/10/29/665dbdd3949f58a9a9a5ef997d018868.webp"
+              },
+              "section_item_data": ""
+            }
+          }
+        }
+      },
+      "block_order": [
+        "testimonial_1",
+        "testimonial_2",
+        "testimonial_3"
+      ],
+      "settings": {
+        "cardID": "testimonials-3NvENPCqYf",
+        "visibility": true,
+        "heading": {
+          "text": "OUR REVIEWS",
+          "lang_params": { }
+        },
+        "heading_size": "h2",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "description": {
+          "text": "",
+          "lang_params": []
+        },
+        "header_alignment": "center",
+        "container": "container-fluid",
+        "color_scheme": "dark",
+        "design": "testimonials-2",
+        "show_stars": true,
+        "autorotate": false,
+        "show_navigation": false,
+        "show_pagination": false,
+        "star_color": "rgba(255, 255, 255, 1)",
+        "item_color_scheme": "default",
+        "padding_top": 100,
+        "padding_bottom": 100,
+        "animations": "inherit",
+        "custom_class": "f-testimonial--home",
+        "custom_css": ".f-svg-icon {\n  width: 12px;\n  height: 12px;\n}\n.f-stars {\n  column-gap: 2px;\n}\n@media (min-width: 1280px) {\n  .f-testimonials__header {\n    margin-bottom: 40px;\n  }\n}\n@media (max-width: 767px) {\n  .f-testimonials__header {\n    margin-bottom: 24px;\n  }\n  .f-section__header {\n    text-align: center;\n  }\n}"
+      },
+      "name": {
+        "text": "客户评价",
+        "lang_params": {
+          "en": "Testimonials",
+          "tw": "客戶評價"
+        }
+      }
+    },
+    "newsletter-SbIJuNtHEO": {
+      "type": "newsletter",
+      "blocks": [],
+      "block_order": [],
+      "settings": {
+        "cardID": "newsletter-SbIJuNtHEO",
+        "visibility": true,
+        "container": "w-full",
+        "color_scheme": "badge-hot",
+        "form_layout": "vertical",
+        "form_design": "1",
+        "heading": {
+          "text": "INTERESTED IN <br> STAYING IN THE LOOP",
+          "lang_params": []
+        },
+        "description": {
+          "text": "Sfor our announcement updates. We won't spam you, that sh*t is lame.",
+          "lang_params": []
+        },
+        "text_size": "h2",
+        "email_placeholder": {
+          "text": "Enter your email",
+          "lang_params": []
+        },
+        "submit_button": {
+          "text": "SUBSCRIBE",
+          "lang_params": []
+        },
+        "text_color": "inherit",
+        "show_icon": false,
+        "icon_img": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "icon_img_width": "30",
+        "show_agreement": false,
+        "padding_top": 50,
+        "padding_bottom": 100,
+        "animations": "inherit",
+        "custom_class": "f-newsletter--home",
+        "custom_css": ""
+      },
+      "name": {
+        "text": "邮件订阅",
+        "lang_params": {
+          "en": "Newsletter",
+          "tw": "郵件訂閱"
+        }
+      }
+    }
+  },
+  "order": [
+    "custom-code-JtGQ6WKXZM",
+    "rich-text-kVtUkV0oEF",
+    "slider-GaSMg0nxAV",
+    "icon-box-JdFEwdn5GF",
+    "image-with-text-ecb1ErdwoE",
+    "video-C3kP2JC4eM",
+    "testimonials-3NvENPCqYf",
+    "newsletter-SbIJuNtHEO"
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "sections": {
+    "collection-header": {
+      "type": "main-collection-page-header",
+      "settings": {
+        "color_scheme": "default",
+        "container": "container",
+        "layout": "inside",
+        "image_position": "top",
+        "enable_parallax": true,
+        "parallax_direction": "vertical",
+        "text_alignment": "center",
+        "text_color": "inherit",
+        "upper_title": true,
+        "show_desc": false,
+        "collection_all_desc": {
+          "text": "",
+          "lang_params": []
+        },
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "enable_bg_zoom_effect": true,
+        "cardID": "collection-header",
+        "visibility": true,
+        "bg_image": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "blocks": [],
+      "block_order": [],
+      "name": {
+        "text": "集合横幅",
+        "lang_params": {
+          "en": "Collection banner",
+          "tw": "精選橫幅"
+        }
+      }
+    },
+    "main": {
+      "type": "main-collection-product-grid",
+      "blocks": [],
+      "block_order": [],
+      "settings": {
+        "container": "container",
+        "grid_layout": "grid",
+        "grid_columns": "4",
+        "show_columns_switcher": true,
+        "pagination_limit": 16,
+        "paginate_type": "paginate",
+        "show_sorting": true,
+        "show_filter": true,
+        "filters_type": "storefront_filters",
+        "sidebar": "fixed",
+        "sidebar_title": {
+          "text": "Filters",
+          "lang_params": []
+        },
+        "limit_height_widget": true,
+        "limit_height": 300,
+        "change_product_variant_on_fitlering": true,
+        "show_product_count": true,
+        "collapsed_groups": "Product type, Brand, Vendor, Size",
+        "color_swatches": "color,colour,couleur,farbe",
+        "color_swatches_design": "list",
+        "cardID": "main",
+        "visibility": true,
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "产品列表",
+        "lang_params": {
+          "en": "Product listing",
+          "tw": "產品列表"
+        }
+      }
+    }
+  },
+  "order": [
+    "collection-header",
+    "main"
+  ]
+}

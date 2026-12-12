@@ -1,0 +1,366 @@
+{
+  "module": "shipping",
+  "label": "系统物流",
+  "apis": [
+    {
+      "id": "shipping-list",
+      "label": "物流方案列表",
+      "method": "GET",
+      "path": "/api/skill/shipping/get-shipping-list",
+      "params": {},
+      "note": "无参数。返回所有物流方案(含其下配送区域)。",
+      "params_query": {},
+      "returns": "返回字段: code, message, data, list, total, pageSize, totalPage, id, shop_id, name, priority, status"
+    },
+    {
+      "id": "shipping-info",
+      "label": "物流方案详情",
+      "method": "GET",
+      "path": "/api/skill/shipping/get-shipping-info",
+      "params": {},
+      "note": "含运费设置详情。",
+      "params_query": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "物流方案 ID"
+        }
+      },
+      "returns": "返回字段: code, message, data, id, shop_id, name, priority, status, created_at, updated_at, zones, id"
+    },
+    {
+      "id": "shipping-create",
+      "label": "创建物流方案",
+      "method": "POST",
+      "path": "/api/skill/shipping/create-shipping",
+      "params": {
+        "name": {
+          "type": "object",
+          "required": true,
+          "note": "物流方案名称，多语言对象"
+        },
+        "priority": {
+          "type": "int",
+          "required": true,
+          "note": "优先级，数字越小排序越靠前"
+        },
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "状态。`1` = 开启，`2` = 关闭"
+        }
+      },
+      "note": "仅创建空物流方案，配送区域需单独创建。",
+      "danger": true,
+      "params_query": {},
+      "returns": "返回字段: code, message, data, id, shop_id, name, priority, status, created_at, updated_at"
+    },
+    {
+      "id": "shipping-update",
+      "label": "更新物流方案",
+      "method": "POST",
+      "path": "/api/skill/shipping/update-shipping",
+      "params": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "物流方案 ID"
+        },
+        "name": {
+          "type": "object",
+          "required": true,
+          "note": "物流方案名称，多语言对象"
+        },
+        "priority": {
+          "type": "int",
+          "required": true,
+          "note": "优先级，数字越小排序越靠前"
+        },
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "状态。`1` = 开启，`2` = 关闭"
+        }
+      },
+      "note": "仅更新名称，不涉及配送区域。",
+      "danger": true,
+      "params_query": {},
+      "returns": "返回字段: code, message, data, id, shop_id, name, priority, status, created_at, updated_at"
+    },
+    {
+      "id": "shipping-delete",
+      "label": "删除物流方案",
+      "method": "POST",
+      "path": "/api/skill/shipping/delete-shipping",
+      "params": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "要删除的物流方案 ID"
+        }
+      },
+      "note": "⚠️ 删除方案同时删除其下所有配送区域。不可逆。",
+      "danger": true,
+      "params_query": {},
+      "returns": "返回字段: code, message, data"
+    },
+    {
+      "id": "shipping-change-status",
+      "label": "修改物流方案状态",
+      "method": "POST",
+      "path": "/api/skill/shipping/change-shipping-status",
+      "params": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "物流方案 ID"
+        },
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "状态。`1` = 开启，`2` = 关闭"
+        }
+      },
+      "note": "",
+      "danger": true,
+      "params_query": {},
+      "returns": "返回字段: code, message, data"
+    },
+    {
+      "id": "zone-create",
+      "label": "创建配送方案",
+      "method": "POST",
+      "path": "/api/skill/shipping/shipping-create-zone",
+      "params": {
+        "shipping_id": {
+          "type": "int",
+          "required": true,
+          "note": "物流方案 ID。一个物流方案可创建多个配送区域"
+        },
+        "name": {
+          "type": "string",
+          "required": true,
+          "note": "配送区域名称"
+        },
+        "type": {
+          "type": "int",
+          "required": true,
+          "note": "运费计算类型。`1` = 按商品重量计费，`2` = 按商品价格区间计费，`3` = 按商品购买数量计费"
+        },
+        "countries": {
+          "type": "array",
+          "required": true,
+          "note": "该区域覆盖的国家/省份列表。数据从 [得到国家和省列表](docs/shop-info/country_list.md) 获取。已被当前物流方案其他配送区域占用的国家和省份不可再勾选，创建前需先调用 [系统物流-配送方案-已配置的国家列表](docs/shipping/zone-countries.md) 获取已占用列表",
+          "items": {
+            "country": {
+              "type": "string",
+              "required": true,
+              "note": "国家简码。特殊值 `\"*\"` 表示其他国家（兜底规则），见下方说明"
+            },
+            "province": {
+              "type": "Array",
+              "note": "省份代码数组。空数组 `[]` 表示该国家所有省份"
+            }
+          }
+        },
+        "weight_based_shipping_rates": {
+          "type": "array",
+          "required": false,
+          "note": "按重量计费规则，`type=1` 时使用；`type≠1` 时传空数组 `[]",
+          "items": {
+            "start": {
+              "type": "number",
+              "note": "重量区间起始值，单位克（g）。匹配规则：商品总重量 `>= start`"
+            },
+            "end": {
+              "type": "number",
+              "note": "重量区间结束值，单位克（g）。匹配规则：商品总重量 `< end`。最后一个区间值较大表示「以上」"
+            },
+            "amount": {
+              "type": "number",
+              "note": "运费金额。可填固定数字（如 `\"3.96\"`），也可填公式（如 `\"{weight} * 455 / 1000 + 24\"`），`{weight}` 代表商品总重量"
+            }
+          }
+        },
+        "price_based_shipping_rates": {
+          "type": "array",
+          "required": false,
+          "note": "按价格计费规则，`type=2` 时使用；`type≠2` 时传空数组 `[]",
+          "items": {
+            "start": {
+              "type": "number",
+              "note": "价格区间起始值。匹配规则：商品总价格 `>= start`"
+            },
+            "end": {
+              "type": "number",
+              "note": "价格区间结束值。匹配规则：商品总价格 `< end`。最后一个区间值较大表示「以上」"
+            },
+            "amount": {
+              "type": "number",
+              "note": "运费金额。可填固定数字（如 `\"3.96\"`），也可填公式（如 `\"{price} * 455 / 100 + 14\"`），`{price}` 代表商品总价格"
+            }
+          }
+        },
+        "qty_based_shipping_rates": {
+          "type": "object",
+          "required": false,
+          "note": "按数量计费规则，`type=3` 时使用"
+        }
+      },
+      "note": "创建前先查zone-countries避免国家冲突(code 100501006)。运费amount为string支持{weight}/{price}公式。",
+      "danger": true,
+      "params_query": {},
+      "returns": "返回字段: code, message, data"
+    },
+    {
+      "id": "zone-info",
+      "label": "配送方案详情",
+      "method": "GET",
+      "path": "/api/skill/shipping/get-shipping-zone-info",
+      "params": {},
+      "note": "含国家列表和运费规则。更新前先调用。",
+      "params_query": {
+        "shipping_id": {
+          "type": "int",
+          "required": true,
+          "note": "物流方案 ID"
+        },
+        "shipping_zone_id": {
+          "type": "int",
+          "required": true,
+          "note": "配送区域 ID"
+        }
+      },
+      "returns": "返回字段: code, message"
+    },
+    {
+      "id": "zone-update",
+      "label": "更新配送方案",
+      "method": "POST",
+      "path": "/api/skill/shipping/shipping-update-zone",
+      "params": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "配送区域 ID"
+        },
+        "shipping_id": {
+          "type": "int",
+          "required": true,
+          "note": "物流方案 ID"
+        },
+        "name": {
+          "type": "string",
+          "required": true,
+          "note": "配送区域名称"
+        },
+        "type": {
+          "type": "int",
+          "required": true,
+          "note": "运费计算类型。`1` = 按商品重量计费，`2` = 按商品价格区间计费，`3` = 按商品购买数量计费"
+        },
+        "countries": {
+          "type": "array",
+          "required": true,
+          "note": "该区域覆盖的国家/省份列表。数据从 [得到国家和省列表](docs/shop-info/country_list.md) 获取。已被当前物流方案其他配送区域占用的国家和省份不可再勾选，更新前需先调用 [系统物流-配送方案-已配置的国家列表](docs/shipping/zone-countries.md) 获取已占用列表（传入 `shipping_zone_id` 可排除自身）",
+          "items": {
+            "country": {
+              "type": "string",
+              "required": true,
+              "note": "国家简码。特殊值 `\"*\"` 表示其他国家（兜底规则），见下方说明"
+            },
+            "province": {
+              "type": "Array",
+              "note": "省份代码数组。空数组 `[]` 表示该国家所有省份"
+            }
+          }
+        },
+        "weight_based_shipping_rates": {
+          "type": "array",
+          "required": false,
+          "note": "按重量计费规则，`type=1` 时使用；`type≠1` 时传空数组 `[]",
+          "items": {
+            "start": {
+              "type": "number",
+              "note": "重量区间起始值，单位克（g）。匹配规则：商品总重量 `>= start`"
+            },
+            "end": {
+              "type": "number",
+              "note": "重量区间结束值，单位克（g）。匹配规则：商品总重量 `< end`。最后一个区间值较大表示「以上」"
+            },
+            "amount": {
+              "type": "number",
+              "note": "运费金额。可填固定数字（如 `\"3.96\"`），也可填公式（如 `\"{weight} * 455 / 1000 + 24\"`），`{weight}` 代表商品总重量"
+            }
+          }
+        },
+        "price_based_shipping_rates": {
+          "type": "array",
+          "required": false,
+          "note": "按价格计费规则，`type=2` 时使用；`type≠2` 时传空数组 `[]",
+          "items": {
+            "start": {
+              "type": "number",
+              "note": "价格区间起始值。匹配规则：商品总价格 `>= start`"
+            },
+            "end": {
+              "type": "number",
+              "note": "价格区间结束值。匹配规则：商品总价格 `< end`。最后一个区间值较大表示「以上」"
+            },
+            "amount": {
+              "type": "number",
+              "note": "运费金额。可填固定数字（如 `\"3.96\"`），也可填公式（如 `\"{price} * 455 / 100 + 14\"`），`{price}` 代表商品总价格"
+            }
+          }
+        },
+        "qty_based_shipping_rates": {
+          "type": "object",
+          "required": false,
+          "note": "按数量计费规则，`type=3` 时使用"
+        }
+      },
+      "note": "全量覆盖。更新前先zone-info获取完整数据。",
+      "danger": true,
+      "params_query": {},
+      "returns": "返回字段: code, message, data"
+    },
+    {
+      "id": "zone-delete",
+      "label": "删除配送方案",
+      "method": "POST",
+      "path": "/api/skill/shipping/shipping-delete-zone",
+      "params": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "配送区域 ID"
+        }
+      },
+      "note": "⚠️ 不可逆。",
+      "danger": true,
+      "params_query": {},
+      "returns": "返回字段: code, message, data"
+    },
+    {
+      "id": "zone-countries",
+      "label": "已占用国家列表",
+      "method": "GET",
+      "path": "/api/skill/shipping/get-shipping-selected-country-and-provinces",
+      "params": {},
+      "note": "创建配送方案前必查。返回已被所有方案占用的国家+省份，避免冲突。",
+      "params_query": {
+        "shipping_id": {
+          "type": "int",
+          "required": true,
+          "note": "物流方案 ID"
+        },
+        "shipping_zone_id": {
+          "type": "int",
+          "required": false,
+          "note": "配送区域 ID。创建配送区域时不需要填写；更新配送区域时必填"
+        }
+      },
+      "returns": "返回字段: code, message, data"
+    }
+  ]
+}

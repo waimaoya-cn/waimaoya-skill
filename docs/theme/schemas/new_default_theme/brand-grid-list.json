@@ -1,0 +1,608 @@
+{
+  "name": {
+    "text": "宫格品牌列表",
+    "lang_params": {
+      "en": "Brand Grid List",
+      "tw": "宮格品牌列表"
+    }
+  },
+  "disabled_on": {
+    "groups": [
+      "header",
+      "footer"
+    ]
+  },
+  "max_blocks": 30,
+  "settings": [
+    {
+      "type": "header",
+      "content": {
+        "text": "布局",
+        "lang_params": {
+          "en": "Layout",
+          "tw": "佈局"
+        }
+      }
+    },
+    {
+      "type": "select",
+      "id": "layout",
+      "label": {
+        "text": "布局",
+        "lang_params": {
+          "en": "Layout",
+          "tw": "佈局"
+        }
+      },
+      "default": "title_left",
+      "options": [
+        {
+          "value": "title_left",
+          "label": {
+            "text": "标题左侧",
+            "lang_params": {
+              "en": "Title left",
+              "tw": "標題左側"
+            }
+          }
+        },
+        {
+          "value": "standard",
+          "label": {
+            "text": "标准（标题在上方）",
+            "lang_params": {
+              "en": "Standard (title on top)",
+              "tw": "標準（標題在上方）"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "range",
+      "id": "text_column_width",
+      "label": {
+        "text": "左侧文字宽度",
+        "lang_params": {
+          "en": "Left text column width",
+          "tw": "左側文字寬度"
+        }
+      },
+      "min": 33,
+      "max": 50,
+      "step": 1,
+      "default": 33,
+      "unit": "%"
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": {
+        "text": "配色方案",
+        "lang_params": {
+          "en": "Color Scheme",
+          "tw": "配色方案"
+        }
+      }
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "通用设置",
+        "lang_params": {
+          "en": "General",
+          "tw": "通用設置"
+        }
+      }
+    },
+    {
+      "type": "select",
+      "id": "container",
+      "label": {
+        "text": "容器类型",
+        "lang_params": {
+          "en": "Container type",
+          "tw": "容器類型"
+        }
+      },
+      "default": "container-fluid",
+      "options": [
+        {
+          "value": "container-fluid",
+          "label": {
+            "text": "默认",
+            "lang_params": {
+              "en": "Default",
+              "tw": "默認"
+            }
+          }
+        },
+        {
+          "value": "container-full",
+          "label": {
+            "text": "全宽",
+            "lang_params": {
+              "en": "Full width",
+              "tw": "全寬"
+            }
+          }
+        },
+        {
+          "value": "container",
+          "label": {
+            "text": "使用容器盒",
+            "lang_params": {
+              "en": "Use container box",
+              "tw": "使用容器盒"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "标题内容",
+        "lang_params": {
+          "en": "Heading",
+          "tw": "標題內容"
+        }
+      }
+    },
+    {
+      "type": "language_input",
+      "id": "subheading",
+      "label": {
+        "text": "副标题",
+        "lang_params": {
+          "en": "Subheading",
+          "tw": "副標題"
+        }
+      },
+      "default": {
+        "text": "OUR PARTNERS",
+        "lang_params": {}
+      }
+    },
+    {
+      "type": "language_input",
+      "id": "heading",
+      "input_type": "textarea",
+      "rows": 3,
+      "label": {
+        "text": "主标题",
+        "lang_params": {
+          "en": "Heading",
+          "tw": "主標題"
+        }
+      },
+      "default": {
+        "text": "Trusted by Industry Leaders",
+        "lang_params": {}
+      }
+    },
+    {
+      "type": "language_input",
+      "id": "description",
+      "input_type": "textarea",
+      "rows": 4,
+      "label": {
+        "text": "描述",
+        "lang_params": {
+          "en": "Description",
+          "tw": "描述"
+        }
+      },
+      "default": {
+        "text": "We partner with trusted companies around the world to deliver reliable, high-quality solutions.",
+        "lang_params": {}
+      }
+    },
+    {
+      "type": "select",
+      "id": "heading_size",
+      "label": {
+        "text": "标题大小",
+        "lang_params": {
+          "en": "Heading Size",
+          "tw": "標題大小"
+        }
+      },
+      "default": "h2",
+      "options": [
+        {
+          "value": "h1",
+          "label": {
+            "text": "H1",
+            "lang_params": {
+              "en": "H1",
+              "tw": "H1"
+            }
+          }
+        },
+        {
+          "value": "h2",
+          "label": {
+            "text": "H2",
+            "lang_params": {
+              "en": "H2",
+              "tw": "H2"
+            }
+          }
+        },
+        {
+          "value": "h3",
+          "label": {
+            "text": "H3",
+            "lang_params": {
+              "en": "H3",
+              "tw": "H3"
+            }
+          }
+        },
+        {
+          "value": "h4",
+          "label": {
+            "text": "H4",
+            "lang_params": {
+              "en": "H4",
+              "tw": "H4"
+            }
+          }
+        },
+        {
+          "value": "h5",
+          "label": {
+            "text": "H5",
+            "lang_params": {
+              "en": "H5",
+              "tw": "H5"
+            }
+          }
+        },
+        {
+          "value": "h6",
+          "label": {
+            "text": "H6",
+            "lang_params": {
+              "en": "H6",
+              "tw": "H6"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "select",
+      "id": "header_alignment",
+      "label": {
+        "text": "标题对齐",
+        "lang_params": {
+          "en": "Heading Alignment",
+          "tw": "標題對齊"
+        }
+      },
+      "default": "left",
+      "options": [
+        {
+          "value": "left",
+          "label": {
+            "text": "左对齐",
+            "lang_params": {
+              "en": "Left",
+              "tw": "左對齊"
+            }
+          }
+        },
+        {
+          "value": "center",
+          "label": {
+            "text": "居中",
+            "lang_params": {
+              "en": "Center",
+              "tw": "居中"
+            }
+          }
+        },
+        {
+          "value": "right",
+          "label": {
+            "text": "右对齐",
+            "lang_params": {
+              "en": "Right",
+              "tw": "右對齊"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "宫格设置",
+        "lang_params": {
+          "en": "Grid Settings",
+          "tw": "宮格設定"
+        }
+      }
+    },
+    {
+      "type": "range",
+      "id": "per_row",
+      "label": {
+        "text": "PC 每行显示数量",
+        "lang_params": {
+          "en": "Columns per row (PC)",
+          "tw": "PC 每行顯示數量"
+        }
+      },
+      "default": 4,
+      "min": 3,
+      "max": 6,
+      "step": 1,
+      "unit": "个"
+    },
+    {
+      "type": "select",
+      "id": "mobile_per_row",
+      "label": {
+        "text": "移动端每行显示数量",
+        "lang_params": {
+          "en": "Columns per row (Mobile)",
+          "tw": "移動端每行顯示數量"
+        }
+      },
+      "default": "1",
+      "options": [
+        {
+          "value": "1",
+          "label": {
+            "text": "每行 1 个",
+            "lang_params": {
+              "en": "1 per row",
+              "tw": "每行 1 個"
+            }
+          }
+        },
+        {
+          "value": "2",
+          "label": {
+            "text": "每行 2 个",
+            "lang_params": {
+              "en": "2 per row",
+              "tw": "每行 2 個"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "color",
+      "id": "bg_color",
+      "label": {
+        "text": "logo 区背景色",
+        "lang_params": {
+          "en": "Logo Area Background",
+          "tw": "Logo 區背景色"
+        }
+      },
+      "default": "#F5F5F5"
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "区块内边距",
+        "lang_params": {
+          "en": "Section Padding",
+          "tw": "區塊內邊距"
+        }
+      }
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": {
+        "text": "上边距",
+        "lang_params": {
+          "en": "Padding Top",
+          "tw": "上邊距"
+        }
+      },
+      "default": 80,
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": {
+        "text": "下边距",
+        "lang_params": {
+          "en": "Padding Bottom",
+          "tw": "下邊距"
+        }
+      },
+      "default": 80,
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px"
+    },
+    {
+      "type": "select",
+      "id": "animations",
+      "label": {
+        "text": "动画",
+        "lang_params": {
+          "en": "Animation",
+          "tw": "動畫"
+        }
+      },
+      "default": "inherit",
+      "options": [
+        {
+          "value": "inherit",
+          "label": {
+            "text": "继承全局设置"
+          }
+        },
+        {
+          "value": "fade-in",
+          "label": {
+            "text": "淡入"
+          }
+        },
+        {
+          "value": "fade-in-up",
+          "label": {
+            "text": "向上淡入"
+          }
+        },
+        {
+          "value": "fade-in-left",
+          "label": {
+            "text": "向左淡入"
+          }
+        },
+        {
+          "value": "fade-in-right",
+          "label": {
+            "text": "向右淡入"
+          }
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "custom_class",
+      "label": {
+        "text": "自定义Class",
+        "lang_params": {
+          "en": "Custom Class",
+          "tw": "自訂Class"
+        }
+      }
+    },
+    {
+      "type": "text",
+      "id": "custom_css",
+      "input_type": "textarea",
+      "rows": 6,
+      "label": {
+        "text": "自定义CSS",
+        "lang_params": {
+          "en": "Custom CSS",
+          "tw": "自訂CSS"
+        }
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "type": "brand",
+      "name": {
+        "text": "品牌",
+        "lang_params": {
+          "en": "Brand",
+          "tw": "品牌"
+        }
+      },
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": {
+            "text": "品牌 Logo 图片",
+            "lang_params": {
+              "en": "Brand Logo Image",
+              "tw": "品牌 Logo 圖片"
+            }
+          },
+          "recommended_image_size": {
+            "width": 200,
+            "height": 120
+          },
+          "info": {
+            "text": "建议使用透明背景的 logo 图片",
+            "lang_params": {
+              "en": "Transparent background logo recommended",
+              "tw": "建議使用透明背景的 logo 圖片"
+            }
+          }
+        },
+        {
+          "type": "text",
+          "id": "image_width",
+          "label": {
+            "text": "图片宽度（max-width）",
+            "lang_params": {
+              "en": "Image width (max-width)",
+              "tw": "圖片寬度（max-width）"
+            }
+          },
+          "placeholder": {
+            "text": "如：120px",
+            "lang_params": {
+              "en": "e.g. 120px",
+              "tw": "例如：120px"
+            }
+          },
+          "info": {
+            "text": "留空按正常大小显示；填写后按 max-width 限制",
+            "lang_params": {
+              "en": "Leave blank for natural size; set to apply max-width",
+              "tw": "留空按正常大小顯示；填寫後按 max-width 限制"
+            }
+          }
+        },
+        {
+          "type": "language_input",
+          "id": "heading",
+          "label": {
+            "text": "品牌名称",
+            "lang_params": {
+              "en": "Brand Name",
+              "tw": "品牌名稱"
+            }
+          },
+          "default": ""
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": {
+        "text": "宫格品牌列表",
+        "lang_params": {
+          "en": "Brand Grid List",
+          "tw": "宮格品牌列表"
+        }
+      },
+      "card_type": "static",
+      "category": {
+        "text": "图片",
+        "lang_params": {
+          "en": "Image",
+          "tw": "圖片"
+        }
+      },
+      "blocks": [
+        {
+          "type": "brand"
+        },
+        {
+          "type": "brand"
+        },
+        {
+          "type": "brand"
+        },
+        {
+          "type": "brand"
+        }
+      ]
+    }
+  ]
+}

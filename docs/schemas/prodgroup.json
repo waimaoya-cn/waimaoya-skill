@@ -1,0 +1,309 @@
+{
+  "module": "prodgroup",
+  "label": "商品组",
+  "apis": [
+    {
+      "id": "list",
+      "label": "商品组-列表",
+      "method": "GET",
+      "path": "/api/skill/addons-prodgroup/list",
+      "params": {},
+      "note": "分页查询。group_name模糊搜索；created_at_begin/end同时传才生效。",
+      "returns": "{ list:[], total, pageSize, totalPage }；返回字段: code, message",
+      "params_query": {
+        "group_name": {
+          "type": "string",
+          "required": false,
+          "note": "商品组名称关键字，模糊搜索"
+        },
+        "created_at_begin": {
+          "type": "string",
+          "required": false,
+          "format": "datetime",
+          "note": "创建时间起（格式 `Y-m-d H:i:s`），与 `created_at_end` 同时传入时生效"
+        },
+        "created_at_end": {
+          "type": "string",
+          "required": false,
+          "format": "datetime",
+          "note": "创建时间止（格式 `Y-m-d H:i:s`），与 `created_at_begin` 同时传入时生效"
+        },
+        "pageNum": {
+          "type": "int",
+          "required": false,
+          "note": "页码，从 1 开始，默认 1"
+        },
+        "pageSize": {
+          "type": "int",
+          "required": false,
+          "note": "每页数量，默认由系统决定"
+        }
+      }
+    },
+    {
+      "id": "info",
+      "label": "商品组-详细",
+      "method": "GET",
+      "path": "/api/skill/addons-prodgroup/info",
+      "params": {},
+      "note": "商品组详情，含配置字段与url_type链接类型枚举。更新前先info。",
+      "returns": "商品组对象；返回字段: code, message, url_type, url_value, object_id, object_title",
+      "params_query": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "商品组 ID"
+        }
+      }
+    },
+    {
+      "id": "create",
+      "label": "商品组-创建",
+      "method": "POST",
+      "path": "/api/skill/addons-prodgroup/create",
+      "params": {
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "状态。`1` 开启，`2` 关闭"
+        },
+        "show_type": {
+          "type": "int",
+          "required": true,
+          "note": "展示方式。`1` 文字，`2` 使用商品主图；1=文字 2=商品主图(4.14.0+)"
+        },
+        "group_name": {
+          "type": "string",
+          "required": true,
+          "note": "组名称，主要用于后台查看"
+        },
+        "title": {
+          "type": "Object",
+          "required": true,
+          "note": "标题，支持多语言格式。`name` 为默认值，`lang_params` 为各语言翻译。用于前台商城商品详情页显示商品组信息部分的标题；{name,lang_params}多语言"
+        },
+        "is_need_popup": {
+          "type": "int",
+          "required": true,
+          "note": "商品组说明信息开关。`1` 开启，`2` 关闭；1=开启 2=关闭"
+        },
+        "popup_link_text": {
+          "type": "Object",
+          "required": false,
+          "note": "商品组说明信息-锚文本，支持多语言格式。当 `is_need_popup=1` 时必填。前台商城商品详情页右侧显示的锚文本文字；is_need_popup=1时必填；{name,lang_params}"
+        },
+        "popup_content": {
+          "type": "Object",
+          "required": false,
+          "note": "商品组说明信息-详细内容。当 `is_need_popup=1` 时必填。详细子字段见下文；is_need_popup=1时必填；含open_type/image/content/popup_link/button_1/button_2等"
+        },
+        "url_type": {
+          "type": "int",
+          "required": true,
+          "note": "链接类型 code。取值详见下表"
+        },
+        "url_value": {
+          "type": "string",
+          "required": true,
+          "note": "链接值"
+        },
+        "object_id": {
+          "type": "int",
+          "required": false,
+          "note": "链接类型对应的实体 ID（如商品 ID、页面 ID 等）"
+        },
+        "object_title": {
+          "type": "string",
+          "required": false,
+          "note": "对应实体的标题"
+        }
+      },
+      "note": "创建商品组。popup相关仅is_need_popup=1时必填。创建后通过update-group-product添加商品。",
+      "returns": "创建后的商品组对象；返回字段: code, message",
+      "params_query": {}
+    },
+    {
+      "id": "update",
+      "label": "商品组-更新",
+      "method": "POST",
+      "path": "/api/skill/addons-prodgroup/update",
+      "params": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "商品组 ID"
+        },
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "状态。`1` 开启，`2` 关闭"
+        },
+        "show_type": {
+          "type": "int",
+          "required": true,
+          "note": "展示方式。`1` 文字，`2` 使用商品主图"
+        },
+        "group_name": {
+          "type": "string",
+          "required": true,
+          "note": "组名称，主要用于后台查看"
+        },
+        "title": {
+          "type": "Object",
+          "required": true,
+          "note": "标题，支持多语言格式。`name` 为默认值，`lang_params` 为各语言翻译"
+        },
+        "is_need_popup": {
+          "type": "int",
+          "required": true,
+          "note": "商品组说明信息开关。`1` 开启，`2` 关闭"
+        },
+        "popup_link_text": {
+          "type": "Object",
+          "required": false,
+          "note": "商品组说明信息-锚文本，支持多语言格式。当 `is_need_popup=1` 时必填"
+        },
+        "popup_content": {
+          "type": "Object",
+          "required": false,
+          "note": "商品组说明信息-详细内容。当 `is_need_popup=1` 时必填。详细子字段参见 [商品组-创建](docs/prodgroup/create.md) 中的完整说明"
+        },
+        "url_type": {
+          "type": "int",
+          "required": true,
+          "note": "链接类型 code"
+        },
+        "url_value": {
+          "type": "string",
+          "required": true,
+          "note": "链接值"
+        },
+        "object_id": {
+          "type": "int",
+          "required": false,
+          "note": "链接类型对应的实体 ID"
+        },
+        "object_title": {
+          "type": "string",
+          "required": false,
+          "note": "对应实体的标题"
+        }
+      },
+      "note": "全量更新。先info获取完整数据（含popup结构）再修改提交。",
+      "returns": "更新后的商品组对象；返回字段: code, message",
+      "params_query": {}
+    },
+    {
+      "id": "delete",
+      "label": "商品组-删除",
+      "method": "POST",
+      "path": "/api/skill/addons-prodgroup/delete",
+      "params": {
+        "ids": {
+          "type": "Array[int]",
+          "required": true,
+          "note": "商品组 ID 列表"
+        }
+      },
+      "note": "批量删除。删除后组内商品关系一并解除，不可恢复。",
+      "returns": "[object Object]；返回字段: code, message, data",
+      "danger": true,
+      "warning": "删除不可恢复",
+      "params_query": {}
+    },
+    {
+      "id": "product-list",
+      "label": "商品组-商品列表",
+      "method": "GET",
+      "path": "/api/skill/addons-prodgroup/get-group-product-list",
+      "params": {},
+      "note": "组内商品分页列表。返回含id(关联记录ID，update-title用)与product信息。",
+      "returns": "{ list:[{id, product_id, title, product}], total, pageSize, totalPage }；返回字段: code, message",
+      "params_query": {
+        "group_id": {
+          "type": "int",
+          "required": true,
+          "note": "商品组 ID"
+        },
+        "pageNum": {
+          "type": "int",
+          "required": false,
+          "note": "页码，默认 `1`；页码，默认 `1"
+        },
+        "pageSize": {
+          "type": "int",
+          "required": false,
+          "note": "每页大小，默认 `20`；每页大小，默认 `20"
+        }
+      }
+    },
+    {
+      "id": "add-product",
+      "label": "商品组-更新商品",
+      "method": "POST",
+      "path": "/api/skill/addons-prodgroup/update-group-product",
+      "params": {
+        "group_id": {
+          "type": "int",
+          "required": true,
+          "note": "商品组 ID"
+        },
+        "add_product_ids": {
+          "type": "Array[int]",
+          "required": false,
+          "note": "要添加的商品 ID 列表。`product_id` 可通过 [商品-列表](docs/products/api/product-list.md) 搜索获取；与del_product_ids至少传一个；来自商品列表"
+        },
+        "del_product_ids": {
+          "type": "Array[int]",
+          "required": false,
+          "note": "要删除的商品 ID 列表。`product_id` 可通过 [商品组-商品列表](docs/prodgroup/product-list.md) 获取；与add_product_ids至少传一个；来自商品组商品列表"
+        }
+      },
+      "note": "批量添加/删除组内商品。与专辑update-collect-product同模式。",
+      "returns": "[object Object]；返回字段: code, message, data",
+      "params_query": {}
+    },
+    {
+      "id": "delete-product",
+      "label": "商品组-删除商品",
+      "method": "POST",
+      "path": "/api/skill/addons-prodgroup/unbind-group-product",
+      "params": {
+        "group_id": {
+          "type": "int",
+          "required": true,
+          "note": "商品组 ID"
+        },
+        "product_id": {
+          "type": "int",
+          "required": true,
+          "note": "要移除的商品 ID（单个）。可通过 [商品组-商品列表](docs/prodgroup/product-list.md) 获取"
+        }
+      },
+      "note": "解除单个商品与组的绑定。",
+      "returns": "[object Object]；返回字段: code, message, data",
+      "params_query": {}
+    },
+    {
+      "id": "custom-title",
+      "label": "商品组-自定义商品选项名称",
+      "method": "POST",
+      "path": "/api/skill/addons-prodgroup/update-title",
+      "params": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "商品组-商品关联记录 ID。通过 [商品组-商品列表](docs/prodgroup/product-list.md) 返回值中的 `id` 字段获取；商品组-商品关联记录ID(product-list返回的id)"
+        },
+        "title": {
+          "type": "Object",
+          "required": true,
+          "note": "自定义简短标题，支持多语言格式。`name` 为默认值，`lang_params` 为各语言翻译（key 为语言 code，如 `cn`、`en`）。前台商城商品详情页以类似规格子项（如颜色：红色/蓝色）的方式显示该文字，**字符长度建议在 20 个字符以内**；{name,lang_params}多语言；建议≤20字符"
+        }
+      },
+      "note": "设置组内商品前台显示的自定义简短标题(类似规格子项文字)。",
+      "returns": "更新后的关联记录对象；返回字段: code, message, data",
+      "params_query": {}
+    }
+  ]
+}

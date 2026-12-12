@@ -1,0 +1,129 @@
+{
+  "module": "orderinvoice",
+  "label": "订单发票invoice",
+  "apis": [
+    {
+      "id": "example",
+      "label": "订单发票invoice-发票html模版示例",
+      "method": "GET",
+      "path": "/api/skill/addons-orderinvoice/get-example-order-invoice-html",
+      "note": "获取发票 html 模版的示例（使用系统示例订单数据渲染后的 html，以及示例订单信息），用于查看发票模版的效果样例。",
+      "returns": "data.invoice_default_html（示例渲染结果，不是默认模板）, data.orderInfo.to, data.orderInfo.order；order.recalled_at 为成功下单时间（召回成功时间），即订单 recall_status 更改为 3 时的时间。",
+      "warning": "示例订单不是真实订单；BILL FROM 商家信息取当前插件配置。",
+      "params_query": {}
+    },
+    {
+      "id": "generate-html-theme",
+      "label": "订单发票invoice-生成发票html模版",
+      "method": "POST",
+      "path": "/api/skill/addons-orderinvoice/generate-order-invoice-html",
+      "note": "根据指定订单和备注，将当前保存的发票 html 模版渲染为最终 html 内容（liquid 变量替换为真实订单数据）。可用于\"效果预览\"，查看发票的实际效果。",
+      "returns": "data.invoice_default_html（真实订单渲染后的 HTML）, data.orderInfo.to, data.orderInfo.order；order.recalled_at 为成功下单时间（召回成功时间），即订单 recall_status 更改为 3 时的时间。",
+      "warning": "必须提供已支付订单的 order_number。仅返回 HTML，不生成 PDF；缺省编号可能 code=200 但 HTML 为空且 orderInfo=false，必须检查返回内容。PDF 下载在订单管理页面操作。",
+      "params": {
+        "order_number": {
+          "type": "string",
+          "required": true,
+          "note": "订单编号"
+        },
+        "order_note": {
+          "type": "string",
+          "required": false,
+          "note": "订单备注，填写后显示在发票的 NOTES / MEMO 部分"
+        }
+      }
+    },
+    {
+      "id": "get-default-html-theme",
+      "label": "订单发票invoice-默认发票html模版",
+      "method": "GET",
+      "path": "/api/skill/addons-orderinvoice/get-default-invoice-html",
+      "note": "获取系统默认的发票 html 模版内容（html + liquid 语法）。默认模版为英文，可作为自定义模版的起点。",
+      "returns": "code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "get-html-theme",
+      "label": "订单发票invoice-获取发票html模版",
+      "method": "GET",
+      "path": "/api/skill/addons-orderinvoice/get-invoice-html-theme",
+      "note": "获取当前保存的发票 html 模版内容（html + liquid 语法）。发票 pdf 文件即通过该模版渲染生成。",
+      "returns": "data.invoice_html（当前保存的 HTML + Liquid 模板）；变量 order.recalled_at 为成功下单时间（召回成功时间），即订单 recall_status 更改为 3 时的时间。",
+      "params_query": {}
+    },
+    {
+      "id": "get",
+      "label": "订单发票invoice-获取配置",
+      "method": "GET",
+      "path": "/api/skill/addons-orderinvoice/get",
+      "note": "获取订单发票 invoice 插件的配置信息（开启状态、商家信息）。",
+      "returns": "code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "save-html-theme",
+      "label": "订单发票invoice-保存发票html模版",
+      "method": "POST",
+      "path": "/api/skill/addons-orderinvoice/set-invoice-html-theme",
+      "note": "保存发票 html 模版内容（html + liquid 语法）。发票 pdf 文件即通过该模版渲染生成。",
+      "returns": "code, data, message",
+      "params": {
+        "invoice_html": {
+          "type": "string",
+          "required": true,
+          "note": "发票 html 模版内容（html + liquid 语法），这个是生成 pdf 的 html 模版"
+        }
+      }
+    },
+    {
+      "id": "set",
+      "label": "订单发票invoice-保存配置",
+      "method": "POST",
+      "path": "/api/skill/addons-orderinvoice/set",
+      "note": "保存订单发票 invoice 插件的配置信息（开启状态、商家信息）。",
+      "returns": "code, data, message",
+      "params": {
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "开启状态：1开启，2关闭"
+        },
+        "company_name": {
+          "type": "string",
+          "required": true,
+          "note": "公司名称"
+        },
+        "company_email": {
+          "type": "string",
+          "required": true,
+          "note": "公司邮箱"
+        },
+        "company_address": {
+          "type": "string",
+          "required": true,
+          "note": "公司详细地址"
+        },
+        "company_zip": {
+          "type": "string",
+          "required": true,
+          "note": "邮编"
+        },
+        "company_country_code": {
+          "type": "string",
+          "required": true,
+          "note": "国家简码"
+        },
+        "company_state_code": {
+          "type": "string",
+          "required": true,
+          "note": "省简码"
+        },
+        "company_city": {
+          "type": "string",
+          "required": true,
+          "note": "城市"
+        }
+      }
+    }
+  ]
+}

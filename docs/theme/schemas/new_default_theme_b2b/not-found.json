@@ -1,0 +1,68 @@
+{
+  "name": {
+    "text": "Not found",
+    "lang_params": {
+      "en": "Not found",
+      "tw": "Not found"
+    }
+  },
+  "class": "h-full",
+  "settings": [
+    {
+      "type": "header",
+      "content": {
+        "text": "背景",
+        "lang_params": {
+          "en": "Background",
+          "tw": "背景"
+        }
+      }
+    },
+    {
+      "type": "color",
+      "id": "bg_color",
+      "label": {
+        "text": "背景颜色",
+        "lang_params": {
+          "en": "Background Color",
+          "tw": "背景顏色"
+        }
+      },
+      "default": "#f5f1ed"
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "文本",
+        "lang_params": {
+          "en": "Texts",
+          "tw": "文本"
+        }
+      }
+    },
+    {
+      "type": "color",
+      "id": "t1_color",
+      "label": {
+        "text": "文本1颜色",
+        "lang_params": {
+          "en": "Text 1 Color",
+          "tw": "文本1顏色"
+        }
+      },
+      "default": "#000"
+    },
+    {
+      "type": "color",
+      "id": "t2_color",
+      "label": {
+        "text": "文本2颜色",
+        "lang_params": {
+          "en": "Text 2 Color",
+          "tw": "文本2顏色"
+        }
+      },
+      "default": "#000"
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "module": "statistics",
+  "label": "店铺数据统计",
+  "apis": [
+    {
+      "id": "b2c-dashboard",
+      "label": "B2C经营概览",
+      "method": "GET",
+      "path": "/api/skill/overview/b2c-shop",
+      "params": {},
+      "note": "无参数。仅B2C(shop_type=10)可用。返回商品/顾客/订单统计+店铺信息。",
+      "returns": "[object Object]；返回字段: code, message, data, product_count, customer_count, b2c_inquire_count, shop_name, shop_type, shop_status, shop_manager_status, shop_product_max_count, shop_info",
+      "params_query": {}
+    },
+    {
+      "id": "b2b-dashboard",
+      "label": "B2B经营概览",
+      "method": "GET",
+      "path": "/api/skill/overview/b2b-shop",
+      "params": {},
+      "note": "无参数。仅B2B(shop_type=20)可用。B2B无订单统计，以inquire_count替代。",
+      "returns": "[object Object]；返回字段: code, message, data, product_count, customer_count, inquire_count, shop_name, shop_type, shop_status, shop_manager_status, shop_product_max_count, shop_info",
+      "params_query": {}
+    },
+    {
+      "id": "customer",
+      "label": "顾客统计图表",
+      "method": "GET",
+      "path": "/api/skill/data/get-customer-data",
+      "params": {},
+      "note": "B2C/B2B通用。返回total_count汇总+echart_data时序分组数据。",
+      "returns": "[object Object]；返回字段: code, message, customer_day_count, customer_day_register_count, customer_day_subscribe_count, customer_day_order_create_count, ordered_customer_day_count",
+      "params_query": {
+        "quantum": {
+          "type": "string",
+          "required": true,
+          "note": "统计维度。`day` = 按日，`month` = 按月，`year` = 按年"
+        },
+        "begin_date": {
+          "type": "string",
+          "required": true,
+          "note": "统计时间区间 - 开始时间，格式 `YYYY-MM-DD HH:mm:ss"
+        },
+        "end_date": {
+          "type": "string",
+          "required": true,
+          "note": "统计时间区间 - 结束时间，格式 `YYYY-MM-DD HH:mm:ss"
+        }
+      }
+    },
+    {
+      "id": "order",
+      "label": "订单统计图表",
+      "method": "GET",
+      "path": "/api/skill/data/get-order-data",
+      "params": {},
+      "note": "仅B2C可用。统计已召回订单(完成支付)的数据。",
+      "returns": "[object Object]；返回字段: code, message, recalled_order_day_count, recalled_order_day_amount, ordered_customer_day_count, order_day_refund_amount, customer_day_order_unit_price",
+      "params_query": {
+        "quantum": {
+          "type": "string",
+          "required": true,
+          "note": "统计维度。`day` = 按日，`month` = 按月，`year` = 按年"
+        },
+        "begin_date": {
+          "type": "string",
+          "required": true,
+          "note": "统计时间区间 - 开始时间，格式 `YYYY-MM-DD HH:mm:ss"
+        },
+        "end_date": {
+          "type": "string",
+          "required": true,
+          "note": "统计时间区间 - 结束时间，格式 `YYYY-MM-DD HH:mm:ss"
+        }
+      }
+    },
+    {
+      "id": "product",
+      "label": "商品统计图表",
+      "method": "GET",
+      "path": "/api/skill/data/get-product-data",
+      "params": {},
+      "note": "B2C/B2B通用。返回商品创建数+销售数趋势。",
+      "returns": "[object Object]；返回字段: code, message, product_day_create_count, product_day_order_sale_count",
+      "params_query": {
+        "quantum": {
+          "type": "string",
+          "required": true,
+          "note": "统计维度。`day` = 按日，`month` = 按月，`year` = 按年"
+        },
+        "begin_date": {
+          "type": "string",
+          "required": true,
+          "note": "统计时间区间 - 开始时间，格式 `YYYY-MM-DD HH:mm:ss"
+        },
+        "end_date": {
+          "type": "string",
+          "required": true,
+          "note": "统计时间区间 - 结束时间，格式 `YYYY-MM-DD HH:mm:ss"
+        }
+      }
+    },
+    {
+      "id": "product-sales",
+      "label": "商品销售排行",
+      "method": "GET",
+      "path": "/api/skill/data/get-product-ranking-data",
+      "params": {},
+      "note": "仅B2C可用。按商品维度排行，含product_info(商品信息+主图)。默认按销量降序。",
+      "returns": "[object Object]；返回字段: code, message, product_id, product_sale_count, product_sale_amount, product_info, id, title, status, is_deleted, image, id",
+      "params_query": {
+        "begin_date": {
+          "type": "string",
+          "required": true,
+          "note": "统计时间区间 - 开始时间，格式 `YYYY-MM-DD HH:mm:ss"
+        },
+        "end_date": {
+          "type": "string",
+          "required": true,
+          "note": "统计时间区间 - 结束时间，格式 `YYYY-MM-DD HH:mm:ss"
+        },
+        "sort": {
+          "type": "string",
+          "required": false,
+          "note": "排序字段。`product_sale_count` = 按销量排序，`product_sale_amount` = 按销售金额排序。默认按 `product_sale_count` 降序"
+        },
+        "direction": {
+          "type": "string",
+          "required": false,
+          "note": "排序方向。`asc` = 升序，`desc` = 降序。默认 `desc"
+        },
+        "pageNum": {
+          "type": "int",
+          "required": false,
+          "note": "页码，默认 `1`；页码，默认 `1"
+        },
+        "pageSize": {
+          "type": "int",
+          "required": false,
+          "note": "每页条数，默认 `20`；每页条数，默认 `20"
+        }
+      }
+    },
+    {
+      "id": "variant-sales",
+      "label": "变体销售排行",
+      "method": "GET",
+      "path": "/api/skill/data/get-product-variant-ranking-data",
+      "params": {},
+      "note": "仅B2C可用。按变体维度排行(比商品排行更细)，含product_info(变体标题+图片)。默认按销量降序。",
+      "returns": "[object Object]；返回字段: code, message, product_id, variant_id, product_sale_count, product_sale_amount, product_info, id, product_id, title, image_id, status",
+      "params_query": {
+        "begin_date": {
+          "type": "string",
+          "required": true,
+          "note": "统计时间区间 - 开始时间，格式 `YYYY-MM-DD HH:mm:ss"
+        },
+        "end_date": {
+          "type": "string",
+          "required": true,
+          "note": "统计时间区间 - 结束时间，格式 `YYYY-MM-DD HH:mm:ss"
+        },
+        "sort": {
+          "type": "string",
+          "required": false,
+          "note": "排序字段。`product_sale_count` = 按销量排序，`product_sale_amount` = 按销售金额排序。默认按 `product_sale_count` 降序"
+        },
+        "direction": {
+          "type": "string",
+          "required": false,
+          "note": "排序方向。`asc` = 升序，`desc` = 降序。默认 `desc"
+        },
+        "pageNum": {
+          "type": "int",
+          "required": false,
+          "note": "页码，默认 `1`；页码，默认 `1"
+        },
+        "pageSize": {
+          "type": "int",
+          "required": false,
+          "note": "每页条数，默认 `20`；每页条数，默认 `20"
+        }
+      }
+    }
+  ]
+}

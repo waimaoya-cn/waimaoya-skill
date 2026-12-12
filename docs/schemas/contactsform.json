@@ -1,0 +1,149 @@
+{
+  "module": "contactsform",
+  "label": "contacts自定义表单",
+  "apis": [
+    {
+      "id": "change-position",
+      "label": "contacts自定义表单-更改位置",
+      "method": "POST",
+      "path": "/api/skill/addons-contactsform/change-position",
+      "note": "调整 contacts 自定义表单属性的显示顺序（前台按 position 升序展示）。",
+      "returns": "code, data, message",
+      "params": {
+        "positions": {
+          "type": "Array",
+          "required": true,
+          "note": "位置配置数组，按期望的显示顺序排列"
+        }
+      }
+    },
+    {
+      "id": "delete",
+      "label": "contacts自定义表单-删除",
+      "method": "POST",
+      "path": "/api/skill/addons-contactsform/delete",
+      "note": "删除 contacts 自定义表单属性（按 ids 批量删除）。**系统 4 种类型不可删除**。",
+      "returns": "code, data, message",
+      "params": {
+        "ids": {
+          "type": "Array",
+          "required": true,
+          "note": "属性 ID 数组，如 `[53]`"
+        }
+      }
+    },
+    {
+      "id": "get",
+      "label": "contacts自定义表单-获取配置",
+      "method": "GET",
+      "path": "/api/skill/addons-contactsform/get",
+      "note": "获取 contacts 自定义表单插件的开关状态。",
+      "returns": "code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "info",
+      "label": "contacts自定义表单-详细",
+      "method": "GET",
+      "path": "/api/skill/addons-contactsform/info",
+      "note": "获取 contacts 自定义表单单个属性的详细信息（按属性 ID）。",
+      "returns": "code, data, message",
+      "params_query": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "属性 ID"
+        }
+      }
+    },
+    {
+      "id": "list",
+      "label": "contacts自定义表单-列表",
+      "method": "GET",
+      "path": "/api/skill/addons-contactsform/list",
+      "note": "获取 contacts 自定义表单的属性列表（包含系统 4 种类型 + 自定义类型），按 position 排序。",
+      "returns": "code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "save",
+      "label": "contacts自定义表单-保存",
+      "method": "POST",
+      "path": "/api/skill/addons-contactsform/save",
+      "note": "新建或编辑 contacts 自定义表单属性（全量更新）。",
+      "returns": "code, data, message",
+      "params": {
+        "id": {
+          "type": "int",
+          "required": false,
+          "note": "属性 ID；编辑已有属性时必填，新建可不传或传 0"
+        },
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "状态：1开启，2关闭"
+        },
+        "is_required": {
+          "type": "int",
+          "required": true,
+          "note": "是否必填：1是，2否"
+        },
+        "position": {
+          "type": "int",
+          "required": false,
+          "note": "显示在第几个位置，如 2 代表第 2 个位置；不传或传 0 时默认为 1"
+        },
+        "title": {
+          "type": "string",
+          "required": true,
+          "note": "方案名称（后台标识）"
+        },
+        "name": {
+          "type": "Object",
+          "required": true,
+          "note": "选项名称，支持多语言（name + lang_params）"
+        },
+        "label": {
+          "type": "Object",
+          "required": true,
+          "note": "输入框提示文字（select 等提示文字），支持多语言"
+        },
+        "attr_type": {
+          "type": "int",
+          "required": true,
+          "note": "表单类型：1Email输入框，2文本输入框，3下拉选项，4多行文本，5单选项，6多选项，7文件上传"
+        },
+        "items": {
+          "type": "Array",
+          "required": false,
+          "note": "选项配置，不同 attr_type 的 items 值不一样（见下方说明）；缺省为空数组"
+        },
+        "lang_params": {
+          "type": "Object",
+          "required": false,
+          "note": "各语言内容，key 为语言代码（cn/de/ja 等）"
+        },
+        "value": {
+          "type": "Object",
+          "required": false,
+          "note": "选项值，支持多语言（name + lang_params）"
+        }
+      }
+    },
+    {
+      "id": "set",
+      "label": "contacts自定义表单-保存配置",
+      "method": "POST",
+      "path": "/api/skill/addons-contactsform/set",
+      "note": "保存 contacts 自定义表单插件的开关状态。",
+      "returns": "code, data, message",
+      "params": {
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "插件状态：1开启，2关闭"
+        }
+      }
+    }
+  ]
+}

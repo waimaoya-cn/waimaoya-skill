@@ -1,0 +1,554 @@
+{
+  "name": {
+    "text": "功能卖点",
+    "lang_params": {
+      "en": "Feature Hero",
+      "tw": "功能賣點"
+    }
+  },
+  "disabled_on": {
+    "groups": [
+      "header",
+      "footer"
+    ]
+  },
+  "max_blocks": 20,
+  "settings": [
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": {
+        "text": "配色方案",
+        "lang_params": {
+          "en": "Color Scheme",
+          "tw": "配色方案"
+        }
+      }
+    },
+    {
+      "type": "language_input",
+      "id": "stat_number",
+      "label": {
+        "text": "统计数字",
+        "lang_params": {
+          "en": "Statistic Number",
+          "tw": "統計數字"
+        }
+      },
+      "default": "100K+"
+    },
+    {
+      "type": "language_input",
+      "id": "stat_title",
+      "label": {
+        "text": "统计标题",
+        "lang_params": {
+          "en": "Statistic Title",
+          "tw": "統計標題"
+        }
+      },
+      "default": "home installed solar panel"
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "图片设置",
+        "lang_params": {
+          "en": "Images",
+          "tw": "圖片設定"
+        }
+      }
+    },
+    {
+      "type": "image_picker",
+      "id": "stat_icon",
+      "label": {
+        "text": "统计图标",
+        "lang_params": {
+          "en": "Statistic Icon",
+          "tw": "統計圖標"
+        }
+      },
+      "recommended_image_size": {
+        "width": 80,
+        "height": 80
+      },
+      "info": {
+        "text": "建议尺寸 80 x 80px",
+        "lang_params": {
+          "en": "80 x 80px recommended",
+          "tw": "建議尺寸為 80 x 80px"
+        }
+      }
+    },
+    {
+      "type": "text",
+      "id": "image_max_width",
+      "label": {
+        "text": "图片宽度",
+        "lang_params": {
+          "en": "Image width",
+          "tw": "圖片寬度"
+        }
+      },
+      "default": "80px"
+    },
+    {
+      "type": "image_picker",
+      "id": "main_image",
+      "label": {
+        "text": "主图片",
+        "lang_params": {
+          "en": "Main Image",
+          "tw": "主圖片"
+        }
+      },
+      "recommended_image_size": {
+        "width": 600,
+        "height": 600
+      },
+      "info": {
+        "text": "建议尺寸 600 x 600px",
+        "lang_params": {
+          "en": "600 x 600px recommended",
+          "tw": "建議尺寸為 600 x 600px"
+        }
+      }
+    },
+    {
+      "type": "range",
+      "id": "main_image_width",
+      "label": {
+        "text": "图片宽度",
+        "lang_params": {
+          "en": "Image width",
+          "tw": "圖片寬度"
+        }
+      },
+      "default": 80,
+      "min": 50,
+      "max": 100,
+      "step": 2,
+      "unit": "%"
+    },
+    {
+      "type": "image_picker",
+      "id": "secondary_image",
+      "label": {
+        "text": "副图片",
+        "lang_params": {
+          "en": "Secondary Image",
+          "tw": "副圖片"
+        }
+      },
+      "recommended_image_size": {
+        "width": 480,
+        "height": 480
+      },
+      "info": {
+        "text": "建议尺寸 480 x 480px",
+        "lang_params": {
+          "en": "480 x 480px recommended",
+          "tw": "建議尺寸為 480 x 480px"
+        }
+      }
+    },
+    {
+      "type": "range",
+      "id": "secondary_image_width",
+      "label": {
+        "text": "图片宽度",
+        "lang_params": {
+          "en": "Image width",
+          "tw": "圖片寬度"
+        }
+      },
+      "default": 100,
+      "min": 50,
+      "max": 100,
+      "step": 2,
+      "unit": "%"
+    },
+    {
+      "type": "range",
+      "id": "margin_px",
+      "label": {
+        "text": "图片上下距离",
+        "lang_params": {
+          "en": "Overlap distance",
+          "tw": "圖片上下距離"
+        }
+      },
+      "default": 50,
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "unit": "px"
+    },
+    {
+      "type": "checkbox",
+      "id": "sub_image_on_top",
+      "default": false,
+      "label": {
+        "text": "副图片在上",
+        "lang_params": {
+          "en": "Sub-image on top",
+          "tw": "副圖片在上"
+        }
+      }
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "内容设置",
+        "lang_params": {
+          "en": "Content",
+          "tw": "內容設定"
+        }
+      }
+    },
+    {
+      "type": "language_input",
+      "id": "subheading",
+      "label": {
+        "text": "小标题",
+        "lang_params": {
+          "en": "Subtitle",
+          "tw": "小標題"
+        }
+      },
+      "default": {
+        "text": "Subtitle text information",
+        "lang_params": {}
+      }
+    },
+    {
+      "type": "language_input",
+      "id": "heading",
+      "input_type": "textarea",
+      "rows": 3,
+      "label": {
+        "text": "主标题",
+        "lang_params": {
+          "en": "Heading",
+          "tw": "主標題"
+        }
+      },
+      "default": {
+        "text": "Beautifully functional consciously crafted",
+        "lang_params": {}
+      }
+    },
+    {
+      "type": "language_input",
+      "id": "description",
+      "input_type": "textarea",
+      "rows": 6,
+      "label": {
+        "text": "描述",
+        "lang_params": {
+          "en": "Description",
+          "tw": "描述"
+        }
+      },
+      "default": "<p>Use overlay text to give your customers insight into your brand. Select imagery and text that relates to your style and story.</p>"
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "按钮设置",
+        "lang_params": {
+          "en": "Button",
+          "tw": "按鈕設定"
+        }
+      }
+    },
+    {
+      "type": "language_input",
+      "id": "button_text",
+      "label": {
+        "text": "按钮文字",
+        "lang_params": {
+          "en": "Button Text",
+          "tw": "按鈕文字"
+        }
+      },
+      "default": {
+        "text": "Get a Quote",
+        "lang_params": {}
+      }
+    },
+    {
+      "type": "url",
+      "id": "button_link",
+      "label": {
+        "text": "按钮链接",
+        "lang_params": {
+          "en": "Button Link",
+          "tw": "按鈕連結"
+        }
+      }
+    },
+    {
+      "type": "select",
+      "id": "button_style",
+      "label": {
+        "text": "按钮样式",
+        "lang_params": {
+          "en": "Button Style",
+          "tw": "按鈕樣式"
+        }
+      },
+      "default": "f-button--primary",
+      "options": [
+        {
+          "value": "f-button--primary",
+          "label": {
+            "text": "主要按钮",
+            "lang_params": {
+              "en": "Primary",
+              "tw": "主要按鈕"
+            }
+          }
+        },
+        {
+          "value": "f-button--secondary",
+          "label": {
+            "text": "次要按钮",
+            "lang_params": {
+              "en": "Secondary",
+              "tw": "次要按鈕"
+            }
+          }
+        },
+        {
+          "value": "f-button--white",
+          "label": {
+            "text": "白色按钮",
+            "lang_params": {
+              "en": "White",
+              "tw": "白色按鈕"
+            }
+          }
+        },
+        {
+          "value": "f-button--link",
+          "label": {
+            "text": "下划线按钮",
+            "lang_params": {
+              "en": "Underline",
+              "tw": "下劃線按鈕"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "select",
+      "id": "button_size",
+      "label": {
+        "text": "按钮尺寸",
+        "lang_params": {
+          "en": "Button Size",
+          "tw": "按鈕尺寸"
+        }
+      },
+      "default": " ",
+      "options": [
+        {
+          "value": "f-button--small",
+          "label": {
+            "text": "小号按钮",
+            "lang_params": {
+              "en": "Small",
+              "tw": "小號"
+            }
+          }
+        },
+        {
+          "value": " ",
+          "label": {
+            "text": "中号按钮",
+            "lang_params": {
+              "en": "Medium",
+              "tw": "中號"
+            }
+          }
+        },
+        {
+          "value": "f-button--large",
+          "label": {
+            "text": "大号按钮",
+            "lang_params": {
+              "en": "Large",
+              "tw": "大號"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "区块内边距",
+        "lang_params": {
+          "en": "Section Padding",
+          "tw": "區塊內邊距"
+        }
+      }
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": {
+        "text": "上边距",
+        "lang_params": {
+          "en": "Padding Top",
+          "tw": "上邊距"
+        }
+      },
+      "default": 80,
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": {
+        "text": "下边距",
+        "lang_params": {
+          "en": "Padding Bottom",
+          "tw": "下邊距"
+        }
+      },
+      "default": 80,
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px"
+    },
+    {
+      "type": "select",
+      "id": "animations",
+      "label": {
+        "text": "动画",
+        "lang_params": {
+          "en": "Animation",
+          "tw": "動畫"
+        }
+      },
+      "default": "inherit",
+      "options": [
+        {
+          "value": "inherit",
+          "label": {
+            "text": "继承全局设置"
+          }
+        },
+        {
+          "value": "fade-in",
+          "label": {
+            "text": "淡入"
+          }
+        },
+        {
+          "value": "fade-in-up",
+          "label": {
+            "text": "向上淡入"
+          }
+        },
+        {
+          "value": "fade-in-left",
+          "label": {
+            "text": "向左淡入"
+          }
+        },
+        {
+          "value": "fade-in-right",
+          "label": {
+            "text": "向右淡入"
+          }
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "custom_class",
+      "label": {
+        "text": "自定义Class"
+      }
+    },
+    {
+      "type": "text",
+      "id": "custom_css",
+      "input_type": "textarea",
+      "rows": 6,
+      "label": {
+        "text": "自定义CSS"
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "type": "feature",
+      "name": {
+        "text": "卖点",
+        "lang_params": {
+          "en": "Feature",
+          "tw": "賣點"
+        }
+      },
+      "settings": [
+        {
+          "type": "language_input",
+          "input_type": "textarea",
+          "rows": 3,
+          "id": "text",
+          "label": {
+            "text": "内容",
+            "lang_params": {
+              "en": "Content",
+              "tw": "內容"
+            }
+          },
+          "default": "More detailed information about the selling points"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": {
+        "text": "功能卖点",
+        "lang_params": {
+          "en": "Feature Hero",
+          "tw": "功能賣點"
+        }
+      },
+      "card_type": "static",
+      "category": {
+        "text": "图片",
+        "lang_params": {
+          "en": "Image",
+          "tw": "圖片"
+        }
+      },
+      "blocks": [
+        {
+          "type": "feature"
+        },
+        {
+          "type": "feature"
+        },
+        {
+          "type": "feature"
+        },
+        {
+          "type": "feature"
+        }
+      ]
+    }
+  ]
+}

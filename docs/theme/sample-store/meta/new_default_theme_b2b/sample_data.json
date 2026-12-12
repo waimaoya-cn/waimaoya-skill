@@ -1,0 +1,230 @@
+[
+  {
+    "identity": "solar",
+    "name": {
+      "text": "太阳能",
+      "lang_params": {
+        "en": "Solar",
+        "tw": "太陽能"
+      }
+    },
+    "image": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/market/market-1.jpg",
+    "demo": ""
+  },
+  {
+    "identity": "solar2",
+    "name": {
+      "text": "太阳能2",
+      "lang_params": {
+        "en": "Solar2",
+        "tw": "太陽能2"
+      }
+    },
+    "image": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/market/market-2.jpg",
+    "demo": ""
+  },
+  {
+    "identity": "solar3",
+    "name": {
+      "text": "太阳能3",
+      "lang_params": {
+        "en": "Solar3",
+        "tw": "太陽能3"
+      }
+    },
+    "image": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/market/market-3.jpg",
+    "demo": ""
+  },
+  {
+    "identity": "industry",
+    "name": {
+      "text": "行业",
+      "lang_params": {
+        "en": "Industry",
+        "tw": "行業"
+      }
+    },
+    "image": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/market/market-4.webp",
+    "demo": ""
+  },
+  {
+    "identity": "engineering",
+    "name": {
+      "text": "工程",
+      "lang_params": {
+        "en": "Engineering",
+        "tw": "工程"
+      }
+    },
+    "image": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/market/market-5.webp",
+    "demo": ""
+  },
+  {
+    "identity": "construction",
+    "name": {
+      "text": "施工",
+      "lang_params": {
+        "en": "Construction",
+        "tw": "施工"
+      }
+    },
+    "image": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/market/market-6.webp",
+    "demo": ""
+  },
+  {
+    "identity": "build_forge",
+    "name": {
+      "text": "施工2",
+      "lang_params": {
+        "en": "Construction2",
+        "tw": "施工2"
+      }
+    },
+    "image": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/market/market-7.webp",
+    "demo": ""
+  },
+  {
+    "identity": "laboratory",
+    "name": {
+      "text": "实验室",
+      "lang_params": {
+        "en": "Laboratory",
+        "tw": "實驗室"
+      }
+    },
+    "image": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/market/market-8.webp",
+    "demo": ""
+  },
+  {
+    "identity": "metallurgy",
+    "name": {
+      "text": "冶金学",
+      "lang_params": {
+        "en": "Metallurgy",
+        "tw": "冶金學"
+      }
+    },
+    "image": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/market/market-9.webp",
+    "demo": ""
+  },
+  {
+    "identity": "oil_gas",
+    "name": {
+      "text": "石油 & 天然气",
+      "lang_params": {
+        "en": "Oil & Gas",
+        "tw": "石油 & 天然氣"
+      }
+    },
+    "image": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/market/market-10.webp",
+    "demo": ""
+  },
+  {
+    "identity": "renewable_energy",
+    "name": {
+      "text": "可再生能源",
+      "lang_params": {
+        "en": "Renewable Energy",
+        "tw": "可再生能源"
+      }
+    },
+    "image": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/market/market-11.webp",
+    "demo": ""
+  },
+  {
+    "identity": "factory",
+    "name": {
+      "text": "工厂",
+      "lang_params": {
+        "en": "Factory",
+        "tw": "工廠"
+      }
+    },
+    "image": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/market/market-12.webp",
+    "demo": ""
+  },
+  {
+    "identity": "robotic",
+    "name": {
+      "text": "机器人",
+      "lang_params": {
+        "en": "Robotic",
+        "tw": "機器人"
+      }
+    },
+    "image": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/market/market-13.webp",
+    "demo": ""
+  },
+  {
+    "identity": "architecture",
+    "name": {
+      "text": "建筑",
+      "lang_params": {
+        "en": "Architecture",
+        "tw": "建築"
+      }
+    },
+    "image": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/market/market-14.webp",
+    "demo": ""
+  },
+  {
+    "identity": "manufacturing",
+    "name": {
+      "text": "制造",
+      "lang_params": {
+        "en": "Manufacturing",
+        "tw": "製造"
+      }
+    },
+    "image": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/market/market-15.webp",
+    "demo": ""
+  },
+  {
+    "identity": "automation",
+    "name": {
+      "text": "自动化",
+      "lang_params": {
+        "en": "Automation",
+        "tw": "自動化"
+      }
+    },
+    "image": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/market/market-16.webp",
+    "demo": ""
+  },
+  {
+    "identity": "abode",
+    "name": {
+      "text": "居所",
+      "lang_params": {
+        "en": "Abode",
+        "tw": "居所"
+      }
+    },
+    "image": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/market/market-17.webp",
+    "demo": ""
+  },
+  {
+    "identity": "textile_industry",
+    "name": {
+      "text": "纺织工业",
+      "lang_params": {
+        "en": "Textile industry",
+        "tw": "紡織工業"
+      }
+    },
+    "image": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/market/market-18.webp",
+    "demo": ""
+  },
+  {
+    "identity": "agriculture_industry",
+    "name": {
+      "text": "农业-工业",
+      "lang_params": {
+        "en": "Agriculture-industry",
+        "tw": "農業-工業"
+      }
+    },
+    "image": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/market/market-19.webp",
+    "demo": ""
+  }
+]

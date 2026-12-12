@@ -1,0 +1,386 @@
+{
+  "module": "notice",
+  "label": "消息通知",
+  "apis": [
+    {
+      "id": "email-config-get",
+      "label": "邮件配置-获取",
+      "method": "GET",
+      "path": "/api/skill/addons-notice/get",
+      "params": {},
+      "note": "获取店铺邮件配置信息，含开关/店铺信息/SMTP/发送行为。先get再set。",
+      "returns": "邮件配置对象；返回字段: code, message",
+      "params_query": {}
+    },
+    {
+      "id": "email-config-set",
+      "label": "邮件配置-保存",
+      "method": "POST",
+      "path": "/api/skill/addons-notice/set",
+      "params": {
+        "email_status": {
+          "type": "int",
+          "required": true,
+          "note": "邮件功能总开关：`1` 开启，`2` 关闭"
+        },
+        "store_name": {
+          "type": "string",
+          "required": true,
+          "note": "店铺名称"
+        },
+        "store_logo": {
+          "type": "string",
+          "required": true,
+          "note": "店铺 Logo 路径。如需上传本地图片，先调用 [图片-上传图片] 接口获取图片路径，再将返回的路径填写为此字段值"
+        },
+        "store_logo_width": {
+          "type": "string",
+          "required": true,
+          "note": "Logo 宽度（px 值）"
+        },
+        "email_address": {
+          "type": "string",
+          "required": true,
+          "note": "回复邮箱地址（SMTP Reply-To）。客户收到邮件后进行回复时，回复邮件对应的收件人地址"
+        },
+        "send_contacts_customer": {
+          "type": "int",
+          "required": true,
+          "note": "Contacts 表单提交后，是否同时给顾客发送邮件副本：`1` 开启，`2` 关闭"
+        },
+        "send_newsletter_merchant": {
+          "type": "int",
+          "required": true,
+          "note": "顾客订阅 Newsletter 后，是否同时给商家发送邮件：`1` 开启，`2` 关闭"
+        },
+        "send_b2b_inquire_customer": {
+          "type": "int",
+          "required": true,
+          "note": "B2B 店铺：顾客询盘后是否同时给顾客发送邮件：`1` 开启，`2` 关闭"
+        },
+        "send_b2c_inquire_customer": {
+          "type": "int",
+          "required": true,
+          "note": "B2C 店铺：顾客询盘后是否同时给顾客发送邮件：`1` 开启，`2` 关闭"
+        },
+        "email_from": {
+          "type": "string",
+          "required": false,
+          "note": "发件人显示名称。顾客收到的邮件在邮件列表中显示的名称。如果不填写，则使用店铺名称"
+        },
+        "merchant_receive_order_email": {
+          "type": "string",
+          "required": false,
+          "note": "商家接收订单通知的邮箱。如果填写，当顾客在前台商城结账支付完成后，在给顾客发送订单确认邮件的同时，也给商家发送一封新订单提醒邮件；如果不填写，则不发送商家邮件"
+        },
+        "phone": {
+          "type": "string",
+          "required": false,
+          "note": "联系电话号码"
+        },
+        "smtp_force_use_admin": {
+          "type": "int",
+          "required": true,
+          "note": "SMTP 配置模式：`1` 托管配置（使用服务端后台配置），`2` 独立配置"
+        },
+        "smtp_host": {
+          "type": "string",
+          "required": false,
+          "note": "SMTP 服务器地址。`smtp_force_use_admin = 2` 时必填"
+        },
+        "smtp_from": {
+          "type": "string",
+          "required": false,
+          "note": "SMTP 发件人参数。大多数情况下和 `smtp_account` 相同，可留空。如果不相同则必须填写，否则 SMTP 服务器验证发件人时会报错。例如 SendGrid：`smtp_account` 为 apikey，`smtp_from` 必填为实际发件邮箱。`smtp_force_use_admin = 2` 时必填"
+        },
+        "smtp_account": {
+          "type": "string",
+          "required": false,
+          "note": "SMTP 账号。`smtp_force_use_admin = 2` 时必填"
+        },
+        "smtp_password": {
+          "type": "string",
+          "required": false,
+          "note": "SMTP 密码。`smtp_force_use_admin = 2` 时必填"
+        },
+        "smtp_port": {
+          "type": "string",
+          "required": false,
+          "note": "SMTP 端口。`smtp_force_use_admin = 2` 时必填"
+        },
+        "smtp_encryption_type": {
+          "type": "string",
+          "required": false,
+          "note": "SMTP 加密方式，如 `tls`、`ssl`、`starttls`。选填，可为空"
+        }
+      },
+      "note": "全量覆盖。先get取当前配置，修改需变更字段后set。",
+      "returns": "[object Object]；返回字段: code, message, data",
+      "params_query": {}
+    },
+    {
+      "id": "categorys",
+      "label": "邮件分类列表",
+      "method": "GET",
+      "path": "/api/skill/addons-notice/get-email-categorys",
+      "params": {},
+      "note": "4大类：1订单通知/2顾客信息/3营销策略/4商家邮件。type值对应theme-list中的category。",
+      "returns": "分类列表[{type, label, cn, tw, en}]；返回字段: code, message",
+      "params_query": {}
+    },
+    {
+      "id": "types",
+      "label": "邮件类型列表",
+      "method": "GET",
+      "path": "/api/skill/addons-notice/get-email-types",
+      "params": {},
+      "note": "16种邮件类型。type值对应theme-list中的type。与categorys的type相互独立。",
+      "returns": "类型列表[{type, label, title_cn, title_tw, title_en, desc_cn, desc_tw, desc_en}]；返回字段: code, message",
+      "params_query": {}
+    },
+    {
+      "id": "theme-list",
+      "label": "邮件模版-列表",
+      "method": "GET",
+      "path": "/api/skill/addons-notice/list",
+      "params": {},
+      "note": "获取当前店铺所有邮件模版列表。含id/shop_id/status/lang_code/type/category/subject/body_html。",
+      "returns": "模版列表；返回字段: code, message",
+      "params_query": {}
+    },
+    {
+      "id": "reload-all",
+      "label": "邮件模版-全部还原",
+      "method": "POST",
+      "path": "/api/skill/addons-notice/reload-email-theme",
+      "params": {},
+      "note": "所有模版强制恢复系统默认，多语言版一并清理。不可逆！",
+      "returns": "[object Object]；返回字段: code, message, data",
+      "danger": true,
+      "warning": "不可逆，所有自定义修改将被覆盖",
+      "params_query": {}
+    },
+    {
+      "id": "reload-special",
+      "label": "邮件模版-指定还原",
+      "method": "POST",
+      "path": "/api/skill/addons-notice/reload-special-email-theme",
+      "params": {
+        "type": {
+          "type": "int",
+          "required": true,
+          "note": "邮件类型 ID，可通过 [消息通知-邮件模版-列表](docs/notice/theme-list.md) 或 [消息通知-邮件模版-详细](docs/notice/theme-info.md) 获取"
+        }
+      },
+      "note": "仅重置指定type的模版。不可逆。",
+      "returns": "[object Object]；返回字段: code, message, data",
+      "danger": true,
+      "warning": "不可逆",
+      "params_query": {}
+    },
+    {
+      "id": "theme-info",
+      "label": "邮件模版-详细",
+      "method": "GET",
+      "path": "/api/skill/addons-notice/info",
+      "params": {},
+      "note": "获取完整模版详情+可用Liquid变量列表。修改前先调此接口。",
+      "returns": "{ email: 模版对象, liquid_variables: 变量数组 }；返回字段: code, message",
+      "params_query": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "邮件模版 ID，通过 [消息通知-邮件模版-列表](docs/notice/theme-list.md) 接口获取"
+        }
+      }
+    },
+    {
+      "id": "theme-change-status",
+      "label": "邮件模版-更改状态",
+      "method": "POST",
+      "path": "/api/skill/addons-notice/change-status",
+      "params": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "邮件模版 ID，通过 [消息通知-邮件模版-列表](docs/notice/theme-list.md) 获取"
+        },
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "状态：`1` 开启，`2` 关闭"
+        }
+      },
+      "returns": "[object Object]；返回字段: code, message, data",
+      "params_query": {}
+    },
+    {
+      "id": "theme-update",
+      "label": "邮件模版-更新",
+      "method": "POST",
+      "path": "/api/skill/addons-notice/update",
+      "params": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "邮件模版 ID，通过 [消息通知-邮件模版-列表](docs/notice/theme-list.md) 获取"
+        },
+        "subject": {
+          "type": "string",
+          "required": true,
+          "note": "邮件主题（支持 Liquid 模板变量）"
+        },
+        "body_html": {
+          "type": "string",
+          "required": true,
+          "note": "邮件 HTML 正文（支持 Liquid 模板变量）"
+        }
+      },
+      "note": "先info获取完整数据，修改后提交。type/category/shop_id/lang_code保持原值。",
+      "returns": "更新后的模版对象；返回字段: code, message",
+      "params_query": {}
+    },
+    {
+      "id": "theme-test-send",
+      "label": "邮件模版-测试发送",
+      "method": "POST",
+      "path": "/api/skill/addons-notice/test",
+      "params": {
+        "email_type": {
+          "type": "int",
+          "required": true,
+          "note": "邮件类型 ID，对应 [消息通知-邮件类型](docs/notice/types.md) 中的 `type`，可通过 [消息通知-邮件模版-列表](docs/notice/theme-list.md) 或 [消息通知-邮件模版-详细](docs/notice/theme-info.md) 获取"
+        },
+        "to_email_address": {
+          "type": "string",
+          "required": true,
+          "note": "接收测试邮件的邮箱地址"
+        }
+      },
+      "note": "发送测试邮件验证模版效果。需先确保SMTP配置正确。",
+      "returns": "[object Object]；返回字段: code, message, data",
+      "params_query": {}
+    },
+    {
+      "id": "theme-get-languages",
+      "label": "邮件模版-获取多语言",
+      "method": "GET",
+      "path": "/api/skill/addons-notice/get-lang-emails",
+      "params": {},
+      "note": "获取指定type+category组合下的多语言模版列表(不含default)。返回lang_emails数组。",
+      "returns": "{ lang_emails: [{id, lang_code, subject, body_html}] }；返回字段: code, message",
+      "params_query": {
+        "type": {
+          "type": "int",
+          "required": true,
+          "note": "邮件类型 ID，对应 [消息通知-邮件类型](docs/notice/types.md) 中的 `type"
+        },
+        "category": {
+          "type": "int",
+          "required": true,
+          "note": "邮件分类 ID，对应 [消息通知-邮件分类](docs/notice/categorys.md) 中的 `type"
+        }
+      }
+    },
+    {
+      "id": "theme-save-languages",
+      "label": "邮件模版-保存多语言",
+      "method": "POST",
+      "path": "/api/skill/addons-notice/lang-email-save",
+      "params": {
+        "id": {
+          "type": "string/int",
+          "required": true,
+          "note": "模版记录 ID。传空字符串 `\"\"` 表示新建，传已有记录 ID 表示更新。ID 值通过 [消息通知-邮件模版-获取多语言邮件模版](docs/notice/theme-get-languages.md) 获取"
+        },
+        "lang_code": {
+          "type": "string",
+          "required": true,
+          "note": "语言代码，如 `cn`、`tw`、`en` 等"
+        },
+        "type": {
+          "type": "int",
+          "required": true,
+          "note": "邮件类型 ID，对应 [消息通知-邮件类型](docs/notice/types.md) 中的 `type"
+        },
+        "category": {
+          "type": "int",
+          "required": true,
+          "note": "邮件分类 ID，对应 [消息通知-邮件分类](docs/notice/categorys.md) 中的 `type"
+        },
+        "subject": {
+          "type": "string",
+          "required": true,
+          "note": "邮件主题（支持 Liquid 模板变量）"
+        },
+        "body_html": {
+          "type": "string",
+          "required": true,
+          "note": "邮件 HTML 正文（支持 Liquid 模板变量）"
+        }
+      },
+      "note": "id=\"\"为新建，id有值为更新。同一type+category+lang_code不可重复创建。",
+      "returns": "新建/更新后的模版对象；返回字段: code, message",
+      "params_query": {}
+    },
+    {
+      "id": "theme-delete-languages",
+      "label": "邮件模版-删除多语言",
+      "method": "POST",
+      "path": "/api/skill/addons-notice/delete-lang-email",
+      "params": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "多语言模版记录 ID，通过 [消息通知-邮件模版-获取多语言邮件模版](docs/notice/theme-get-languages.md) 中的 `data.lang_emails[].id` 获取"
+        }
+      },
+      "note": "删除一条多语言模版记录。id通过theme-get-languages获取。不可逆。",
+      "returns": "[object Object]；返回字段: code, message, data",
+      "danger": true,
+      "warning": "不可逆",
+      "params_query": {}
+    },
+    {
+      "id": "sms-config-get",
+      "label": "短信配置-获取",
+      "method": "GET",
+      "path": "/api/skill/addons-notice/sms-get",
+      "params": {},
+      "note": "获取阿里云短信配置。返回status/force_use_admin/key_id/key_secret(key脱敏)。",
+      "returns": "短信配置对象；返回字段: code, message",
+      "params_query": {}
+    },
+    {
+      "id": "sms-config-set",
+      "label": "短信配置-保存",
+      "method": "POST",
+      "path": "/api/skill/addons-notice/sms-set",
+      "params": {
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "短信功能开关：`1` 开启，`2` 关闭"
+        },
+        "force_use_admin": {
+          "type": "int",
+          "required": true,
+          "note": "配置模式：`1` 托管配置（使用服务端后台配置），`2` 独立配置"
+        },
+        "key_id": {
+          "type": "string",
+          "required": false,
+          "note": "阿里云短信 Access Key ID。`force_use_admin = 2` 时必填，否则选填"
+        },
+        "key_secret": {
+          "type": "string",
+          "required": false,
+          "note": "阿里云短信 Access Key Secret。`force_use_admin = 2` 时必填，否则选填"
+        }
+      },
+      "note": "全量覆盖。先sms-get再set；force_use_admin=2时key_id/key_secret必填。",
+      "returns": "[object Object]；返回字段: code, message, data",
+      "params_query": {}
+    }
+  ]
+}

@@ -1,0 +1,371 @@
+{
+  "sections": {
+    "testimonials-AIQ6BkOs06": {
+      "type": "testimonials",
+      "blocks": {
+        "testimonial_1": {
+          "name": {
+            "text": "客户评价",
+            "lang_params": {
+              "en": "Testimonial",
+              "tw": "客戶評價"
+            }
+          },
+          "type": "testimonial",
+          "settings": {
+            "title": {
+              "text": "Love it so much",
+              "lang_params": []
+            },
+            "description": {
+              "text": "<p>\"Short dress in a printed viscose weave with a round neckline, opening with a button at the back of the Seams with small frill trims at the waist and on the sleeves and skirt. Unlined.\"</p>",
+              "lang_params": []
+            },
+            "footer": {
+              "text": "<p>Dean D. US</p>",
+              "lang_params": []
+            },
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/photo/1.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 100,
+              "height": 100,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "image_text": {
+              "text": "",
+              "lang_params": []
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "product": {
+              "section_item_type": "product",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            }
+          }
+        },
+        "testimonial_2": {
+          "name": {
+            "text": "客户评价",
+            "lang_params": {
+              "en": "Testimonial",
+              "tw": "客戶評價"
+            }
+          },
+          "type": "testimonial",
+          "settings": {
+            "title": {
+              "text": "Love it so much",
+              "lang_params": []
+            },
+            "description": {
+              "text": "<p>\"Short dress in a printed viscose weave with a round neckline, opening with a button at the back of the Seams with small frill trims at the waist and on the sleeves and skirt. Unlined.\"</p>",
+              "lang_params": []
+            },
+            "footer": {
+              "text": "<p>Dean D. US</p>",
+              "lang_params": []
+            },
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/photo/2.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 100,
+              "height": 100,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "image_text": {
+              "text": "",
+              "lang_params": []
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "product": {
+              "section_item_type": "product",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            }
+          }
+        },
+        "testimonial_3": {
+          "name": {
+            "text": "客户评价",
+            "lang_params": {
+              "en": "Testimonial",
+              "tw": "客戶評價"
+            }
+          },
+          "type": "testimonial",
+          "settings": {
+            "title": {
+              "text": "Love it so much",
+              "lang_params": []
+            },
+            "description": {
+              "text": "<p>\"Short dress in a printed viscose weave with a round neckline, opening with a button at the back of the Seams with small frill trims at the waist and on the sleeves and skirt. Unlined.\"</p>",
+              "lang_params": []
+            },
+            "footer": {
+              "text": "<p>Dean D. US</p>",
+              "lang_params": []
+            },
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/photo/3.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 100,
+              "height": 100,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "image_text": {
+              "text": "",
+              "lang_params": []
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "product": {
+              "section_item_type": "product",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            }
+          }
+        },
+        "testimonial_4": {
+          "name": {
+            "text": "客户评价",
+            "lang_params": {
+              "en": "Testimonial",
+              "tw": "客戶評價"
+            }
+          },
+          "type": "testimonial",
+          "settings": {
+            "title": {
+              "text": "Love it so much",
+              "lang_params": []
+            },
+            "description": {
+              "text": "<p>\"Short dress in a printed viscose weave with a round neckline, opening with a button at the back of the Seams with small frill trims at the waist and on the sleeves and skirt. Unlined.\"</p>",
+              "lang_params": []
+            },
+            "footer": {
+              "text": "<p>Dean D. US</p>",
+              "lang_params": []
+            },
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/photo/4.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 100,
+              "height": 100,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "image_text": {
+              "text": "",
+              "lang_params": []
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "product": {
+              "section_item_type": "product",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            }
+          }
+        },
+        "testimonial_5": {
+          "name": {
+            "text": "客户评价",
+            "lang_params": {
+              "en": "Testimonial",
+              "tw": "客戶評價"
+            }
+          },
+          "type": "testimonial",
+          "settings": {
+            "title": {
+              "text": "Love it so much",
+              "lang_params": []
+            },
+            "description": {
+              "text": "<p>\"Short dress in a printed viscose weave with a round neckline, opening with a button at the back of the Seams with small frill trims at the waist and on the sleeves and skirt. Unlined.\"</p>",
+              "lang_params": []
+            },
+            "footer": {
+              "text": "<p>Dean D. US</p>",
+              "lang_params": []
+            },
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/photo/5.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 100,
+              "height": 100,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "image_text": {
+              "text": "",
+              "lang_params": []
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "product": {
+              "section_item_type": "product",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            }
+          }
+        },
+        "testimonial_6": {
+          "name": {
+            "text": "客户评价",
+            "lang_params": {
+              "en": "Testimonial",
+              "tw": "客戶評價"
+            }
+          },
+          "type": "testimonial",
+          "settings": {
+            "title": {
+              "text": "Love it so much",
+              "lang_params": []
+            },
+            "description": {
+              "text": "<p>\"Short dress in a printed viscose weave with a round neckline, opening with a button at the back of the Seams with small frill trims at the waist and on the sleeves and skirt. Unlined.\"</p>",
+              "lang_params": []
+            },
+            "footer": {
+              "text": "<p>Dean D. US</p>",
+              "lang_params": []
+            },
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/photo/6.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 100,
+              "height": 100,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "image_text": {
+              "text": "",
+              "lang_params": []
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "product": {
+              "section_item_type": "product",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            }
+          }
+        }
+      },
+      "block_order": [
+        "testimonial_1",
+        "testimonial_2",
+        "testimonial_3",
+        "testimonial_4",
+        "testimonial_5",
+        "testimonial_6"
+      ],
+      "settings": {
+        "cardID": "testimonials-AIQ6BkOs06",
+        "visibility": true,
+        "heading": {
+          "text": "What People Are Saying",
+          "lang_params": []
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "description": {
+          "text": "",
+          "lang_params": []
+        },
+        "header_alignment": "center",
+        "container": "container",
+        "color_scheme": null,
+        "design": "testimonials-9",
+        "show_stars": true,
+        "autorotate": false,
+        "show_navigation": false,
+        "show_pagination": true,
+        "star_color": "rgba(242, 184, 39, 1)",
+        "item_color_scheme": null,
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "客户评价",
+        "lang_params": {
+          "en": "Testimonials",
+          "tw": "客戶評價"
+        }
+      }
+    }
+  },
+  "order": [
+    "testimonials-AIQ6BkOs06"
+  ]
+}

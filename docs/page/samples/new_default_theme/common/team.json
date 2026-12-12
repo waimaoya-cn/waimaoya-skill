@@ -1,0 +1,395 @@
+{
+  "sections": {
+    "about-counter-AiLr1LXH5d": {
+      "type": "about-counter",
+      "blocks": {
+        "counter_1": {
+          "name": {
+            "text": "统计项",
+            "lang_params": {
+              "en": "Counter Item",
+              "tw": "統計項"
+            }
+          },
+          "type": "counter",
+          "settings": {
+            "number": "50",
+            "suffix": "+",
+            "title": {
+              "text": "Drilling Fields",
+              "lang_params": []
+            }
+          }
+        },
+        "counter_2": {
+          "name": {
+            "text": "统计项",
+            "lang_params": {
+              "en": "Counter Item",
+              "tw": "統計項"
+            }
+          },
+          "type": "counter",
+          "settings": {
+            "number": "49",
+            "suffix": "%",
+            "title": {
+              "text": "Crane Equipment",
+              "lang_params": []
+            }
+          }
+        },
+        "counter_3": {
+          "name": {
+            "text": "统计项",
+            "lang_params": {
+              "en": "Counter Item",
+              "tw": "統計項"
+            }
+          },
+          "type": "counter",
+          "settings": {
+            "number": "20",
+            "suffix": "m",
+            "title": {
+              "text": "Metal Factory",
+              "lang_params": []
+            }
+          }
+        },
+        "counter_TBkfBS": {
+          "name": {
+            "text": "统计项",
+            "lang_params": {
+              "en": "Counter Item",
+              "tw": "統計項"
+            }
+          },
+          "type": "counter",
+          "settings": {
+            "number": "25",
+            "suffix": "K",
+            "title": {
+              "text": "Drilling Fields",
+              "lang_params": []
+            }
+          }
+        }
+      },
+      "block_order": [
+        "counter_1",
+        "counter_2",
+        "counter_3",
+        "counter_TBkfBS"
+      ],
+      "settings": {
+        "cardID": "about-counter-AiLr1LXH5d",
+        "visibility": true,
+        "color_scheme": "scheme-kPxFk27qtn6l",
+        "section_title": {
+          "text": "",
+          "lang_params": []
+        },
+        "section_description": {
+          "text": "",
+          "lang_params": []
+        },
+        "item_per_row": 4,
+        "padding_top": 60,
+        "padding_bottom": 100,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ".f-about-content>div{\nwidth:100%;\n\n}\n.f-counter-number{\n    font-size: 115px;\n    position: relative;\n    -webkit-text-fill-color: transparent;\n    color: transparent;\n    -webkit-text-stroke-width: 2px;\n    stroke-width: 2px;\n    -webkit-text-stroke-color: #E30613;\n    stroke: #E30613;\n    font-weight: 500;\n    line-height: 0.8;\n    padding-bottom: 25px;\n    margin-bottom: 20px;\n    border-bottom: 1px solid rgba(255, 255, 255, 0.129);\n}",
+        "item_gap": 30,
+        "mobile_gap": 20,
+        "container": "container-fluid"
+      },
+      "name": {
+        "text": "关于我们统计",
+        "lang_params": {
+          "en": "About Counter",
+          "tw": "關於我們統計"
+        }
+      }
+    },
+    "brand-grid-list-e2502f44ef": {
+      "type": "brand-grid-list",
+      "blocks": {
+        "brand_1": {
+          "type": "brand",
+          "name": {
+            "text": "品牌",
+            "lang_params": {
+              "en": "Brand",
+              "tw": "品牌"
+            }
+          },
+          "settings": {
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/multipage/brand/brand-thumb-01.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 150,
+              "height": 42,
+              "ratio": "3.57",
+              "type": ""
+            },
+            "image_width": "120px",
+            "heading": {
+              "text": "",
+              "lang_params": []
+            }
+          }
+        },
+        "brand_2": {
+          "type": "brand",
+          "name": {
+            "text": "品牌",
+            "lang_params": {
+              "en": "Brand",
+              "tw": "品牌"
+            }
+          },
+          "settings": {
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/multipage/brand/brand-thumb-02.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 181,
+              "height": 97,
+              "ratio": "1.87",
+              "type": ""
+            },
+            "image_width": "100px",
+            "heading": {
+              "text": "",
+              "lang_params": []
+            }
+          }
+        },
+        "brand_3": {
+          "type": "brand",
+          "name": {
+            "text": "品牌",
+            "lang_params": {
+              "en": "Brand",
+              "tw": "品牌"
+            }
+          },
+          "settings": {
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/multipage/brand/brand-thumb-03.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 231,
+              "height": 92,
+              "ratio": "2.51",
+              "type": ""
+            },
+            "image_width": "100px",
+            "heading": {
+              "text": "",
+              "lang_params": []
+            }
+          }
+        },
+        "brand_4": {
+          "type": "brand",
+          "name": {
+            "text": "品牌",
+            "lang_params": {
+              "en": "Brand",
+              "tw": "品牌"
+            }
+          },
+          "settings": {
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/multipage/brand/brand-thumb-04.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 150,
+              "height": 111,
+              "ratio": "1.35",
+              "type": ""
+            },
+            "image_width": "90px",
+            "heading": {
+              "text": "",
+              "lang_params": []
+            }
+          }
+        },
+        "brand_5": {
+          "type": "brand",
+          "name": {
+            "text": "品牌",
+            "lang_params": {
+              "en": "Brand",
+              "tw": "品牌"
+            }
+          },
+          "settings": {
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/multipage/brand/brand-thumb-05.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 150,
+              "height": 106,
+              "ratio": "1.42",
+              "type": ""
+            },
+            "image_width": "90px",
+            "heading": {
+              "text": "",
+              "lang_params": []
+            }
+          }
+        },
+        "brand_6": {
+          "type": "brand",
+          "name": {
+            "text": "品牌",
+            "lang_params": {
+              "en": "Brand",
+              "tw": "品牌"
+            }
+          },
+          "settings": {
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/multipage/brand/brand-thumb-06.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 120,
+              "height": 117,
+              "ratio": "1.03",
+              "type": ""
+            },
+            "image_width": "85px",
+            "heading": {
+              "text": "",
+              "lang_params": []
+            }
+          }
+        },
+        "brand_7": {
+          "type": "brand",
+          "name": {
+            "text": "品牌",
+            "lang_params": {
+              "en": "Brand",
+              "tw": "品牌"
+            }
+          },
+          "settings": {
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/multipage/brand/brand-thumb-07.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 150,
+              "height": 150,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "image_width": "90px",
+            "heading": {
+              "text": "",
+              "lang_params": []
+            }
+          }
+        },
+        "brand_8": {
+          "type": "brand",
+          "name": {
+            "text": "品牌",
+            "lang_params": {
+              "en": "Brand",
+              "tw": "品牌"
+            }
+          },
+          "settings": {
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/multipage/brand/brand-thumb-01.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 150,
+              "height": 42,
+              "ratio": "3.57",
+              "type": ""
+            },
+            "image_width": "120px",
+            "heading": {
+              "text": "",
+              "lang_params": []
+            }
+          }
+        }
+      },
+      "block_order": [
+        "brand_1",
+        "brand_2",
+        "brand_3",
+        "brand_4",
+        "brand_5",
+        "brand_6",
+        "brand_7",
+        "brand_8"
+      ],
+      "settings": {
+        "cardID": "brand-grid-list-e2502f44ef",
+        "visibility": true,
+        "layout": "title_left",
+        "color_scheme": null,
+        "subheading": {
+          "text": "<span style=\"color: rgb(var(--color-button));\">PARTNERS</span> ",
+          "lang_params": []
+        },
+        "heading": {
+          "text": "Our clients and partners",
+          "lang_params": []
+        },
+        "description": {
+          "text": "Trusted by industry leaders and partners around the world.",
+          "lang_params": []
+        },
+        "heading_size": "h2",
+        "header_alignment": "left",
+        "per_row": 4,
+        "mobile_per_row": "2",
+        "bg_color": "#F5F5F5",
+        "padding_top": 80,
+        "padding_bottom": 150,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ".f-section{\n    background-image: url(\"__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/multipage/bg/brand-bg-01.webp\");\n    background-repeat: no-repeat;\n    background-position: left bottom;\n}",
+        "container": "container-fluid"
+      },
+      "name": {
+        "text": "宫格品牌列表",
+        "lang_params": {
+          "en": "Brand Grid List",
+          "tw": "宮格品牌列表"
+        }
+      }
+    }
+  },
+  "order": [
+    "about-counter-AiLr1LXH5d",
+    "brand-grid-list-e2502f44ef"
+  ]
+}

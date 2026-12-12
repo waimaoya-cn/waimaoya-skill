@@ -1,0 +1,1321 @@
+{
+  "sections": {
+    "custom-content-5fhpohwJVl": {
+      "type": "custom-content",
+      "blocks": {
+        "image_card_LC9gk5": {
+          "name": {
+            "text": "图片卡",
+            "lang_params": {
+              "en": "Image card",
+              "tw": "圖片卡"
+            }
+          },
+          "type": "image_card",
+          "settings": {
+            "width": "100%",
+            "color_scheme": null,
+            "content_position": "center_center",
+            "content_alignment": "center",
+            "text_size": "medium",
+            "text_color": "inherit",
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/Battery/portable-pc-1777448739959-ed02.webp",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": 4000,
+              "height": 2000,
+              "ratio": "2.00",
+              "type": ""
+            },
+            "mobile_image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/Battery/%E5%AE%B9%E5%99%A8%2038573-1777448731679-0bf7.jpg",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": 960,
+              "height": 1280,
+              "ratio": "0.75",
+              "type": ""
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "title": {
+              "text": "",
+              "lang_params": {}
+            },
+            "subtitle": {
+              "text": "",
+              "lang_params": {}
+            },
+            "description": {
+              "text": "",
+              "lang_params": {}
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": {}
+            },
+            "button_style": "f-button--primary",
+            "button_size": " ",
+            "button_fixed": false,
+            "use_content_above": false,
+            "animations": "inherit"
+          }
+        }
+      },
+      "block_order": [
+        "image_card_LC9gk5"
+      ],
+      "settings": {
+        "cardID": "custom-content-5fhpohwJVl",
+        "visibility": true,
+        "heading": {
+          "text": "High-Capacity 4 kWh, Powering Your Essential Devices",
+          "lang_params": {}
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": {}
+        },
+        "description": {
+          "text": "When the grid goes down, the ensures all-night lighting and refrigerator cooling, keeping your family at ease.",
+          "lang_params": {}
+        },
+        "header_alignment": "center",
+        "container": "container-fluid",
+        "color_scheme": null,
+        "content_color_scheme": null,
+        "background_image": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": {}
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "background_image_mobile": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": {}
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "enable_parallax": false,
+        "parallax_direction": "vertical",
+        "gap": 30,
+        "gap_mobile": 16,
+        "use_scroll_mobile": false,
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "自定义版块",
+        "lang_params": {
+          "en": "Custom content",
+          "tw": "自定義板塊"
+        }
+      }
+    },
+    "custom-content-HNbXp8gmom": {
+      "type": "custom-content",
+      "blocks": {
+        "image_card_LC9gk5": {
+          "name": {
+            "text": "图片卡",
+            "lang_params": {
+              "en": "Image card",
+              "tw": "圖片卡"
+            }
+          },
+          "type": "image_card",
+          "settings": {
+            "width": "100%",
+            "color_scheme": null,
+            "content_position": "center_center",
+            "content_alignment": "center",
+            "text_size": "medium",
+            "text_color": "inherit",
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/Battery/Elite%20400-US-PC@1x-1769134036283-e68f.webp",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": 3942,
+              "height": 1923,
+              "ratio": "2.05",
+              "type": ""
+            },
+            "mobile_image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/Battery/overview-mb%20(1)-1769133947912-17dc.webp",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": 960,
+              "height": 1280,
+              "ratio": "0.75",
+              "type": ""
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "title": {
+              "text": "",
+              "lang_params": {}
+            },
+            "subtitle": {
+              "text": "",
+              "lang_params": {}
+            },
+            "description": {
+              "text": "",
+              "lang_params": {}
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": {}
+            },
+            "button_style": "f-button--primary",
+            "button_size": " ",
+            "button_fixed": false,
+            "use_content_above": false,
+            "animations": "inherit"
+          }
+        }
+      },
+      "block_order": [
+        "image_card_LC9gk5"
+      ],
+      "settings": {
+        "cardID": "custom-content-HNbXp8gmom",
+        "visibility": true,
+        "heading": {
+          "text": "Power Everything, Go Anywhere ",
+          "lang_params": {}
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": {}
+        },
+        "description": {
+          "text": "A rolling power station delivering up to 4 kWh for home backup\n\n",
+          "lang_params": {}
+        },
+        "header_alignment": "center",
+        "container": "container-fluid",
+        "color_scheme": null,
+        "content_color_scheme": null,
+        "background_image": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": {}
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "background_image_mobile": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": {}
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "enable_parallax": false,
+        "parallax_direction": "vertical",
+        "gap": 30,
+        "gap_mobile": 16,
+        "use_scroll_mobile": false,
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "自定义版块",
+        "lang_params": {
+          "en": "Custom content",
+          "tw": "自定義板塊"
+        }
+      }
+    },
+    "custom-content-K8OlgpSsEV": {
+      "type": "custom-content",
+      "blocks": {
+        "video_VHaaOs": {
+          "name": {
+            "text": "视频",
+            "lang_params": {
+              "en": "Video",
+              "tw": "視頻"
+            }
+          },
+          "type": "video",
+          "settings": {
+            "video_type": "local",
+            "f_video": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              }
+            },
+            "video_link": {
+              "id": "_9VUPq3SxOc",
+              "type": "youtube",
+              "url": "https://www.youtube.com/watch?v=_9VUPq3SxOc"
+            },
+            "ratio": "16:9",
+            "image": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            },
+            "video_title": {
+              "text": "",
+              "lang_params": {}
+            },
+            "text_size": "medium",
+            "text_color": "white",
+            "play_style": "solid",
+            "play_size": "medium",
+            "autoplay": true,
+            "loop": true,
+            "muted": true,
+            "show_controls": false,
+            "width": "100%",
+            "alignment": "start",
+            "animations": "inherit"
+          }
+        }
+      },
+      "block_order": [
+        "video_VHaaOs"
+      ],
+      "settings": {
+        "cardID": "custom-content-K8OlgpSsEV",
+        "visibility": true,
+        "heading": {
+          "text": "Lightest 3.8kWh Power Station — 35% Lighter Than Others.",
+          "lang_params": {}
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": {}
+        },
+        "description": {
+          "text": "Built to move with a handle and two wheels.  gives you 3,840 Wh of right-sized energy to keep your home running or power your adventures. No bulky setup. No extra costs. Just reliable power, wherever life takes you. \n",
+          "lang_params": {}
+        },
+        "header_alignment": "center",
+        "container": "container-fluid",
+        "color_scheme": null,
+        "content_color_scheme": null,
+        "background_image": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": {}
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "background_image_mobile": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": {}
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "enable_parallax": false,
+        "parallax_direction": "vertical",
+        "gap": 30,
+        "gap_mobile": 16,
+        "use_scroll_mobile": false,
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "自定义版块",
+        "lang_params": {
+          "en": "Custom content",
+          "tw": "自定義板塊"
+        }
+      }
+    },
+    "rich-text-ZwXaBIIgb3": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_1": {
+          "name": {
+            "text": "标题",
+            "lang_params": {
+              "en": "Heading",
+              "tw": "標題"
+            }
+          },
+          "type": "heading",
+          "settings": {
+            "heading": {
+              "text": "From Your Living Room to the Great Outdoors",
+              "lang_params": {}
+            },
+            "heading_size": "h3"
+          }
+        },
+        "text_2": {
+          "name": {
+            "text": "文本",
+            "lang_params": {
+              "en": "Text",
+              "tw": "文本"
+            }
+          },
+          "type": "text",
+          "settings": {
+            "text": {
+              "text": "Run What Matters: With 2,600W rated power and 3,900W lifting power on tap, it reliably supports fridges, routers, lights and various small appliances to keep your home core equipment running nonstop during power outages.",
+              "lang_params": {}
+            }
+          }
+        }
+      },
+      "block_order": [
+        "heading_1",
+        "text_2"
+      ],
+      "settings": {
+        "cardID": "rich-text-ZwXaBIIgb3",
+        "visibility": true,
+        "container": "container-fluid",
+        "color_scheme": "default",
+        "content_alignment": "center",
+        "image_1": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": {}
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "image_2": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": {}
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "image_3": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": {}
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "padding_top": 80,
+        "padding_bottom": 10,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "富文本",
+        "lang_params": {
+          "en": "Rich text",
+          "tw": "富文本"
+        }
+      }
+    },
+    "image-and-text-tab-7HjxRkJ9IF": {
+      "type": "image-and-text-tab",
+      "blocks": {
+        "tab_1": {
+          "name": {
+            "text": "Tab",
+            "lang_params": {
+              "en": "Tab",
+              "tw": "Tab"
+            }
+          },
+          "type": "tab",
+          "settings": {
+            "tab_color_scheme": null,
+            "navigation_title": {
+              "text": "Home Backup",
+              "lang_params": {}
+            },
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/Battery/%E5%AE%B6%E5%BA%AD%E5%A4%87%E7%94%B5-1775696885979-66cd.webp",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": 4000,
+              "height": 2000,
+              "ratio": "2.00",
+              "type": ""
+            },
+            "mobile_image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/Battery/%E5%AE%B6%E5%BA%AD%E5%A4%87%E7%94%B5%20(1)-1775696892236-3b45.webp",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": 960,
+              "height": 960,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "heading": {
+              "text": "",
+              "lang_params": {}
+            },
+            "heading_size": "h2",
+            "subheading": {
+              "text": "",
+              "lang_params": {}
+            },
+            "description": {
+              "text": "<p>Stay ready when the lights go out. keeps your fridge cold and Wi-Fi on, so your home runs strong through any blackout.\n</p>",
+              "lang_params": {}
+            },
+            "text_alignment": "center",
+            "button_label": {
+              "text": "",
+              "lang_params": {}
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--primary"
+          }
+        },
+        "tab_2": {
+          "name": {
+            "text": "Tab",
+            "lang_params": {
+              "en": "Tab",
+              "tw": "Tab"
+            }
+          },
+          "type": "tab",
+          "settings": {
+            "tab_color_scheme": null,
+            "navigation_title": {
+              "text": "RV Adventures",
+              "lang_params": {}
+            },
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/Battery/%E6%88%BF%E8%BD%A6-1777452437573-e42b.webp",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": 4000,
+              "height": 2000,
+              "ratio": "2.00",
+              "type": ""
+            },
+            "mobile_image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/Battery/%E5%AE%B6%E5%BA%AD%E5%A4%87%E7%94%B5%20(6)-1777452431231-fadd.webp",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": 960,
+              "height": 960,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "heading": {
+              "text": "",
+              "lang_params": {}
+            },
+            "heading_size": "h2",
+            "subheading": {
+              "text": "",
+              "lang_params": {}
+            },
+            "description": {
+              "text": "<p>Hit the road with power that rolls with you. Quiet, capable, and road-ready, it keeps your essentials running mile after mile.</p>",
+              "lang_params": {}
+            },
+            "text_alignment": "center",
+            "button_label": {
+              "text": "",
+              "lang_params": {}
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--primary"
+          }
+        },
+        "tab_F6Ayg5": {
+          "name": {
+            "text": "Tab",
+            "lang_params": {
+              "en": "Tab",
+              "tw": "Tab"
+            }
+          },
+          "type": "tab",
+          "settings": {
+            "tab_color_scheme": null,
+            "navigation_title": {
+              "text": "Workshop",
+              "lang_params": {}
+            },
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/Battery/off%20grid@1x%20(1)-1777448630294-90a4.webp",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": 4000,
+              "height": 2000,
+              "ratio": "2.00",
+              "type": ""
+            },
+            "mobile_image": {
+              "src": "__SITE_ATTACHMENT_BASE__//theme/market_product_page/Battery/off%20grid@1x-1777448592782-0e23.webp",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": 960,
+              "height": 960,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "heading": {
+              "text": "",
+              "lang_params": {}
+            },
+            "heading_size": "h2",
+            "subheading": {
+              "text": "",
+              "lang_params": {}
+            },
+            "description": {
+              "text": "",
+              "lang_params": {}
+            },
+            "text_alignment": "center",
+            "button_label": {
+              "text": "",
+              "lang_params": {}
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--primary"
+          }
+        },
+        "tab_03fhsy": {
+          "name": {
+            "text": "Tab",
+            "lang_params": {
+              "en": "Tab",
+              "tw": "Tab"
+            }
+          },
+          "type": "tab",
+          "settings": {
+            "tab_color_scheme": null,
+            "navigation_title": {
+              "text": "Home Security",
+              "lang_params": {}
+            },
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/Battery/%E6%88%BF%E8%BD%A6-1777448959503-8428.webp",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": 4000,
+              "height": 2000,
+              "ratio": "2.00",
+              "type": ""
+            },
+            "mobile_image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/Battery/%E5%AE%B6%E5%BA%AD%E5%A4%87%E7%94%B5-1777448947771-d98c.webp",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": 960,
+              "height": 960,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "heading": {
+              "text": "",
+              "lang_params": {}
+            },
+            "heading_size": "h2",
+            "subheading": {
+              "text": "",
+              "lang_params": {}
+            },
+            "description": {
+              "text": "",
+              "lang_params": {}
+            },
+            "text_alignment": "center",
+            "button_label": {
+              "text": "",
+              "lang_params": {}
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--primary"
+          }
+        }
+      },
+      "block_order": [
+        "tab_1",
+        "tab_2",
+        "tab_F6Ayg5",
+        "tab_03fhsy"
+      ],
+      "settings": {
+        "cardID": "image-and-text-tab-7HjxRkJ9IF",
+        "visibility": true,
+        "container": "container-fluid",
+        "color_scheme": null,
+        "desktop_navigation_alignment": "center",
+        "image_aspect_ratio": "adapt",
+        "padding_top": 1,
+        "padding_bottom": 50,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "图文Tab",
+        "lang_params": {
+          "en": "Image Text tabs",
+          "tw": "圖文Tab"
+        }
+      }
+    },
+    "rich-text-Ic1Hd6AryI": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_1": {
+          "name": {
+            "text": "标题",
+            "lang_params": {
+              "en": "Heading",
+              "tw": "標題"
+            }
+          },
+          "type": "heading",
+          "settings": {
+            "heading": {
+              "text": "Smart Control, Effortless Living",
+              "lang_params": {}
+            },
+            "heading_size": "h3"
+          }
+        },
+        "text_2": {
+          "name": {
+            "text": "文本",
+            "lang_params": {
+              "en": "Text",
+              "tw": "文本"
+            }
+          },
+          "type": "text",
+          "settings": {
+            "text": {
+              "text": "Manage your power your way. Check real-time energy use, get alerts when the battery's low or full, and wake it up remotely from Sleep Mode. Set on/off timers to save time and make your routine run itself.\n\n\n",
+              "lang_params": {}
+            }
+          }
+        }
+      },
+      "block_order": [
+        "heading_1",
+        "text_2"
+      ],
+      "settings": {
+        "cardID": "rich-text-Ic1Hd6AryI",
+        "visibility": true,
+        "container": "container-fluid",
+        "color_scheme": "default",
+        "content_alignment": "center",
+        "image_1": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": {}
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "image_2": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": {}
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "image_3": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": {}
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "padding_top": 65,
+        "padding_bottom": 10,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "富文本",
+        "lang_params": {
+          "en": "Rich text",
+          "tw": "富文本"
+        }
+      }
+    },
+    "video-and-text-tab-WvZ9lfiINN": {
+      "type": "video-and-text-tab",
+      "blocks": {
+        "tab_bp27C7": {
+          "name": {
+            "text": "Tab",
+            "lang_params": {
+              "en": "Tab",
+              "tw": "Tab"
+            }
+          },
+          "type": "tab",
+          "settings": {
+            "tab_color_scheme": null,
+            "navigation_title": {
+              "text": "Disaster Early Warning",
+              "lang_params": {}
+            },
+            "video": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/Battery/20260407-Elite400-%E7%81%BE%E5%AE%B3%E9%A2%84%E8%AD%A6-%E7%BB%88%E7%A8%BF-0514-1778835920854-db28.mp4",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              }
+            },
+            "heading": {
+              "text": "",
+              "lang_params": {}
+            },
+            "heading_size": "h2",
+            "subheading": {
+              "text": "",
+              "lang_params": {}
+            },
+            "description": {
+              "text": "",
+              "lang_params": {}
+            },
+            "text_alignment": "center",
+            "button_label": {
+              "text": "",
+              "lang_params": {}
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--primary"
+          }
+        }
+      },
+      "block_order": [
+        "tab_bp27C7"
+      ],
+      "settings": {
+        "cardID": "video-and-text-tab-WvZ9lfiINN",
+        "visibility": true,
+        "container": "container-fluid",
+        "color_scheme": null,
+        "video_aspect_ratio": "16:9",
+        "loop": true,
+        "muted": true,
+        "desktop_navigation_alignment": "center",
+        "desktop_image_width": 50,
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "视频Tab",
+        "lang_params": {
+          "en": "Video Tabs",
+          "tw": "視頻Tab"
+        }
+      }
+    },
+    "rich-text-0RDQIhk8Gq": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_1": {
+          "name": {
+            "text": "标题",
+            "lang_params": {
+              "en": "Heading",
+              "tw": "標題"
+            }
+          },
+          "type": "heading",
+          "settings": {
+            "heading": {
+              "text": "Technology That Sets Us Apart\n",
+              "lang_params": {}
+            },
+            "heading_size": "h3"
+          }
+        }
+      },
+      "block_order": [
+        "heading_1"
+      ],
+      "settings": {
+        "cardID": "rich-text-0RDQIhk8Gq",
+        "visibility": true,
+        "container": "container-fluid",
+        "color_scheme": "default",
+        "content_alignment": "center",
+        "image_1": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": {}
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "image_2": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": {}
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "image_3": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": {}
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "padding_top": 65,
+        "padding_bottom": 10,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "富文本",
+        "lang_params": {
+          "en": "Rich text",
+          "tw": "富文本"
+        }
+      }
+    },
+    "image-and-text-tab-CXcfCzDKwG": {
+      "type": "image-and-text-tab",
+      "blocks": {
+        "tab_1": {
+          "name": {
+            "text": "Tab",
+            "lang_params": {
+              "en": "Tab",
+              "tw": "Tab"
+            }
+          },
+          "type": "tab",
+          "settings": {
+            "tab_color_scheme": null,
+            "navigation_title": {
+              "text": "TurboBoost",
+              "lang_params": {}
+            },
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/Battery/CORE-PC-1766737291188-e390.webp",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": 4000,
+              "height": 2000,
+              "ratio": "2.00",
+              "type": ""
+            },
+            "mobile_image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/Battery/CORE-MB@1x-1766737285735-4eb5.webp",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": 960,
+              "height": 1280,
+              "ratio": "0.75",
+              "type": ""
+            },
+            "heading": {
+              "text": "",
+              "lang_params": {}
+            },
+            "heading_size": "h2",
+            "subheading": {
+              "text": "",
+              "lang_params": {}
+            },
+            "description": {
+              "text": "TurboBoost significantly accelerates charging, allowing devices to recharge from 0 to 80% much faster than traditional power adapters, minimizing downtime and enhancing the user experience.\n\n",
+              "lang_params": {}
+            },
+            "text_alignment": "center",
+            "button_label": {
+              "text": "",
+              "lang_params": {}
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--primary"
+          }
+        },
+        "tab_2": {
+          "name": {
+            "text": "Tab",
+            "lang_params": {
+              "en": "Tab",
+              "tw": "Tab"
+            }
+          },
+          "type": "tab",
+          "settings": {
+            "tab_color_scheme": null,
+            "navigation_title": {
+              "text": "HyperWatt",
+              "lang_params": {}
+            },
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/Battery/Charge-1766737395553-47e1.webp",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": 4000,
+              "height": 2000,
+              "ratio": "2.00",
+              "type": ""
+            },
+            "mobile_image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/Battery/%E5%AE%B9%E5%99%A8%2037329@1x-1766737385083-d81b.webp",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": 960,
+              "height": 1280,
+              "ratio": "0.75",
+              "type": ""
+            },
+            "heading": {
+              "text": "",
+              "lang_params": {}
+            },
+            "heading_size": "h2",
+            "subheading": {
+              "text": "",
+              "lang_params": {}
+            },
+            "description": {
+              "text": "HyperWatt delivers industry-leading power output, providing both surge and rated power, making devices perfect for powering heavy-duty equipment and ensuring top performance under demanding conditions.\n\n",
+              "lang_params": {}
+            },
+            "text_alignment": "center",
+            "button_label": {
+              "text": "",
+              "lang_params": {}
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--primary"
+          }
+        },
+        "tab_F6Ayg5": {
+          "name": {
+            "text": "Tab",
+            "lang_params": {
+              "en": "Tab",
+              "tw": "Tab"
+            }
+          },
+          "type": "tab",
+          "settings": {
+            "tab_color_scheme": null,
+            "navigation_title": {
+              "text": "UltraCell",
+              "lang_params": {}
+            },
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/Battery/3-1766737415918-af58%20.webp",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": 4000,
+              "height": 2000,
+              "ratio": "2.00",
+              "type": ""
+            },
+            "mobile_image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/Battery/3-1@1x-1766737410723-aa3c.webp",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": 960,
+              "height": 1280,
+              "ratio": "0.75",
+              "type": ""
+            },
+            "heading": {
+              "text": "",
+              "lang_params": {}
+            },
+            "heading_size": "h2",
+            "subheading": {
+              "text": "",
+              "lang_params": {}
+            },
+            "description": {
+              "text": "UltraCell powers products with automotive-grade LiFePO₄ battery cells, providing 5−10 times the lifespan of NMC batteries while ensuring safety, durability, and long-term reliability across all our products.\n\n",
+              "lang_params": {}
+            },
+            "text_alignment": "center",
+            "button_label": {
+              "text": "",
+              "lang_params": {}
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--primary"
+          }
+        },
+        "tab_03fhsy": {
+          "name": {
+            "text": "Tab",
+            "lang_params": {
+              "en": "Tab",
+              "tw": "Tab"
+            }
+          },
+          "type": "tab",
+          "settings": {
+            "tab_color_scheme": null,
+            "navigation_title": {
+              "text": "PowerArmor",
+              "lang_params": {}
+            },
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/Battery/4-1766737471867-58ea.webp",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": 4000,
+              "height": 2000,
+              "ratio": "2.00",
+              "type": ""
+            },
+            "mobile_image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/Battery/4-1@1x-1766737466603-9989.webp",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": 960,
+              "height": 1280,
+              "ratio": "0.75",
+              "type": ""
+            },
+            "heading": {
+              "text": "",
+              "lang_params": {}
+            },
+            "heading_size": "h2",
+            "subheading": {
+              "text": "",
+              "lang_params": {}
+            },
+            "description": {
+              "text": "PowerArmor technology combines every key safety element, from automotive-grade batteries and high-temperature-resistant AMS materials to leakage protection and advanced BMS/EMS algorithms, ensuring safe operation even in the toughest environments.\n\n",
+              "lang_params": {}
+            },
+            "text_alignment": "center",
+            "button_label": {
+              "text": "",
+              "lang_params": {}
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--primary"
+          }
+        }
+      },
+      "block_order": [
+        "tab_1",
+        "tab_2",
+        "tab_F6Ayg5",
+        "tab_03fhsy"
+      ],
+      "settings": {
+        "cardID": "image-and-text-tab-CXcfCzDKwG",
+        "visibility": true,
+        "container": "container-fluid",
+        "color_scheme": null,
+        "desktop_navigation_alignment": "center",
+        "image_aspect_ratio": "adapt",
+        "padding_top": 1,
+        "padding_bottom": 50,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "图文Tab",
+        "lang_params": {
+          "en": "Image Text tabs",
+          "tw": "圖文Tab"
+        }
+      }
+    }
+  },
+  "order": [
+    "custom-content-5fhpohwJVl",
+    "custom-content-HNbXp8gmom",
+    "custom-content-K8OlgpSsEV",
+    "rich-text-ZwXaBIIgb3",
+    "image-and-text-tab-7HjxRkJ9IF",
+    "rich-text-Ic1Hd6AryI",
+    "video-and-text-tab-WvZ9lfiINN",
+    "rich-text-0RDQIhk8Gq",
+    "image-and-text-tab-CXcfCzDKwG"
+  ]
+}

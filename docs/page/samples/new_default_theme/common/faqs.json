@@ -1,0 +1,127 @@
+{
+  "sections": {
+    "main": {
+      "type": "page-faqs",
+      "blocks": {
+        "custom-content": {
+          "type": "content",
+          "settings": {
+            "content": {
+              "text": "<div class=\"mb-10\"><img src=\"https://cdn.shopify.com/s/files/1/0561/2742/2636/files/faqs.jpg?v=1620784288\"></div>\n<h3 class=\"font-medium text-xl mb-4\">Awkwardness gives me great comfort. I’ve never been cool, but I’ve felt cool. I’ve been in the cool place, but I wasn’t really cool – I was trying to pass for hip or cool.</h3>\n<p>A girl should be two things: classy and fabulous. I am convinced that there can be luxury in simplicity. I wanted to dress the woman who lives and works, not the woman in a painting. It’s hard to balance everything. It’s always challenging. My relationships with producers or photographers – these are relationships that took years. I can’t get sucked into that celebrity thing, because I think it’s just crass. My aim is to make the poor look rich.</p>",
+              "lang_params": {}
+            }
+          }
+        },
+        "accordion-1": {
+          "type": "accordion",
+          "settings": {
+            "title": {
+              "text": "What shipping methods are availbale?",
+              "lang_params": {}
+            },
+            "content": {
+              "text": "<p>Lorem ipsum dolor sit amet conse ctetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat.<br/><br/>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit.</p>",
+              "lang_params": {}
+            },
+            "open": true
+          }
+        },
+        "accordion-2": {
+          "type": "accordion",
+          "settings": {
+            "title": {
+              "text": "How long will it take to get my package?",
+              "lang_params": {}
+            },
+            "content": {
+              "text": "<p>Lorem ipsum dolor sit amet conse ctetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip.</p>",
+              "lang_params": {}
+            },
+            "open": false
+          }
+        },
+        "accordion-3": {
+          "type": "accordion",
+          "settings": {
+            "title": {
+              "text": "Do you ship internationally?",
+              "lang_params": {}
+            },
+            "content": {
+              "text": "<p>Lorem ipsum dolor sit amet conse ctetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip.</p>",
+              "lang_params": {}
+            },
+            "open": false
+          }
+        },
+        "accordion-4": {
+          "type": "accordion",
+          "settings": {
+            "title": {
+              "text": "What payment methods are accepted?",
+              "lang_params": {}
+            },
+            "content": {
+              "text": "<p>Lorem ipsum dolor sit amet conse ctetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat.</p>",
+              "lang_params": {}
+            },
+            "open": false
+          }
+        },
+        "accordion-5": {
+          "type": "accordion",
+          "settings": {
+            "title": {
+              "text": "Is buying on-line safe?",
+              "lang_params": {}
+            },
+            "content": {
+              "text": "<p>Lorem ipsum dolor sit amet conse ctetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip.</p>",
+              "lang_params": {}
+            },
+            "open": false
+          }
+        }
+      },
+      "block_order": [
+        "custom-content",
+        "accordion-1",
+        "accordion-2",
+        "accordion-3",
+        "accordion-4",
+        "accordion-5"
+      ],
+      "settings": {
+        "container": "container",
+        "color_scheme": "default",
+        "menu": {
+          "section_item_type": "menu",
+          "section_item_param": {
+            "id": 1,
+            "editId": 278,
+            "title": "Header menu",
+            "handle": ""
+          },
+          "section_item_data": ""
+        },
+        "custom_class": "",
+        "cardID": "main",
+        "visibility": true,
+        "animations": "fade-in-right",
+        "custom_css": "",
+        "padding_top": 10,
+        "padding_bottom": 100
+      },
+      "name": {
+        "text": "常见问题",
+        "lang_params": {
+          "en": "FAQs",
+          "tw": "常見問題"
+        }
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

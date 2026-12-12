@@ -1,0 +1,565 @@
+{
+  "name": {
+    "text": "短视频商品",
+    "lang_params": {
+      "en": "Short video products",
+      "tw": "短視頻商品"
+    }
+  },
+  "disabled_on": {
+    "groups": [
+      "header",
+      "footer"
+    ]
+  },
+  "settings": [
+    {
+      "type": "paragraph",
+      "content": {
+        "text": "需要在应用菜单 -> 短视频插件配置后生效，[前往配置](/addons/shortvideo/list)",
+        "lang_params": {
+          "en": "It will take effect after configuration in the application menu -> Short Video Plugin Configuration. [Go to Configuration](/addons/shortvideo/list)",
+          "tw": "需在應用菜單 -> 短視頻插件配置后生效，[前往配置](/addons/shortvideo/list)"
+        }
+      }
+    },
+    {
+      "type": "language_input",
+      "id": "heading",
+      "label": {
+        "text": "标题",
+        "lang_params": {
+          "en": "Heading",
+          "tw": "標題"
+        }
+      },
+      "default": ""
+    },
+    {
+      "type": "select",
+      "id": "heading_size",
+      "label": {
+        "text": "标题大小",
+        "lang_params": {
+          "en": "Heading size",
+          "tw": "標題大小"
+        }
+      },
+      "default": "h3",
+      "options": [
+        {
+          "label": {
+            "text": "中",
+            "lang_params": {
+              "en": "Medium",
+              "tw": "中"
+            }
+          },
+          "value": "h3"
+        },
+        {
+          "label": {
+            "text": "大",
+            "lang_params": {
+              "en": "Large",
+              "tw": "大"
+            }
+          },
+          "value": "h2"
+        }
+      ]
+    },
+    {
+      "type": "select",
+      "id": "header_alignment",
+      "label": {
+        "text": "文本对齐",
+        "lang_params": {
+          "en": "Text alignment",
+          "tw": "文本對齊"
+        }
+      },
+      "default": "center",
+      "options": [
+        {
+          "value": "left",
+          "label": {
+            "text": "左对齐",
+            "lang_params": {
+              "en": "Left",
+              "tw": "左對齊"
+            }
+          }
+        },
+        {
+          "value": "center",
+          "label": {
+            "text": "居中",
+            "lang_params": {
+              "en": "Center",
+              "tw": "居中"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "checkbox",
+      "id": "auto_play",
+      "label": {
+        "text": "自动播放视频",
+        "lang_params": {
+          "en": "Auto-play video",
+          "tw": "自動播放視頻"
+        }
+      },
+      "default": true,
+      "info": {
+        "text": "自动按顺序播放商品视频",
+        "lang_params": {
+          "en": "Automatically play the product videos in sequence",
+          "tw": "自動按順序播放商品視頻"
+        }
+      }
+    },
+    {
+      "type": "checkbox",
+      "id": "floating_window",
+      "label": {
+        "text": "浮动窗口自动播放",
+        "lang_params": {
+          "en": "Floating window automatic playback",
+          "tw": "浮動視窗自動播放"
+        }
+      },
+      "default": true,
+      "info": {
+        "text": "进入商场时右下角默认播放商品视频",
+        "lang_params": {
+          "en": "When entering the mall, the video of the products will play automatically at the bottom right corner.",
+          "tw": "進入商場時右下角默認播放商品視頻"
+        }
+      }
+    },
+    {
+      "type": "section_item_type:short_video",
+      "id": "video_global",
+      "max": 1,
+      "label": {
+        "text": "浮动窗口默认播放视频",
+        "lang_params": {
+          "en": "Floating window video",
+          "tw": "浮動視窗默認播放視頻"
+        }
+      },
+      "info": {
+        "text": "初次进入商城时浮动窗口默认播放的视频",
+        "lang_params": {
+          "en": "The video that is automatically played in the floating window when you first enter the mall",
+          "tw": "初次進入商城時浮動視窗默認播放的視頻"
+        }
+      }
+    },
+    {
+      "type": "section_item_type:short_video",
+      "id": "video_card",
+      "label": {
+        "text": "短视频列表",
+        "lang_params": {
+          "en": "List of short videos",
+          "tw": "短視頻清單"
+        }
+      }
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "视频设置",
+        "lang_params": {
+          "en": "Video settings",
+          "tw": "視頻設定"
+        }
+      }
+    },
+    {
+      "type": "select",
+      "id": "video_ratio",
+      "label": {
+        "text": "视频比例",
+        "lang_params": {
+          "en": "Video aspect ratio",
+          "tw": "視頻比例"
+        }
+      },
+      "default": "1",
+      "options": [
+        {
+          "value": "1",
+          "label": "9:16"
+        },
+        {
+          "value": "2",
+          "label": "1:1"
+        },
+        {
+          "value": "3",
+          "label": "4:3"
+        },
+        {
+          "value": "4",
+          "label": "16:9"
+        }
+      ]
+    },
+    {
+      "type": "select",
+      "id": "video_fit",
+      "label": {
+        "text": "视频显示效果",
+        "lang_params": {
+          "en": "Video display effect",
+          "tw": "視頻顯示效果"
+        }
+      },
+      "default": "1",
+      "options": [
+        {
+          "value": "1",
+          "label": {
+            "text": "高度100% 宽度自适应",
+            "lang_params": {
+              "en": "Height 100% | Width adaptive",
+              "tw": "高度100%寬度自我調整"
+            }
+          }
+        },
+        {
+          "value": "2",
+          "label": {
+            "text": "宽度100% 高度自适应",
+            "lang_params": {
+              "en": "Width 100% Height auto",
+              "tw": "寬度100%高度自我調整"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "select",
+      "id": "pip_video_ratio",
+      "label": {
+        "text": "浮动窗口视频比例",
+        "lang_params": {
+          "en": "Floating window video ratio",
+          "tw": "浮動視窗視頻比例"
+        }
+      },
+      "default": "1",
+      "options": [
+        {
+          "value": "1",
+          "label": "9:16"
+        },
+        {
+          "value": "2",
+          "label": "1:1"
+        },
+        {
+          "value": "3",
+          "label": "4:3"
+        },
+        {
+          "value": "4",
+          "label": "16:9"
+        }
+      ]
+    },
+    {
+      "type": "select",
+      "id": "pip_video_fit",
+      "label": {
+        "text": "浮动窗口视频显示效果",
+        "lang_params": {
+          "en": "Floating window video display effect",
+          "tw": "浮動視窗視頻顯示效果"
+        }
+      },
+      "default": "1",
+      "options": [
+        {
+          "value": "1",
+          "label": {
+            "text": "高度100% 宽度自适应",
+            "lang_params": {
+              "en": "Height 100% | Width adaptive",
+              "tw": "高度100%寬度自我調整"
+            }
+          }
+        },
+        {
+          "value": "2",
+          "label": {
+            "text": "宽度100% 高度自适应",
+            "lang_params": {
+              "en": "Width 100% Height auto",
+              "tw": "寬度100%高度自我調整"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "常规设置",
+        "lang_params": {
+          "en": "General",
+          "tw": "常規設置"
+        }
+      }
+    },
+    {
+      "type": "select",
+      "id": "container",
+      "label": {
+        "text": "容器类型",
+        "lang_params": {
+          "en": "Container type",
+          "tw": "容器類型"
+        }
+      },
+      "default": "container-fluid",
+      "options": [
+        {
+          "value": "container-fluid",
+          "label": {
+            "text": "默认",
+            "lang_params": {
+              "en": "Default",
+              "tw": "默認"
+            }
+          }
+        },
+        {
+          "value": "w-full",
+          "label": {
+            "text": "全宽",
+            "lang_params": {
+              "en": "Full width",
+              "tw": "全寬"
+            }
+          }
+        },
+        {
+          "value": "container",
+          "label": {
+            "text": "使用容器框",
+            "lang_params": {
+              "en": "Use container box",
+              "tw": "使用容器框"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": {
+        "text": "配色方案",
+        "lang_params": {
+          "en": "Color scheme",
+          "tw": "配色方案"
+        }
+      }
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "区块内边距",
+        "lang_params": {
+          "en": "Section Padding",
+          "tw": "區塊內邊距"
+        }
+      }
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": {
+        "text": "上内边距",
+        "lang_params": {
+          "en": "Padding Top",
+          "tw": "上內邊距"
+        }
+      },
+      "default": 40,
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": {
+        "text": "下内边距",
+        "lang_params": {
+          "en": "Padding Bottom",
+          "tw": "下內邊距"
+        }
+      },
+      "default": 40,
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "unit": "px"
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "动画效果",
+        "lang_params": {
+          "en": "Animations",
+          "tw": "動畫效果"
+        }
+      }
+    },
+    {
+      "type": "select",
+      "id": "animations",
+      "label": {
+        "text": "视图中可见的动画",
+        "lang_params": {
+          "en": "Visible in the view animation",
+          "tw": "視圖中可見的動畫"
+        }
+      },
+      "default": "inherit",
+      "options": [
+        {
+          "value": "inherit",
+          "label": {
+            "text": "继承全局设置",
+            "lang_params": {
+              "en": "Inherit global setting",
+              "tw": "繼承全局設置"
+            }
+          }
+        },
+        {
+          "value": "fade-in",
+          "label": {
+            "text": "淡入",
+            "lang_params": {
+              "en": "Fade in",
+              "tw": "淡入"
+            }
+          }
+        },
+        {
+          "value": "fade-in-up",
+          "label": {
+            "text": "向上淡入",
+            "lang_params": {
+              "en": "Fade in up",
+              "tw": "向上淡入"
+            }
+          }
+        },
+        {
+          "value": "fade-in-left",
+          "label": {
+            "text": "向左淡入",
+            "lang_params": {
+              "en": "Fade in left",
+              "tw": "向左淡入"
+            }
+          }
+        },
+        {
+          "value": "fade-in-right",
+          "label": {
+            "text": "向右淡入",
+            "lang_params": {
+              "en": "Fade in right",
+              "tw": "向右淡入"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "自定义属性",
+        "lang_params": {
+          "en": "Custom Attributes",
+          "tw": "自訂屬性"
+        }
+      }
+    },
+    {
+      "type": "text",
+      "id": "custom_class",
+      "label": {
+        "text": "自定义classes",
+        "lang_params": {
+          "en": "Custom classes",
+          "tw": "自訂classes"
+        }
+      }
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "自定义css代码",
+        "lang_params": {
+          "en": "Custom css code",
+          "tw": "自訂css程式碼"
+        }
+      }
+    },
+    {
+      "type": "text",
+      "id": "custom_css",
+      "input_type": "textarea",
+      "rows": 4,
+      "label": {
+        "text": "CSS仅限此卡片使用",
+        "lang_params": {
+          "en": "CSS is only used for this card",
+          "tw": "css僅此卡片使用"
+        }
+      },
+      "default": "",
+      "info": {
+        "text": "您可以在这里填写自定义css，譬如： h2 { font-size:20px }。若要将自定义样式添加到您的整个在线商店，请到全局配置里面添加css",
+        "lang_params": {
+          "en": "You can fill in custom CSS here, for example: h2 { font-size:20px }. To add custom styles to your entire online store, please add CSS in the global configuration",
+          "tw": "您可以在這裡填寫自訂css，譬如： h2 { font-size:20px }。若要將自訂樣式新增至您的整個線上商店，請到全域配置裡面新增css"
+        }
+      }
+    }
+  ],
+  "presets": [
+    {
+      "name": {
+        "text": "短视频商品",
+        "lang_params": {
+          "en": "Short video products",
+          "tw": "短視頻商品"
+        }
+      },
+      "card_type": "addon",
+      "category": {
+        "text": "插件",
+        "lang_params": {
+          "en": "Plugin",
+          "tw": "插件"
+        }
+      }
+    }
+  ]
+}

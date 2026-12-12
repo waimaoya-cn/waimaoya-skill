@@ -1,0 +1,627 @@
+{
+  "name": {
+    "text": "滚动促销",
+    "lang_params": {
+      "en": "Scrolling promotion",
+      "tw": "滾動促銷"
+    }
+  },
+  "settings": [
+    {
+      "type": "select",
+      "id": "container",
+      "label": {
+        "text": "容器类型",
+        "lang_params": {
+          "en": "Container type",
+          "tw": "容器類型"
+        }
+      },
+      "default": "w-full",
+      "options": [
+        {
+          "value": "container-fluid",
+          "label": {
+            "text": "默认",
+            "lang_params": {
+              "en": "Default",
+              "tw": "默認"
+            }
+          }
+        },
+        {
+          "value": "w-full",
+          "label": {
+            "text": "全宽",
+            "lang_params": {
+              "en": "Full width",
+              "tw": "全寬"
+            }
+          }
+        },
+        {
+          "value": "container",
+          "label": {
+            "text": "使用容器框",
+            "lang_params": {
+              "en": "Use container box",
+              "tw": "使用容器框"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "设置",
+        "lang_params": {
+          "en": "Settings",
+          "tw": "設置"
+        }
+      }
+    },
+    {
+      "type": "select",
+      "id": "direction",
+      "label": {
+        "text": "滚动方向",
+        "lang_params": {
+          "en": "Direction",
+          "tw": "滾動方向"
+        }
+      },
+      "options": [
+        {
+          "label": {
+            "text": "向左",
+            "lang_params": {
+              "en": "Left",
+              "tw": "向左"
+            }
+          },
+          "value": "left"
+        },
+        {
+          "label": {
+            "text": "向右",
+            "lang_params": {
+              "en": "Right",
+              "tw": "向右"
+            }
+          },
+          "value": "right"
+        }
+      ],
+      "default": "left"
+    },
+    {
+      "type": "range",
+      "id": "speed",
+      "label": {
+        "text": "滚动速度",
+        "lang_params": {
+          "en": "Speed",
+          "tw": "滾動速度"
+        }
+      },
+      "min": 2,
+      "max": 60,
+      "unit": "秒",
+      "step": 1,
+      "default": 30
+    },
+    {
+      "type": "range",
+      "id": "item_gap",
+      "label": {
+        "text": "项目间距",
+        "lang_params": {
+          "en": "Item gap",
+          "tw": "項目間距"
+        }
+      },
+      "default": 50,
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "item_gap_mobile",
+      "label": {
+        "text": "移动端项目间距",
+        "lang_params": {
+          "en": "Item gap mobile",
+          "tw": "移動端項目間距"
+        }
+      },
+      "default": 30,
+      "min": 0,
+      "max": 50,
+      "step": 2,
+      "unit": "px"
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "颜色",
+        "lang_params": {
+          "en": "Colors",
+          "tw": "顏色"
+        }
+      }
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": {
+        "text": "配色方案",
+        "lang_params": {
+          "en": "Color scheme",
+          "tw": "配色方案"
+        }
+      }
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "区块内边距",
+        "lang_params": {
+          "en": "Section Padding",
+          "tw": "區塊內邊距"
+        }
+      }
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": {
+        "text": "上内边距",
+        "lang_params": {
+          "en": "Padding Top",
+          "tw": "上內邊距"
+        }
+      },
+      "default": 40,
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": {
+        "text": "下内边距",
+        "lang_params": {
+          "en": "Padding Bottom",
+          "tw": "下內邊距"
+        }
+      },
+      "default": 40,
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "unit": "px"
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "自定义属性",
+        "lang_params": {
+          "en": "Custom Attributes",
+          "tw": "自訂屬性"
+        }
+      }
+    },
+    {
+      "type": "text",
+      "id": "custom_class",
+      "label": {
+        "text": "自定义classes",
+        "lang_params": {
+          "en": "Custom classes",
+          "tw": "自訂classes"
+        }
+      }
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "自定义css代码",
+        "lang_params": {
+          "en": "Custom css code",
+          "tw": "自訂css程式碼"
+        }
+      }
+    },
+    {
+      "type": "text",
+      "id": "custom_css",
+      "input_type": "textarea",
+      "rows": 4,
+      "label": {
+        "text": "CSS仅限此卡片使用",
+        "lang_params": {
+          "en": "CSS is only used for this card",
+          "tw": "css僅此卡片使用"
+        }
+      },
+      "default": "",
+      "info": {
+        "text": "您可以在这里填写自定义css，譬如： h2 { font-size:20px }。若要将自定义样式添加到您的整个在线商店，请到全局配置里面添加css",
+        "lang_params": {
+          "en": "You can fill in custom CSS here, for example: h2 { font-size:20px }. To add custom styles to your entire online store, please add CSS in the global configuration",
+          "tw": "您可以在這裡填寫自訂css，譬如： h2 { font-size:20px }。若要將自訂樣式新增至您的整個線上商店，請到全域配置裡面新增css"
+        }
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "type": "image",
+      "name": {
+        "text": "图片",
+        "lang_params": {
+          "en": "Image",
+          "tw": "圖片"
+        }
+      },
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": {
+            "text": "图片",
+            "lang_params": {
+              "en": "Image",
+              "tw": "圖片"
+            }
+          },
+          "recommended_image_size": {
+            "width": 120,
+            "height": 120
+          },
+          "info": {
+            "text": "建议使用 120 x 120 像素",
+            "lang_params": {
+              "en": "120 x 120 recommended",
+              "tw": "建議 120 x 120 像素"
+            }
+          }
+        },
+        {
+          "type": "range",
+          "id": "image_height",
+          "label": {
+            "text": "图片高度",
+            "lang_params": {
+              "en": "Image height",
+              "tw": "圖片高度"
+            }
+          },
+          "default": 120,
+          "min": 0,
+          "max": 200,
+          "step": 2,
+          "unit": "px"
+        },
+        {
+          "type": "url",
+          "id": "image_link",
+          "label": {
+            "text": "图片链接",
+            "lang_params": {
+              "en": "Image link",
+              "tw": "圖片鏈接"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "testimonial",
+      "name": {
+        "text": "客户评价",
+        "lang_params": {
+          "en": "Testimonial",
+          "tw": "客戶評價"
+        }
+      },
+      "settings": [
+        {
+          "type": "language_input",
+          "id": "text",
+          "default": {
+            "text": "<p>Add customer reviews and testimonials to showcase your store's happy customers.</p>",
+            "lang_params": {}
+          },
+          "label": {
+            "text": "文本",
+            "lang_params": {
+              "en": "Text",
+              "tw": "文本"
+            }
+          }
+        },
+        {
+          "type": "language_input",
+          "id": "author",
+          "default": {
+            "text": "Author's name",
+            "lang_params": {}
+          },
+          "label": {
+            "text": "作者",
+            "lang_params": {
+              "en": "Author",
+              "tw": "作者"
+            }
+          }
+        },
+        {
+          "type": "section_item_type:product",
+          "id": "product",
+          "label": {
+            "text": "选择商品",
+            "lang_params": {
+              "en": "Select product",
+              "tw": "選擇商品"
+            }
+          }
+        },
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": {
+            "text": "图片",
+            "lang_params": {
+              "en": "Image",
+              "tw": "圖片"
+            }
+          },
+          "recommended_image_size": {
+            "width": 300,
+            "height": 300
+          },
+          "info": {
+            "text": "建议使用 300 x 300 像素",
+            "lang_params": {
+              "en": "300 x 300 recommended",
+              "tw": "建議 300 x 300 像素"
+            }
+          }
+        },
+        {
+          "type": "select",
+          "id": "icon",
+          "label": {
+            "text": "图标",
+            "lang_params": {
+              "en": "Icon",
+              "tw": "圖標"
+            }
+          },
+          "options": [
+            {
+              "value": "none",
+              "label": {
+                "text": "无",
+                "lang_params": {
+                  "en": "None",
+                  "tw": "無"
+                }
+              }
+            },
+            {
+              "value": "quote",
+              "label": {
+                "text": "引号",
+                "lang_params": {
+                  "en": "Quote",
+                  "tw": "引號"
+                }
+              }
+            },
+            {
+              "value": "1-star",
+              "label": {
+                "text": "1星",
+                "lang_params": {
+                  "en": "1 star",
+                  "tw": "1星"
+                }
+              }
+            },
+            {
+              "value": "2-stars",
+              "label": {
+                "text": "2星",
+                "lang_params": {
+                  "en": "2 stars",
+                  "tw": "2星"
+                }
+              }
+            },
+            {
+              "value": "3-stars",
+              "label": {
+                "text": "3星",
+                "lang_params": {
+                  "en": "3 stars",
+                  "tw": "3星"
+                }
+              }
+            },
+            {
+              "value": "4-stars",
+              "label": {
+                "text": "4星",
+                "lang_params": {
+                  "en": "4 stars",
+                  "tw": "4星"
+                }
+              }
+            },
+            {
+              "value": "5-stars",
+              "label": {
+                "text": "5星",
+                "lang_params": {
+                  "en": "5 stars",
+                  "tw": "5星"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "announcement",
+      "name": {
+        "text": "公告",
+        "lang_params": {
+          "en": "Announcement",
+          "tw": "公告"
+        }
+      },
+      "settings": [
+        {
+          "type": "textarea",
+          "id": "custom_svg",
+          "label": {
+            "text": "自定义SVG图标",
+            "lang_params": {
+              "en": "Custom SVG icon",
+              "tw": "自定義SVG圖標"
+            }
+          }
+        },
+        {
+          "type": "select",
+          "id": "icon_size",
+          "label": {
+            "text": "图标大小",
+            "lang_params": {
+              "en": "Icon size",
+              "tw": "圖標大小"
+            }
+          },
+          "default": "medium",
+          "options": [
+            {
+              "label": {
+                "text": "小",
+                "lang_params": {
+                  "en": "Small",
+                  "tw": "小"
+                }
+              },
+              "value": "small"
+            },
+            {
+              "label": {
+                "text": "中",
+                "lang_params": {
+                  "en": "Medium",
+                  "tw": "中"
+                }
+              },
+              "value": "medium"
+            },
+            {
+              "label": {
+                "text": "大",
+                "lang_params": {
+                  "en": "Large",
+                  "tw": "大"
+                }
+              },
+              "value": "large"
+            }
+          ]
+        },
+        {
+          "type": "language_input",
+          "label": {
+            "text": "文本",
+            "lang_params": {
+              "en": "Text",
+              "tw": "文本"
+            }
+          },
+          "id": "text",
+          "input_type": "textarea",
+          "rows": 4,
+          "default": {
+            "text": "Welcome to our store",
+            "lang_params": {}
+          }
+        },
+        {
+          "type": "range",
+          "id": "text_size",
+          "label": {
+            "text": "文本大小",
+            "lang_params": {
+              "en": "Text size",
+              "tw": "文本大小"
+            }
+          },
+          "min": 12,
+          "max": 150,
+          "unit": "px",
+          "default": 30,
+          "step": 2
+        },
+        {
+          "type": "url",
+          "id": "text_link",
+          "label": {
+            "text": "链接",
+            "lang_params": {
+              "en": "Link",
+              "tw": "鏈接"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": {
+        "text": "滚动促销",
+        "lang_params": {
+          "en": "Scrolling promotion",
+          "tw": "滾動促銷"
+        }
+      },
+      "card_type": "static",
+      "category": {
+        "text": "促销",
+        "lang_params": {
+          "en": "Promotional",
+          "tw": "促銷"
+        }
+      },
+      "blocks": [
+        {
+          "type": "image"
+        },
+        {
+          "type": "image"
+        },
+        {
+          "type": "image"
+        },
+        {
+          "type": "image"
+        }
+      ]
+    }
+  ]
+}

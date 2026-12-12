@@ -1,0 +1,55 @@
+{
+  "module": "insurance",
+  "label": "订单保险",
+  "apis": [
+    {
+      "id": "get",
+      "label": "订单保险-获取配置",
+      "method": "GET",
+      "path": "/api/skill/addons-insurance/get",
+      "note": "获取订单保险服务插件的配置信息（开启状态、保险比率、默认开启状态、保险内容设置）。",
+      "returns": "code, data, message, name, lang_params",
+      "params_query": {}
+    },
+    {
+      "id": "set",
+      "label": "订单保险-保存配置",
+      "method": "POST",
+      "path": "/api/skill/addons-insurance/set",
+      "note": "保存订单保险服务插件的配置信息（开启状态、保险比率、默认开启状态、保险内容设置）。",
+      "returns": "code, data, message",
+      "params": {
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "开启状态：1开启，2关闭"
+        },
+        "rate": {
+          "type": "number",
+          "required": false,
+          "note": "保险比率，可为小数（如 5.5）。保险费 = 订单金额 × 比率 / 100。不传保持原值"
+        },
+        "default_open_status": {
+          "type": "int",
+          "required": false,
+          "note": "默认开启状态：1开启，2关闭。开启后，订单结账页面默认打开保险功能。不传保持原值"
+        },
+        "diy": {
+          "type": "Object",
+          "required": false,
+          "note": "保险内容设置（订单结账页保险部分显示的内容）。不传保持原值；提交时**整体替换**，需携带完整结构"
+        },
+        "name": {
+          "type": "string",
+          "required": true,
+          "note": "默认语言内容"
+        },
+        "lang_params": {
+          "type": "Object",
+          "required": false,
+          "note": "各语言内容，key 为语言代码（cn/ja/ko/tw/en 等）"
+        }
+      }
+    }
+  ]
+}

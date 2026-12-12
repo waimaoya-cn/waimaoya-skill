@@ -1,0 +1,204 @@
+{
+  "module": "groupbuy",
+  "label": "商品组合购买",
+  "apis": [
+    {
+      "id": "list",
+      "label": "商品组合购买-列表",
+      "method": "GET",
+      "path": "/api/skill/addons-groupbuy/list",
+      "params": {},
+      "note": "分页查询。title模糊搜索；created_at区间(YYYY-MM-DD)。",
+      "returns": "{ list:[], total, pageSize, totalPage }；返回字段: code, message",
+      "params_query": {
+        "title": {
+          "type": "string",
+          "required": false,
+          "note": "组合方案名称，模糊搜索"
+        },
+        "created_at_begin": {
+          "type": "string",
+          "required": false,
+          "format": "date",
+          "note": "创建时间起始，格式 `YYYY-MM-DD"
+        },
+        "created_at_end": {
+          "type": "string",
+          "required": false,
+          "format": "date",
+          "note": "创建时间截止，格式 `YYYY-MM-DD"
+        },
+        "pageNum": {
+          "type": "int",
+          "required": false,
+          "note": "页码，默认 `1`；页码，默认 `1"
+        },
+        "pageSize": {
+          "type": "int",
+          "required": false,
+          "note": "每页大小，默认 `20`；每页大小，默认 `20"
+        }
+      }
+    },
+    {
+      "id": "info",
+      "label": "商品组合购买-详情",
+      "method": "GET",
+      "path": "/api/skill/addons-groupbuy/info",
+      "params": {},
+      "note": "组合方案详情。",
+      "returns": "组合方案对象；返回字段: code, message",
+      "params_query": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "组合方案 ID"
+        }
+      }
+    },
+    {
+      "id": "create",
+      "label": "商品组合购买-创建",
+      "method": "POST",
+      "path": "/api/skill/addons-groupbuy/create",
+      "params": {
+        "title": {
+          "type": "string",
+          "required": true,
+          "note": "组合方案名称，仅在商家端后台显示，不支持多语言；方案名称，仅后台显示，不支持多语言"
+        }
+      },
+      "note": "创建组合方案(仅需名称)。创建后update-group-product添加商品。",
+      "returns": "创建后的方案对象；返回字段: code, message",
+      "params_query": {}
+    },
+    {
+      "id": "update",
+      "label": "商品组合购买-更新",
+      "method": "POST",
+      "path": "/api/skill/addons-groupbuy/update",
+      "params": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "组合方案 ID"
+        },
+        "title": {
+          "type": "string",
+          "required": true,
+          "note": "组合方案名称，仅在商家端后台显示，不支持多语言"
+        }
+      },
+      "note": "仅修改方案名称，不影响已关联商品。",
+      "returns": "更新后的方案对象；返回字段: code, message",
+      "params_query": {}
+    },
+    {
+      "id": "delete",
+      "label": "商品组合购买-删除",
+      "method": "POST",
+      "path": "/api/skill/addons-groupbuy/delete",
+      "params": {
+        "ids": {
+          "type": "Array[int]",
+          "required": true,
+          "note": "组合方案 ID 列表"
+        }
+      },
+      "note": "批量删除方案，同时清理方案与商品的关联。不可逆。",
+      "returns": "[object Object]；返回字段: code, message, data",
+      "danger": true,
+      "warning": "删除不可恢复，商品关联一并清理",
+      "params_query": {}
+    },
+    {
+      "id": "select-list",
+      "label": "商品组合购买-下拉列表",
+      "method": "GET",
+      "path": "/api/skill/addons-groupbuy/get-group-select",
+      "params": {},
+      "note": "所有方案下拉列表(data.groups)。传product_id时返回current_group_id(字符串，空串=不在任何组合；实测确认)。",
+      "returns": "{ groups: [{id, title}], current_group_id }；返回字段: code, message",
+      "params_query": {
+        "product_id": {
+          "type": "int",
+          "required": false,
+          "note": "商品 ID。传入时返回该商品当前所在的组合 ID"
+        }
+      }
+    },
+    {
+      "id": "product-list",
+      "label": "商品组合购买-商品列表",
+      "method": "GET",
+      "path": "/api/skill/addons-groupbuy/get-group-product-list",
+      "params": {},
+      "note": "组合下已关联商品分页列表。",
+      "returns": "{ list:[{product_id, product}], total, pageSize, totalPage }；返回字段: code, message",
+      "params_query": {
+        "group_id": {
+          "type": "int",
+          "required": true,
+          "note": "组合方案 ID"
+        },
+        "pageNum": {
+          "type": "int",
+          "required": false,
+          "note": "页码，默认 `1`；页码，默认 `1"
+        },
+        "pageSize": {
+          "type": "int",
+          "required": false,
+          "note": "每页大小，默认 `20`；每页大小，默认 `20"
+        }
+      }
+    },
+    {
+      "id": "add-and-delete-product",
+      "label": "商品组合购买-更新商品",
+      "method": "POST",
+      "path": "/api/skill/addons-groupbuy/update-group-product",
+      "params": {
+        "group_id": {
+          "type": "int",
+          "required": true,
+          "note": "组合方案 ID"
+        },
+        "add_product_ids": {
+          "type": "Array[int]",
+          "required": false,
+          "note": "要添加的商品 ID 列表。`product_id` 可通过 [商品-列表](docs/products/api/product-list.md) 搜索获取；与del至少传一个；商品移入其他组合会自动移出原组合"
+        },
+        "del_product_ids": {
+          "type": "Array[int]",
+          "required": false,
+          "note": "要删除的商品 ID 列表。`product_id` 可通过 [商品组合购买-商品列表](docs/groupbuy/product-list.md) 获取；与add至少传一个"
+        }
+      },
+      "note": "批量添加/移除组合商品。⚠一个商品只能属于一个组合，添加到新组合会自动从原组合移出。",
+      "returns": "[object Object]；返回字段: code, message, data",
+      "params_query": {}
+    },
+    {
+      "id": "delete-product",
+      "label": "商品组合购买-删除商品",
+      "method": "POST",
+      "path": "/api/skill/addons-groupbuy/unbind-group-product",
+      "params": {
+        "group_id": {
+          "type": "int",
+          "required": true,
+          "note": "组合方案 ID"
+        },
+        "product_id": {
+          "type": "int",
+          "required": true,
+          "note": "要移除的商品 ID（单个）。通过 [商品组合购买-商品列表](docs/groupbuy/product-list.md) 获取"
+        }
+      },
+      "note": "移除单个商品与组合的关联。",
+      "returns": "[object Object]；返回字段: code, message, data",
+      "params_query": {}
+    }
+  ]
+}

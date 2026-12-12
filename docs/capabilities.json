@@ -1,0 +1,720 @@
+{
+  "version": "1",
+  "generatedAt": "2026-10-02",
+  "modules": [
+    {
+      "module": "additionattr",
+      "label": "商品自定义属性",
+      "apiCount": 8,
+      "summary": "",
+      "entry": "docs/additionattr.md"
+    },
+    {
+      "module": "atmosphere",
+      "label": "节日装扮",
+      "apiCount": 5,
+      "summary": "",
+      "entry": "docs/atmosphere.md"
+    },
+    {
+      "module": "autoaddress",
+      "label": "地址信息自动补全",
+      "apiCount": 2,
+      "summary": "",
+      "entry": "docs/autoaddress.md"
+    },
+    {
+      "module": "autocurrency",
+      "label": "访客国家货币弹窗",
+      "apiCount": 3,
+      "summary": "访客国家货币弹窗：国家确认、货币自动切换（需Cloudflare）",
+      "entry": "docs/autocurrency.md"
+    },
+    {
+      "module": "b2binquiresheet",
+      "label": "B2B询价表",
+      "apiCount": 2,
+      "summary": "",
+      "entry": "docs/b2binquiresheet.md"
+    },
+    {
+      "module": "b2cinquire",
+      "label": "B2C商品询盘",
+      "apiCount": 8,
+      "summary": "B2C商品询盘",
+      "entry": "docs/b2cinquire.md"
+    },
+    {
+      "module": "barrage",
+      "label": "商品购买弹幕",
+      "apiCount": 2,
+      "summary": "",
+      "entry": "docs/barrage.md"
+    },
+    {
+      "module": "base-download",
+      "label": "下载文件（基础）",
+      "apiCount": 4,
+      "summary": "下载文件管理（上传/列表/类型/删除）",
+      "entry": "docs/base-download.md"
+    },
+    {
+      "module": "base-images",
+      "label": "图片管理（基础）",
+      "apiCount": 3,
+      "summary": "图片上传/列表/删除",
+      "entry": "docs/base-image.md"
+    },
+    {
+      "module": "bing",
+      "label": "bing插件",
+      "apiCount": 8,
+      "summary": "",
+      "entry": "docs/bing.md"
+    },
+    {
+      "module": "blockaccess",
+      "label": "屏蔽国家访问",
+      "apiCount": 2,
+      "summary": "屏蔽国家访问：屏蔽指定国家IP访问前台商城（需CF环境）",
+      "entry": "docs/blockaccess.md"
+    },
+    {
+      "module": "blockprice",
+      "label": "屏蔽价格",
+      "apiCount": 2,
+      "summary": "",
+      "entry": "docs/blockprice.md"
+    },
+    {
+      "module": "blog-article",
+      "label": "博客文章",
+      "apiCount": 8,
+      "summary": "博客文章CRUD、发布状态、SEO、翻译",
+      "entry": "docs/blog-article.md"
+    },
+    {
+      "module": "blog-collection",
+      "label": "博客专辑",
+      "apiCount": 10,
+      "summary": "博客专辑CRUD、文章绑定/置顶",
+      "entry": "docs/blog-collection.md"
+    },
+    {
+      "module": "cartlimit",
+      "label": "商品加购限制",
+      "apiCount": 2,
+      "summary": "",
+      "entry": "docs/cartlimit.md"
+    },
+    {
+      "module": "cfsaas",
+      "label": "cloudflare saas",
+      "apiCount": 2,
+      "summary": "",
+      "entry": "docs/cfsaas.md"
+    },
+    {
+      "module": "cloudstorage",
+      "label": "云存储",
+      "apiCount": 6,
+      "summary": "",
+      "entry": "docs/cloudstorage.md"
+    },
+    {
+      "module": "colladvertise",
+      "label": "专辑商品广告",
+      "apiCount": 6,
+      "summary": "",
+      "entry": "docs/colladvertise.md"
+    },
+    {
+      "module": "collections",
+      "label": "商品专辑",
+      "apiCount": 13,
+      "summary": "专辑CRUD、商品绑定/置顶、批量创建更新",
+      "entry": "docs/collections.md"
+    },
+    {
+      "module": "collsort",
+      "label": "专辑商品动态排序",
+      "apiCount": 2,
+      "summary": "",
+      "entry": "docs/collsort.md"
+    },
+    {
+      "module": "collvariantimage",
+      "label": "专辑规格主图",
+      "apiCount": 2,
+      "summary": "",
+      "entry": "docs/collvariantimage.md"
+    },
+    {
+      "module": "colorcard",
+      "label": "商品属性色卡",
+      "apiCount": 7,
+      "summary": "",
+      "entry": "docs/colorcard.md"
+    },
+    {
+      "module": "contactsform",
+      "label": "contacts自定义表单",
+      "apiCount": 7,
+      "summary": "contacts自定义表单：表单配置、字段列表、保存删除、排序",
+      "entry": "docs/contactsform.md"
+    },
+    {
+      "module": "coupon",
+      "label": "优惠券",
+      "apiCount": 11,
+      "summary": "优惠券CRUD、随机码、统计",
+      "entry": "docs/coupon.md"
+    },
+    {
+      "module": "currency",
+      "label": "多货币",
+      "apiCount": 4,
+      "summary": "多货币/汇率配置",
+      "entry": "docs/currency.md"
+    },
+    {
+      "module": "customer",
+      "label": "客户管理",
+      "apiCount": 10,
+      "summary": "客户CRUD、地址、联系人",
+      "entry": "docs/customer.md"
+    },
+    {
+      "module": "customervip",
+      "label": "会员等级",
+      "apiCount": 5,
+      "summary": "会员等级：等级列表/详情/保存/删除/启用列表",
+      "entry": "docs/customervip.md"
+    },
+    {
+      "module": "customfile",
+      "label": "自定义文件",
+      "apiCount": 6,
+      "summary": "自定义文件/URL路径",
+      "entry": "docs/customfile.md"
+    },
+    {
+      "module": "emailrecall",
+      "label": "订单强化召回",
+      "apiCount": 22,
+      "summary": "订单强化召回：营销活动/消息模板/发送日志/营销订单召回",
+      "entry": "docs/emailrecall.md"
+    },
+    {
+      "module": "facebook",
+      "label": "facebook插件",
+      "apiCount": 6,
+      "summary": "",
+      "entry": "docs/facebook.md"
+    },
+    {
+      "module": "fblogin",
+      "label": "facebook登录",
+      "apiCount": 2,
+      "summary": "facebook登录配置",
+      "entry": "docs/fblogin.md"
+    },
+    {
+      "module": "feed",
+      "label": "系统feed",
+      "apiCount": 2,
+      "summary": "GMC feed生成与自动更新",
+      "entry": "docs/feed.md"
+    },
+    {
+      "module": "fileupload",
+      "label": "文件上传助手",
+      "apiCount": 3,
+      "summary": "",
+      "entry": "docs/fileupload.md"
+    },
+    {
+      "module": "fixedcart",
+      "label": "购物车悬浮栏",
+      "apiCount": 2,
+      "summary": "",
+      "entry": "docs/fixedcart.md"
+    },
+    {
+      "module": "gcookie",
+      "label": "Cookie意见征求",
+      "apiCount": 2,
+      "summary": "Cookie意见征求配置",
+      "entry": "docs/gcookie.md"
+    },
+    {
+      "module": "geo",
+      "label": "GEO（Generative Engine Optimization）",
+      "apiCount": 23,
+      "summary": "",
+      "entry": "docs/geo.md"
+    },
+    {
+      "module": "goaffpro",
+      "label": "GOAFFPRO插件",
+      "apiCount": 2,
+      "summary": "",
+      "entry": "docs/goaffpro.md"
+    },
+    {
+      "module": "google",
+      "label": "google插件",
+      "apiCount": 11,
+      "summary": "",
+      "entry": "docs/google.md"
+    },
+    {
+      "module": "googlelogin",
+      "label": "google登录",
+      "apiCount": 2,
+      "summary": "google登录配置",
+      "entry": "docs/googlelogin.md"
+    },
+    {
+      "module": "goseo",
+      "label": "Google SEO结构化数据",
+      "apiCount": 2,
+      "summary": "Google SEO结构化数据",
+      "entry": "docs/goseo.md"
+    },
+    {
+      "module": "groupbuy",
+      "label": "商品组合购买",
+      "apiCount": 9,
+      "summary": "",
+      "entry": "docs/groupbuy.md"
+    },
+    {
+      "module": "imagetowebp",
+      "label": "图片格式转webp",
+      "apiCount": 3,
+      "summary": "",
+      "entry": "docs/imagetowebp.md"
+    },
+    {
+      "module": "insurance",
+      "label": "订单保险",
+      "apiCount": 2,
+      "summary": "订单保险配置",
+      "entry": "docs/insurance.md"
+    },
+    {
+      "module": "japancheckout",
+      "label": "日本订单结账页",
+      "apiCount": 2,
+      "summary": "日本订单结账页配置",
+      "entry": "docs/japancheckout.md"
+    },
+    {
+      "module": "language",
+      "label": "多语言",
+      "apiCount": 24,
+      "summary": "语言配置、6类实体翻译工作流",
+      "entry": "docs/language.md"
+    },
+    {
+      "module": "livechat",
+      "label": "在线聊天",
+      "apiCount": 2,
+      "summary": "在线聊天（livechat）配置",
+      "entry": "docs/livechat.md"
+    },
+    {
+      "module": "menu",
+      "label": "菜单管理",
+      "apiCount": 6,
+      "summary": "菜单树构建/修补",
+      "entry": "docs/menu.md"
+    },
+    {
+      "module": "notice",
+      "label": "消息通知",
+      "apiCount": 16,
+      "summary": "邮件/短信配置、邮件模板管理、SMTP验证",
+      "entry": "docs/notice.md"
+    },
+    {
+      "module": "order",
+      "label": "订单管理",
+      "apiCount": 24,
+      "summary": "订单查询/详情/发货/取消/退款/归档/地址",
+      "entry": "docs/order.md"
+    },
+    {
+      "module": "orderinvoice",
+      "label": "订单发票invoice",
+      "apiCount": 7,
+      "summary": "订单发票invoice：配置、发票html主题生成/保存/获取",
+      "entry": "docs/orderinvoice.md"
+    },
+    {
+      "module": "orderremark",
+      "label": "订单结账备注",
+      "apiCount": 6,
+      "summary": "",
+      "entry": "docs/orderremark.md"
+    },
+    {
+      "module": "ordertips",
+      "label": "订单小费",
+      "apiCount": 2,
+      "summary": "",
+      "entry": "docs/ordertips.md"
+    },
+    {
+      "module": "page",
+      "label": "自定义页面",
+      "apiCount": 5,
+      "summary": "页面CRUD、DIY装修、翻译",
+      "entry": "docs/page.md"
+    },
+    {
+      "module": "payment",
+      "label": "系统支付",
+      "apiCount": 6,
+      "summary": "支付方式管理（列表/激活/置顶/详情）",
+      "entry": "docs/payment.md"
+    },
+    {
+      "module": "permission",
+      "label": "权限管理",
+      "apiCount": 14,
+      "summary": "角色/操作员管理、资源树",
+      "entry": "docs/permission.md"
+    },
+    {
+      "module": "pinterest",
+      "label": "pinterest插件",
+      "apiCount": 10,
+      "summary": "",
+      "entry": "docs/pinterest.md"
+    },
+    {
+      "module": "popup",
+      "label": "弹窗公告",
+      "apiCount": 9,
+      "summary": "",
+      "entry": "docs/popup.md"
+    },
+    {
+      "module": "prodattr",
+      "label": "商品附加属性",
+      "apiCount": 14,
+      "summary": "",
+      "entry": "docs/prodattr.md"
+    },
+    {
+      "module": "prodban",
+      "label": "商品禁售",
+      "apiCount": 9,
+      "summary": "商品禁售：按国家/省、支付方式、货运方式设置禁售方案（B2C）",
+      "entry": "docs/prodban.md"
+    },
+    {
+      "module": "prodcollection",
+      "label": "商品专辑列表",
+      "apiCount": 12,
+      "summary": "",
+      "entry": "docs/prodcollection.md"
+    },
+    {
+      "module": "proddlfile",
+      "label": "商品说明文件下载",
+      "apiCount": 8,
+      "summary": "",
+      "entry": "docs/proddlfile.md"
+    },
+    {
+      "module": "prodfaq",
+      "label": "商品常见问答",
+      "apiCount": 8,
+      "summary": "",
+      "entry": "docs/prodfaq.md"
+    },
+    {
+      "module": "prodfavorite",
+      "label": "商品收藏",
+      "apiCount": 4,
+      "summary": "商品收藏配置/顾客收藏列表",
+      "entry": "docs/prodfavorite.md"
+    },
+    {
+      "module": "prodgroup",
+      "label": "商品组",
+      "apiCount": 9,
+      "summary": "",
+      "entry": "docs/prodgroup.md"
+    },
+    {
+      "module": "prodlistattr",
+      "label": "商品列表描述",
+      "apiCount": 3,
+      "summary": "",
+      "entry": "docs/prodlistattr.md"
+    },
+    {
+      "module": "prodreview",
+      "label": "商品评论汇总",
+      "apiCount": 6,
+      "summary": "",
+      "entry": "docs/prodreview.md"
+    },
+    {
+      "module": "prodshipping",
+      "label": "商品详情页运费",
+      "apiCount": 8,
+      "summary": "",
+      "entry": "docs/prodshipping.md"
+    },
+    {
+      "module": "prodtwoimage",
+      "label": "商品移入换图",
+      "apiCount": 2,
+      "summary": "商品移入换图配置",
+      "entry": "docs/prodtwoimage.md"
+    },
+    {
+      "module": "product-review",
+      "label": "商品评论",
+      "apiCount": 11,
+      "summary": "商品评论管理",
+      "entry": "docs/product-review.md"
+    },
+    {
+      "module": "product-tag",
+      "label": "商品Tag",
+      "apiCount": 5,
+      "summary": "商品Tag管理（创建/列表/详情/更新/删除，关联商品）",
+      "entry": "docs/product-tag.md"
+    },
+    {
+      "module": "products",
+      "label": "商品管理",
+      "apiCount": 14,
+      "summary": "商品创建/编辑/删除/上下架/库存/SKU/SEO/Google分类/多语言翻译/批量/CSV导入",
+      "entry": "docs/products.md"
+    },
+    {
+      "module": "prodvideo",
+      "label": "商品视频",
+      "apiCount": 4,
+      "summary": "",
+      "entry": "docs/prodvideo.md"
+    },
+    {
+      "module": "prodviewed",
+      "label": "商品浏览记录",
+      "apiCount": 2,
+      "summary": "",
+      "entry": "docs/prodviewed.md"
+    },
+    {
+      "module": "rebate",
+      "label": "满减活动",
+      "apiCount": 7,
+      "summary": "",
+      "entry": "docs/rebate.md"
+    },
+    {
+      "module": "scripttag",
+      "label": "自定义代码",
+      "apiCount": 4,
+      "summary": "",
+      "entry": "docs/scripttag.md"
+    },
+    {
+      "module": "searchengines",
+      "label": "搜索引擎",
+      "apiCount": 16,
+      "summary": "搜索引擎：TypeSense搜索表管理、高级配置、同步任务",
+      "entry": "docs/searchengines.md"
+    },
+    {
+      "module": "seckill",
+      "label": "限时促销",
+      "apiCount": 8,
+      "summary": "限时促销：活动CRUD、商品专辑选择、字段说明、结束活动",
+      "entry": "docs/seckill.md"
+    },
+    {
+      "module": "securepay",
+      "label": "支付安全徽标",
+      "apiCount": 13,
+      "summary": "支付安全徽标：网站安全配置、信任徽章、页面类型",
+      "entry": "docs/securepay.md"
+    },
+    {
+      "module": "shareasale",
+      "label": "ShareASale插件",
+      "apiCount": 2,
+      "summary": "",
+      "entry": "docs/shareasale.md"
+    },
+    {
+      "module": "shipping",
+      "label": "系统物流",
+      "apiCount": 11,
+      "summary": "物流方案、配送区域、运费规则",
+      "entry": "docs/shipping.md"
+    },
+    {
+      "module": "shop-info",
+      "label": "店铺配置",
+      "apiCount": 12,
+      "summary": "店铺信息/init/语言/货币/时区/模板布局/缓存刷新/国家/电话区号/页面类型",
+      "entry": "docs/shop-info.md"
+    },
+    {
+      "module": "shopb2b",
+      "label": "B2B询盘",
+      "apiCount": 8,
+      "summary": "B2B询盘管理（B2B专属）",
+      "entry": "docs/shopb2b.md"
+    },
+    {
+      "module": "sitemap",
+      "label": "sitemap",
+      "apiCount": 2,
+      "summary": "",
+      "entry": "docs/sitemap.md"
+    },
+    {
+      "module": "siteseo",
+      "label": "网站首页SEO",
+      "apiCount": 2,
+      "summary": "首页SEO",
+      "entry": "docs/siteseo.md"
+    },
+    {
+      "module": "sizechart",
+      "label": "尺码表",
+      "apiCount": 10,
+      "summary": "",
+      "entry": "docs/sizechart.md"
+    },
+    {
+      "module": "statistics",
+      "label": "店铺数据统计",
+      "apiCount": 7,
+      "summary": "数据统计、销售排行",
+      "entry": "docs/statistics.md"
+    },
+    {
+      "module": "system-settings",
+      "label": "系统设置",
+      "apiCount": 19,
+      "summary": "基础/高级/缓存/验证码/国家/结算配置",
+      "entry": "docs/system-settings.md"
+    },
+    {
+      "module": "task",
+      "label": "系统任务",
+      "apiCount": 5,
+      "summary": "系统任务管理",
+      "entry": "docs/task.md"
+    },
+    {
+      "module": "tax",
+      "label": "系统税费",
+      "apiCount": 13,
+      "summary": "基础税率、自定义税费",
+      "entry": "docs/tax.md"
+    },
+    {
+      "module": "theme",
+      "label": "模版装修",
+      "apiCount": 21,
+      "summary": "主题装修（两段式确认）、模板中心、主题文件",
+      "entry": "docs/theme.md"
+    },
+    {
+      "module": "thirdbuy",
+      "label": "电商平台导流",
+      "apiCount": 19,
+      "summary": "",
+      "entry": "docs/thirdbuy.md"
+    },
+    {
+      "module": "tiktok",
+      "label": "tiktok插件",
+      "apiCount": 2,
+      "summary": "",
+      "entry": "docs/tiktok.md"
+    },
+    {
+      "module": "url-redirect",
+      "label": "URL重定向",
+      "apiCount": 6,
+      "summary": "URL重定向CRUD",
+      "entry": "docs/url-redirect.md"
+    },
+    {
+      "module": "variantimage",
+      "label": "商品规格图片",
+      "apiCount": 2,
+      "summary": "",
+      "entry": "docs/variantimage.md"
+    },
+    {
+      "module": "variantmutilimage",
+      "label": "商品规格多图",
+      "apiCount": 2,
+      "summary": "",
+      "entry": "docs/variantmutilimage.md"
+    },
+    {
+      "module": "virtualshipping",
+      "label": "虚拟物流",
+      "apiCount": 7,
+      "summary": "",
+      "entry": "docs/virtualshipping.md"
+    },
+    {
+      "module": "webhook",
+      "label": "webhook",
+      "apiCount": 12,
+      "summary": "webhook订阅与推送、事件类型、验签密钥、推送日志",
+      "entry": "docs/webhook.md"
+    },
+    {
+      "module": "wechat",
+      "label": "微信h5登录与分享",
+      "apiCount": 2,
+      "summary": "微信h5登录与分享配置",
+      "entry": "docs/wechat.md"
+    },
+    {
+      "module": "wholesale",
+      "label": "商品批发价格",
+      "apiCount": 2,
+      "summary": "",
+      "entry": "docs/wholesale.md"
+    },
+    {
+      "module": "image-gen",
+      "label": "AI 图片生成",
+      "summary": "AI 文生图（yunwu/doubao/duomiapi）",
+      "entry": "docs/image-gen.md",
+      "workflow": true
+    },
+    {
+      "module": "product-csv-import",
+      "label": "CSV 商品导入",
+      "summary": "Shopify/WaiMaoYa CSV 检测与导入",
+      "entry": "docs/product-csv-import/shopify-csv-product-import.md",
+      "workflow": true
+    },
+    {
+      "module": "review-csv-import",
+      "label": "评论 CSV 导入",
+      "summary": "商品评论 CSV 检测与导入",
+      "entry": "docs/review-csv-import/detect.md",
+      "workflow": true
+    }
+  ]
+}

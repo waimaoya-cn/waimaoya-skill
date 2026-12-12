@@ -1,0 +1,587 @@
+{
+  "name": {
+    "text": "编号服务列表",
+    "lang_params": {
+      "en": "Numbered Services",
+      "tw": "編號服務列表"
+    }
+  },
+  "class": "f-numbered-services",
+  "disabled_on": {
+    "groups": [
+      "header",
+      "footer"
+    ]
+  },
+  "max_blocks": 20,
+  "settings": [
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": {
+        "text": "配色方案",
+        "lang_params": {
+          "en": "Color scheme",
+          "tw": "配色方案"
+        }
+      }
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "通用设置",
+        "lang_params": {
+          "en": "General",
+          "tw": "通用設置"
+        }
+      }
+    },
+    {
+      "type": "select",
+      "id": "container",
+      "label": {
+        "text": "容器类型",
+        "lang_params": {
+          "en": "Container type",
+          "tw": "容器類型"
+        }
+      },
+      "default": "container-fluid",
+      "options": [
+        {
+          "value": "container-fluid",
+          "label": {
+            "text": "默认",
+            "lang_params": {
+              "en": "Default",
+              "tw": "默認"
+            }
+          }
+        },
+        {
+          "value": "container-full",
+          "label": {
+            "text": "全宽",
+            "lang_params": {
+              "en": "Full width",
+              "tw": "全寬"
+            }
+          }
+        },
+        {
+          "value": "container",
+          "label": {
+            "text": "使用容器盒",
+            "lang_params": {
+              "en": "Use container box",
+              "tw": "使用容器盒"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "内容设置",
+        "lang_params": {
+          "en": "Content",
+          "tw": "內容設置"
+        }
+      }
+    },
+    {
+      "type": "language_input",
+      "id": "subheading",
+      "label": {
+        "text": "标签文字",
+        "lang_params": {
+          "en": "Tag text",
+          "tw": "標籤文字"
+        }
+      },
+      "default": {
+        "text": "Our Awesome Services",
+        "lang_params": {}
+      }
+    },
+    {
+      "type": "language_input",
+      "id": "heading",
+      "input_type": "textarea",
+      "rows": 3,
+      "label": {
+        "text": "主标题",
+        "lang_params": {
+          "en": "Heading",
+          "tw": "主標題"
+        }
+      },
+      "default": {
+        "text": "We provide essential services for any industry",
+        "lang_params": {}
+      }
+    },
+    {
+      "type": "language_input",
+      "id": "description",
+      "input_type": "textarea",
+      "rows": 4,
+      "label": {
+        "text": "描述",
+        "lang_params": {
+          "en": "Description",
+          "tw": "描述"
+        }
+      },
+      "default": {
+        "text": "We solve worldwide industrial every problem, the heart of global landscape the industry stands multidimensional electronic typesetting.",
+        "lang_params": {}
+      }
+    },
+    {
+      "type": "select",
+      "id": "heading_size",
+      "label": {
+        "text": "标题大小",
+        "lang_params": {
+          "en": "Heading size",
+          "tw": "標題大小"
+        }
+      },
+      "default": "medium",
+      "options": [
+        {
+          "value": "small",
+          "label": {
+            "text": "小",
+            "lang_params": {
+              "en": "Small",
+              "tw": "小"
+            }
+          }
+        },
+        {
+          "value": "medium",
+          "label": {
+            "text": "中",
+            "lang_params": {
+              "en": "Medium",
+              "tw": "中"
+            }
+          }
+        },
+        {
+          "value": "large",
+          "label": {
+            "text": "大",
+            "lang_params": {
+              "en": "Large",
+              "tw": "大"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "图片设置",
+        "lang_params": {
+          "en": "Image",
+          "tw": "圖片設置"
+        }
+      }
+    },
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": {
+        "text": "PC 端图片",
+        "lang_params": {
+          "en": "Desktop image",
+          "tw": "PC 端圖片"
+        }
+      },
+      "recommended_image_size": {
+        "width": 900,
+        "height": 1200
+      },
+      "info": {
+        "text": "建议使用 900 x 1200 像素，仅 PC 端显示，移动端不显示",
+        "lang_params": {
+          "en": "900 x 1200 recommended. Desktop only; hidden on mobile.",
+          "tw": "建議 900 x 1200 像素，僅 PC 端顯示，移動端不顯示"
+        }
+      }
+    },
+    {
+      "type": "range",
+      "id": "text_column_width",
+      "label": {
+        "text": "左侧文字宽度",
+        "lang_params": {
+          "en": "Left text column width",
+          "tw": "左側文字寬度"
+        }
+      },
+      "min": 40,
+      "max": 70,
+      "step": 1,
+      "default": 55,
+      "unit": "%"
+    },
+    {
+      "type": "select",
+      "id": "image_position",
+      "label": {
+        "text": "图片位置",
+        "lang_params": {
+          "en": "Image position",
+          "tw": "圖片位置"
+        }
+      },
+      "default": "right",
+      "options": [
+        {
+          "value": "right",
+          "label": {
+            "text": "右侧",
+            "lang_params": {
+              "en": "Right",
+              "tw": "右側"
+            }
+          }
+        },
+        {
+          "value": "left",
+          "label": {
+            "text": "左侧",
+            "lang_params": {
+              "en": "Left",
+              "tw": "左側"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "按钮设置",
+        "lang_params": {
+          "en": "Button",
+          "tw": "按鈕設置"
+        }
+      }
+    },
+    {
+      "type": "language_input",
+      "id": "button_text",
+      "label": {
+        "text": "按钮文字",
+        "lang_params": {
+          "en": "Button text",
+          "tw": "按鈕文字"
+        }
+      },
+      "default": {
+        "text": "Explore More",
+        "lang_params": {}
+      }
+    },
+    {
+      "type": "url",
+      "id": "button_link",
+      "label": {
+        "text": "按钮链接",
+        "lang_params": {
+          "en": "Button link",
+          "tw": "按鈕鏈接"
+        }
+      }
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "区块内边距",
+        "lang_params": {
+          "en": "Section padding",
+          "tw": "區塊內邊距"
+        }
+      }
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": {
+        "text": "上内边距",
+        "lang_params": {
+          "en": "Padding top",
+          "tw": "上內邊距"
+        }
+      },
+      "default": 80,
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": {
+        "text": "下内边距",
+        "lang_params": {
+          "en": "Padding bottom",
+          "tw": "下內邊距"
+        }
+      },
+      "default": 80,
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px"
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "动画效果",
+        "lang_params": {
+          "en": "Animations",
+          "tw": "動畫效果"
+        }
+      }
+    },
+    {
+      "type": "select",
+      "id": "animations",
+      "label": {
+        "text": "视图中可见动画",
+        "lang_params": {
+          "en": "Visible in the view animation",
+          "tw": "視圖中可見動畫"
+        }
+      },
+      "default": "inherit",
+      "options": [
+        {
+          "value": "inherit",
+          "label": {
+            "text": "继承全局设置",
+            "lang_params": {
+              "en": "Inherit global setting",
+              "tw": "繼承全局設置"
+            }
+          }
+        },
+        {
+          "value": "fade-in",
+          "label": {
+            "text": "淡入",
+            "lang_params": {
+              "en": "Fade in",
+              "tw": "淡入"
+            }
+          }
+        },
+        {
+          "value": "fade-in-up",
+          "label": {
+            "text": "向上淡入",
+            "lang_params": {
+              "en": "Fade in up",
+              "tw": "向上淡入"
+            }
+          }
+        },
+        {
+          "value": "fade-in-left",
+          "label": {
+            "text": "向左淡入",
+            "lang_params": {
+              "en": "Fade in left",
+              "tw": "向左淡入"
+            }
+          }
+        },
+        {
+          "value": "fade-in-right",
+          "label": {
+            "text": "向右淡入",
+            "lang_params": {
+              "en": "Fade in right",
+              "tw": "向右淡入"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "自定义属性",
+        "lang_params": {
+          "en": "Custom attributes",
+          "tw": "自訂屬性"
+        }
+      }
+    },
+    {
+      "type": "text",
+      "id": "custom_class",
+      "label": {
+        "text": "自定义classes",
+        "lang_params": {
+          "en": "Custom classes",
+          "tw": "自訂classes"
+        }
+      }
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "自定义css代码",
+        "lang_params": {
+          "en": "Custom CSS",
+          "tw": "自訂css"
+        }
+      }
+    },
+    {
+      "type": "text",
+      "id": "custom_css",
+      "input_type": "textarea",
+      "rows": 4,
+      "label": {
+        "text": "CSS仅限此卡片使用",
+        "lang_params": {
+          "en": "CSS only for this card",
+          "tw": "css僅此卡片使用"
+        }
+      },
+      "default": "",
+      "info": {
+        "text": "您可以在这里填写自定义css，仅作用于当前卡片",
+        "lang_params": {
+          "en": "Custom CSS applies to this card only",
+          "tw": "自訂css僅作用於當前卡片"
+        }
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "type": "item",
+      "name": {
+        "text": "服务项",
+        "lang_params": {
+          "en": "Service item",
+          "tw": "服務項"
+        }
+      },
+      "settings": [
+        {
+          "type": "language_input",
+          "id": "title",
+          "label": {
+            "text": "标题",
+            "lang_params": {
+              "en": "Title",
+              "tw": "標題"
+            }
+          },
+          "default": {
+            "text": "Heat Treatment and Metal Processing",
+            "lang_params": {}
+          }
+        },
+        {
+          "type": "select",
+          "id": "text_size",
+          "label": {
+            "text": "文字大小",
+            "lang_params": {
+              "en": "Text size",
+              "tw": "文字大小"
+            }
+          },
+          "default": "medium",
+          "options": [
+            {
+              "value": "small",
+              "label": {
+                "text": "小",
+                "lang_params": {
+                  "en": "Small",
+                  "tw": "小"
+                }
+              }
+            },
+            {
+              "value": "medium",
+              "label": {
+                "text": "中",
+                "lang_params": {
+                  "en": "Medium",
+                  "tw": "中"
+                }
+              }
+            },
+            {
+              "value": "large",
+              "label": {
+                "text": "大",
+                "lang_params": {
+                  "en": "Large",
+                  "tw": "大"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "url",
+          "id": "link",
+          "label": {
+            "text": "跳转链接",
+            "lang_params": {
+              "en": "Link",
+              "tw": "跳轉鏈接"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": {
+        "text": "编号服务列表",
+        "lang_params": {
+          "en": "Numbered Services",
+          "tw": "編號服務列表"
+        }
+      },
+      "card_type": "static",
+      "category": {
+        "text": "图片",
+        "lang_params": {
+          "en": "Image",
+          "tw": "圖片"
+        }
+      },
+      "blocks": [
+        {
+          "type": "item"
+        },
+        {
+          "type": "item"
+        },
+        {
+          "type": "item"
+        }
+      ]
+    }
+  ]
+}

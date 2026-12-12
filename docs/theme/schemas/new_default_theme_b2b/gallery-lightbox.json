@@ -1,0 +1,569 @@
+{
+  "name": {
+    "text": "图片画廊",
+    "lang_params": {
+      "en": "Image Gallery",
+      "tw": "圖片畫廊"
+    }
+  },
+  "class": "f-gallery-lightbox",
+  "disabled_on": {
+    "groups": [
+      "header",
+      "footer"
+    ]
+  },
+  "settings": [
+    {
+      "type": "header",
+      "content": {
+        "text": "分区标题",
+        "lang_params": {
+          "en": "Section header",
+          "tw": "分區標題"
+        }
+      }
+    },
+    {
+      "type": "language_input",
+      "id": "subheading",
+      "label": {
+        "text": "副标题",
+        "lang_params": {
+          "en": "Subheading",
+          "tw": "副標題"
+        }
+      }
+    },
+    {
+      "type": "language_input",
+      "id": "heading",
+      "label": {
+        "text": "标题",
+        "lang_params": {
+          "en": "Heading",
+          "tw": "標題"
+        }
+      }
+    },
+    {
+      "type": "select",
+      "id": "heading_size",
+      "label": {
+        "text": "标题大小",
+        "lang_params": {
+          "en": "Heading size",
+          "tw": "標題大小"
+        }
+      },
+      "default": "h2",
+      "options": [
+        {
+          "value": "h4",
+          "label": {
+            "text": "小",
+            "lang_params": {
+              "en": "Small",
+              "tw": "小"
+            }
+          }
+        },
+        {
+          "value": "h3",
+          "label": {
+            "text": "中",
+            "lang_params": {
+              "en": "Medium",
+              "tw": "中"
+            }
+          }
+        },
+        {
+          "value": "h2",
+          "label": {
+            "text": "大",
+            "lang_params": {
+              "en": "Large",
+              "tw": "大"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "language_input",
+      "id": "description",
+      "input_type": "textarea",
+      "rows": 3,
+      "label": {
+        "text": "描述",
+        "lang_params": {
+          "en": "Description",
+          "tw": "描述"
+        }
+      }
+    },
+    {
+      "type": "select",
+      "id": "header_alignment",
+      "label": {
+        "text": "标题对齐",
+        "lang_params": {
+          "en": "Header alignment",
+          "tw": "標題對齊"
+        }
+      },
+      "default": "center",
+      "options": [
+        {
+          "value": "left",
+          "label": {
+            "text": "左对齐",
+            "lang_params": {
+              "en": "Left",
+              "tw": "左對齊"
+            }
+          }
+        },
+        {
+          "value": "center",
+          "label": {
+            "text": "居中",
+            "lang_params": {
+              "en": "Center",
+              "tw": "居中"
+            }
+          }
+        },
+        {
+          "value": "right",
+          "label": {
+            "text": "右对齐",
+            "lang_params": {
+              "en": "Right",
+              "tw": "右對齊"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "通用设置",
+        "lang_params": {
+          "en": "General",
+          "tw": "通用設置"
+        }
+      }
+    },
+    {
+      "type": "select",
+      "id": "container",
+      "label": {
+        "text": "容器类型",
+        "lang_params": {
+          "en": "Container type",
+          "tw": "容器類型"
+        }
+      },
+      "default": "container-fluid",
+      "options": [
+        {
+          "value": "container-fluid",
+          "label": {
+            "text": "默认",
+            "lang_params": {
+              "en": "Default",
+              "tw": "默認"
+            }
+          }
+        },
+        {
+          "value": "w-full",
+          "label": {
+            "text": "全宽",
+            "lang_params": {
+              "en": "Full width",
+              "tw": "全寬"
+            }
+          }
+        },
+        {
+          "value": "container",
+          "label": {
+            "text": "使用容器框",
+            "lang_params": {
+              "en": "Use container box",
+              "tw": "使用容器框"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": {
+        "text": "配色方案",
+        "lang_params": {
+          "en": "Color scheme",
+          "tw": "配色方案"
+        }
+      }
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "宫格设置",
+        "lang_params": {
+          "en": "Grid settings",
+          "tw": "宮格設置"
+        }
+      }
+    },
+    {
+      "type": "range",
+      "id": "item_per_row",
+      "label": {
+        "text": "PC 每行显示数量",
+        "lang_params": {
+          "en": "Columns per row (PC)",
+          "tw": "PC 每行顯示數量"
+        }
+      },
+      "min": 2,
+      "max": 6,
+      "step": 1,
+      "default": 3
+    },
+    {
+      "type": "range",
+      "id": "display_limit",
+      "label": {
+        "text": "最多显示数量",
+        "lang_params": {
+          "en": "Max items to display",
+          "tw": "最多顯示數量"
+        }
+      },
+      "min": 0,
+      "max": 30,
+      "step": 1,
+      "default": 0,
+      "info": {
+        "text": "0 = 全部显示；填 N 则网格只显示前 N 个（灯箱仍可查看全部）",
+        "lang_params": {
+          "en": "0 = show all; N = grid shows first N (lightbox still shows all)",
+          "tw": "0 = 全部顯示；填 N 則網格只顯示前 N 個（燈箱仍可查看全部）"
+        }
+      }
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "图片设置",
+        "lang_params": {
+          "en": "Image settings",
+          "tw": "圖片設置"
+        }
+      }
+    },
+    {
+      "type": "select",
+      "id": "image_ratio",
+      "label": {
+        "text": "图片宽高比",
+        "lang_params": {
+          "en": "Image aspect ratio",
+          "tw": "圖片寬高比"
+        }
+      },
+      "default": "4:3",
+      "options": [
+        {
+          "value": "4:3",
+          "label": "4:3"
+        },
+        {
+          "value": "3:2",
+          "label": "3:2"
+        },
+        {
+          "value": "3:4",
+          "label": "3:4"
+        },
+        {
+          "value": "1:1",
+          "label": "1:1"
+        },
+        {
+          "value": "16:9",
+          "label": "16:9"
+        }
+      ]
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "分区内边距",
+        "lang_params": {
+          "en": "Section padding",
+          "tw": "分區內邊距"
+        }
+      }
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": {
+        "text": "上内边距",
+        "lang_params": {
+          "en": "Padding top",
+          "tw": "上內邊距"
+        }
+      },
+      "default": 80,
+      "min": 0,
+      "max": 120,
+      "step": 2,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": {
+        "text": "下内边距",
+        "lang_params": {
+          "en": "Padding bottom",
+          "tw": "下內邊距"
+        }
+      },
+      "default": 80,
+      "min": 0,
+      "max": 120,
+      "step": 2,
+      "unit": "px"
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "动画效果",
+        "lang_params": {
+          "en": "Animations",
+          "tw": "動畫效果"
+        }
+      }
+    },
+    {
+      "type": "select",
+      "id": "animations",
+      "label": {
+        "text": "视图中可见动画",
+        "lang_params": {
+          "en": "Visible in the view animation",
+          "tw": "視圖中可見動畫"
+        }
+      },
+      "default": "inherit",
+      "options": [
+        {
+          "value": "inherit",
+          "label": {
+            "text": "继承全局设置",
+            "lang_params": {
+              "en": "Inherit",
+              "tw": "繼承"
+            }
+          }
+        },
+        {
+          "value": "fade-in",
+          "label": {
+            "text": "淡入",
+            "lang_params": {
+              "en": "Fade in",
+              "tw": "淡入"
+            }
+          }
+        },
+        {
+          "value": "fade-in-up",
+          "label": {
+            "text": "向上淡入",
+            "lang_params": {
+              "en": "Fade in up",
+              "tw": "向上淡入"
+            }
+          }
+        },
+        {
+          "value": "fade-in-left",
+          "label": {
+            "text": "向左淡入",
+            "lang_params": {
+              "en": "Fade in left",
+              "tw": "向左淡入"
+            }
+          }
+        },
+        {
+          "value": "fade-in-right",
+          "label": {
+            "text": "向右淡入",
+            "lang_params": {
+              "en": "Fade in right",
+              "tw": "向右淡入"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "自定义属性",
+        "lang_params": {
+          "en": "Custom attributes",
+          "tw": "自訂屬性"
+        }
+      }
+    },
+    {
+      "type": "text",
+      "id": "custom_class",
+      "label": {
+        "text": "自定义classes",
+        "lang_params": {
+          "en": "Custom classes",
+          "tw": "自訂classes"
+        }
+      }
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "自定义css代码",
+        "lang_params": {
+          "en": "Custom CSS",
+          "tw": "自訂css"
+        }
+      }
+    },
+    {
+      "type": "text",
+      "id": "custom_css",
+      "input_type": "textarea",
+      "rows": 4,
+      "label": {
+        "text": "CSS仅限此卡片使用",
+        "lang_params": {
+          "en": "CSS only for this card",
+          "tw": "css僅此卡片使用"
+        }
+      },
+      "default": ""
+    }
+  ],
+  "blocks": [
+    {
+      "type": "gallery_item",
+      "name": {
+        "text": "图片项",
+        "lang_params": {
+          "en": "Image item",
+          "tw": "圖片項"
+        }
+      },
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": {
+            "text": "图片",
+            "lang_params": {
+              "en": "Image",
+              "tw": "圖片"
+            }
+          },
+          "recommended_image_size": {
+            "width": 800,
+            "height": 600
+          }
+        },
+        {
+          "type": "language_input",
+          "id": "tag",
+          "label": {
+            "text": "标签",
+            "lang_params": {
+              "en": "Tag",
+              "tw": "標籤"
+            }
+          }
+        },
+        {
+          "type": "language_input",
+          "id": "title",
+          "label": {
+            "text": "标题",
+            "lang_params": {
+              "en": "Title",
+              "tw": "標題"
+            }
+          }
+        },
+        {
+          "type": "url",
+          "id": "title_link",
+          "label": {
+            "text": "标题跳转链接",
+            "lang_params": {
+              "en": "Title link",
+              "tw": "標題跳轉連結"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": {
+        "text": "图片画廊",
+        "lang_params": {
+          "en": "Image Gallery",
+          "tw": "圖片畫廊"
+        }
+      },
+      "card_type": "static",
+      "category": {
+        "text": "图片",
+        "lang_params": {
+          "en": "Image",
+          "tw": "圖片"
+        }
+      },
+      "blocks": [
+        {
+          "type": "gallery_item"
+        },
+        {
+          "type": "gallery_item"
+        },
+        {
+          "type": "gallery_item"
+        },
+        {
+          "type": "gallery_item"
+        },
+        {
+          "type": "gallery_item"
+        },
+        {
+          "type": "gallery_item"
+        }
+      ]
+    }
+  ]
+}

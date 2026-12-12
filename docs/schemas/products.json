@@ -1,0 +1,3460 @@
+{
+  "module": "products",
+  "label": "商品管理",
+  "apis": [
+    {
+      "id": "list",
+      "label": "商品列表",
+      "method": "GET",
+      "path": "/api/skill/product/list",
+      "params_query": {
+        "pageNum": {
+          "type": "int",
+          "required": false,
+          "note": "第几页，不填写则默认第 1 页"
+        },
+        "pageSize": {
+          "type": "int",
+          "required": false,
+          "note": "每页的数据个数，不填写则默认 20"
+        },
+        "title": {
+          "type": "string",
+          "required": false,
+          "note": "通过商品标题字符串进行模糊搜索（LIKE）"
+        },
+        "status": {
+          "type": "int",
+          "required": false,
+          "note": "商品状态，`1` 为上架，`2` 为下架"
+        },
+        "collection_ids": {
+          "type": "string",
+          "required": false,
+          "note": "通过商品专辑过滤，多个专辑 ID 用英文逗号隔开（如 `343,32`）。商品与专辑是多对多关系，此处为**或**关系：存在于这些专辑中的商品都会被搜索出来"
+        },
+        "tags": {
+          "type": "string",
+          "required": false,
+          "note": "通过商品 tag 搜索，多个 tag 用英文逗号隔开（如 `red,black`）。商品与 tag 是多对多关系"
+        },
+        "tags_type": {
+          "type": "string",
+          "required": false,
+          "note": "tag 搜索的关系类型。`or` 为或关系，`and` 为并关系。默认值为 `or"
+        },
+        "id_begin": {
+          "type": "int",
+          "required": false,
+          "note": "商品 ID 过滤区间下限，商品 ID 大于等于该值"
+        },
+        "id_end": {
+          "type": "int",
+          "required": false,
+          "note": "商品 ID 过滤区间上限，商品 ID 小于等于该值"
+        },
+        "created_at_begin": {
+          "type": "string",
+          "required": false,
+          "note": "商品创建时间过滤区间下限，创建时间大于等于该值，格式：`2016-01-01 00:00:00"
+        },
+        "created_at_end": {
+          "type": "string",
+          "required": false,
+          "note": "商品创建时间过滤区间上限，创建时间小于等于该值，格式：`2016-01-01 00:00:00"
+        }
+      },
+      "returns": "[object Object]；返回字段: code, message, data, total, pageSize, totalPage, list, id, spu, title, sub_title, body_html",
+      "params": {}
+    },
+    {
+      "id": "info",
+      "label": "商品详情",
+      "method": "GET",
+      "path": "/api/skill/product/info",
+      "params_query": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "商品 ID"
+        }
+      },
+      "returns": "商品完整信息（含variants/options/images/tags/collectionIds等）；返回字段: code, message, data, id, shop_id, spu, title, sub_title, body_html, handle, status, type",
+      "params": {}
+    },
+    {
+      "id": "create",
+      "label": "创建商品（普通文本）",
+      "method": "POST",
+      "path": "/api/skill/product/create",
+      "body_root": {
+        "product": {
+          "type": "object",
+          "required": true
+        },
+        "images": {
+          "type": "array",
+          "required": false,
+          "note": "选填。无图商品省略该字段；禁止传空数组 []（会导致服务端 PHP 异常）。有图时先上传图片获取 path。"
+        },
+        "variants": {
+          "type": "array",
+          "required": true
+        },
+        "options": {
+          "type": "array",
+          "required": false,
+          "note": "多规格必填"
+        },
+        "collection_ids": {
+          "type": "int[]",
+          "required": false
+        },
+        "tags": {
+          "type": "array",
+          "required": false,
+          "note": "关联商品Tag: [{\"id\":223,\"title\":\"bikini\"}] 或 [{\"title\":\"white\",\"id\":\"\"}]。只传id不生效，必须带title"
+        },
+        "videos": {
+          "type": "array",
+          "required": false
+        },
+        "productattr_info": {
+          "type": "array",
+          "required": false
+        },
+        "glasses": {
+          "type": "object",
+          "required": false
+        },
+        "addition_group_id": {
+          "type": "string/int",
+          "required": false
+        },
+        "variantremark_id": {
+          "type": "string/int",
+          "required": false
+        },
+        "groupbuy_id": {
+          "type": "string/int",
+          "required": false
+        },
+        "label_ids": {
+          "type": "array",
+          "required": false
+        },
+        "merge_images": {
+          "type": "array",
+          "required": false
+        },
+        "payafteruse": {
+          "type": "int",
+          "required": false,
+          "note": "先用后付：1先用后付商品，2普通商品；attr_id/item_ids属于productattr_info数组项，不是顶层字段"
+        }
+      },
+      "product_fields": {
+        "title": {
+          "type": "string",
+          "required": true,
+          "note": "标题"
+        },
+        "body_html": {
+          "type": "string",
+          "required": true,
+          "note": "描述HTML"
+        },
+        "type": {
+          "type": "int",
+          "required": true,
+          "note": "1单规格/2多规格"
+        },
+        "spu": {
+          "type": "string",
+          "required": false
+        },
+        "sub_title": {
+          "type": "string",
+          "required": false
+        },
+        "status": {
+          "type": "int",
+          "required": false,
+          "note": "1上架/2下架，默认1"
+        },
+        "vendor": {
+          "type": "string",
+          "required": false
+        },
+        "handle": {
+          "type": "string",
+          "required": false
+        },
+        "meta_title": {
+          "type": "string",
+          "required": false
+        },
+        "meta_keywords": {
+          "type": "string",
+          "required": false
+        },
+        "meta_description": {
+          "type": "string",
+          "required": false
+        },
+        "virtual_sales_count": {
+          "type": "int",
+          "required": false
+        },
+        "is_tax": {
+          "type": "int",
+          "required": false,
+          "note": "1收税/2不收税"
+        },
+        "payafteruse": {
+          "type": "int",
+          "required": false,
+          "note": "1先用后付/2普通"
+        },
+        "variant_need_image": {
+          "type": "int",
+          "required": false,
+          "note": "1需要(此时每个variant.image必填)/2不需要"
+        },
+        "variant_show_image": {
+          "type": "int",
+          "required": false,
+          "note": "1文字/2图片/3插件默认"
+        },
+        "variant_need_note": {
+          "type": "int",
+          "required": false
+        },
+        "inventory_police": {
+          "type": "int",
+          "required": true,
+          "note": "1跟踪/2不跟踪。服务端必填"
+        },
+        "inventory_police_type": {
+          "type": "int",
+          "required": true,
+          "note": "1为0可买/2不可买/3自动下架。服务端必填"
+        },
+        "template_type": {
+          "type": "string",
+          "required": false,
+          "note": "模板layout key"
+        },
+        "google_product_category": {
+          "type": "int",
+          "required": false
+        },
+        "short_description_json": {
+          "type": "array",
+          "required": false
+        },
+        "translate_type": {
+          "type": "int",
+          "required": false,
+          "note": "1强制翻译/2只翻译空部分/3不翻译"
+        },
+        "meta_is_edit": {
+          "type": "string",
+          "required": false
+        },
+        "feed_title": {
+          "type": "string",
+          "required": false
+        },
+        "feed_description": {
+          "type": "string",
+          "required": false
+        },
+        "source_type": {
+          "type": "string",
+          "required": false
+        },
+        "google_product_type_id": {
+          "type": "string",
+          "required": false
+        },
+        "description_json": {
+          "type": "string",
+          "required": false
+        },
+        "description_json_status": {
+          "type": "string",
+          "required": false
+        },
+        "params_json": {
+          "type": "string",
+          "required": false
+        },
+        "params_json_status": {
+          "type": "string",
+          "required": false
+        }
+      },
+      "images_fields": {
+        "src": {
+          "type": "string",
+          "required": true,
+          "note": "图片路径(需先上传)"
+        },
+        "position": {
+          "type": "int",
+          "required": true,
+          "note": "排序，1为主图"
+        },
+        "alt": {
+          "type": "string",
+          "required": false
+        },
+        "width": {
+          "type": "int",
+          "required": false
+        },
+        "height": {
+          "type": "int",
+          "required": false
+        }
+      },
+      "variants_fields": {
+        "price": {
+          "type": "float",
+          "required": true
+        },
+        "qty": {
+          "type": "int",
+          "required": true
+        },
+        "weight": {
+          "type": "string",
+          "required": true
+        },
+        "weight_unit": {
+          "type": "string",
+          "required": true,
+          "note": "g/kg/lb/oz"
+        },
+        "option1": {
+          "type": "string",
+          "required": false,
+          "note": "须在options[0].items中"
+        },
+        "option2": {
+          "type": "string",
+          "required": false
+        },
+        "option3": {
+          "type": "string",
+          "required": false
+        },
+        "compare_at_price": {
+          "type": "float",
+          "required": false
+        },
+        "cost_price": {
+          "type": "float",
+          "required": false
+        },
+        "sku": {
+          "type": "string",
+          "required": false
+        },
+        "barcode": {
+          "type": "string",
+          "required": false
+        },
+        "image": {
+          "type": "string",
+          "required": false,
+          "note": "引用的图片src必须在images[].src列表中存在，否则该变体图片无法导入。当product.variant_need_image=1时变为必填"
+        },
+        "wholesale_price": {
+          "type": "array",
+          "required": false,
+          "note": "阶梯批发价，格式: [{\"qty\":2,\"price\":\"45.88\"},{\"qty\":5,\"price\":\"41.88\"}]。qty为起购数量(int)，price为该数量及以上的单价(string)。按qty升序排列。",
+          "example": [
+            {
+              "qty": 2,
+              "price": "45.88"
+            },
+            {
+              "qty": 5,
+              "price": "41.88"
+            }
+          ]
+        },
+        "customervip": {
+          "type": "array",
+          "required": false
+        },
+        "note": {
+          "type": "string",
+          "required": false
+        },
+        "buy_min_count": {
+          "type": "int",
+          "required": false
+        }
+      },
+      "options_fields": {
+        "name": {
+          "type": "string",
+          "required": true,
+          "note": "规格名"
+        },
+        "position": {
+          "type": "int",
+          "required": true,
+          "note": "1/2/3不可重复"
+        },
+        "items": {
+          "type": "string[]",
+          "required": true,
+          "note": "规格子项"
+        }
+      },
+      "returns": "[object Object]；返回字段: code, message",
+      "notes": [
+        "图片须先上传获取path",
+        "variants[].image引用的图片src必须在images[].src列表中存在，否则该变体图片无法导入",
+        "variant_need_image=1时variants[].image变为必填",
+        "新增时不传子实体id"
+      ],
+      "params": {
+        "product": {
+          "type": "Object",
+          "required": false,
+          "note": "产品主体数据"
+        },
+        "productattr_info": {
+          "type": "Array",
+          "required": false,
+          "note": "商品附加属性信息。使用前需先判断插件是否存在，详见下文说明"
+        },
+        "images": {
+          "type": "Array",
+          "required": false,
+          "note": "变体图片列表；产品图片"
+        },
+        "videos": {
+          "type": "Array",
+          "required": false,
+          "note": "产品视频列表"
+        },
+        "addition_group_id": {
+          "type": "int",
+          "required": false,
+          "note": "商品自定义属性组 ID"
+        },
+        "variantremark_id": {
+          "type": "int",
+          "required": false,
+          "note": "变体备注 ID"
+        },
+        "groupbuy_id": {
+          "type": "int",
+          "required": false,
+          "note": "组合购买 ID"
+        },
+        "collection_ids": {
+          "type": "Array[int]",
+          "required": false,
+          "note": "产品对应的专辑 ID 数组（多对多关系）"
+        },
+        "label_ids": {
+          "type": "Array[int]",
+          "required": false,
+          "note": "角标 ID 数组"
+        },
+        "options": {
+          "type": "Array",
+          "required": false,
+          "note": "产品规格定义。单规格为空，多规格必填"
+        },
+        "variants": {
+          "type": "Array",
+          "required": false,
+          "note": "产品变体（规格）。单规格产品数组只有一个子项"
+        },
+        "glasses": {
+          "type": "Object",
+          "required": false,
+          "note": "眼镜类商品属性"
+        },
+        "merge_images": {
+          "type": "Array",
+          "required": false,
+          "note": "合并图片列表"
+        },
+        "tags": {
+          "type": "Array",
+          "required": false,
+          "note": "商品 tag 数组"
+        },
+        "payafteruse": {
+          "type": "int",
+          "required": false,
+          "note": "先用后付。`1` 先用后付商品，`2` 普通商品"
+        },
+        "attr_id": {
+          "type": "int",
+          "required": false,
+          "note": "属性 ID"
+        },
+        "item_ids": {
+          "type": "Array[int]",
+          "required": false,
+          "note": "属性值 ID 数组"
+        },
+        "id": {
+          "type": "string",
+          "required": false,
+          "note": "Tag ID（新增时传空字符串 `\"\"`，已有 tag 传实际 ID）；子项 id；记录 ID（新增时为空字符串）"
+        },
+        "spu": {
+          "type": "string",
+          "required": false,
+          "note": "产品 SPU"
+        },
+        "title": {
+          "type": "string",
+          "required": false,
+          "note": "Tag 标题；产品标题"
+        },
+        "sub_title": {
+          "type": "string",
+          "required": false,
+          "note": "产品副标题"
+        },
+        "body_html": {
+          "type": "string",
+          "required": false,
+          "note": "产品描述（HTML）"
+        },
+        "handle": {
+          "type": "string",
+          "required": false,
+          "note": "商品 URL handle。不填写则用 title 自动生成"
+        },
+        "status": {
+          "type": "int",
+          "required": false,
+          "note": "产品状态。`1` 上架，`2` 下架。默认上架"
+        },
+        "type": {
+          "type": "int",
+          "required": false,
+          "note": "产品规格类型。`1` 单规格，`2` 多规格"
+        },
+        "vendor": {
+          "type": "string",
+          "required": false,
+          "note": "产品厂家/品牌名称"
+        },
+        "virtual_sales_count": {
+          "type": "int",
+          "required": false,
+          "note": "产品虚拟销量"
+        },
+        "is_tax": {
+          "type": "int",
+          "required": false,
+          "note": "是否收税。`1` 收税，`2` 不收税"
+        },
+        "variant_need_image": {
+          "type": "int",
+          "required": false,
+          "note": "规格是否需要图片。`1` 需要，`2` 不需要。该值由系统根据变体是否都有 image 自动计算（所有变体都有 image 时为 `1`，否则为 `2`），提交值会被覆盖"
+        },
+        "variant_show_image": {
+          "type": "int",
+          "required": false,
+          "note": "前台商城规格显示方式。`1` 显示文字，`2` 显示图片，`3` 使用插件默认配置"
+        },
+        "variant_need_note": {
+          "type": "int",
+          "required": false,
+          "note": "变体是否需要备注。`1` 需要，`2` 不需要"
+        },
+        "inventory_police": {
+          "type": "int",
+          "required": false,
+          "note": "是否跟踪库存。`1` 跟踪，`2` 不跟踪。默认 `1"
+        },
+        "inventory_police_type": {
+          "type": "int",
+          "required": false,
+          "note": "库存策略。`1` 库存为0允许购买，`2` 库存为0不允许购买，`3` 库存为0自动下架。默认 `1"
+        },
+        "meta_is_edit": {
+          "type": "int",
+          "required": false,
+          "note": "SEO 信息是否独立编辑。`1` 非独立编辑，`2` 独立编辑"
+        },
+        "meta_title": {
+          "type": "string",
+          "required": false,
+          "note": "SEO 标题（meta title）"
+        },
+        "meta_keywords": {
+          "type": "string",
+          "required": false,
+          "note": "SEO 关键字（meta keywords）"
+        },
+        "meta_description": {
+          "type": "string",
+          "required": false,
+          "note": "SEO 描述（meta description）"
+        },
+        "feed_title": {
+          "type": "string",
+          "required": false,
+          "note": "Feed 自定义 title"
+        },
+        "feed_description": {
+          "type": "string",
+          "required": false,
+          "note": "Feed 自定义 description"
+        },
+        "translate_type": {
+          "type": "int",
+          "required": false,
+          "note": "翻译类型。`1` 强制翻译，`2` 只翻译多语言为空的部分，`3` 不翻译"
+        },
+        "source_type": {
+          "type": "int",
+          "required": false,
+          "note": "source 类型。`1` 代表 1688"
+        },
+        "template_type": {
+          "type": "string",
+          "required": false,
+          "note": "模版装修的 template key"
+        },
+        "google_product_category": {
+          "type": "int",
+          "required": false,
+          "note": "Google 商品分类 ID"
+        },
+        "google_product_type_id": {
+          "type": "string",
+          "required": false,
+          "note": "Google 产品类型"
+        },
+        "description_json": {
+          "type": "Object",
+          "required": false,
+          "note": "JSON 描述内容（模板装修数据）"
+        },
+        "description_json_status": {
+          "type": "int",
+          "required": false,
+          "note": "描述是否使用 JSON 字段。`1` 开启，`2` 关闭"
+        },
+        "params_json": {
+          "type": "Array",
+          "required": false,
+          "note": "参数 JSON 内容"
+        },
+        "params_json_status": {
+          "type": "int",
+          "required": false,
+          "note": "参数是否使用 JSON。`1` 开启，`2` 关闭"
+        },
+        "short_description_json": {
+          "type": "Array",
+          "required": false,
+          "note": "商品列表描述，简短描述（JSON 格式数组，支持多语言）。每项含 `text`（默认文本）和 `lang_params`（多语言翻译对象）"
+        },
+        "src": {
+          "type": "string",
+          "required": false,
+          "note": "图片的路径，可以是 http 开头的完整 url，也可以是只有 path 的图片路径（通过图片基础 url 拼接得到完整图片 url），该子项必须在最外层的 `post 参数 images` 中存在；视频 URL 路径；产品图片路径"
+        },
+        "alt": {
+          "type": "string",
+          "required": false,
+          "note": "图片 alt 文字；视频 alt 文本；图片 alt 文本"
+        },
+        "position": {
+          "type": "int",
+          "required": false,
+          "note": "图片位置排序；图片位置，用于前台商城，商品详情页，图片的排序；规格排序，值只能为 `1`、`2`、`3` 中的一个，且每个 option 的 position 不可重复；图片排序位置，从 `1` 开始依次递增。**标识为 1 的将作为主图**"
+        },
+        "width": {
+          "type": "int",
+          "required": false,
+          "note": "图片宽度（像素）"
+        },
+        "height": {
+          "type": "int",
+          "required": false,
+          "note": "图片高度（像素）"
+        },
+        "ratio": {
+          "type": "number",
+          "required": false,
+          "note": "图片宽高比；宽高比"
+        },
+        "key": {
+          "type": "number",
+          "required": false,
+          "note": "前端唯一标识 key"
+        },
+        "name": {
+          "type": "string",
+          "required": false,
+          "note": "规格名称（如 \"Color\"、\"Size\"）"
+        },
+        "items": {
+          "type": "Array",
+          "required": false,
+          "note": "规格子项数组（如 `[\"White\", \"Black\"]`）"
+        },
+        "price": {
+          "type": "number",
+          "required": false,
+          "note": "售卖价格"
+        },
+        "qty": {
+          "type": "int",
+          "required": false,
+          "note": "变体库存，默认 `0`；变体库存，默认 `0"
+        },
+        "weight": {
+          "type": "number",
+          "required": false,
+          "note": "变体重量。不传则默认 `0`；变体重量。不传则默认 `0"
+        },
+        "weight_unit": {
+          "type": "string",
+          "required": false,
+          "note": "重量单位。可选值：`g`（克）、`kg`（千克）、`lb`（磅）、`oz`（盎司）。不传则默认 `g"
+        },
+        "option1": {
+          "type": "string",
+          "required": false,
+          "note": "规格值 1。其值必须存在于 `options` 中 `position=1` 所在行的 `items` 数组中"
+        },
+        "option2": {
+          "type": "string",
+          "required": false,
+          "note": "规格值 2。其值必须存在于 `options` 中 `position=2` 所在行的 `items` 数组中"
+        },
+        "option3": {
+          "type": "string",
+          "required": false,
+          "note": "规格值 3。其值必须存在于 `options` 中 `position=3` 所在行的 `items` 数组中"
+        },
+        "cost_price": {
+          "type": "number",
+          "required": false,
+          "note": "成本价格"
+        },
+        "compare_at_price": {
+          "type": "number",
+          "required": false,
+          "note": "划线价格"
+        },
+        "wholesale_price": {
+          "type": "Array",
+          "required": false,
+          "note": "批发价格。每项含 `qty`（批发个数，int）和 `price`（批发价格，number）"
+        },
+        "sku": {
+          "type": "string",
+          "required": false,
+          "note": "产品 SKU。根据店铺配置决定必填唯一、选填唯一或选填非唯一"
+        },
+        "barcode": {
+          "type": "string",
+          "required": false,
+          "note": "条形码"
+        },
+        "image": {
+          "type": "string",
+          "required": false,
+          "note": "变体图片路径。**注意**：此图片必须存在于 `images` 数组中，否则无法保存"
+        },
+        "note": {
+          "type": "string",
+          "required": false,
+          "note": "变体备注"
+        },
+        "buy_min_count": {
+          "type": "int",
+          "required": false,
+          "note": "最小起购数量。这是商品最低购买的个数，需要插件：cartlimit（商品加购限制）存在且状态开启才生效，详见下方「buy_min_count 插件判断说明」"
+        },
+        "customervip": {
+          "type": "Array",
+          "required": false,
+          "note": "VIP 会员价格。每项含 `customervip_id`（VIP等级ID，int）和 `price`（VIP价格，number）"
+        },
+        "product_id": {
+          "type": "int",
+          "required": false,
+          "note": "商品 id"
+        },
+        "variant_id": {
+          "type": "int",
+          "required": false,
+          "note": "规格变体 id"
+        },
+        "size_lens": {
+          "type": "int",
+          "required": false,
+          "note": "镜片尺寸"
+        },
+        "size_inside": {
+          "type": "int",
+          "required": false,
+          "note": "内框尺寸"
+        },
+        "size_length": {
+          "type": "int",
+          "required": false,
+          "note": "镜腿长度"
+        },
+        "button_type": {
+          "type": "int",
+          "required": false,
+          "note": "按钮类型"
+        },
+        "distance_min": {
+          "type": "number",
+          "required": false,
+          "note": "最小距离"
+        },
+        "distance_max": {
+          "type": "number",
+          "required": false,
+          "note": "最大距离"
+        },
+        "sex": {
+          "type": "Object",
+          "required": false,
+          "note": "适用性别。含 `value`（默认值）和 `language`（多语言对象，如 `{\"cn\": \"性别\"}`）"
+        },
+        "lens_type": {
+          "type": "Object",
+          "required": false,
+          "note": "镜片类型。含 `value`（默认值）和 `language`（多语言对象，如 `{\"cn\": \"类型\"}`）"
+        },
+        "material": {
+          "type": "Object",
+          "required": false,
+          "note": "材质。含 `value`（默认值）和 `language`（多语言对象，如 `{\"cn\": \"材料\"}`）"
+        }
+      }
+    },
+    {
+      "id": "create_lang",
+      "label": "创建商品（多语言）",
+      "method": "POST",
+      "path": "/api/skill/product/create-language-product",
+      "note": "多语言字段格式: {\"default\":\"默认\",\"languages\":{\"cn\":\"中文\"}}。多语言字段包括title/sub_title/body_html/meta_title/meta_keywords/meta_description/options[].name/options[].items/variants[].option1/2/3。结构同create，仅文本字段格式不同。variants[].image引用的图片src必须在images[].src列表中存在，否则该变体图片无法导入。variant_need_image=1时variants[].image必填。",
+      "returns": "[object Object]；返回字段: code, message",
+      "params": {
+        "product": {
+          "type": "Object",
+          "required": false,
+          "note": "产品主体数据"
+        },
+        "productattr_info": {
+          "type": "Array",
+          "required": false,
+          "note": "产品属性信息"
+        },
+        "images": {
+          "type": "Array",
+          "required": false,
+          "note": "变体图片列表；产品图片"
+        },
+        "videos": {
+          "type": "Array",
+          "required": false,
+          "note": "产品视频列表"
+        },
+        "addition_group_id": {
+          "type": "int",
+          "required": false,
+          "note": "附加分组 ID"
+        },
+        "variantremark_id": {
+          "type": "int",
+          "required": false,
+          "note": "变体备注 ID"
+        },
+        "groupbuy_id": {
+          "type": "int",
+          "required": false,
+          "note": "组合购买 ID"
+        },
+        "collection_ids": {
+          "type": "Array[int]",
+          "required": false,
+          "note": "产品对应的专辑 ID 数组（多对多关系）"
+        },
+        "label_ids": {
+          "type": "Array[int]",
+          "required": false,
+          "note": "角标 ID 数组"
+        },
+        "options": {
+          "type": "Array",
+          "required": false,
+          "note": "产品规格定义。单规格为空，多规格必填"
+        },
+        "variants": {
+          "type": "Array",
+          "required": false,
+          "note": "产品变体（规格）。单规格产品数组只有一个子项"
+        },
+        "glasses": {
+          "type": "Object",
+          "required": false,
+          "note": "眼镜类商品属性"
+        },
+        "merge_images": {
+          "type": "Array",
+          "required": false,
+          "note": "合并图片列表"
+        },
+        "tags": {
+          "type": "Array",
+          "required": false,
+          "note": "商品 tag 数组"
+        },
+        "payafteruse": {
+          "type": "int",
+          "required": false,
+          "note": "先用后付。`1` 先用后付商品，`2` 普通商品"
+        },
+        "spu": {
+          "type": "string",
+          "required": false,
+          "note": "产品 SPU"
+        },
+        "title": {
+          "type": "Object",
+          "required": false,
+          "note": "Tag 标题；产品标题（多语言格式）"
+        },
+        "sub_title": {
+          "type": "Object",
+          "required": false,
+          "note": "产品副标题（多语言格式）"
+        },
+        "body_html": {
+          "type": "Object",
+          "required": false,
+          "note": "产品描述 HTML（多语言格式）"
+        },
+        "handle": {
+          "type": "string",
+          "required": false,
+          "note": "商品 URL handle。不填写则用 title 自动生成"
+        },
+        "status": {
+          "type": "int",
+          "required": false,
+          "note": "产品状态。`1` 上架，`2` 下架。默认上架"
+        },
+        "type": {
+          "type": "int",
+          "required": false,
+          "note": "产品规格类型。`1` 单规格，`2` 多规格"
+        },
+        "vendor": {
+          "type": "string",
+          "required": false,
+          "note": "产品厂家/品牌名称"
+        },
+        "virtual_sales_count": {
+          "type": "int",
+          "required": false,
+          "note": "产品虚拟销量"
+        },
+        "is_tax": {
+          "type": "int",
+          "required": false,
+          "note": "是否收税。`1` 收税，`2` 不收税"
+        },
+        "variant_need_image": {
+          "type": "int",
+          "required": false,
+          "note": "规格是否需要图片。`1` 需要，`2` 不需要。该值由系统根据变体是否都有 image 自动计算（所有变体都有 image 时为 `1`，否则为 `2`），提交值会被覆盖"
+        },
+        "variant_show_image": {
+          "type": "int",
+          "required": false,
+          "note": "前台商城规格显示方式。`1` 显示文字，`2` 显示图片，`3` 使用插件默认配置"
+        },
+        "variant_need_note": {
+          "type": "int",
+          "required": false,
+          "note": "变体是否需要备注。`1` 需要，`2` 不需要"
+        },
+        "inventory_police": {
+          "type": "int",
+          "required": false,
+          "note": "是否跟踪库存。`1` 跟踪，`2` 不跟踪。默认 `1"
+        },
+        "inventory_police_type": {
+          "type": "int",
+          "required": false,
+          "note": "库存策略。`1` 库存为0允许购买，`2` 库存为0不允许购买，`3` 库存为0自动下架。默认 `1"
+        },
+        "meta_is_edit": {
+          "type": "int",
+          "required": false,
+          "note": "SEO 信息是否独立编辑。`1` 非独立编辑，`2` 独立编辑"
+        },
+        "meta_title": {
+          "type": "Object",
+          "required": false,
+          "note": "SEO 标题（多语言格式）"
+        },
+        "meta_keywords": {
+          "type": "Object",
+          "required": false,
+          "note": "SEO 关键字（多语言格式）"
+        },
+        "meta_description": {
+          "type": "Object",
+          "required": false,
+          "note": "SEO 描述（多语言格式）"
+        },
+        "feed_title": {
+          "type": "string",
+          "required": false,
+          "note": "Feed 自定义 title"
+        },
+        "feed_description": {
+          "type": "string",
+          "required": false,
+          "note": "Feed 自定义 description"
+        },
+        "translate_type": {
+          "type": "int",
+          "required": false,
+          "note": "翻译类型。`1` 强制翻译，`2` 只翻译多语言为空的部分，`3` 不翻译"
+        },
+        "source_type": {
+          "type": "int",
+          "required": false,
+          "note": "source 类型。`1` 代表 1688"
+        },
+        "template_type": {
+          "type": "string",
+          "required": false,
+          "note": "模版装修的 template key"
+        },
+        "google_product_category": {
+          "type": "int",
+          "required": false,
+          "note": "Google 商品分类 ID"
+        },
+        "google_product_type_id": {
+          "type": "string",
+          "required": false,
+          "note": "Google 产品类型"
+        },
+        "description_json": {
+          "type": "Object",
+          "required": false,
+          "note": "JSON 描述内容（模板装修数据）"
+        },
+        "description_json_status": {
+          "type": "int",
+          "required": false,
+          "note": "描述是否使用 JSON 字段。`1` 开启，`2` 关闭"
+        },
+        "params_json": {
+          "type": "Array",
+          "required": false,
+          "note": "参数 JSON 内容"
+        },
+        "params_json_status": {
+          "type": "int",
+          "required": false,
+          "note": "参数是否使用 JSON。`1` 开启，`2` 关闭"
+        },
+        "short_description_json": {
+          "type": "Array",
+          "required": false,
+          "note": "简短描述（JSON 格式数组，支持多语言）。每项含 `text`（默认文本）和 `lang_params`（多语言翻译对象）"
+        },
+        "attr_id": {
+          "type": "int",
+          "required": false,
+          "note": "属性 ID"
+        },
+        "item_ids": {
+          "type": "Array[int]",
+          "required": false,
+          "note": "属性值 ID 数组"
+        },
+        "id": {
+          "type": "string",
+          "required": false,
+          "note": "Tag ID（新增时传空字符串 `\"\"`）；记录 ID（新增时为空字符串）"
+        },
+        "src": {
+          "type": "string",
+          "required": false,
+          "note": "视频 URL 路径；产品图片路径"
+        },
+        "alt": {
+          "type": "string",
+          "required": false,
+          "note": "图片 alt 文字；视频 alt 文本；图片 alt 文本"
+        },
+        "position": {
+          "type": "int",
+          "required": false,
+          "note": "图片位置排序；规格排序，值只能为 `1`、`2`、`3` 中的一个，且每个 option 的 position 不可重复；图片排序位置，从 `1` 开始依次递增。**标识为 1 的将作为主图**"
+        },
+        "width": {
+          "type": "int",
+          "required": false,
+          "note": "图片宽度（像素）"
+        },
+        "height": {
+          "type": "int",
+          "required": false,
+          "note": "图片高度（像素）"
+        },
+        "ratio": {
+          "type": "number",
+          "required": false,
+          "note": "宽高比"
+        },
+        "key": {
+          "type": "number",
+          "required": false,
+          "note": "前端唯一标识 key"
+        },
+        "name": {
+          "type": "Object",
+          "required": false,
+          "note": "规格名称（多语言格式）"
+        },
+        "items": {
+          "type": "Array",
+          "required": false,
+          "note": "规格子项数组，每个子项为多语言格式 `{\"default\": \"...\", \"languages\": {...}}"
+        },
+        "price": {
+          "type": "number",
+          "required": false,
+          "note": "售卖价格"
+        },
+        "qty": {
+          "type": "int",
+          "required": false,
+          "note": "变体库存，默认 `0`；变体库存，默认 `0"
+        },
+        "weight": {
+          "type": "number",
+          "required": false,
+          "note": "变体重量。不传则默认 `0`；变体重量。不传则默认 `0"
+        },
+        "weight_unit": {
+          "type": "string",
+          "required": false,
+          "note": "重量单位。可选值：`g`（克）、`kg`（千克）、`lb`（磅）、`oz`（盎司）。不传则默认 `g"
+        },
+        "option1": {
+          "type": "Object",
+          "required": false,
+          "note": "规格值 1（多语言格式）。其 `default` 值必须存在于 `options` 中 `position=1` 所在行的 `items` 数组中"
+        },
+        "option2": {
+          "type": "Object",
+          "required": false,
+          "note": "规格值 2（多语言格式）。其 `default` 值必须存在于 `options` 中 `position=2` 所在行的 `items` 数组中"
+        },
+        "option3": {
+          "type": "Object",
+          "required": false,
+          "note": "规格值 3（多语言格式）。其 `default` 值必须存在于 `options` 中 `position=3` 所在行的 `items` 数组中"
+        },
+        "cost_price": {
+          "type": "number",
+          "required": false,
+          "note": "成本价格"
+        },
+        "compare_at_price": {
+          "type": "number",
+          "required": false,
+          "note": "划线价格"
+        },
+        "wholesale_price": {
+          "type": "Array",
+          "required": false,
+          "note": "批发价格。每项含 `qty`（批发个数，int）和 `price`（批发价格，number）"
+        },
+        "sku": {
+          "type": "string",
+          "required": false,
+          "note": "产品 SKU。根据店铺配置决定必填唯一、选填唯一或选填非唯一"
+        },
+        "barcode": {
+          "type": "string",
+          "required": false,
+          "note": "条形码"
+        },
+        "image": {
+          "type": "string",
+          "required": false,
+          "note": "变体图片路径。**注意**：此图片必须存在于 `images` 数组中，否则无法保存"
+        },
+        "note": {
+          "type": "string",
+          "required": false,
+          "note": "变体备注"
+        },
+        "buy_min_count": {
+          "type": "int",
+          "required": false,
+          "note": "最小起购数量"
+        },
+        "customervip": {
+          "type": "Array",
+          "required": false,
+          "note": "VIP 会员价格。每项含 `customervip_id`（VIP等级ID，int）和 `price`（VIP价格，number）"
+        },
+        "size_lens": {
+          "type": "int",
+          "required": false,
+          "note": "镜片尺寸"
+        },
+        "size_inside": {
+          "type": "int",
+          "required": false,
+          "note": "内框尺寸"
+        },
+        "size_length": {
+          "type": "int",
+          "required": false,
+          "note": "镜腿长度"
+        },
+        "button_type": {
+          "type": "int",
+          "required": false,
+          "note": "按钮类型"
+        },
+        "distance_min": {
+          "type": "number",
+          "required": false,
+          "note": "最小距离"
+        },
+        "distance_max": {
+          "type": "number",
+          "required": false,
+          "note": "最大距离"
+        },
+        "sex": {
+          "type": "Object",
+          "required": false,
+          "note": "适用性别。含 `value`（默认值）和 `language`（多语言对象，如 `{\"cn\": \"性别\"}`）"
+        },
+        "lens_type": {
+          "type": "Object",
+          "required": false,
+          "note": "镜片类型。含 `value`（默认值）和 `language`（多语言对象）"
+        },
+        "material": {
+          "type": "Object",
+          "required": false,
+          "note": "材质。含 `value`（默认值）和 `language`（多语言对象）"
+        }
+      },
+      "body_root": {
+        "product": {
+          "type": "object",
+          "required": true
+        },
+        "images": {
+          "type": "array",
+          "required": false,
+          "note": "选填。无图商品省略该字段；禁止传空数组 []（会导致服务端 PHP 异常）。有图时先上传图片获取 path。"
+        },
+        "variants": {
+          "type": "array",
+          "required": true
+        },
+        "options": {
+          "type": "array",
+          "required": false,
+          "note": "多规格必填"
+        },
+        "collection_ids": {
+          "type": "int[]",
+          "required": false
+        },
+        "tags": {
+          "type": "array",
+          "required": false
+        },
+        "videos": {
+          "type": "array",
+          "required": false
+        },
+        "productattr_info": {
+          "type": "array",
+          "required": false
+        },
+        "glasses": {
+          "type": "object",
+          "required": false
+        },
+        "addition_group_id": {
+          "type": "string/int",
+          "required": false
+        },
+        "variantremark_id": {
+          "type": "string/int",
+          "required": false
+        },
+        "groupbuy_id": {
+          "type": "string/int",
+          "required": false
+        },
+        "label_ids": {
+          "type": "array",
+          "required": false
+        },
+        "merge_images": {
+          "type": "array",
+          "required": false
+        },
+        "payafteruse": {
+          "type": "int",
+          "required": false,
+          "note": "先用后付：1先用后付商品，2普通商品；attr_id/item_ids属于productattr_info数组项，不是顶层字段"
+        }
+      },
+      "product_fields": {
+        "title": {
+          "type": "string",
+          "required": true,
+          "note": "标题"
+        },
+        "body_html": {
+          "type": "string",
+          "required": true,
+          "note": "描述HTML"
+        },
+        "type": {
+          "type": "int",
+          "required": true,
+          "note": "1单规格/2多规格"
+        },
+        "spu": {
+          "type": "string",
+          "required": false
+        },
+        "sub_title": {
+          "type": "string",
+          "required": false
+        },
+        "status": {
+          "type": "int",
+          "required": false,
+          "note": "1上架/2下架，默认1"
+        },
+        "vendor": {
+          "type": "string",
+          "required": false
+        },
+        "handle": {
+          "type": "string",
+          "required": false
+        },
+        "meta_title": {
+          "type": "string",
+          "required": false
+        },
+        "meta_keywords": {
+          "type": "string",
+          "required": false
+        },
+        "meta_description": {
+          "type": "string",
+          "required": false
+        },
+        "virtual_sales_count": {
+          "type": "int",
+          "required": false
+        },
+        "is_tax": {
+          "type": "int",
+          "required": false,
+          "note": "1收税/2不收税"
+        },
+        "payafteruse": {
+          "type": "int",
+          "required": false,
+          "note": "1先用后付/2普通"
+        },
+        "variant_need_image": {
+          "type": "int",
+          "required": true,
+          "note": "1需要(此时每个variant.image必填)/2不需要。多语言版本服务端要求显式传入"
+        },
+        "variant_show_image": {
+          "type": "int",
+          "required": false,
+          "note": "1文字/2图片/3插件默认"
+        },
+        "variant_need_note": {
+          "type": "int",
+          "required": false
+        },
+        "inventory_police": {
+          "type": "int",
+          "required": true,
+          "note": "1跟踪/2不跟踪。服务端必填"
+        },
+        "inventory_police_type": {
+          "type": "int",
+          "required": true,
+          "note": "1为0可买/2不可买/3自动下架。服务端必填"
+        },
+        "template_type": {
+          "type": "string",
+          "required": false,
+          "note": "模板layout key"
+        },
+        "google_product_category": {
+          "type": "int",
+          "required": false
+        },
+        "short_description_json": {
+          "type": "array",
+          "required": false
+        },
+        "translate_type": {
+          "type": "int",
+          "required": false,
+          "note": "1强制翻译/2只翻译空部分/3不翻译"
+        },
+        "meta_is_edit": {
+          "type": "string",
+          "required": false
+        },
+        "feed_title": {
+          "type": "string",
+          "required": false
+        },
+        "feed_description": {
+          "type": "string",
+          "required": false
+        },
+        "source_type": {
+          "type": "string",
+          "required": false
+        },
+        "google_product_type_id": {
+          "type": "string",
+          "required": false
+        },
+        "description_json": {
+          "type": "string",
+          "required": false
+        },
+        "description_json_status": {
+          "type": "string",
+          "required": false
+        },
+        "params_json": {
+          "type": "string",
+          "required": false
+        },
+        "params_json_status": {
+          "type": "string",
+          "required": false
+        }
+      },
+      "images_fields": {
+        "src": {
+          "type": "string",
+          "required": true,
+          "note": "图片路径(需先上传)"
+        },
+        "position": {
+          "type": "int",
+          "required": true,
+          "note": "排序，1为主图"
+        },
+        "alt": {
+          "type": "string",
+          "required": false
+        },
+        "width": {
+          "type": "int",
+          "required": false
+        },
+        "height": {
+          "type": "int",
+          "required": false
+        }
+      },
+      "variants_fields": {
+        "price": {
+          "type": "float",
+          "required": true
+        },
+        "qty": {
+          "type": "int",
+          "required": true
+        },
+        "weight": {
+          "type": "string",
+          "required": true
+        },
+        "weight_unit": {
+          "type": "string",
+          "required": true,
+          "note": "g/kg/lb/oz"
+        },
+        "option1": {
+          "type": "string",
+          "required": false,
+          "note": "须在options[0].items中"
+        },
+        "option2": {
+          "type": "string",
+          "required": false
+        },
+        "option3": {
+          "type": "string",
+          "required": false
+        },
+        "compare_at_price": {
+          "type": "float",
+          "required": false
+        },
+        "cost_price": {
+          "type": "float",
+          "required": false
+        },
+        "sku": {
+          "type": "string",
+          "required": false
+        },
+        "barcode": {
+          "type": "string",
+          "required": false
+        },
+        "image": {
+          "type": "string",
+          "required": false,
+          "note": "引用的图片src必须在images[].src列表中存在，否则该变体图片无法导入。当product.variant_need_image=1时变为必填"
+        },
+        "wholesale_price": {
+          "type": "array",
+          "required": false,
+          "note": "阶梯批发价，格式: [{\"qty\":2,\"price\":\"45.88\"},{\"qty\":5,\"price\":\"41.88\"}]。qty为起购数量(int)，price为该数量及以上的单价(string)。按qty升序排列。",
+          "example": [
+            {
+              "qty": 2,
+              "price": "45.88"
+            },
+            {
+              "qty": 5,
+              "price": "41.88"
+            }
+          ]
+        },
+        "customervip": {
+          "type": "array",
+          "required": false
+        },
+        "note": {
+          "type": "string",
+          "required": false
+        },
+        "buy_min_count": {
+          "type": "int",
+          "required": false
+        }
+      },
+      "options_fields": {
+        "name": {
+          "type": "string",
+          "required": true,
+          "note": "规格名"
+        },
+        "position": {
+          "type": "int",
+          "required": true,
+          "note": "1/2/3不可重复"
+        },
+        "items": {
+          "type": "string[]",
+          "required": true,
+          "note": "规格子项"
+        }
+      }
+    },
+    {
+      "id": "update",
+      "label": "更新商品（全量·普通）",
+      "method": "POST",
+      "path": "/api/skill/product/update",
+      "note": "参数结构同create，但product.id必填。原则: 先info获取完整数据→修改→提交(已有子实体带id, 新增不带)。variants[].image引用的图片src必须在images[].src列表中存在，否则该变体图片无法导入。variant_need_image=1时variants[].image必填。",
+      "returns": "[object Object]；返回字段: code, message",
+      "params": {
+        "product": {
+          "type": "Object",
+          "required": true,
+          "note": "产品主体数据"
+        },
+        "productattr_info": {
+          "type": "Array",
+          "required": false,
+          "note": "商品附加属性信息。使用前需先判断插件是否存在，详见下文说明"
+        },
+        "images": {
+          "type": "Array",
+          "required": false,
+          "note": "变体图片列表；产品图片列表"
+        },
+        "videos": {
+          "type": "Array",
+          "required": false,
+          "note": "产品视频列表"
+        },
+        "addition_group_id": {
+          "type": "int",
+          "required": false,
+          "note": "商品自定义属性组 ID"
+        },
+        "variantremark_id": {
+          "type": "int",
+          "required": false,
+          "note": "变体备注 ID"
+        },
+        "groupbuy_id": {
+          "type": "int",
+          "required": false,
+          "note": "组合购买 ID"
+        },
+        "collection_ids": {
+          "type": "Array[int]",
+          "required": false,
+          "note": "产品对应专辑 ID 数组（多对多）"
+        },
+        "label_ids": {
+          "type": "Array[int]",
+          "required": false,
+          "note": "角标 ID 数组"
+        },
+        "options": {
+          "type": "Array",
+          "required": false,
+          "note": "产品规格定义。`product.type=1`（单规格）时选填，`product.type=2`（多规格）时必填"
+        },
+        "variants": {
+          "type": "Array",
+          "required": true,
+          "note": "产品变体。单规格产品数组只有一个子项"
+        },
+        "glasses": {
+          "type": "Object",
+          "required": false,
+          "note": "眼镜类商品属性"
+        },
+        "merge_images": {
+          "type": "Array",
+          "required": false,
+          "note": "合并图片列表"
+        },
+        "tags": {
+          "type": "Array",
+          "required": false,
+          "note": "商品标签数组"
+        },
+        "payafteruse": {
+          "type": "int",
+          "required": false,
+          "note": "先用后付：`1` 先用后付商品，`2` 普通商品"
+        },
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "商品 ID，从 [商品-详情](products/api/product-info.md) 获取；商品 ID，从 [商品-详情](../products/info.md) 获取；记录 ID，更新已有图片时传入，新增可不传；Tag ID（新增时传空字符串 `\"\"`，已有 tag 传实际 ID）；子项 id；变体 ID，更新已有变体时传入，新增可不传；Option ID，更新已有规格时传入，新增可不传；视频 ID，更新已有视频时传入，新增可不传；图片 ID，更新已有图片时传入，新增可不传；记录 ID，更新已有属性时传入，新增为空字符串；商品 ID，从 [商品-详情](docs/products/api/product-info.md) 获取"
+        },
+        "spu": {
+          "type": "string",
+          "required": false,
+          "note": "产品 SPU"
+        },
+        "title": {
+          "type": "string",
+          "required": true,
+          "note": "Tag 标题；产品标题"
+        },
+        "sub_title": {
+          "type": "string",
+          "required": false,
+          "note": "产品副标题"
+        },
+        "body_html": {
+          "type": "string",
+          "required": false,
+          "note": "产品描述（HTML）"
+        },
+        "handle": {
+          "type": "string",
+          "required": false,
+          "note": "商品 URL handle，不填写则用 title 自动生成"
+        },
+        "status": {
+          "type": "int",
+          "required": false,
+          "note": "产品状态：`1` 上架，`2` 下架，默认上架"
+        },
+        "type": {
+          "type": "int",
+          "required": true,
+          "note": "产品规格类型：`1` 单规格，`2` 多规格"
+        },
+        "vendor": {
+          "type": "string",
+          "required": false,
+          "note": "产品厂家/品牌名称"
+        },
+        "virtual_sales_count": {
+          "type": "int",
+          "required": false,
+          "note": "产品虚拟销量"
+        },
+        "is_tax": {
+          "type": "int",
+          "required": false,
+          "note": "是否收税：`1` 收税，`2` 不收税"
+        },
+        "variant_need_image": {
+          "type": "int",
+          "required": false,
+          "note": "规格是否需要图片：`1` 需要，`2` 不需要。该值由系统根据变体是否都有 image 自动计算（所有变体都有 image 时为 `1`，否则为 `2`），提交值会被覆盖"
+        },
+        "variant_show_image": {
+          "type": "int",
+          "required": false,
+          "note": "前台规格显示方式：`1` 显示文字，`2` 显示图片，`3` 使用插件默认"
+        },
+        "variant_need_note": {
+          "type": "int",
+          "required": false,
+          "note": "变体是否需要备注：`1` 需要，`2` 不需要"
+        },
+        "inventory_police": {
+          "type": "int",
+          "required": false,
+          "note": "是否跟踪库存：`1` 跟踪，`2` 不跟踪，默认 `1"
+        },
+        "inventory_police_type": {
+          "type": "int",
+          "required": false,
+          "note": "库存策略：`1` 库存为0允许购买，`2` 库存为0禁止购买，`3` 库存为0自动下架，默认 `1"
+        },
+        "meta_is_edit": {
+          "type": "int",
+          "required": false,
+          "note": "SEO 是否独立编辑：`1` 非独立，`2` 独立"
+        },
+        "meta_title": {
+          "type": "string",
+          "required": false,
+          "note": "SEO 标题（meta title）"
+        },
+        "meta_keywords": {
+          "type": "string",
+          "required": false,
+          "note": "SEO 关键字（meta keywords）"
+        },
+        "meta_description": {
+          "type": "string",
+          "required": false,
+          "note": "SEO 描述（meta description）"
+        },
+        "feed_title": {
+          "type": "string",
+          "required": false,
+          "note": "Feed 自定义 title"
+        },
+        "feed_description": {
+          "type": "string",
+          "required": false,
+          "note": "Feed 自定义 description，可为空（null）"
+        },
+        "translate_type": {
+          "type": "int",
+          "required": false,
+          "note": "翻译类型：`1` 强制翻译，`2` 只翻译多语言为空部分，`3` 不翻译"
+        },
+        "source_type": {
+          "type": "int",
+          "required": false,
+          "note": "来源类型：`1` 代表 1688"
+        },
+        "template_type": {
+          "type": "string",
+          "required": false,
+          "note": "模版装修的 template key"
+        },
+        "google_product_category": {
+          "type": "int",
+          "required": false,
+          "note": "Google 商品分类 ID"
+        },
+        "google_product_type_id": {
+          "type": "string",
+          "required": false,
+          "note": "Google 产品类型"
+        },
+        "description_json": {
+          "type": "Object",
+          "required": false,
+          "note": "JSON 描述内容（模板装修数据）"
+        },
+        "description_json_status": {
+          "type": "int",
+          "required": false,
+          "note": "是否使用 JSON 描述：`1` 开启，`2` 关闭"
+        },
+        "params_json": {
+          "type": "Array",
+          "required": false,
+          "note": "参数 JSON 内容"
+        },
+        "params_json_status": {
+          "type": "int",
+          "required": false,
+          "note": "是否使用 JSON 参数：`1` 开启，`2` 关闭"
+        },
+        "short_description_json": {
+          "type": "Array",
+          "required": false,
+          "note": "商品列表描述，简短描述（JSON 格式数组，支持多语言）。每项含 `text`（默认文本）和 `lang_params`（多语言翻译对象）"
+        },
+        "attr_id": {
+          "type": "int",
+          "required": true,
+          "note": "属性 ID"
+        },
+        "item_ids": {
+          "type": "Array",
+          "required": true,
+          "note": "属性值 ID 数组"
+        },
+        "src": {
+          "type": "string",
+          "required": true,
+          "note": "图片的路径，可以是 http 开头的完整 url，也可以是只有 path 的图片路径（通过图片基础 url 拼接得到完整图片 url），该子项必须在最外层的 `post 参数 images` 中存在；视频 URL 路径；产品图片路径"
+        },
+        "alt": {
+          "type": "string",
+          "required": false,
+          "note": "图片 alt 文字；视频 alt 文本；图片 alt 文本"
+        },
+        "position": {
+          "type": "int",
+          "required": true,
+          "note": "图片位置排序；图片位置，用于前台商城，商品详情页，图片的排序；规格排序，只能用 `1`、`2`、`3` 中的一个，且每个 option 的 position 不可重复；视频排序位置；图片排序位置，从 `1` 开始依次递增。**position=1 的将作为主图**"
+        },
+        "product_id": {
+          "type": "int",
+          "required": false,
+          "note": "商品 id；产品 ID"
+        },
+        "width": {
+          "type": "int",
+          "required": false,
+          "note": "图片宽度（像素）"
+        },
+        "height": {
+          "type": "int",
+          "required": false,
+          "note": "图片高度（像素）"
+        },
+        "ratio": {
+          "type": "number",
+          "required": false,
+          "note": "图片宽高比；宽高比"
+        },
+        "key": {
+          "type": "number",
+          "required": false,
+          "note": "前端唯一标识 key"
+        },
+        "name": {
+          "type": "string",
+          "required": true,
+          "note": "规格名称，如 `Color`、`Size"
+        },
+        "items": {
+          "type": "Array",
+          "required": true,
+          "note": "规格子项数组，如 `[\"White\", \"Black\"]"
+        },
+        "price": {
+          "type": "number",
+          "required": true,
+          "note": "售卖价格"
+        },
+        "qty": {
+          "type": "int",
+          "required": true,
+          "note": "变体库存，默认 `0`；变体库存，默认 `0"
+        },
+        "weight": {
+          "type": "number",
+          "required": false,
+          "note": "变体重量。不传则默认 `0`；变体重量。不传则默认 `0"
+        },
+        "weight_unit": {
+          "type": "string",
+          "required": false,
+          "note": "重量单位：`g`（克）、`kg`（千克）、`lb`（磅）、`oz`（盎司）。不传则默认 `g"
+        },
+        "option1": {
+          "type": "string",
+          "required": false,
+          "note": "规格值 1，其值必须存在于 `options` 中 `position=1` 所在行的 `items` 数组中"
+        },
+        "option2": {
+          "type": "string",
+          "required": false,
+          "note": "规格值 2，其值必须存在于 `options` 中 `position=2` 所在行的 `items` 数组中"
+        },
+        "option3": {
+          "type": "string",
+          "required": false,
+          "note": "规格值 3，其值必须存在于 `options` 中 `position=3` 所在行的 `items` 数组中"
+        },
+        "cost_price": {
+          "type": "number",
+          "required": false,
+          "note": "成本价格"
+        },
+        "compare_at_price": {
+          "type": "number",
+          "required": false,
+          "note": "划线价格"
+        },
+        "wholesale_price": {
+          "type": "Array",
+          "required": false,
+          "note": "批发价格。每项含 `qty`（批发个数，int）和 `price`（批发单价，number）"
+        },
+        "sku": {
+          "type": "string",
+          "required": false,
+          "note": "产品 SKU，根据店铺配置决定必填唯一/选填唯一/选填非唯一"
+        },
+        "barcode": {
+          "type": "string",
+          "required": false,
+          "note": "条形码"
+        },
+        "image": {
+          "type": "string",
+          "required": false,
+          "note": "变体图片路径。**此图片必须存在于 `images` 数组中，否则无法保存**"
+        },
+        "gram": {
+          "type": "number",
+          "required": false,
+          "note": "重量（克）"
+        },
+        "note": {
+          "type": "string",
+          "required": false,
+          "note": "变体备注"
+        },
+        "buy_min_count": {
+          "type": "int",
+          "required": false,
+          "note": "最小起购数量。这是商品最低购买的个数，需要插件：cartlimit（商品加购限制）存在且状态开启才生效，详见下方「buy_min_count 插件判断说明」"
+        },
+        "customervip": {
+          "type": "Array",
+          "required": false,
+          "note": "VIP 会员价格。每项含 `customervip_id`（VIP等级ID，int）和 `price`（VIP价格，number）"
+        },
+        "image_id": {
+          "type": "int",
+          "required": false,
+          "note": "变体图片 ID，关联 images 表中的记录"
+        },
+        "variant_id": {
+          "type": "int",
+          "required": false,
+          "note": "规格变体 id"
+        },
+        "size_lens": {
+          "type": "int",
+          "required": false,
+          "note": "镜片尺寸"
+        },
+        "size_inside": {
+          "type": "int",
+          "required": false,
+          "note": "内框尺寸"
+        },
+        "size_length": {
+          "type": "int",
+          "required": false,
+          "note": "镜腿长度"
+        },
+        "button_type": {
+          "type": "int",
+          "required": false,
+          "note": "按钮类型"
+        },
+        "distance_min": {
+          "type": "number",
+          "required": false,
+          "note": "最小距离"
+        },
+        "distance_max": {
+          "type": "number",
+          "required": false,
+          "note": "最大距离"
+        },
+        "sex": {
+          "type": "Object",
+          "required": false,
+          "note": "适用性别。含 `value`（默认值）和 `language`（多语言对象，如 `{\"cn\":\"性别\"}`）"
+        },
+        "lens_type": {
+          "type": "Object",
+          "required": false,
+          "note": "镜片类型。含 `value`（默认值）和 `language`（多语言对象，如 `{\"cn\":\"风格\"}`）"
+        },
+        "material": {
+          "type": "Object",
+          "required": false,
+          "note": "材质。含 `value`（默认值）和 `language`（多语言对象，如 `{\"cn\":\"材质\"}`）"
+        }
+      },
+      "body_root": {
+        "product": {
+          "type": "object",
+          "required": true
+        },
+        "images": {
+          "type": "array",
+          "required": false,
+          "note": "选填。无图商品省略该字段；禁止传空数组 []（会导致服务端 PHP 异常）。有图时先上传图片获取 path。"
+        },
+        "variants": {
+          "type": "array",
+          "required": true
+        },
+        "options": {
+          "type": "array",
+          "required": false,
+          "note": "多规格必填"
+        },
+        "collection_ids": {
+          "type": "int[]",
+          "required": false
+        },
+        "tags": {
+          "type": "array",
+          "required": false
+        },
+        "videos": {
+          "type": "array",
+          "required": false
+        },
+        "productattr_info": {
+          "type": "array",
+          "required": false
+        },
+        "glasses": {
+          "type": "object",
+          "required": false
+        },
+        "addition_group_id": {
+          "type": "string/int",
+          "required": false
+        },
+        "variantremark_id": {
+          "type": "string/int",
+          "required": false
+        },
+        "groupbuy_id": {
+          "type": "string/int",
+          "required": false
+        },
+        "label_ids": {
+          "type": "array",
+          "required": false
+        },
+        "merge_images": {
+          "type": "array",
+          "required": false
+        },
+        "payafteruse": {
+          "type": "int",
+          "required": false,
+          "note": "先用后付：1先用后付商品，2普通商品；attr_id/item_ids属于productattr_info数组项，不是顶层字段"
+        }
+      },
+      "product_fields": {
+        "title": {
+          "type": "string",
+          "required": true,
+          "note": "标题"
+        },
+        "body_html": {
+          "type": "string",
+          "required": true,
+          "note": "描述HTML"
+        },
+        "type": {
+          "type": "int",
+          "required": true,
+          "note": "1单规格/2多规格"
+        },
+        "spu": {
+          "type": "string",
+          "required": false
+        },
+        "sub_title": {
+          "type": "string",
+          "required": false
+        },
+        "status": {
+          "type": "int",
+          "required": false,
+          "note": "1上架/2下架，默认1"
+        },
+        "vendor": {
+          "type": "string",
+          "required": false
+        },
+        "handle": {
+          "type": "string",
+          "required": false
+        },
+        "meta_title": {
+          "type": "string",
+          "required": false
+        },
+        "meta_keywords": {
+          "type": "string",
+          "required": false
+        },
+        "meta_description": {
+          "type": "string",
+          "required": false
+        },
+        "virtual_sales_count": {
+          "type": "int",
+          "required": false
+        },
+        "is_tax": {
+          "type": "int",
+          "required": false,
+          "note": "1收税/2不收税"
+        },
+        "payafteruse": {
+          "type": "int",
+          "required": false,
+          "note": "1先用后付/2普通"
+        },
+        "variant_need_image": {
+          "type": "int",
+          "required": false,
+          "note": "1需要(此时每个variant.image必填)/2不需要"
+        },
+        "variant_show_image": {
+          "type": "int",
+          "required": false,
+          "note": "1文字/2图片/3插件默认"
+        },
+        "variant_need_note": {
+          "type": "int",
+          "required": false
+        },
+        "inventory_police": {
+          "type": "int",
+          "required": true,
+          "note": "1跟踪/2不跟踪。服务端必填"
+        },
+        "inventory_police_type": {
+          "type": "int",
+          "required": true,
+          "note": "1为0可买/2不可买/3自动下架。服务端必填"
+        },
+        "template_type": {
+          "type": "string",
+          "required": false,
+          "note": "模板layout key"
+        },
+        "google_product_category": {
+          "type": "int",
+          "required": false
+        },
+        "short_description_json": {
+          "type": "array",
+          "required": false
+        },
+        "translate_type": {
+          "type": "int",
+          "required": false,
+          "note": "1强制翻译/2只翻译空部分/3不翻译"
+        },
+        "meta_is_edit": {
+          "type": "string",
+          "required": false
+        },
+        "feed_title": {
+          "type": "string",
+          "required": false
+        },
+        "feed_description": {
+          "type": "string",
+          "required": false
+        },
+        "source_type": {
+          "type": "string",
+          "required": false
+        },
+        "google_product_type_id": {
+          "type": "string",
+          "required": false
+        },
+        "description_json": {
+          "type": "string",
+          "required": false
+        },
+        "description_json_status": {
+          "type": "string",
+          "required": false
+        },
+        "params_json": {
+          "type": "string",
+          "required": false
+        },
+        "params_json_status": {
+          "type": "string",
+          "required": false
+        }
+      },
+      "images_fields": {
+        "src": {
+          "type": "string",
+          "required": true,
+          "note": "图片路径(需先上传)"
+        },
+        "position": {
+          "type": "int",
+          "required": true,
+          "note": "排序，1为主图"
+        },
+        "alt": {
+          "type": "string",
+          "required": false
+        },
+        "width": {
+          "type": "int",
+          "required": false
+        },
+        "height": {
+          "type": "int",
+          "required": false
+        }
+      },
+      "variants_fields": {
+        "price": {
+          "type": "float",
+          "required": true
+        },
+        "qty": {
+          "type": "int",
+          "required": true
+        },
+        "weight": {
+          "type": "string",
+          "required": true
+        },
+        "weight_unit": {
+          "type": "string",
+          "required": true,
+          "note": "g/kg/lb/oz"
+        },
+        "option1": {
+          "type": "string",
+          "required": false,
+          "note": "须在options[0].items中"
+        },
+        "option2": {
+          "type": "string",
+          "required": false
+        },
+        "option3": {
+          "type": "string",
+          "required": false
+        },
+        "compare_at_price": {
+          "type": "float",
+          "required": false
+        },
+        "cost_price": {
+          "type": "float",
+          "required": false
+        },
+        "sku": {
+          "type": "string",
+          "required": false
+        },
+        "barcode": {
+          "type": "string",
+          "required": false
+        },
+        "image": {
+          "type": "string",
+          "required": false,
+          "note": "引用的图片src必须在images[].src列表中存在，否则该变体图片无法导入。当product.variant_need_image=1时变为必填"
+        },
+        "wholesale_price": {
+          "type": "array",
+          "required": false,
+          "note": "阶梯批发价，格式: [{\"qty\":2,\"price\":\"45.88\"},{\"qty\":5,\"price\":\"41.88\"}]。qty为起购数量(int)，price为该数量及以上的单价(string)。按qty升序排列。",
+          "example": [
+            {
+              "qty": 2,
+              "price": "45.88"
+            },
+            {
+              "qty": 5,
+              "price": "41.88"
+            }
+          ]
+        },
+        "customervip": {
+          "type": "array",
+          "required": false
+        },
+        "note": {
+          "type": "string",
+          "required": false
+        },
+        "buy_min_count": {
+          "type": "int",
+          "required": false
+        }
+      },
+      "options_fields": {
+        "name": {
+          "type": "string",
+          "required": true,
+          "note": "规格名"
+        },
+        "position": {
+          "type": "int",
+          "required": true,
+          "note": "1/2/3不可重复"
+        },
+        "items": {
+          "type": "string[]",
+          "required": true,
+          "note": "规格子项"
+        }
+      }
+    },
+    {
+      "id": "update_lang",
+      "label": "更新商品（全量·多语言）",
+      "method": "POST",
+      "path": "/api/skill/product/update-language-product",
+      "note": "参数结构同create_lang，product.id必填。variants[].image引用的图片src必须在images[].src列表中存在，否则该变体图片无法导入。variant_need_image=1时variants[].image必填。",
+      "returns": "[object Object]；返回字段: code, message",
+      "params": {
+        "product": {
+          "type": "Object",
+          "required": false,
+          "note": "产品主体数据"
+        },
+        "productattr_info": {
+          "type": "Array",
+          "required": false,
+          "note": "产品属性信息"
+        },
+        "images": {
+          "type": "Array",
+          "required": false,
+          "note": "变体图片列表；产品图片"
+        },
+        "videos": {
+          "type": "Array",
+          "required": false,
+          "note": "产品视频列表"
+        },
+        "addition_group_id": {
+          "type": "int",
+          "required": false,
+          "note": "附加分组 ID"
+        },
+        "variantremark_id": {
+          "type": "int",
+          "required": false,
+          "note": "变体备注 ID"
+        },
+        "groupbuy_id": {
+          "type": "int",
+          "required": false,
+          "note": "组合购买 ID"
+        },
+        "collection_ids": {
+          "type": "Array[int]",
+          "required": false,
+          "note": "产品对应的专辑 ID 数组（多对多关系）"
+        },
+        "label_ids": {
+          "type": "Array[int]",
+          "required": false,
+          "note": "角标 ID 数组"
+        },
+        "options": {
+          "type": "Array",
+          "required": false,
+          "note": "产品规格定义。单规格为空，多规格必填"
+        },
+        "variants": {
+          "type": "Array",
+          "required": false,
+          "note": "产品变体（规格）。单规格产品数组只有一个子项"
+        },
+        "glasses": {
+          "type": "Object",
+          "required": false,
+          "note": "眼镜类商品属性"
+        },
+        "merge_images": {
+          "type": "Array",
+          "required": false,
+          "note": "合并图片列表"
+        },
+        "tags": {
+          "type": "Array",
+          "required": false,
+          "note": "商品 tag 数组"
+        },
+        "payafteruse": {
+          "type": "int",
+          "required": false,
+          "note": "先用后付。`1` 先用后付商品，`2` 普通商品"
+        },
+        "id": {
+          "type": "int",
+          "required": false,
+          "note": "记录 ID（更新已有图片时传入，新增可不传）；Tag ID（已有 tag 传入）；变体 ID（更新已有变体时传入，新增可不传）；Option ID（更新已有规格时传入，新增可不传）；视频 ID（更新已有视频时传入，新增可不传）；图片 ID（更新已有图片时传入，新增可不传）；记录 ID（更新时传入，新增为空字符串）；产品 ID"
+        },
+        "spu": {
+          "type": "string",
+          "required": false,
+          "note": "产品 SPU"
+        },
+        "title": {
+          "type": "Object",
+          "required": false,
+          "note": "Tag 标题；产品标题（多语言格式）"
+        },
+        "sub_title": {
+          "type": "Object",
+          "required": false,
+          "note": "产品副标题（多语言格式）"
+        },
+        "body_html": {
+          "type": "Object",
+          "required": false,
+          "note": "产品描述 HTML（多语言格式）"
+        },
+        "handle": {
+          "type": "string",
+          "required": false,
+          "note": "商品 URL handle。不填写则用 title 自动生成"
+        },
+        "status": {
+          "type": "int",
+          "required": false,
+          "note": "产品状态。`1` 上架，`2` 下架。默认上架"
+        },
+        "type": {
+          "type": "int",
+          "required": false,
+          "note": "产品规格类型。`1` 单规格，`2` 多规格"
+        },
+        "vendor": {
+          "type": "string",
+          "required": false,
+          "note": "产品厂家/品牌名称"
+        },
+        "virtual_sales_count": {
+          "type": "int",
+          "required": false,
+          "note": "产品虚拟销量"
+        },
+        "is_tax": {
+          "type": "int",
+          "required": false,
+          "note": "是否收税。`1` 收税，`2` 不收税"
+        },
+        "variant_need_image": {
+          "type": "int",
+          "required": false,
+          "note": "规格是否需要图片。`1` 需要，`2` 不需要。该值由系统根据变体是否都有 image 自动计算（所有变体都有 image 时为 `1`，否则为 `2`），提交值会被覆盖"
+        },
+        "variant_show_image": {
+          "type": "int",
+          "required": false,
+          "note": "前台商城规格显示方式。`1` 显示文字，`2` 显示图片，`3` 使用插件默认配置"
+        },
+        "variant_need_note": {
+          "type": "int",
+          "required": false,
+          "note": "变体是否需要备注。`1` 需要，`2` 不需要"
+        },
+        "inventory_police": {
+          "type": "int",
+          "required": false,
+          "note": "是否跟踪库存。`1` 跟踪，`2` 不跟踪。默认 `1"
+        },
+        "inventory_police_type": {
+          "type": "int",
+          "required": false,
+          "note": "库存策略。`1` 库存为0允许购买，`2` 库存为0不允许购买，`3` 库存为0自动下架。默认 `1"
+        },
+        "meta_is_edit": {
+          "type": "int",
+          "required": false,
+          "note": "SEO 信息是否独立编辑。`1` 非独立编辑，`2` 独立编辑"
+        },
+        "meta_title": {
+          "type": "Object",
+          "required": false,
+          "note": "SEO 标题（多语言格式）"
+        },
+        "meta_keywords": {
+          "type": "Object",
+          "required": false,
+          "note": "SEO 关键字（多语言格式）"
+        },
+        "meta_description": {
+          "type": "Object",
+          "required": false,
+          "note": "SEO 描述（多语言格式）"
+        },
+        "feed_title": {
+          "type": "string",
+          "required": false,
+          "note": "Feed 自定义 title"
+        },
+        "feed_description": {
+          "type": "string",
+          "required": false,
+          "note": "Feed 自定义 description"
+        },
+        "translate_type": {
+          "type": "int",
+          "required": false,
+          "note": "翻译类型。`1` 强制翻译，`2` 只翻译多语言为空的部分，`3` 不翻译"
+        },
+        "source_type": {
+          "type": "int",
+          "required": false,
+          "note": "source 类型。`1` 代表 1688"
+        },
+        "template_type": {
+          "type": "string",
+          "required": false,
+          "note": "模版装修的 template key"
+        },
+        "google_product_category": {
+          "type": "int",
+          "required": false,
+          "note": "Google 商品分类 ID"
+        },
+        "google_product_type_id": {
+          "type": "string",
+          "required": false,
+          "note": "Google 产品类型"
+        },
+        "description_json": {
+          "type": "Object",
+          "required": false,
+          "note": "JSON 描述内容（模板装修数据）"
+        },
+        "description_json_status": {
+          "type": "int",
+          "required": false,
+          "note": "描述是否使用 JSON 字段。`1` 开启，`2` 关闭"
+        },
+        "params_json": {
+          "type": "Array",
+          "required": false,
+          "note": "参数 JSON 内容"
+        },
+        "params_json_status": {
+          "type": "int",
+          "required": false,
+          "note": "参数是否使用 JSON。`1` 开启，`2` 关闭"
+        },
+        "short_description_json": {
+          "type": "Array",
+          "required": false,
+          "note": "简短描述（JSON 格式数组，支持多语言）。每项含 `text`（默认文本）和 `lang_params`（多语言翻译对象）"
+        },
+        "attr_id": {
+          "type": "int",
+          "required": false,
+          "note": "属性 ID"
+        },
+        "item_ids": {
+          "type": "Array[int]",
+          "required": false,
+          "note": "属性值 ID 数组"
+        },
+        "src": {
+          "type": "string",
+          "required": false,
+          "note": "视频 URL 路径；产品图片路径"
+        },
+        "alt": {
+          "type": "string",
+          "required": false,
+          "note": "图片 alt 文字；视频 alt 文本；图片 alt 文本"
+        },
+        "position": {
+          "type": "int",
+          "required": false,
+          "note": "图片位置排序；规格排序，值只能为 `1`、`2`、`3` 中的一个，且每个 option 的 position 不可重复；图片排序位置，从 `1` 开始依次递增。**标识为 1 的将作为主图**"
+        },
+        "product_id": {
+          "type": "int",
+          "required": false,
+          "note": "产品 ID"
+        },
+        "width": {
+          "type": "int",
+          "required": false,
+          "note": "图片宽度（像素）"
+        },
+        "height": {
+          "type": "int",
+          "required": false,
+          "note": "图片高度（像素）"
+        },
+        "ratio": {
+          "type": "number",
+          "required": false,
+          "note": "宽高比"
+        },
+        "key": {
+          "type": "number",
+          "required": false,
+          "note": "前端唯一标识 key"
+        },
+        "name": {
+          "type": "Object",
+          "required": false,
+          "note": "规格名称（多语言格式）"
+        },
+        "items": {
+          "type": "Array",
+          "required": false,
+          "note": "规格子项数组，每个子项为多语言格式 `{\"default\": \"...\", \"languages\": {...}}"
+        },
+        "price": {
+          "type": "number",
+          "required": false,
+          "note": "售卖价格"
+        },
+        "qty": {
+          "type": "int",
+          "required": false,
+          "note": "变体库存，默认 `0`；变体库存，默认 `0"
+        },
+        "weight": {
+          "type": "number",
+          "required": false,
+          "note": "变体重量。不传则默认 `0`；变体重量。不传则默认 `0"
+        },
+        "weight_unit": {
+          "type": "string",
+          "required": false,
+          "note": "重量单位。可选值：`g`（克）、`kg`（千克）、`lb`（磅）、`oz`（盎司）。不传则默认 `g"
+        },
+        "option1": {
+          "type": "Object",
+          "required": false,
+          "note": "规格值 1（多语言格式）。其 `default` 值必须存在于 `options` 中 `position=1` 所在行的 `items` 数组中"
+        },
+        "option2": {
+          "type": "Object",
+          "required": false,
+          "note": "规格值 2（多语言格式）。其 `default` 值必须存在于 `options` 中 `position=2` 所在行的 `items` 数组中"
+        },
+        "option3": {
+          "type": "Object",
+          "required": false,
+          "note": "规格值 3（多语言格式）。其 `default` 值必须存在于 `options` 中 `position=3` 所在行的 `items` 数组中"
+        },
+        "cost_price": {
+          "type": "number",
+          "required": false,
+          "note": "成本价格"
+        },
+        "compare_at_price": {
+          "type": "number",
+          "required": false,
+          "note": "划线价格"
+        },
+        "wholesale_price": {
+          "type": "Array",
+          "required": false,
+          "note": "批发价格。每项含 `qty`（批发个数，int）和 `price`（批发价格，number）"
+        },
+        "sku": {
+          "type": "string",
+          "required": false,
+          "note": "产品 SKU。根据店铺配置决定必填唯一、选填唯一或选填非唯一"
+        },
+        "barcode": {
+          "type": "string",
+          "required": false,
+          "note": "条形码"
+        },
+        "image": {
+          "type": "string",
+          "required": false,
+          "note": "变体图片路径。**注意**：此图片必须存在于 `images` 数组中，否则无法保存"
+        },
+        "gram": {
+          "type": "number",
+          "required": false,
+          "note": "重量（克）"
+        },
+        "note": {
+          "type": "string",
+          "required": false,
+          "note": "变体备注"
+        },
+        "buy_min_count": {
+          "type": "int",
+          "required": false,
+          "note": "最小起购数量"
+        },
+        "customervip": {
+          "type": "Array",
+          "required": false,
+          "note": "VIP 会员价格。每项含 `customervip_id`（VIP等级ID，int）和 `price`（VIP价格，number）"
+        },
+        "image_id": {
+          "type": "int",
+          "required": false,
+          "note": "变体图片 ID（关联 images 表中的记录）"
+        },
+        "size_lens": {
+          "type": "int",
+          "required": false,
+          "note": "镜片尺寸"
+        },
+        "size_inside": {
+          "type": "int",
+          "required": false,
+          "note": "内框尺寸"
+        },
+        "size_length": {
+          "type": "int",
+          "required": false,
+          "note": "镜腿长度"
+        },
+        "button_type": {
+          "type": "int",
+          "required": false,
+          "note": "按钮类型"
+        },
+        "distance_min": {
+          "type": "number",
+          "required": false,
+          "note": "最小距离"
+        },
+        "distance_max": {
+          "type": "number",
+          "required": false,
+          "note": "最大距离"
+        },
+        "sex": {
+          "type": "Object",
+          "required": false,
+          "note": "适用性别。含 `value`（默认值）和 `language`（多语言对象，如 `{\"cn\": \"性别\"}`）"
+        },
+        "lens_type": {
+          "type": "Object",
+          "required": false,
+          "note": "镜片类型。含 `value`（默认值）和 `language`（多语言对象）"
+        },
+        "material": {
+          "type": "Object",
+          "required": false,
+          "note": "材质。含 `value`（默认值）和 `language`（多语言对象）"
+        }
+      },
+      "body_root": {
+        "product": {
+          "type": "object",
+          "required": true
+        },
+        "images": {
+          "type": "array",
+          "required": false,
+          "note": "选填。无图商品省略该字段；禁止传空数组 []（会导致服务端 PHP 异常）。有图时先上传图片获取 path。"
+        },
+        "variants": {
+          "type": "array",
+          "required": true
+        },
+        "options": {
+          "type": "array",
+          "required": false,
+          "note": "多规格必填"
+        },
+        "collection_ids": {
+          "type": "int[]",
+          "required": false
+        },
+        "tags": {
+          "type": "array",
+          "required": false
+        },
+        "videos": {
+          "type": "array",
+          "required": false
+        },
+        "productattr_info": {
+          "type": "array",
+          "required": false
+        },
+        "glasses": {
+          "type": "object",
+          "required": false
+        },
+        "addition_group_id": {
+          "type": "string/int",
+          "required": false
+        },
+        "variantremark_id": {
+          "type": "string/int",
+          "required": false
+        },
+        "groupbuy_id": {
+          "type": "string/int",
+          "required": false
+        },
+        "label_ids": {
+          "type": "array",
+          "required": false
+        },
+        "merge_images": {
+          "type": "array",
+          "required": false
+        },
+        "payafteruse": {
+          "type": "int",
+          "required": false,
+          "note": "先用后付：1先用后付商品，2普通商品；attr_id/item_ids属于productattr_info数组项，不是顶层字段"
+        }
+      },
+      "product_fields": {
+        "title": {
+          "type": "string",
+          "required": true,
+          "note": "标题"
+        },
+        "body_html": {
+          "type": "string",
+          "required": true,
+          "note": "描述HTML"
+        },
+        "type": {
+          "type": "int",
+          "required": true,
+          "note": "1单规格/2多规格"
+        },
+        "spu": {
+          "type": "string",
+          "required": false
+        },
+        "sub_title": {
+          "type": "string",
+          "required": false
+        },
+        "status": {
+          "type": "int",
+          "required": false,
+          "note": "1上架/2下架，默认1"
+        },
+        "vendor": {
+          "type": "string",
+          "required": false
+        },
+        "handle": {
+          "type": "string",
+          "required": false
+        },
+        "meta_title": {
+          "type": "string",
+          "required": false
+        },
+        "meta_keywords": {
+          "type": "string",
+          "required": false
+        },
+        "meta_description": {
+          "type": "string",
+          "required": false
+        },
+        "virtual_sales_count": {
+          "type": "int",
+          "required": false
+        },
+        "is_tax": {
+          "type": "int",
+          "required": false,
+          "note": "1收税/2不收税"
+        },
+        "payafteruse": {
+          "type": "int",
+          "required": false,
+          "note": "1先用后付/2普通"
+        },
+        "variant_need_image": {
+          "type": "int",
+          "required": true,
+          "note": "1需要(此时每个variant.image必填)/2不需要。多语言版本服务端要求显式传入"
+        },
+        "variant_show_image": {
+          "type": "int",
+          "required": false,
+          "note": "1文字/2图片/3插件默认"
+        },
+        "variant_need_note": {
+          "type": "int",
+          "required": false
+        },
+        "inventory_police": {
+          "type": "int",
+          "required": true,
+          "note": "1跟踪/2不跟踪。服务端必填"
+        },
+        "inventory_police_type": {
+          "type": "int",
+          "required": true,
+          "note": "1为0可买/2不可买/3自动下架。服务端必填"
+        },
+        "template_type": {
+          "type": "string",
+          "required": false,
+          "note": "模板layout key"
+        },
+        "google_product_category": {
+          "type": "int",
+          "required": false
+        },
+        "short_description_json": {
+          "type": "array",
+          "required": false
+        },
+        "translate_type": {
+          "type": "int",
+          "required": false,
+          "note": "1强制翻译/2只翻译空部分/3不翻译"
+        },
+        "meta_is_edit": {
+          "type": "string",
+          "required": false
+        },
+        "feed_title": {
+          "type": "string",
+          "required": false
+        },
+        "feed_description": {
+          "type": "string",
+          "required": false
+        },
+        "source_type": {
+          "type": "string",
+          "required": false
+        },
+        "google_product_type_id": {
+          "type": "string",
+          "required": false
+        },
+        "description_json": {
+          "type": "string",
+          "required": false
+        },
+        "description_json_status": {
+          "type": "string",
+          "required": false
+        },
+        "params_json": {
+          "type": "string",
+          "required": false
+        },
+        "params_json_status": {
+          "type": "string",
+          "required": false
+        }
+      },
+      "images_fields": {
+        "src": {
+          "type": "string",
+          "required": true,
+          "note": "图片路径(需先上传)"
+        },
+        "position": {
+          "type": "int",
+          "required": true,
+          "note": "排序，1为主图"
+        },
+        "alt": {
+          "type": "string",
+          "required": false
+        },
+        "width": {
+          "type": "int",
+          "required": false
+        },
+        "height": {
+          "type": "int",
+          "required": false
+        }
+      },
+      "variants_fields": {
+        "price": {
+          "type": "float",
+          "required": true
+        },
+        "qty": {
+          "type": "int",
+          "required": true
+        },
+        "weight": {
+          "type": "string",
+          "required": true
+        },
+        "weight_unit": {
+          "type": "string",
+          "required": true,
+          "note": "g/kg/lb/oz"
+        },
+        "option1": {
+          "type": "string",
+          "required": false,
+          "note": "须在options[0].items中"
+        },
+        "option2": {
+          "type": "string",
+          "required": false
+        },
+        "option3": {
+          "type": "string",
+          "required": false
+        },
+        "compare_at_price": {
+          "type": "float",
+          "required": false
+        },
+        "cost_price": {
+          "type": "float",
+          "required": false
+        },
+        "sku": {
+          "type": "string",
+          "required": false
+        },
+        "barcode": {
+          "type": "string",
+          "required": false
+        },
+        "image": {
+          "type": "string",
+          "required": false,
+          "note": "引用的图片src必须在images[].src列表中存在，否则该变体图片无法导入。当product.variant_need_image=1时变为必填"
+        },
+        "wholesale_price": {
+          "type": "array",
+          "required": false,
+          "note": "阶梯批发价，格式: [{\"qty\":2,\"price\":\"45.88\"},{\"qty\":5,\"price\":\"41.88\"}]。qty为起购数量(int)，price为该数量及以上的单价(string)。按qty升序排列。",
+          "example": [
+            {
+              "qty": 2,
+              "price": "45.88"
+            },
+            {
+              "qty": 5,
+              "price": "41.88"
+            }
+          ]
+        },
+        "customervip": {
+          "type": "array",
+          "required": false
+        },
+        "note": {
+          "type": "string",
+          "required": false
+        },
+        "buy_min_count": {
+          "type": "int",
+          "required": false
+        }
+      },
+      "options_fields": {
+        "name": {
+          "type": "string",
+          "required": true,
+          "note": "规格名"
+        },
+        "position": {
+          "type": "int",
+          "required": true,
+          "note": "1/2/3不可重复"
+        },
+        "items": {
+          "type": "string[]",
+          "required": true,
+          "note": "规格子项"
+        }
+      }
+    },
+    {
+      "id": "update_columns",
+      "label": "字段更新（普通）",
+      "method": "POST",
+      "path": "/api/skill/product/update-columns",
+      "params": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "产品 ID"
+        },
+        "title": {
+          "type": "string",
+          "required": false,
+          "note": "商品标题"
+        },
+        "sub_title": {
+          "type": "string",
+          "required": false,
+          "note": "商品副标题"
+        },
+        "spu": {
+          "type": "string",
+          "required": false,
+          "note": "产品 SPU"
+        },
+        "body_html": {
+          "type": "string",
+          "required": false,
+          "note": "商品描述（HTML）"
+        },
+        "meta_title": {
+          "type": "string",
+          "required": false,
+          "note": "SEO 标题（meta title）"
+        },
+        "meta_keywords": {
+          "type": "string",
+          "required": false,
+          "note": "SEO 关键字（meta keywords）"
+        },
+        "meta_description": {
+          "type": "string",
+          "required": false,
+          "note": "SEO 描述（meta description）"
+        },
+        "status": {
+          "type": "int",
+          "required": false,
+          "note": "商品状态。`1` 激活（上架），`2` 关闭（下架）"
+        },
+        "virtual_sales_count": {
+          "type": "int",
+          "required": false,
+          "note": "虚拟销量"
+        },
+        "vendor": {
+          "type": "string",
+          "required": false,
+          "note": "产品厂家/品牌名称"
+        }
+      },
+      "note": "只更新传入字段，未传保持原值。空字符串\"\"或null视为不更新。",
+      "returns": "[object Object]；返回字段: code, message, data",
+      "params_query": {}
+    },
+    {
+      "id": "update_columns_lang",
+      "label": "字段更新（多语言）",
+      "method": "POST",
+      "path": "/api/skill/product/update-language-columns",
+      "note": "id必填。多语言字段使用{\"default\":\"...\",\"languages\":{\"cn\":\"...\"}}格式。多语言字段: title/sub_title/body_html/meta_title/meta_keywords/meta_description。普通字段(spu/status/vendor等)可混合传入。",
+      "returns": "[object Object]；返回字段: code, message, data",
+      "params": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "产品 ID"
+        },
+        "title": {
+          "type": "Object",
+          "required": false,
+          "note": "商品标题（多语言格式）"
+        },
+        "sub_title": {
+          "type": "Object",
+          "required": false,
+          "note": "商品副标题（多语言格式）"
+        },
+        "body_html": {
+          "type": "Object",
+          "required": false,
+          "note": "商品描述 HTML（多语言格式）"
+        },
+        "meta_title": {
+          "type": "Object",
+          "required": false,
+          "note": "SEO 标题（多语言格式）"
+        },
+        "meta_keywords": {
+          "type": "Object",
+          "required": false,
+          "note": "SEO 关键字（多语言格式）"
+        },
+        "meta_description": {
+          "type": "Object",
+          "required": false,
+          "note": "SEO 描述（多语言格式）"
+        },
+        "spu": {
+          "type": "string",
+          "required": false,
+          "note": "产品 SPU"
+        },
+        "status": {
+          "type": "int",
+          "required": false,
+          "note": "商品状态。`1` 激活（上架），`2` 关闭（下架）"
+        },
+        "virtual_sales_count": {
+          "type": "int",
+          "required": false,
+          "note": "虚拟销量"
+        },
+        "vendor": {
+          "type": "string",
+          "required": false,
+          "note": "产品厂家/品牌名称"
+        }
+      }
+    },
+    {
+      "id": "update_status",
+      "label": "批量上下架",
+      "method": "POST",
+      "path": "/api/skill/product/update-status",
+      "params": {
+        "ids": {
+          "type": "Array[int]",
+          "required": true,
+          "note": "产品 ID 数组，支持批量操作"
+        },
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "商品状态。`1` 上架，`2` 下架"
+        }
+      },
+      "params_query": {},
+      "returns": "返回字段: code, message"
+    },
+    {
+      "id": "update_stock",
+      "label": "更新库存",
+      "method": "POST",
+      "path": "/api/skill/product/update-stock-qty",
+      "params": {
+        "product_id": {
+          "type": "int",
+          "required": true,
+          "note": "产品 ID"
+        },
+        "variant_stocks": {
+          "type": "array",
+          "required": true,
+          "note": "各规格的库存数据数组；[{variant_id?,sku?,qty}]。variant_id和sku至少一个存在值。qty为覆盖值非增量。"
+        },
+        "variant_id": {
+          "type": "int",
+          "required": false,
+          "note": "变体 ID。与 `sku` 至少有一个存在值，不可两者都为空；使用 `sku` 定位时传空字符串 `\"\""
+        },
+        "sku": {
+          "type": "string",
+          "required": false,
+          "note": "变体 SKU。与 `variant_id` 至少有一个存在值，不可两者都为空"
+        },
+        "qty": {
+          "type": "int",
+          "required": false,
+          "note": "变体库存数量。注意：该值为**直接覆盖**，非增量累加。更新后变体的库存将直接设置为该值"
+        }
+      },
+      "warning": "库存为覆盖非增量，注意保留其他变体的库存值",
+      "returns": "返回字段: code, message"
+    },
+    {
+      "id": "delete",
+      "label": "删除商品",
+      "method": "POST",
+      "path": "/api/skill/product/delete",
+      "params": {
+        "ids": {
+          "type": "Array[int]",
+          "required": true,
+          "note": "产品 ID 数组，支持批量删除"
+        }
+      },
+      "danger": true,
+      "need_permit": true,
+      "params_query": {},
+      "returns": "返回字段: code, message"
+    },
+    {
+      "id": "google_categorys",
+      "label": "Google商品分类",
+      "method": "GET",
+      "path": "/api/skill/product/get-google-product-categorys",
+      "note": "无参数。返回全量 Google Product Category 列表（数万条，输出巨大）。⚠️ 调用后必须立即用脚本按关键词过滤出匹配项，禁止把全量输出带入对话上下文。",
+      "returns": "[object Object]；返回字段: code, message",
+      "params_query": {},
+      "params": {}
+    },
+    {
+      "id": "get_product_translate_data",
+      "label": "获取商品翻译数据",
+      "method": "POST",
+      "path": "/api/skill/product/get-product-translate-data",
+      "params": {
+        "product_id": {
+          "type": "int",
+          "required": true,
+          "note": "商品 ID"
+        },
+        "force": {
+          "type": "boolean",
+          "required": false,
+          "note": "是否强制翻译。`true` 强制翻译（即使已翻译过也会返回数据），`false` 非强制（已翻译过的语言不再返回）"
+        },
+        "translate_lang_codes": {
+          "type": "Array[string]",
+          "required": false,
+          "note": "需要翻译的目标语言代码数组。不填写则获取后台多语言插件已开启的所有语种对应的商品数据；填写后仅返回指定语种的数据，起限定作用"
+        }
+      },
+      "note": "获取商品多语言待翻译数据，按语言分组返回 common_attrs/options/option_items。需启用多语言插件。与 save_product_translate_data 组合使用：先 get 后 save。",
+      "returns": "[object Object]；返回字段: code, message, feed_title, feed_description, title, sub_title, body_html, meta_title, meta_keywords, meta_description",
+      "params_query": {}
+    },
+    {
+      "id": "save_product_translate_data",
+      "label": "保存商品翻译数据",
+      "method": "POST",
+      "path": "/api/skill/product/save-product-translate-data",
+      "params": {
+        "product_id": {
+          "type": "int",
+          "required": true,
+          "note": "商品 ID"
+        },
+        "common_attrs": {
+          "type": "Object",
+          "required": false,
+          "note": "商品基本属性的多语言翻译数据，按语言代码分组"
+        },
+        "options": {
+          "type": "Object",
+          "required": false,
+          "note": "商品规格名称的多语言翻译数据，按语言代码分组"
+        },
+        "option_items": {
+          "type": "Object",
+          "required": false,
+          "note": "商品规格子项的多语言翻译数据，按语言代码分组"
+        },
+        "feed_title": {
+          "type": "string",
+          "required": false,
+          "note": "Feed 自定义 title"
+        },
+        "feed_description": {
+          "type": "string",
+          "required": false,
+          "note": "Feed 自定义 description"
+        },
+        "title": {
+          "type": "string",
+          "required": false,
+          "note": "商品标题"
+        },
+        "sub_title": {
+          "type": "string",
+          "required": false,
+          "note": "商品副标题"
+        },
+        "body_html": {
+          "type": "string",
+          "required": false,
+          "note": "商品描述（HTML）"
+        },
+        "meta_title": {
+          "type": "string",
+          "required": false,
+          "note": "SEO 标题"
+        },
+        "meta_keywords": {
+          "type": "string",
+          "required": false,
+          "note": "SEO 关键字"
+        },
+        "meta_description": {
+          "type": "string",
+          "required": false,
+          "note": "SEO 描述"
+        }
+      },
+      "note": "保存商品多语言翻译数据。common_attrs/options/option_items 至少传一个，数据按语言代码分组。需启用多语言插件。",
+      "danger": true,
+      "returns": "[object Object]；返回字段: code, message, data",
+      "params_query": {}
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "module": "customervip",
+  "label": "会员等级",
+  "apis": [
+    {
+      "id": "delete",
+      "label": "会员等级-删除",
+      "method": "POST",
+      "path": "/api/skill/addons-customervip/delete",
+      "note": "批量删除会员等级，通过 `ids` 数组指定要删除的会员等级 ID 列表。",
+      "returns": "code, data, message",
+      "params": {
+        "ids": {
+          "type": "Array",
+          "required": true,
+          "note": "会员等级 ID 数组，如 `[7]`、`[7, 8]`"
+        }
+      }
+    },
+    {
+      "id": "enable-all-list",
+      "label": "会员等级-全部激活列表",
+      "method": "GET",
+      "path": "/api/skill/addons-customervip/enable-list",
+      "note": "获取全部开启（激活）的会员等级列表，用于前台展示或下拉条选择。",
+      "returns": "code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "info",
+      "label": "会员等级-详细",
+      "method": "GET",
+      "path": "/api/skill/addons-customervip/info",
+      "note": "根据会员等级 ID 获取单个会员等级的完整详情。",
+      "returns": "code, data, message",
+      "params_query": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "会员等级 ID"
+        }
+      }
+    },
+    {
+      "id": "list",
+      "label": "会员等级-列表",
+      "method": "GET",
+      "path": "/api/skill/addons-customervip/list",
+      "note": "分页获取会员等级列表。",
+      "returns": "code, data, message",
+      "params_query": {
+        "pageNum": {
+          "type": "int",
+          "required": false,
+          "note": "页码，从 1 开始，缺省为 1"
+        },
+        "pageSize": {
+          "type": "int",
+          "required": false,
+          "note": "每页数量，缺省为 20"
+        }
+      }
+    },
+    {
+      "id": "save",
+      "label": "会员等级-保存",
+      "method": "POST",
+      "path": "/api/skill/addons-customervip/save",
+      "note": "新增或更新会员等级。携带 `id` 为更新已有会员等级，不带 `id` 为新增会员等级。",
+      "returns": "code, data, message",
+      "params": {
+        "id": {
+          "type": "int",
+          "required": false,
+          "note": "会员等级 ID，**更新时必传**，新增时无需传递"
+        },
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "状态：1开启，2关闭"
+        },
+        "title": {
+          "type": "string",
+          "required": true,
+          "note": "会员等级名称"
+        },
+        "level": {
+          "type": "int",
+          "required": true,
+          "note": "会员等级（数值，如 5）"
+        },
+        "rate": {
+          "type": "int",
+          "required": true,
+          "note": "折扣比率。会员等级对应的折扣，填写 80，相当于打八折。如果您想对某个商品单独配置折扣比率，您可以在商品编辑页面单独配置会员等级价格"
+        }
+      }
+    }
+  ]
+}

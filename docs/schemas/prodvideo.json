@@ -1,0 +1,67 @@
+{
+  "module": "prodvideo",
+  "label": "商品视频",
+  "apis": [
+    {
+      "id": "get",
+      "label": "商品视频-获取配置",
+      "method": "GET",
+      "path": "/api/skill/addons-prodvideo/get",
+      "params": {},
+      "note": "获取配置(status/play_type/size/position)。先get再set。",
+      "returns": "{ status, play_type, size, position }；返回字段: code, message",
+      "params_query": {}
+    },
+    {
+      "id": "set",
+      "label": "商品视频-保存配置",
+      "method": "POST",
+      "path": "/api/skill/addons-prodvideo/set",
+      "params": {
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "插件：商品视频，开启状态，`1` 开启，`2` 关闭。关闭时商城商品详情页不展示视频；1=开启 2=关闭"
+        },
+        "play_type": {
+          "type": "int",
+          "required": true,
+          "note": "播放类型：`1` 点击播放，`2` 鼠标移入播放，`3` 代表自动播放。播放类型，指的是商品上传视频后，在前台商城商品详情页，商品的视频播放的方式类型；1=点击播放 2=鼠标移入 3=自动播放"
+        },
+        "size": {
+          "type": "string",
+          "required": true,
+          "note": "图标大小，通过 [商品视频-图标大小-下拉条](docs/prodvideo/image-icon-size.md) 进行选择 size；图标大小，来自sizes接口(如middle)"
+        },
+        "position": {
+          "type": "string",
+          "required": true,
+          "note": "图标所在的位置，通过 [商品视频-图标位置-下拉条](docs/prodvideo/image-icon-position.md) 进行选择位置；图标位置，来自positions接口(如middle_middle)"
+        }
+      },
+      "note": "保存配置。按字段更新，未提交字段保持原值（实测确认）。size/position取值分别来自sizes/positions接口，勿自行编造。",
+      "returns": "[object Object]；返回字段: code, message, data",
+      "params_query": {}
+    },
+    {
+      "id": "image-icon-position",
+      "label": "商品视频-图标位置下拉",
+      "method": "GET",
+      "path": "/api/skill/addons-prodvideo/positions",
+      "params": {},
+      "note": "9种九宫格位置可选列表。set的position取值来源。",
+      "returns": "[{text, code}]（9种：top_left~bottom_right，code用于set的position）；返回字段: code, message, data, text, code",
+      "params_query": {}
+    },
+    {
+      "id": "image-icon-size",
+      "label": "商品视频-图标大小下拉",
+      "method": "GET",
+      "path": "/api/skill/addons-prodvideo/sizes",
+      "params": {},
+      "note": "图标大小可选列表(小/中/大)。set的size取值来源。",
+      "returns": "[{text, code}]（small/middle/large，code用于set的size）；返回字段: code, message, data, text, code",
+      "params_query": {}
+    }
+  ]
+}

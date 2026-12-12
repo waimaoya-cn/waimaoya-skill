@@ -1,0 +1,269 @@
+{
+  "module": "colorcard",
+  "label": "商品属性色卡",
+  "apis": [
+    {
+      "id": "get",
+      "label": "商品属性色卡-获取配置",
+      "method": "GET",
+      "path": "/api/skill/addons-colorcard/get",
+      "params": {},
+      "note": "获取配置(status/show_type色卡尺寸)。先get再set。",
+      "returns": "{ status, show_type }；返回字段: code, message",
+      "params_query": {}
+    },
+    {
+      "id": "set",
+      "label": "商品属性色卡-保存配置",
+      "method": "POST",
+      "path": "/api/skill/addons-colorcard/set",
+      "params": {
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "插件开启状态：`1` 开启，`2` 关闭；1=开启 2=关闭"
+        },
+        "show_type": {
+          "type": "int",
+          "required": true,
+          "note": "色卡尺寸：`1` 小，`2` 中，`3` 大；1=小 2=中 3=大"
+        }
+      },
+      "note": "保存插件配置。按字段更新，未提交字段保持原值（实测确认）。",
+      "returns": "[object Object]；返回字段: code, message, data",
+      "params_query": {}
+    },
+    {
+      "id": "list",
+      "label": "商品属性色卡-列表",
+      "method": "GET",
+      "path": "/api/skill/addons-colorcard/list",
+      "params": {},
+      "note": "分页列表。",
+      "returns": "{ list:[], total, pageSize, totalPage }；返回字段: code, message, color, image, link_url, link_text, link_open_type",
+      "params_query": {
+        "pageNum": {
+          "type": "int",
+          "required": false,
+          "note": "页码，从 `1` 开始，默认 `1`；页码，从 `1` 开始，默认 `1"
+        },
+        "pageSize": {
+          "type": "int",
+          "required": false,
+          "note": "每页条数，默认 20"
+        },
+        "url_type": {
+          "type": "int",
+          "required": true,
+          "note": "链接类型 code。取值详见下表"
+        },
+        "url_value": {
+          "type": "string",
+          "required": true,
+          "note": "链接值"
+        },
+        "object_id": {
+          "type": "int",
+          "required": false,
+          "note": "链接类型对应的实体 ID（如商品 ID、页面 ID 等）"
+        },
+        "object_title": {
+          "type": "string",
+          "required": false,
+          "note": "对应实体的标题"
+        }
+      }
+    },
+    {
+      "id": "info",
+      "label": "商品属性色卡-详情",
+      "method": "GET",
+      "path": "/api/skill/addons-colorcard/info",
+      "params": {},
+      "note": "色卡详情(含items)。更新前先info。",
+      "returns": "色卡对象(直接返回，含attr_name/items)；返回字段: code, message, color, image, link_url, link_text, link_open_type",
+      "params_query": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "色卡 ID，从 [商品属性色卡-列表](docs/colorcard/list.md) 获取"
+        },
+        "url_type": {
+          "type": "int",
+          "required": true,
+          "note": "链接类型 code。取值详见下表"
+        },
+        "url_value": {
+          "type": "string",
+          "required": true,
+          "note": "链接值"
+        },
+        "object_id": {
+          "type": "int",
+          "required": false,
+          "note": "链接类型对应的实体 ID（如商品 ID、页面 ID 等）"
+        },
+        "object_title": {
+          "type": "string",
+          "required": false,
+          "note": "对应实体的标题"
+        }
+      }
+    },
+    {
+      "id": "create",
+      "label": "商品属性色卡-创建",
+      "method": "POST",
+      "path": "/api/skill/addons-colorcard/create",
+      "params": {
+        "attr_name": {
+          "type": "Array[string]",
+          "required": true,
+          "note": "属性名称数组，用来匹配规格属性的名称，譬如：my color、colors、color，可以将多个规格属性对应当前色卡属性；匹配规格属性名(可多个，如my color/color)"
+        },
+        "items": {
+          "type": "object",
+          "required": true,
+          "note": "各个规格属性值对应的色卡，对象格式，每一个子项就是一个规格属性值对应的色卡，对象的 key 就是用来对应商品规格属性值；key=规格属性值(如\"Dark Green\")，value={color?,image?,link_url?,link_text?,link_open_type?}"
+        },
+        "color": {
+          "type": "string",
+          "required": false,
+          "note": "色卡颜色（十六进制色值，如 `#1E3630`）。如果设置了图片，浏览器加载图片的过程中，会先显示该颜色，图片加载成功后替换显示图片"
+        },
+        "image": {
+          "type": "string",
+          "required": false,
+          "note": "色卡图片。通过 [图片-上传图片](base-images/upload.md) 上传得到图片 path，或直接填写 http 开头的网络图片地址。如果不是 http 开头，可以通过 [得到网站基础URL](shop-info/site_base_url.md) 返回值 `api_base_url` 拼接得到图片的完整 url；色卡图片。通过 [图片-上传图片](../base-images/upload.md) 上传得到图片 path，或直接填写 http 开头的网络图片地址。如果不是 http 开头，可以通过 [得到网站基础URL](../shop-info/site_base_url.md) 返回值 `api_base_url` 拼接得到图片的完整 url；色卡图片。通过 [图片-上传图片](docs/base-images/upload.md) 上传得到图片 path，或直接填写 http 开头的网络图片地址。如果不是 http 开头，可以通过 [得到网站基础URL](docs/shop-info/site_base_url.md) 返回值 `api_base_url` 拼接得到图片的完整 url"
+        },
+        "link_url": {
+          "type": "Object",
+          "required": false,
+          "note": "链接选择器，详细说明见下方「链接选择器字段说明」"
+        },
+        "link_text": {
+          "type": "Object",
+          "required": false,
+          "note": "属性值说明（支持多语言）。设置后，当用户选择该子项，底部将显示一个文字链接"
+        },
+        "link_open_type": {
+          "type": "int",
+          "required": false,
+          "note": "链接打开类型：`1` 当前页面打开，`2` 浏览器新 tab 打开"
+        },
+        "url_type": {
+          "type": "int",
+          "required": true,
+          "note": "链接类型 code。取值详见下表"
+        },
+        "url_value": {
+          "type": "string",
+          "required": true,
+          "note": "链接值"
+        },
+        "object_id": {
+          "type": "int",
+          "required": false,
+          "note": "链接类型对应的实体 ID（如商品 ID、页面 ID 等）"
+        },
+        "object_title": {
+          "type": "string",
+          "required": false,
+          "note": "对应实体的标题"
+        }
+      },
+      "note": "创建色卡。items的key匹配商品规格属性值；结构见docs/colorcard/create.md。",
+      "returns": "创建的色卡对象(含id)；返回字段: code, message, data",
+      "params_query": {}
+    },
+    {
+      "id": "update",
+      "label": "商品属性色卡-更新",
+      "method": "POST",
+      "path": "/api/skill/addons-colorcard/update",
+      "params": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "色卡 ID，从 [商品属性色卡-列表](docs/colorcard/list.md) 获取（传数字或数字字符串均可）"
+        },
+        "attr_name": {
+          "type": "Array[string]",
+          "required": true,
+          "note": "属性名称数组，用来匹配规格属性的名称，譬如：my color、colors、color，可以将多个规格属性对应当前色卡属性"
+        },
+        "items": {
+          "type": "object",
+          "required": true,
+          "note": "各个规格属性值对应的色卡，对象格式，每一个子项就是一个规格属性值对应的色卡，对象的 key 就是用来对应商品规格属性值"
+        },
+        "color": {
+          "type": "string",
+          "required": false,
+          "note": "色卡颜色（十六进制色值，如 `#1E3630`）。如果设置了图片，浏览器加载图片的过程中，会先显示该颜色，图片加载成功后替换显示图片"
+        },
+        "image": {
+          "type": "string",
+          "required": false,
+          "note": "色卡图片。通过 [图片-上传图片](base-images/upload.md) 上传得到图片 path，或直接填写 http 开头的网络图片地址。如果不是 http 开头，可以通过 [得到网站基础URL](shop-info/site_base_url.md) 返回值 `api_base_url` 拼接得到图片的完整 url；色卡图片。通过 [图片-上传图片](../base-images/upload.md) 上传得到图片 path，或直接填写 http 开头的网络图片地址。如果不是 http 开头，可以通过 [得到网站基础URL](../shop-info/site_base_url.md) 返回值 `api_base_url` 拼接得到图片的完整 url；色卡图片。通过 [图片-上传图片](docs/base-images/upload.md) 上传得到图片 path，或直接填写 http 开头的网络图片地址。如果不是 http 开头，可以通过 [得到网站基础URL](docs/shop-info/site_base_url.md) 返回值 `api_base_url` 拼接得到图片的完整 url"
+        },
+        "link_url": {
+          "type": "Object",
+          "required": false,
+          "note": "链接选择器，详细说明见下方「链接选择器字段说明」"
+        },
+        "link_text": {
+          "type": "Object",
+          "required": false,
+          "note": "属性值说明（支持多语言）。设置后，当用户选择该子项，底部将显示一个文字链接"
+        },
+        "link_open_type": {
+          "type": "int",
+          "required": false,
+          "note": "链接打开类型：`1` 当前页面打开，`2` 浏览器新 tab 打开"
+        },
+        "url_type": {
+          "type": "int",
+          "required": true,
+          "note": "链接类型 code。取值详见下表"
+        },
+        "url_value": {
+          "type": "string",
+          "required": true,
+          "note": "链接值"
+        },
+        "object_id": {
+          "type": "int",
+          "required": false,
+          "note": "链接类型对应的实体 ID（如商品 ID、页面 ID 等）"
+        },
+        "object_title": {
+          "type": "string",
+          "required": false,
+          "note": "对应实体的标题"
+        }
+      },
+      "note": "更新色卡。先info再改。",
+      "returns": "更新后的色卡对象；返回字段: code, message, data",
+      "params_query": {}
+    },
+    {
+      "id": "delete",
+      "label": "商品属性色卡-删除",
+      "method": "POST",
+      "path": "/api/skill/addons-colorcard/delete",
+      "params": {
+        "ids": {
+          "type": "Array[int]",
+          "required": true,
+          "note": "要删除的色卡 ID 数组，从 [商品属性色卡-列表](docs/colorcard/list.md) 获取"
+        }
+      },
+      "note": "批量删除。不可逆。",
+      "returns": "[object Object]；返回字段: code, message, data",
+      "danger": true,
+      "warning": "删除不可恢复",
+      "params_query": {}
+    }
+  ]
+}

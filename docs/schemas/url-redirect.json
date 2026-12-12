@@ -1,0 +1,139 @@
+{
+  "module": "url-redirect",
+  "label": "URL重定向",
+  "apis": [
+    {
+      "id": "list",
+      "label": "重定向列表",
+      "method": "GET",
+      "path": "/api/skill/redirect/list",
+      "params": {},
+      "note": "分页查询。url同时对path和target模糊搜索。type=10为手动添加。",
+      "returns": "[object Object]；返回字段: code, message, id, shop_id, path, target, type, o_id, created_at, updated_at",
+      "params_query": {
+        "type": {
+          "type": "int",
+          "required": false,
+          "note": "重定向类型。`1` = 商品，`2` = 商品专辑，`3` = 自定义页面，`4` = 博客文章，`5` = 博客专辑，`10` = 手动添加"
+        },
+        "url": {
+          "type": "string",
+          "required": false,
+          "note": "对 `path` 和 `target` 字段进行 LIKE 模糊搜索，OR 条件，满足任一即可"
+        },
+        "created_at_begin": {
+          "type": "string",
+          "required": false,
+          "note": "创建时间区间 - 开始时间，格式 `YYYY-MM-DD HH:mm:ss"
+        },
+        "created_at_end": {
+          "type": "string",
+          "required": false,
+          "note": "创建时间区间 - 结束时间，格式 `YYYY-MM-DD HH:mm:ss"
+        },
+        "pageNum": {
+          "type": "int",
+          "required": false,
+          "note": "页码，默认 `1`；页码，默认 `1"
+        },
+        "pageSize": {
+          "type": "int",
+          "required": false,
+          "note": "每页条数，默认 20"
+        }
+      }
+    },
+    {
+      "id": "info",
+      "label": "重定向详情",
+      "method": "GET",
+      "path": "/api/skill/redirect/info",
+      "params": {},
+      "note": "获取指定重定向完整信息。更新前先查此接口。",
+      "returns": "完整重定向记录(含path/target/type/o_id)；返回字段: code, message",
+      "params_query": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "重定向记录 ID"
+        }
+      }
+    },
+    {
+      "id": "types",
+      "label": "重定向类型列表",
+      "method": "GET",
+      "path": "/api/skill/redirect/types",
+      "params": {},
+      "note": "无参数。返回所有重定向类型的多语言文本和code值。用于创建时下拉选择类型。",
+      "returns": "类型列表(含code/text/cn/tw/en/page_type)；返回字段: code, message, data, code, text, cn, tw, en, page_type",
+      "params_query": {}
+    },
+    {
+      "id": "create",
+      "label": "创建重定向",
+      "method": "POST",
+      "path": "/api/skill/redirect/create",
+      "params": {
+        "path": {
+          "type": "string",
+          "required": true,
+          "note": "要重定向的旧路径。当用户访问此路径时将被重定向"
+        },
+        "target": {
+          "type": "string",
+          "required": true,
+          "note": "重定向的目标路径。必须以 `/` 开头（站内路径）；外部 URL（如 `https://example.com`）会被拒绝"
+        }
+      },
+      "note": "手动创建的重定向固定为type=10、o_id=0。系统自动生成的(type 1~5)由修改实体handle时自动产生。",
+      "returns": "[object Object]；返回字段: code, message",
+      "params_query": {}
+    },
+    {
+      "id": "update",
+      "label": "更新重定向",
+      "method": "POST",
+      "path": "/api/skill/redirect/update",
+      "params": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "重定向记录 ID"
+        },
+        "path": {
+          "type": "string",
+          "required": true,
+          "note": "要重定向的旧路径"
+        },
+        "target": {
+          "type": "string",
+          "required": true,
+          "note": "重定向的目标路径。必须以 `/` 开头（站内路径）；外部 URL（如 `https://example.com`）会被拒绝"
+        }
+      },
+      "note": "全量更新。仅可改path和target，type和o_id不可改。建议先info获取当前数据。",
+      "returns": "更新后的完整记录；返回字段: code, message, data, id, shop_id, path, target, type, o_id, created_at, updated_at",
+      "warning": "全量更新",
+      "params_query": {}
+    },
+    {
+      "id": "delete",
+      "label": "删除重定向",
+      "method": "POST",
+      "path": "/api/skill/redirect/delete",
+      "params": {
+        "ids": {
+          "type": "Array[int]",
+          "required": true,
+          "note": "要删除的重定向记录 ID 数组，支持批量删除"
+        }
+      },
+      "note": "支持批量。可删除系统自动生成(type 1~5)的重定向。",
+      "returns": "[object Object]；返回字段: code, message, data",
+      "danger": true,
+      "warning": "不可逆",
+      "params_query": {}
+    }
+  ]
+}

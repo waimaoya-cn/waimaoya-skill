@@ -1,0 +1,2757 @@
+{
+  "name": {
+    "text": "产品画册",
+    "lang_params": {
+      "en": "Lookbook",
+      "tw": "產品畫冊"
+    }
+  },
+  "disabled_on": {
+    "groups": [
+      "header",
+      "footer"
+    ]
+  },
+  "settings": [
+    {
+      "type": "header",
+      "content": {
+        "text": "卡片标题",
+        "lang_params": {
+          "en": "Section header",
+          "tw": "卡片標題"
+        }
+      }
+    },
+    {
+      "type": "language_input",
+      "id": "heading",
+      "label": {
+        "text": "标题",
+        "lang_params": {
+          "en": "Heading",
+          "tw": "標題"
+        }
+      },
+      "default": {
+        "text": "Hand-picked",
+        "lang_params": {}
+      }
+    },
+    {
+      "type": "select",
+      "id": "heading_size",
+      "label": {
+        "text": "标题大小",
+        "lang_params": {
+          "en": "Heading size",
+          "tw": "標題大小"
+        }
+      },
+      "default": "h3",
+      "options": [
+        {
+          "label": {
+            "text": "中等",
+            "lang_params": {
+              "en": "Medium",
+              "tw": "中等"
+            }
+          },
+          "value": "h3"
+        },
+        {
+          "label": {
+            "text": "大",
+            "lang_params": {
+              "en": "Large",
+              "tw": "大"
+            }
+          },
+          "value": "h2"
+        }
+      ]
+    },
+    {
+      "type": "language_input",
+      "id": "subheading",
+      "label": {
+        "text": "副标题",
+        "lang_params": {
+          "en": "Subheading",
+          "tw": "副標題"
+        }
+      }
+    },
+    {
+      "type": "language_input",
+      "id": "description",
+      "input_type": "textarea",
+      "rows": 4,
+      "label": {
+        "text": "描述",
+        "lang_params": {
+          "en": "Description",
+          "tw": "描述"
+        }
+      }
+    },
+    {
+      "type": "select",
+      "id": "header_alignment",
+      "label": {
+        "text": "文本对齐",
+        "lang_params": {
+          "en": "Text alignment",
+          "tw": "文本對齊"
+        }
+      },
+      "default": "center",
+      "options": [
+        {
+          "value": "left",
+          "label": {
+            "text": "左",
+            "lang_params": {
+              "en": "Left",
+              "tw": "左"
+            }
+          }
+        },
+        {
+          "value": "center",
+          "label": {
+            "text": "居中",
+            "lang_params": {
+              "en": "Center",
+              "tw": "居中"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "常规",
+        "lang_params": {
+          "en": "General",
+          "tw": "常規"
+        }
+      }
+    },
+    {
+      "type": "select",
+      "id": "container",
+      "label": {
+        "text": "容器类型",
+        "lang_params": {
+          "en": "Container type",
+          "tw": "容器類型"
+        }
+      },
+      "default": "container-fluid",
+      "options": [
+        {
+          "value": "container-fluid",
+          "label": {
+            "text": "默认",
+            "lang_params": {
+              "en": "Default",
+              "tw": "默認"
+            }
+          }
+        },
+        {
+          "value": "w-full",
+          "label": {
+            "text": "全宽",
+            "lang_params": {
+              "en": "Full width",
+              "tw": "全寬"
+            }
+          }
+        },
+        {
+          "value": "container",
+          "label": {
+            "text": "使用容器盒",
+            "lang_params": {
+              "en": "Use container box",
+              "tw": "使用容器盒"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": {
+        "text": "配色方案",
+        "lang_params": {
+          "en": "Color scheme",
+          "tw": "配色方案"
+        }
+      }
+    },
+    {
+      "type": "select",
+      "id": "image_aspect_ratio",
+      "label": {
+        "text": "图片宽高比",
+        "lang_params": {
+          "en": "Image aspect ratio",
+          "tw": "圖片寬高比"
+        }
+      },
+      "default": "3/4",
+      "options": [
+        {
+          "value": "original",
+          "label": {
+            "text": "适应图片",
+            "lang_params": {
+              "en": "Adapt to image",
+              "tw": "適應圖片"
+            }
+          }
+        },
+        {
+          "value": "1/1",
+          "label": {
+            "text": "1:1",
+            "lang_params": {
+              "en": "1:1",
+              "tw": "1:1"
+            }
+          }
+        },
+        {
+          "value": "3/4",
+          "label": {
+            "text": "3:4",
+            "lang_params": {
+              "en": "3:4",
+              "tw": "3:4"
+            }
+          }
+        },
+        {
+          "value": "4/3",
+          "label": {
+            "text": "4:3",
+            "lang_params": {
+              "en": "4:3",
+              "tw": "4:3"
+            }
+          }
+        },
+        {
+          "value": "16/9",
+          "label": {
+            "text": "16:9",
+            "lang_params": {
+              "en": "16:9",
+              "tw": "16:9"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "移动端设置",
+        "lang_params": {
+          "en": "Mobile settings",
+          "tw": "移動端設置"
+        }
+      }
+    },
+    {
+      "type": "checkbox",
+      "label": {
+        "text": "使用水平滚动条",
+        "lang_params": {
+          "en": "Use horizontal scrollbar",
+          "tw": "使用水平滾動條"
+        }
+      },
+      "id": "use_scroll_mobile",
+      "default": true,
+      "info": {
+        "text": "取消勾选以网格形式显示，适用于'单品'和'选购同款'区块",
+        "lang_params": {
+          "en": "Uncheck to display as grid, work for 'Item' and 'Shop this look' block",
+          "tw": "取消勾選以網格形式顯示，適用於'單品'和'購買此造型'區塊"
+        }
+      }
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "部分内边距",
+        "lang_params": {
+          "en": "Section Padding",
+          "tw": "部分內邊距"
+        }
+      }
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": {
+        "text": "上内边距",
+        "lang_params": {
+          "en": "Padding Top",
+          "tw": "上內邊距"
+        }
+      },
+      "default": 50,
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": {
+        "text": "下内边距",
+        "lang_params": {
+          "en": "Padding Bottom",
+          "tw": "下內邊距"
+        }
+      },
+      "default": 50,
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "unit": "px"
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "动画",
+        "lang_params": {
+          "en": "Animations",
+          "tw": "動畫"
+        }
+      }
+    },
+    {
+      "type": "select",
+      "id": "animations",
+      "label": {
+        "text": "视图中的可见动画",
+        "lang_params": {
+          "en": "Visible in the view animation",
+          "tw": "視圖中的可見動畫"
+        }
+      },
+      "default": "inherit",
+      "options": [
+        {
+          "value": "inherit",
+          "label": {
+            "text": "继承全局设置",
+            "lang_params": {
+              "en": "Inherit global setting",
+              "tw": "繼承全局設置"
+            }
+          }
+        },
+        {
+          "value": "fade-in",
+          "label": {
+            "text": "淡入",
+            "lang_params": {
+              "en": "Fade in",
+              "tw": "淡入"
+            }
+          }
+        },
+        {
+          "value": "fade-in-up",
+          "label": {
+            "text": "向上淡入",
+            "lang_params": {
+              "en": "Fade in up",
+              "tw": "向上淡入"
+            }
+          }
+        },
+        {
+          "value": "fade-in-left",
+          "label": {
+            "text": "向左淡入",
+            "lang_params": {
+              "en": "Fade in left",
+              "tw": "向左淡入"
+            }
+          }
+        },
+        {
+          "value": "fade-in-right",
+          "label": {
+            "text": "向右淡入",
+            "lang_params": {
+              "en": "Fade in right",
+              "tw": "向右淡入"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "checkbox",
+      "id": "enable_bg_zoom_effect",
+      "label": {
+        "text": "启用背景缩放效果。仅适用于画册区块。",
+        "lang_params": {
+          "en": "Enable background zoom effect. Works on Lookbook hero block only.",
+          "tw": "啟用背景縮放效果。僅適用於畫冊區塊。"
+        }
+      },
+      "default": true
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "自定义属性",
+        "lang_params": {
+          "en": "Custom Attributes",
+          "tw": "自訂屬性"
+        }
+      }
+    },
+    {
+      "type": "text",
+      "id": "custom_class",
+      "label": {
+        "text": "自定义classes",
+        "lang_params": {
+          "en": "Custom classes",
+          "tw": "自訂classes"
+        }
+      }
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "自定义css代码",
+        "lang_params": {
+          "en": "Custom css code",
+          "tw": "自訂css程式碼"
+        }
+      }
+    },
+    {
+      "type": "text",
+      "id": "custom_css",
+      "input_type": "textarea",
+      "rows": 4,
+      "label": {
+        "text": "CSS仅限此卡片使用",
+        "lang_params": {
+          "en": "CSS is only used for this card",
+          "tw": "css僅此卡片使用"
+        }
+      },
+      "default": "",
+      "info": {
+        "text": "您可以在这里填写自定义css，譬如： h2 { font-size:20px }。若要将自定义样式添加到您的整个在线商店，请到全局配置里面添加css",
+        "lang_params": {
+          "en": "You can fill in custom CSS here, for example: h2 { font-size:20px }. To add custom styles to your entire online store, please add CSS in the global configuration",
+          "tw": "您可以在這裡填寫自訂css，譬如： h2 { font-size:20px }。若要將自訂樣式新增至您的整個線上商店，請到全域配置裡面新增css"
+        }
+      }
+    }
+  ],
+  "max_blocks": 3,
+  "blocks": [
+    {
+      "type": "item",
+      "name": {
+        "text": "单品",
+        "lang_params": {
+          "en": "Item",
+          "tw": "單品"
+        }
+      },
+      "settings": [
+        {
+          "type": "header",
+          "content": {
+            "text": "常规",
+            "lang_params": {
+              "en": "General",
+              "tw": "常規"
+            }
+          }
+        },
+        {
+          "type": "color_scheme",
+          "id": "color_scheme",
+          "label": {
+            "text": "配色方案",
+            "lang_params": {
+              "en": "Color scheme",
+              "tw": "配色方案"
+            }
+          },
+          "info": {
+            "text": "调整悬停产品卡片的配色方案",
+            "lang_params": {
+              "en": "Adjust color scheme for hovered product cards.",
+              "tw": "調整懸停產品卡片的配色方案"
+            }
+          }
+        },
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": {
+            "text": "图片",
+            "lang_params": {
+              "en": "Image",
+              "tw": "圖片"
+            }
+          },
+          "recommended_image_size": {
+            "width": 350,
+            "height": 240
+          },
+          "info": {
+            "text": "建议使用 350 x 240 像素",
+            "lang_params": {
+              "en": "350 x 240 recommended",
+              "tw": "建議 350 x 240 像素"
+            }
+          }
+        },
+        {
+          "type": "language_input",
+          "id": "button_text",
+          "label": {
+            "text": "标题",
+            "lang_params": {
+              "en": "Title",
+              "tw": "標題"
+            }
+          },
+          "default": {
+            "text": "Shop this collection",
+            "lang_params": {}
+          }
+        },
+        {
+          "type": "url",
+          "id": "button_link",
+          "label": {
+            "text": "标题链接",
+            "lang_params": {
+              "en": "Title link",
+              "tw": "標題鏈接"
+            }
+          }
+        },
+        {
+          "type": "select",
+          "id": "button_style",
+          "label": {
+            "text": "按钮样式",
+            "lang_params": {
+              "en": "Button style",
+              "tw": "按鈕樣式"
+            }
+          },
+          "options": [
+            {
+              "value": "dark",
+              "label": {
+                "text": "深色",
+                "lang_params": {
+                  "en": "Dark",
+                  "tw": "深色"
+                }
+              }
+            },
+            {
+              "value": "light",
+              "label": {
+                "text": "浅色",
+                "lang_params": {
+                  "en": "Light",
+                  "tw": "淺色"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "content": {
+            "text": "产品1",
+            "lang_params": {
+              "en": "Product 1",
+              "tw": "產品1"
+            }
+          }
+        },
+        {
+          "type": "range",
+          "id": "top_1",
+          "label": {
+            "text": "垂直偏移",
+            "lang_params": {
+              "en": "Offset top",
+              "tw": "垂直偏移"
+            }
+          },
+          "min": 0,
+          "max": 100,
+          "unit": "%",
+          "step": 1,
+          "default": 9
+        },
+        {
+          "type": "range",
+          "id": "left_1",
+          "label": {
+            "text": "水平偏移",
+            "lang_params": {
+              "en": "Offset left",
+              "tw": "水平偏移"
+            }
+          },
+          "min": 0,
+          "max": 100,
+          "unit": "%",
+          "step": 1,
+          "default": 63
+        },
+        {
+          "type": "section_item_type:product",
+          "id": "product_1",
+          "label": {
+            "text": "选择产品",
+            "lang_params": {
+              "en": "Select product",
+              "tw": "選擇產品"
+            }
+          }
+        },
+        {
+          "type": "header",
+          "content": {
+            "text": "产品2",
+            "lang_params": {
+              "en": "Product 2",
+              "tw": "產品2"
+            }
+          }
+        },
+        {
+          "type": "range",
+          "id": "top_2",
+          "label": {
+            "text": "垂直偏移",
+            "lang_params": {
+              "en": "Offset top",
+              "tw": "垂直偏移"
+            }
+          },
+          "min": 0,
+          "max": 100,
+          "unit": "%",
+          "step": 1,
+          "default": 26
+        },
+        {
+          "type": "range",
+          "id": "left_2",
+          "label": {
+            "text": "水平偏移",
+            "lang_params": {
+              "en": "Offset left",
+              "tw": "水平偏移"
+            }
+          },
+          "min": 0,
+          "max": 100,
+          "unit": "%",
+          "step": 1,
+          "default": 50
+        },
+        {
+          "type": "section_item_type:product",
+          "id": "product_2",
+          "label": {
+            "text": "选择产品",
+            "lang_params": {
+              "en": "Select product",
+              "tw": "選擇產品"
+            }
+          }
+        },
+        {
+          "type": "header",
+          "content": {
+            "text": "产品3",
+            "lang_params": {
+              "en": "Product 3",
+              "tw": "產品3"
+            }
+          }
+        },
+        {
+          "type": "range",
+          "id": "top_3",
+          "label": {
+            "text": "垂直偏移",
+            "lang_params": {
+              "en": "Offset top",
+              "tw": "垂直偏移"
+            }
+          },
+          "min": 0,
+          "max": 100,
+          "unit": "%",
+          "step": 1,
+          "default": 61
+        },
+        {
+          "type": "range",
+          "id": "left_3",
+          "label": {
+            "text": "水平偏移",
+            "lang_params": {
+              "en": "Offset left",
+              "tw": "水平偏移"
+            }
+          },
+          "min": 0,
+          "max": 100,
+          "unit": "%",
+          "step": 1,
+          "default": 48
+        },
+        {
+          "type": "section_item_type:product",
+          "id": "product_3",
+          "label": {
+            "text": "选择产品",
+            "lang_params": {
+              "en": "Select product",
+              "tw": "選擇產品"
+            }
+          }
+        },
+        {
+          "type": "header",
+          "content": {
+            "text": "产品4",
+            "lang_params": {
+              "en": "Product 4",
+              "tw": "產品4"
+            }
+          }
+        },
+        {
+          "type": "range",
+          "id": "top_4",
+          "label": {
+            "text": "垂直偏移",
+            "lang_params": {
+              "en": "Offset top",
+              "tw": "垂直偏移"
+            }
+          },
+          "min": 0,
+          "max": 100,
+          "unit": "%",
+          "step": 1,
+          "default": 0
+        },
+        {
+          "type": "range",
+          "id": "left_4",
+          "label": {
+            "text": "水平偏移",
+            "lang_params": {
+              "en": "Offset left",
+              "tw": "水平偏移"
+            }
+          },
+          "min": 0,
+          "max": 100,
+          "unit": "%",
+          "step": 1,
+          "default": 0
+        },
+        {
+          "type": "section_item_type:product",
+          "id": "product_4",
+          "label": {
+            "text": "选择产品",
+            "lang_params": {
+              "en": "Select product",
+              "tw": "選擇產品"
+            }
+          }
+        },
+        {
+          "type": "header",
+          "content": {
+            "text": "产品5",
+            "lang_params": {
+              "en": "Product 5",
+              "tw": "產品5"
+            }
+          }
+        },
+        {
+          "type": "range",
+          "id": "top_5",
+          "label": {
+            "text": "垂直偏移",
+            "lang_params": {
+              "en": "Offset top",
+              "tw": "垂直偏移"
+            }
+          },
+          "min": 0,
+          "max": 100,
+          "unit": "%",
+          "step": 1,
+          "default": 20
+        },
+        {
+          "type": "range",
+          "id": "left_5",
+          "label": {
+            "text": "水平偏移",
+            "lang_params": {
+              "en": "Offset left",
+              "tw": "水平偏移"
+            }
+          },
+          "min": 0,
+          "max": 100,
+          "unit": "%",
+          "step": 1,
+          "default": 0
+        },
+        {
+          "type": "section_item_type:product",
+          "id": "product_5",
+          "label": {
+            "text": "选择产品",
+            "lang_params": {
+              "en": "Select product",
+              "tw": "選擇產品"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "lookbook-slider",
+      "name": {
+        "text": "画册滑块",
+        "lang_params": {
+          "en": "Lookbook slider",
+          "tw": "畫冊滑塊"
+        }
+      },
+      "settings": [
+        {
+          "type": "header",
+          "content": {
+            "text": "常规",
+            "lang_params": {
+              "en": "General",
+              "tw": "常規"
+            }
+          }
+        },
+        {
+          "type": "color_scheme",
+          "id": "color_scheme",
+          "label": {
+            "text": "配色方案",
+            "lang_params": {
+              "en": "Color scheme",
+              "tw": "配色方案"
+            }
+          }
+        },
+        {
+          "type": "header",
+          "content": {
+            "text": "标题",
+            "lang_params": {
+              "en": "Heading",
+              "tw": "標題"
+            }
+          }
+        },
+        {
+          "type": "language_input",
+          "id": "sub_title",
+          "input_type": "textarea",
+          "rows": 4,
+          "label": {
+            "text": "副标题",
+            "lang_params": {
+              "en": "Subheading",
+              "tw": "副標題"
+            }
+          }
+        },
+        {
+          "type": "language_input",
+          "id": "title",
+          "input_type": "textarea",
+          "rows": 4,
+          "label": {
+            "text": "标题",
+            "lang_params": {
+              "en": "Heading",
+              "tw": "標題"
+            }
+          },
+          "default": {
+            "text": "Shop this look",
+            "lang_params": {}
+          }
+        },
+        {
+          "type": "select",
+          "id": "heading_size",
+          "label": {
+            "text": "标题大小",
+            "lang_params": {
+              "en": "Heading size",
+              "tw": "標題大小"
+            }
+          },
+          "default": "h3",
+          "options": [
+            {
+              "value": "h4",
+              "label": {
+                "text": "小",
+                "lang_params": {
+                  "en": "Small",
+                  "tw": "小"
+                }
+              }
+            },
+            {
+              "value": "h3",
+              "label": {
+                "text": "中等",
+                "lang_params": {
+                  "en": "Medium",
+                  "tw": "中等"
+                }
+              }
+            },
+            {
+              "value": "h2",
+              "label": {
+                "text": "大",
+                "lang_params": {
+                  "en": "Large",
+                  "tw": "大"
+                }
+              }
+            },
+            {
+              "value": "h1",
+              "label": {
+                "text": "特大",
+                "lang_params": {
+                  "en": "Extra large",
+                  "tw": "特大"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "language_input",
+          "id": "text",
+          "input_type": "textarea",
+          "rows": 4,
+          "label": {
+            "text": "文本",
+            "lang_params": {
+              "en": "Text",
+              "tw": "文本"
+            }
+          }
+        },
+        {
+          "type": "select",
+          "id": "content_alignment",
+          "label": {
+            "text": "文本对齐",
+            "lang_params": {
+              "en": "Text alignment",
+              "tw": "文本對齊"
+            }
+          },
+          "default": "left",
+          "options": [
+            {
+              "value": "left",
+              "label": {
+                "text": "左",
+                "lang_params": {
+                  "en": "Left",
+                  "tw": "左"
+                }
+              }
+            },
+            {
+              "value": "center",
+              "label": {
+                "text": "居中",
+                "lang_params": {
+                  "en": "Center",
+                  "tw": "居中"
+                }
+              }
+            },
+            {
+              "value": "right",
+              "label": {
+                "text": "右",
+                "lang_params": {
+                  "en": "Right",
+                  "tw": "右"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "select",
+          "id": "text_color",
+          "label": {
+            "text": "文本颜色",
+            "lang_params": {
+              "en": "Text color",
+              "tw": "文本顏色"
+            }
+          },
+          "options": [
+            {
+              "value": "white",
+              "label": {
+                "text": "浅色",
+                "lang_params": {
+                  "en": "Light",
+                  "tw": "淺色"
+                }
+              }
+            },
+            {
+              "value": "black",
+              "label": {
+                "text": "深色",
+                "lang_params": {
+                  "en": "Dark",
+                  "tw": "深色"
+                }
+              }
+            },
+            {
+              "value": "inherit",
+              "label": {
+                "text": "继承",
+                "lang_params": {
+                  "en": "Inherit",
+                  "tw": "繼承"
+                }
+              }
+            }
+          ],
+          "default": "black"
+        },
+        {
+          "type": "header",
+          "content": {
+            "text": "设置",
+            "lang_params": {
+              "en": "Settings",
+              "tw": "設置"
+            }
+          }
+        },
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": {
+            "text": "图片",
+            "lang_params": {
+              "en": "Image",
+              "tw": "圖片"
+            }
+          },
+          "recommended_image_size": {
+            "width": 650,
+            "height": 650
+          },
+          "info": {
+            "text": "建议使用 650 x 650 像素",
+            "lang_params": {
+              "en": "650 x 650 recommended",
+              "tw": "建議 650 x 650 像素"
+            }
+          }
+        },
+        {
+          "type": "select",
+          "id": "image_position",
+          "label": {
+            "text": "图片位置",
+            "lang_params": {
+              "en": "Image position",
+              "tw": "圖片位置"
+            }
+          },
+          "default": "right",
+          "options": [
+            {
+              "value": "left",
+              "label": {
+                "text": "左",
+                "lang_params": {
+                  "en": "Left",
+                  "tw": "左"
+                }
+              }
+            },
+            {
+              "value": "right",
+              "label": {
+                "text": "右",
+                "lang_params": {
+                  "en": "Right",
+                  "tw": "右"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "select",
+          "id": "button_style",
+          "label": {
+            "text": "按钮样式",
+            "lang_params": {
+              "en": "Button style",
+              "tw": "按鈕樣式"
+            }
+          },
+          "default": "light",
+          "options": [
+            {
+              "value": "dark",
+              "label": {
+                "text": "深色",
+                "lang_params": {
+                  "en": "Dark",
+                  "tw": "深色"
+                }
+              }
+            },
+            {
+              "value": "light",
+              "label": {
+                "text": "浅色",
+                "lang_params": {
+                  "en": "Light",
+                  "tw": "淺色"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "color_scheme",
+          "id": "color_scheme_hovered",
+          "label": {
+            "text": "配色方案",
+            "lang_params": {
+              "en": "Color scheme",
+              "tw": "配色方案"
+            }
+          },
+          "info": {
+            "text": "调整悬停产品卡片的配色方案",
+            "lang_params": {
+              "en": "Adjust color scheme for hovered product cards.",
+              "tw": "調整懸停產品卡片的配色方案"
+            }
+          }
+        },
+        {
+          "type": "header",
+          "content": {
+            "text": "产品1",
+            "lang_params": {
+              "en": "Product 1",
+              "tw": "產品1"
+            }
+          }
+        },
+        {
+          "type": "range",
+          "id": "top_1",
+          "label": {
+            "text": "垂直偏移",
+            "lang_params": {
+              "en": "Offset top",
+              "tw": "垂直偏移"
+            }
+          },
+          "min": 0,
+          "max": 100,
+          "unit": "%",
+          "step": 1,
+          "default": 9
+        },
+        {
+          "type": "range",
+          "id": "left_1",
+          "label": {
+            "text": "水平偏移",
+            "lang_params": {
+              "en": "Offset left",
+              "tw": "水平偏移"
+            }
+          },
+          "min": 0,
+          "max": 100,
+          "unit": "%",
+          "step": 1,
+          "default": 63
+        },
+        {
+          "type": "section_item_type:product",
+          "id": "product_1",
+          "label": {
+            "text": "选择产品",
+            "lang_params": {
+              "en": "Select product",
+              "tw": "選擇產品"
+            }
+          }
+        },
+        {
+          "type": "header",
+          "content": {
+            "text": "产品2",
+            "lang_params": {
+              "en": "Product 2",
+              "tw": "產品2"
+            }
+          }
+        },
+        {
+          "type": "range",
+          "id": "top_2",
+          "label": {
+            "text": "垂直偏移",
+            "lang_params": {
+              "en": "Offset top",
+              "tw": "垂直偏移"
+            }
+          },
+          "min": 0,
+          "max": 100,
+          "unit": "%",
+          "step": 1,
+          "default": 26
+        },
+        {
+          "type": "range",
+          "id": "left_2",
+          "label": {
+            "text": "水平偏移",
+            "lang_params": {
+              "en": "Offset left",
+              "tw": "水平偏移"
+            }
+          },
+          "min": 0,
+          "max": 100,
+          "unit": "%",
+          "step": 1,
+          "default": 50
+        },
+        {
+          "type": "section_item_type:product",
+          "id": "product_2",
+          "label": {
+            "text": "选择产品",
+            "lang_params": {
+              "en": "Select product",
+              "tw": "選擇產品"
+            }
+          }
+        },
+        {
+          "type": "header",
+          "content": {
+            "text": "产品3",
+            "lang_params": {
+              "en": "Product 3",
+              "tw": "產品3"
+            }
+          }
+        },
+        {
+          "type": "range",
+          "id": "top_3",
+          "label": {
+            "text": "垂直偏移",
+            "lang_params": {
+              "en": "Offset top",
+              "tw": "垂直偏移"
+            }
+          },
+          "min": 0,
+          "max": 100,
+          "unit": "%",
+          "step": 1,
+          "default": 61
+        },
+        {
+          "type": "range",
+          "id": "left_3",
+          "label": {
+            "text": "水平偏移",
+            "lang_params": {
+              "en": "Offset left",
+              "tw": "水平偏移"
+            }
+          },
+          "min": 0,
+          "max": 100,
+          "unit": "%",
+          "step": 1,
+          "default": 48
+        },
+        {
+          "type": "section_item_type:product",
+          "id": "product_3",
+          "label": {
+            "text": "选择产品",
+            "lang_params": {
+              "en": "Select product",
+              "tw": "選擇產品"
+            }
+          }
+        },
+        {
+          "type": "header",
+          "content": {
+            "text": "产品4",
+            "lang_params": {
+              "en": "Product 4",
+              "tw": "產品4"
+            }
+          }
+        },
+        {
+          "type": "range",
+          "id": "top_4",
+          "label": {
+            "text": "垂直偏移",
+            "lang_params": {
+              "en": "Offset top",
+              "tw": "垂直偏移"
+            }
+          },
+          "min": 0,
+          "max": 100,
+          "unit": "%",
+          "step": 1,
+          "default": 0
+        },
+        {
+          "type": "range",
+          "id": "left_4",
+          "label": {
+            "text": "水平偏移",
+            "lang_params": {
+              "en": "Offset left",
+              "tw": "水平偏移"
+            }
+          },
+          "min": 0,
+          "max": 100,
+          "unit": "%",
+          "step": 1,
+          "default": 0
+        },
+        {
+          "type": "section_item_type:product",
+          "id": "product_4",
+          "label": {
+            "text": "选择产品",
+            "lang_params": {
+              "en": "Select product",
+              "tw": "選擇產品"
+            }
+          }
+        },
+        {
+          "type": "header",
+          "content": {
+            "text": "产品5",
+            "lang_params": {
+              "en": "Product 5",
+              "tw": "產品5"
+            }
+          }
+        },
+        {
+          "type": "range",
+          "id": "top_5",
+          "label": {
+            "text": "垂直偏移",
+            "lang_params": {
+              "en": "Offset top",
+              "tw": "垂直偏移"
+            }
+          },
+          "min": 0,
+          "max": 100,
+          "unit": "%",
+          "step": 1,
+          "default": 20
+        },
+        {
+          "type": "range",
+          "id": "left_5",
+          "label": {
+            "text": "水平偏移",
+            "lang_params": {
+              "en": "Offset left",
+              "tw": "水平偏移"
+            }
+          },
+          "min": 0,
+          "max": 100,
+          "unit": "%",
+          "step": 1,
+          "default": 0
+        },
+        {
+          "type": "section_item_type:product",
+          "id": "product_5",
+          "label": {
+            "text": "选择产品",
+            "lang_params": {
+              "en": "Select product",
+              "tw": "選擇產品"
+            }
+          }
+        },
+        {
+          "type": "header",
+          "content": {
+            "text": "滑块设置",
+            "lang_params": {
+              "en": "Slider settings",
+              "tw": "滑塊設置"
+            }
+          }
+        },
+        {
+          "type": "select",
+          "id": "product_per_view",
+          "label": {
+            "text": "列数",
+            "lang_params": {
+              "en": "Columns",
+              "tw": "列數"
+            }
+          },
+          "default": "2",
+          "options": [
+            {
+              "value": "2",
+              "label": {
+                "text": "2列",
+                "lang_params": {
+                  "en": "2 Columns",
+                  "tw": "2列"
+                }
+              }
+            },
+            {
+              "value": "1",
+              "label": {
+                "text": "1列",
+                "lang_params": {
+                  "en": "1 Column",
+                  "tw": "1列"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "checkbox",
+          "id": "show_pagination",
+          "label": {
+            "text": "显示分页",
+            "lang_params": {
+              "en": "Show pagination",
+              "tw": "顯示分頁"
+            }
+          },
+          "default": true
+        },
+        {
+          "type": "select",
+          "id": "pagination_style",
+          "label": {
+            "text": "分页样式",
+            "lang_params": {
+              "en": "Pagination style",
+              "tw": "分頁樣式"
+            }
+          },
+          "options": [
+            {
+              "value": "fraction",
+              "label": {
+                "text": "分数",
+                "lang_params": {
+                  "en": "Fraction",
+                  "tw": "分數"
+                }
+              }
+            },
+            {
+              "value": "bullets",
+              "label": {
+                "text": "圆点",
+                "lang_params": {
+                  "en": "Bullets",
+                  "tw": "圓點"
+                }
+              }
+            }
+          ],
+          "default": "fraction"
+        },
+        {
+          "type": "checkbox",
+          "id": "show_navigation",
+          "label": {
+            "text": "显示导航",
+            "lang_params": {
+              "en": "Show navigation",
+              "tw": "顯示導航"
+            }
+          },
+          "default": true
+        },
+        {
+          "type": "header",
+          "content": {
+            "text": "产品卡片设置",
+            "lang_params": {
+              "en": "Product card settings",
+              "tw": "產品卡片設置"
+            }
+          }
+        },
+        {
+          "type": "select",
+          "id": "pcard_layout",
+          "label": {
+            "text": "设计布局",
+            "lang_params": {
+              "en": "Design layout",
+              "tw": "設計佈局"
+            }
+          },
+          "default": " ",
+          "options": [
+            {
+              "value": " ",
+              "label": {
+                "text": "使用全局设置",
+                "lang_params": {
+                  "en": "Use global settings",
+                  "tw": "使用全局設置"
+                }
+              }
+            },
+            {
+              "value": "1",
+              "label": {
+                "text": "样式1",
+                "lang_params": {
+                  "en": "Style 1",
+                  "tw": "樣式1"
+                }
+              }
+            },
+            {
+              "value": "2",
+              "label": {
+                "text": "样式2",
+                "lang_params": {
+                  "en": "Style 2",
+                  "tw": "樣式2"
+                }
+              }
+            },
+            {
+              "value": "3",
+              "label": {
+                "text": "样式3",
+                "lang_params": {
+                  "en": "Style 3",
+                  "tw": "樣式3"
+                }
+              }
+            },
+            {
+              "value": "4",
+              "label": {
+                "text": "样式4",
+                "lang_params": {
+                  "en": "Style 4",
+                  "tw": "樣式4"
+                }
+              }
+            },
+            {
+              "value": "5",
+              "label": {
+                "text": "样式5",
+                "lang_params": {
+                  "en": "Style 5",
+                  "tw": "樣式5"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "select",
+          "id": "pcard_image_ratio",
+          "label": {
+            "text": "图片宽高比",
+            "lang_params": {
+              "en": "Image aspect ratio",
+              "tw": "圖片寬高比"
+            }
+          },
+          "default": " ",
+          "options": [
+            {
+              "value": " ",
+              "label": {
+                "text": "使用全局设置",
+                "lang_params": {
+                  "en": "Use global settings",
+                  "tw": "使用全局設置"
+                }
+              }
+            },
+            {
+              "value": "original",
+              "label": {
+                "text": "原始宽高比",
+                "lang_params": {
+                  "en": "Original aspect ratio",
+                  "tw": "原始寬高比"
+                }
+              }
+            },
+            {
+              "value": "1/1",
+              "label": {
+                "text": "1:1",
+                "lang_params": {
+                  "en": "1:1",
+                  "tw": "1:1"
+                }
+              }
+            },
+            {
+              "value": "3/4",
+              "label": {
+                "text": "3:4",
+                "lang_params": {
+                  "en": "3:4",
+                  "tw": "3:4"
+                }
+              }
+            },
+            {
+              "value": "4/3",
+              "label": {
+                "text": "4:3",
+                "lang_params": {
+                  "en": "4:3",
+                  "tw": "4:3"
+                }
+              }
+            },
+            {
+              "value": "16/9",
+              "label": {
+                "text": "16:9",
+                "lang_params": {
+                  "en": "16:9",
+                  "tw": "16:9"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "checkbox",
+          "id": "hide_title",
+          "label": {
+            "text": "隐藏产品标题",
+            "lang_params": {
+              "en": "Hide product title",
+              "tw": "隱藏產品標題"
+            }
+          },
+          "default": false
+        }
+      ]
+    },
+    {
+      "type": "shop-this-look",
+      "name": {
+        "text": "选购同款",
+        "lang_params": {
+          "en": "Shop this look",
+          "tw": "選購同款"
+        }
+      },
+      "settings": [
+        {
+          "type": "header",
+          "content": {
+            "text": "常规",
+            "lang_params": {
+              "en": "General",
+              "tw": "常規"
+            }
+          }
+        },
+        {
+          "type": "color_scheme",
+          "id": "color_scheme",
+          "label": {
+            "text": "配色方案",
+            "lang_params": {
+              "en": "Color scheme",
+              "tw": "配色方案"
+            }
+          },
+          "info": {
+            "text": "调整弹出卡片的配色方案",
+            "lang_params": {
+              "en": "Adjust color scheme for popup card.",
+              "tw": "調整彈出卡片的配色方案"
+            }
+          }
+        },
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": {
+            "text": "图片",
+            "lang_params": {
+              "en": "Image",
+              "tw": "圖片"
+            }
+          },
+          "recommended_image_size": {
+            "width": 650,
+            "height": 650
+          },
+          "info": {
+            "text": "建议使用 650 x 650 像素",
+            "lang_params": {
+              "en": "650 x 650 recommended",
+              "tw": "建議 650 x 650 像素"
+            }
+          }
+        },
+        {
+          "type": "language_input",
+          "id": "title_text",
+          "label": {
+            "text": "标题",
+            "lang_params": {
+              "en": "Title",
+              "tw": "標題"
+            }
+          },
+          "default": {
+            "text": "Shop this look",
+            "lang_params": {}
+          }
+        },
+        {
+          "type": "select",
+          "id": "title_size",
+          "label": {
+            "text": "标题大小",
+            "lang_params": {
+              "en": "Title size",
+              "tw": "標題大小"
+            }
+          },
+          "options": [
+            {
+              "value": "m:text-base",
+              "label": {
+                "text": "小",
+                "lang_params": {
+                  "en": "Small",
+                  "tw": "小"
+                }
+              }
+            },
+            {
+              "value": "h4",
+              "label": {
+                "text": "中等",
+                "lang_params": {
+                  "en": "Medium",
+                  "tw": "中等"
+                }
+              }
+            },
+            {
+              "value": "h3",
+              "label": {
+                "text": "大",
+                "lang_params": {
+                  "en": "Large",
+                  "tw": "大"
+                }
+              }
+            }
+          ],
+          "default": "m:text-base"
+        },
+        {
+          "type": "select",
+          "id": "text_alignment",
+          "label": {
+            "text": "标题对齐",
+            "lang_params": {
+              "en": "Title alignment",
+              "tw": "標題對齊"
+            }
+          },
+          "default": "left",
+          "options": [
+            {
+              "value": "left",
+              "label": {
+                "text": "左",
+                "lang_params": {
+                  "en": "Left",
+                  "tw": "左"
+                }
+              }
+            },
+            {
+              "value": "center",
+              "label": {
+                "text": "居中",
+                "lang_params": {
+                  "en": "Center",
+                  "tw": "居中"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "url",
+          "id": "title_link",
+          "label": {
+            "text": "标题链接",
+            "lang_params": {
+              "en": "Title link",
+              "tw": "標題鏈接"
+            }
+          }
+        },
+        {
+          "type": "language_input",
+          "id": "button_label",
+          "label": {
+            "text": "按钮标签",
+            "lang_params": {
+              "en": "Button label",
+              "tw": "按鈕標籤"
+            }
+          },
+          "default": {
+            "text": "Shop this look",
+            "lang_params": {}
+          }
+        },
+        {
+          "type": "section_item_type:product",
+          "id": "product_item_1",
+          "label": {
+            "text": "产品1",
+            "lang_params": {
+              "en": "Product 1",
+              "tw": "產品1"
+            }
+          }
+        },
+        {
+          "type": "section_item_type:product",
+          "id": "product_item_2",
+          "label": {
+            "text": "产品2",
+            "lang_params": {
+              "en": "Product 2",
+              "tw": "產品2"
+            }
+          }
+        },
+        {
+          "type": "section_item_type:product",
+          "id": "product_item_3",
+          "label": {
+            "text": "产品3",
+            "lang_params": {
+              "en": "Product 3",
+              "tw": "產品3"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "lookbook-hero",
+      "name": {
+        "text": "风尚焦点",
+        "lang_params": {
+          "en": "Lookbook hero",
+          "tw": "風尚焦點"
+        }
+      },
+      "settings": [
+        {
+          "type": "header",
+          "content": {
+            "text": "设置",
+            "lang_params": {
+              "en": "Settings",
+              "tw": "設置"
+            }
+          }
+        },
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": {
+            "text": "图片",
+            "lang_params": {
+              "en": "Image",
+              "tw": "圖片"
+            }
+          },
+          "recommended_image_size": {
+            "width": 1920,
+            "height": 900
+          },
+          "info": {
+            "text": "建议使用 1920 x 900 像素",
+            "lang_params": {
+              "en": "1920 x 900 recommended",
+              "tw": "建議 1920 x 900 像素"
+            }
+          }
+        },
+        {
+          "type": "image_picker",
+          "id": "mobile_image",
+          "label": {
+            "text": "移动端图片",
+            "lang_params": {
+              "en": "Mobile image",
+              "tw": "移動端圖片"
+            }
+          },
+          "recommended_image_size": {
+            "width": 600,
+            "height": 480
+          },
+          "info": {
+            "text": "建议使用 600 x 480 像素",
+            "lang_params": {
+              "en": "600 x 480 recommended",
+              "tw": "建議 600 x 480 像素"
+            }
+          }
+        },
+        {
+          "type": "select",
+          "id": "button_style",
+          "label": {
+            "text": "按钮样式",
+            "lang_params": {
+              "en": "Button style",
+              "tw": "按鈕樣式"
+            }
+          },
+          "options": [
+            {
+              "value": "dark",
+              "label": {
+                "text": "深色",
+                "lang_params": {
+                  "en": "Dark",
+                  "tw": "深色"
+                }
+              }
+            },
+            {
+              "value": "light",
+              "label": {
+                "text": "浅色",
+                "lang_params": {
+                  "en": "Light",
+                  "tw": "淺色"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "color_scheme",
+          "id": "color_scheme_hovered",
+          "label": {
+            "text": "配色方案",
+            "lang_params": {
+              "en": "Color scheme",
+              "tw": "配色方案"
+            }
+          },
+          "info": {
+            "text": "调整悬停产品卡片的配色方案",
+            "lang_params": {
+              "en": "Adjust color scheme for hovered product cards.",
+              "tw": "調整懸停產品卡片的配色方案"
+            }
+          }
+        },
+        {
+          "type": "header",
+          "content": {
+            "text": "滑块",
+            "lang_params": {
+              "en": "Slider",
+              "tw": "滑塊"
+            }
+          }
+        },
+        {
+          "type": "range",
+          "id": "slider_offset_x",
+          "label": {
+            "text": "X轴偏移",
+            "lang_params": {
+              "en": "Offset X",
+              "tw": "X軸偏移"
+            }
+          },
+          "min": 0,
+          "max": 100,
+          "unit": "%",
+          "step": 1,
+          "default": 10
+        },
+        {
+          "type": "header",
+          "content": {
+            "text": "产品1",
+            "lang_params": {
+              "en": "Product 1",
+              "tw": "產品1"
+            }
+          }
+        },
+        {
+          "type": "range",
+          "id": "top_1",
+          "label": {
+            "text": "垂直偏移",
+            "lang_params": {
+              "en": "Offset top",
+              "tw": "垂直偏移"
+            }
+          },
+          "min": 0,
+          "max": 100,
+          "unit": "%",
+          "step": 1,
+          "default": 9
+        },
+        {
+          "type": "range",
+          "id": "left_1",
+          "label": {
+            "text": "水平偏移",
+            "lang_params": {
+              "en": "Offset left",
+              "tw": "水平偏移"
+            }
+          },
+          "min": 0,
+          "max": 100,
+          "unit": "%",
+          "step": 1,
+          "default": 63
+        },
+        {
+          "type": "range",
+          "id": "m_top_1",
+          "label": {
+            "text": "垂直偏移(移动端图片)",
+            "lang_params": {
+              "en": "Offset top (Mobile image)",
+              "tw": "垂直偏移(移動端圖片)"
+            }
+          },
+          "min": 0,
+          "max": 100,
+          "unit": "%",
+          "step": 1,
+          "default": 9
+        },
+        {
+          "type": "range",
+          "id": "m_left_1",
+          "label": {
+            "text": "水平偏移(移动端图片)",
+            "lang_params": {
+              "en": "Offset left (Mobile image)",
+              "tw": "水平偏移(移動端圖片)"
+            }
+          },
+          "min": 0,
+          "max": 100,
+          "unit": "%",
+          "step": 1,
+          "default": 63
+        },
+        {
+          "type": "section_item_type:product",
+          "id": "product_1",
+          "label": {
+            "text": "选择产品",
+            "lang_params": {
+              "en": "Select product",
+              "tw": "選擇產品"
+            }
+          }
+        },
+        {
+          "type": "header",
+          "content": {
+            "text": "产品2",
+            "lang_params": {
+              "en": "Product 2",
+              "tw": "產品2"
+            }
+          }
+        },
+        {
+          "type": "range",
+          "id": "top_2",
+          "label": {
+            "text": "垂直偏移",
+            "lang_params": {
+              "en": "Offset top",
+              "tw": "垂直偏移"
+            }
+          },
+          "min": 0,
+          "max": 100,
+          "unit": "%",
+          "step": 1,
+          "default": 26
+        },
+        {
+          "type": "range",
+          "id": "left_2",
+          "label": {
+            "text": "水平偏移",
+            "lang_params": {
+              "en": "Offset left",
+              "tw": "水平偏移"
+            }
+          },
+          "min": 0,
+          "max": 100,
+          "unit": "%",
+          "step": 1,
+          "default": 50
+        },
+        {
+          "type": "range",
+          "id": "m_top_2",
+          "label": {
+            "text": "垂直偏移(移动端图片)",
+            "lang_params": {
+              "en": "Offset top (Mobile image)",
+              "tw": "垂直偏移(移動端圖片)"
+            }
+          },
+          "min": 0,
+          "max": 100,
+          "unit": "%",
+          "step": 1,
+          "default": 26
+        },
+        {
+          "type": "range",
+          "id": "m_left_2",
+          "label": {
+            "text": "水平偏移(移动端图片)",
+            "lang_params": {
+              "en": "Offset left (Mobile image)",
+              "tw": "水平偏移(移動端圖片)"
+            }
+          },
+          "min": 0,
+          "max": 100,
+          "unit": "%",
+          "step": 1,
+          "default": 50
+        },
+        {
+          "type": "section_item_type:product",
+          "id": "product_2",
+          "label": {
+            "text": "选择产品",
+            "lang_params": {
+              "en": "Select product",
+              "tw": "選擇產品"
+            }
+          }
+        },
+        {
+          "type": "header",
+          "content": {
+            "text": "产品3",
+            "lang_params": {
+              "en": "Product 3",
+              "tw": "產品3"
+            }
+          }
+        },
+        {
+          "type": "range",
+          "id": "top_3",
+          "label": {
+            "text": "垂直偏移",
+            "lang_params": {
+              "en": "Offset top",
+              "tw": "垂直偏移"
+            }
+          },
+          "min": 0,
+          "max": 100,
+          "unit": "%",
+          "step": 1,
+          "default": 61
+        },
+        {
+          "type": "range",
+          "id": "left_3",
+          "label": {
+            "text": "水平偏移",
+            "lang_params": {
+              "en": "Offset left",
+              "tw": "水平偏移"
+            }
+          },
+          "min": 0,
+          "max": 100,
+          "unit": "%",
+          "step": 1,
+          "default": 48
+        },
+        {
+          "type": "range",
+          "id": "m_top_3",
+          "label": {
+            "text": "垂直偏移(移动端图片)",
+            "lang_params": {
+              "en": "Offset top (Mobile image)",
+              "tw": "垂直偏移(移動端圖片)"
+            }
+          },
+          "min": 0,
+          "max": 100,
+          "unit": "%",
+          "step": 1,
+          "default": 61
+        },
+        {
+          "type": "range",
+          "id": "m_left_3",
+          "label": {
+            "text": "水平偏移(移动端图片)",
+            "lang_params": {
+              "en": "Offset left (Mobile image)",
+              "tw": "水平偏移(移動端圖片)"
+            }
+          },
+          "min": 0,
+          "max": 100,
+          "unit": "%",
+          "step": 1,
+          "default": 48
+        },
+        {
+          "type": "section_item_type:product",
+          "id": "product_3",
+          "label": {
+            "text": "选择产品",
+            "lang_params": {
+              "en": "Select product",
+              "tw": "選擇產品"
+            }
+          }
+        },
+        {
+          "type": "header",
+          "content": {
+            "text": "产品4",
+            "lang_params": {
+              "en": "Product 4",
+              "tw": "產品4"
+            }
+          }
+        },
+        {
+          "type": "range",
+          "id": "top_4",
+          "label": {
+            "text": "垂直偏移",
+            "lang_params": {
+              "en": "Offset top",
+              "tw": "垂直偏移"
+            }
+          },
+          "min": 0,
+          "max": 100,
+          "unit": "%",
+          "step": 1,
+          "default": 0
+        },
+        {
+          "type": "range",
+          "id": "left_4",
+          "label": {
+            "text": "水平偏移",
+            "lang_params": {
+              "en": "Offset left",
+              "tw": "水平偏移"
+            }
+          },
+          "min": 0,
+          "max": 100,
+          "unit": "%",
+          "step": 1,
+          "default": 0
+        },
+        {
+          "type": "range",
+          "id": "m_top_4",
+          "label": {
+            "text": "垂直偏移(移动端图片)",
+            "lang_params": {
+              "en": "Offset top (Mobile image)",
+              "tw": "垂直偏移(移動端圖片)"
+            }
+          },
+          "min": 0,
+          "max": 100,
+          "unit": "%",
+          "step": 1,
+          "default": 0
+        },
+        {
+          "type": "range",
+          "id": "m_left_4",
+          "label": {
+            "text": "水平偏移(移动端图片)",
+            "lang_params": {
+              "en": "Offset left (Mobile image)",
+              "tw": "水平偏移(移動端圖片)"
+            }
+          },
+          "min": 0,
+          "max": 100,
+          "unit": "%",
+          "step": 1,
+          "default": 0
+        },
+        {
+          "type": "section_item_type:product",
+          "id": "product_4",
+          "label": {
+            "text": "选择产品",
+            "lang_params": {
+              "en": "Select product",
+              "tw": "選擇產品"
+            }
+          }
+        },
+        {
+          "type": "header",
+          "content": {
+            "text": "产品5",
+            "lang_params": {
+              "en": "Product 5",
+              "tw": "產品5"
+            }
+          }
+        },
+        {
+          "type": "range",
+          "id": "top_5",
+          "label": {
+            "text": "垂直偏移",
+            "lang_params": {
+              "en": "Offset top",
+              "tw": "垂直偏移"
+            }
+          },
+          "min": 0,
+          "max": 100,
+          "unit": "%",
+          "step": 1,
+          "default": 20
+        },
+        {
+          "type": "range",
+          "id": "left_5",
+          "label": {
+            "text": "水平偏移",
+            "lang_params": {
+              "en": "Offset left",
+              "tw": "水平偏移"
+            }
+          },
+          "min": 0,
+          "max": 100,
+          "unit": "%",
+          "step": 1,
+          "default": 0
+        },
+        {
+          "type": "range",
+          "id": "m_top_5",
+          "label": {
+            "text": "垂直偏移(移动端图片)",
+            "lang_params": {
+              "en": "Offset top (Mobile image)",
+              "tw": "垂直偏移(移動端圖片)"
+            }
+          },
+          "min": 0,
+          "max": 100,
+          "unit": "%",
+          "step": 1,
+          "default": 20
+        },
+        {
+          "type": "range",
+          "id": "m_left_5",
+          "label": {
+            "text": "水平偏移(移动端图片)",
+            "lang_params": {
+              "en": "Offset left (Mobile image)",
+              "tw": "水平偏移(移動端圖片)"
+            }
+          },
+          "min": 0,
+          "max": 100,
+          "unit": "%",
+          "step": 1,
+          "default": 0
+        },
+        {
+          "type": "section_item_type:product",
+          "id": "product_5",
+          "label": {
+            "text": "选择产品",
+            "lang_params": {
+              "en": "Select product",
+              "tw": "選擇產品"
+            }
+          }
+        },
+        {
+          "type": "header",
+          "content": {
+            "text": "滑块设置",
+            "lang_params": {
+              "en": "Slider settings",
+              "tw": "滑塊設置"
+            }
+          }
+        },
+        {
+          "type": "checkbox",
+          "id": "show_pagination",
+          "label": {
+            "text": "显示分页",
+            "lang_params": {
+              "en": "Show pagination",
+              "tw": "顯示分頁"
+            }
+          },
+          "default": false
+        },
+        {
+          "type": "checkbox",
+          "id": "show_navigation",
+          "label": {
+            "text": "显示导航",
+            "lang_params": {
+              "en": "Show navigation",
+              "tw": "顯示導航"
+            }
+          },
+          "default": true
+        },
+        {
+          "type": "header",
+          "content": {
+            "text": "产品卡片设置",
+            "lang_params": {
+              "en": "Product card settings",
+              "tw": "產品卡片設置"
+            }
+          }
+        },
+        {
+          "type": "select",
+          "id": "pcard_layout",
+          "label": {
+            "text": "设计布局",
+            "lang_params": {
+              "en": "Design layout",
+              "tw": "設計佈局"
+            }
+          },
+          "default": " ",
+          "options": [
+            {
+              "value": " ",
+              "label": {
+                "text": "使用全局设置",
+                "lang_params": {
+                  "en": "Use global settings",
+                  "tw": "使用全局設置"
+                }
+              }
+            },
+            {
+              "value": "1",
+              "label": {
+                "text": "样式1",
+                "lang_params": {
+                  "en": "Style 1",
+                  "tw": "樣式1"
+                }
+              }
+            },
+            {
+              "value": "2",
+              "label": {
+                "text": "样式2",
+                "lang_params": {
+                  "en": "Style 2",
+                  "tw": "樣式2"
+                }
+              }
+            },
+            {
+              "value": "3",
+              "label": {
+                "text": "样式3",
+                "lang_params": {
+                  "en": "Style 3",
+                  "tw": "樣式3"
+                }
+              }
+            },
+            {
+              "value": "4",
+              "label": {
+                "text": "样式4",
+                "lang_params": {
+                  "en": "Style 4",
+                  "tw": "樣式4"
+                }
+              }
+            },
+            {
+              "value": "5",
+              "label": {
+                "text": "样式5",
+                "lang_params": {
+                  "en": "Style 5",
+                  "tw": "樣式5"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "select",
+          "id": "pcard_image_ratio",
+          "label": {
+            "text": "图片宽高比",
+            "lang_params": {
+              "en": "Image aspect ratio",
+              "tw": "圖片寬高比"
+            }
+          },
+          "default": " ",
+          "options": [
+            {
+              "value": " ",
+              "label": {
+                "text": "使用全局设置",
+                "lang_params": {
+                  "en": "Use global settings",
+                  "tw": "使用全局設置"
+                }
+              }
+            },
+            {
+              "value": "original",
+              "label": {
+                "text": "原始宽高比",
+                "lang_params": {
+                  "en": "Original aspect ratio",
+                  "tw": "原始寬高比"
+                }
+              }
+            },
+            {
+              "value": "1/1",
+              "label": {
+                "text": "1:1",
+                "lang_params": {
+                  "en": "1:1",
+                  "tw": "1:1"
+                }
+              }
+            },
+            {
+              "value": "3/4",
+              "label": {
+                "text": "3:4",
+                "lang_params": {
+                  "en": "3:4",
+                  "tw": "3:4"
+                }
+              }
+            },
+            {
+              "value": "4/3",
+              "label": {
+                "text": "4:3",
+                "lang_params": {
+                  "en": "4:3",
+                  "tw": "4:3"
+                }
+              }
+            },
+            {
+              "value": "16/9",
+              "label": {
+                "text": "16:9",
+                "lang_params": {
+                  "en": "16:9",
+                  "tw": "16:9"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "checkbox",
+          "id": "hide_title",
+          "label": {
+            "text": "隐藏产品标题",
+            "lang_params": {
+              "en": "Hide product title",
+              "tw": "隱藏產品標題"
+            }
+          },
+          "default": false
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": {
+        "text": "产品画册",
+        "lang_params": {
+          "en": "Lookbook",
+          "tw": "產品畫冊"
+        }
+      },
+      "card_type": "dynamic",
+      "category": {
+        "text": "产品画册",
+        "lang_params": {
+          "en": "Lookbook",
+          "tw": "產品畫冊"
+        }
+      },
+      "blocks": [
+        {
+          "type": "item"
+        },
+        {
+          "type": "item"
+        }
+      ]
+    }
+  ]
+}

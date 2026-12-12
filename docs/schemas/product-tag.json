@@ -1,0 +1,107 @@
+{
+  "module": "product-tag",
+  "label": "商品Tag",
+  "apis": [
+    {
+      "id": "list",
+      "label": "商品Tag-列表",
+      "method": "GET",
+      "path": "/api/skill/product-tag/list",
+      "params_query": {
+        "pageNum": {
+          "type": "int",
+          "required": false,
+          "note": "页码，从 `1` 开始。不传时使用系统默认值"
+        },
+        "pageSize": {
+          "type": "int",
+          "required": false,
+          "note": "每页数量。不传时使用系统默认值"
+        },
+        "title": {
+          "type": "string",
+          "required": false,
+          "note": "Tag 名称，支持 like 模糊搜索"
+        },
+        "first_letter": {
+          "type": "string",
+          "required": false,
+          "note": "Tag 首字母搜索。譬如值为 `b`，代表 Tag 名称首字母为 b 的 Tag"
+        }
+      },
+      "note": "分页查询。title 支持模糊搜索，first_letter 按首字母筛选（如 b）。",
+      "returns": "[object Object]；返回字段: code, message",
+      "params": {}
+    },
+    {
+      "id": "info",
+      "label": "商品Tag-详情",
+      "method": "GET",
+      "path": "/api/skill/product-tag/info",
+      "params_query": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "商品 Tag ID"
+        }
+      },
+      "note": "按 id 获取单个 Tag。更新前先 info 确认 id。",
+      "returns": "[object Object]；返回字段: code, message",
+      "params": {}
+    },
+    {
+      "id": "create",
+      "label": "商品Tag-创建",
+      "method": "POST",
+      "path": "/api/skill/product-tag/create",
+      "params": {
+        "title": {
+          "type": "string",
+          "required": true,
+          "note": "Tag 名称，创建后系统自动生成 `first_letter`（首字母）"
+        }
+      },
+      "note": "只传 title。系统自动生成 first_letter（英文小写首字母，中文/数字/符号为#）并返回 id。title 统一小写、店铺内唯一。",
+      "returns": "[object Object]；返回字段: code, message",
+      "params_query": {}
+    },
+    {
+      "id": "update",
+      "label": "商品Tag-更新",
+      "method": "POST",
+      "path": "/api/skill/product-tag/update",
+      "params": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "商品 Tag ID，可通过 [商品Tag-列表](docs/product-tag/list.md) 获取"
+        },
+        "title": {
+          "type": "string",
+          "required": true,
+          "note": "新的 Tag 名称，更新后系统自动重新生成 `first_letter`（首字母）"
+        }
+      },
+      "note": "id + 新 title。first_letter 自动重新生成。先 list/info 确认 id。",
+      "returns": "[object Object]；返回字段: code, message",
+      "params_query": {}
+    },
+    {
+      "id": "delete",
+      "label": "商品Tag-删除",
+      "method": "POST",
+      "path": "/api/skill/product-tag/delete",
+      "params": {
+        "ids": {
+          "type": "Array[int]",
+          "required": true,
+          "note": "商品 Tag ID 数组，可一次删除多个"
+        }
+      },
+      "note": "批量删除。不可恢复，删除时同步清理 Tag 与商品的关联。不存在的 ID 返回删除失败。",
+      "danger": true,
+      "returns": "[object Object]；返回字段: code, message, data",
+      "params_query": {}
+    }
+  ]
+}

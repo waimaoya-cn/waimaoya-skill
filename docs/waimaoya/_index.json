@@ -1,0 +1,6232 @@
+{
+  "plugins": [
+    {
+      "category": "plugin",
+      "identity": "autocurrency",
+      "name": "访客国家货币弹窗",
+      "addons_type": 1,
+      "type": 1,
+      "is_b2c": true,
+      "is_b2b": false,
+      "pages": [
+        {
+          "path": "/addons/autocurrency/setting",
+          "name": "访客国家货币弹窗"
+        }
+      ],
+      "summary": "根据访客Ip，弹窗显示国家货币让用户确认",
+      "keywords": [
+        "访客国家货币弹窗",
+        "根据访客Ip"
+      ],
+      "doc": "docs/waimaoya/plugins/autocurrency.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "blockaccess",
+      "name": "屏蔽国家访问",
+      "addons_type": 1,
+      "type": 1,
+      "is_b2c": true,
+      "is_b2b": true,
+      "pages": [
+        {
+          "path": "/addons/blockaccess/setting",
+          "name": "屏蔽国家访问"
+        }
+      ],
+      "summary": "屏蔽某些国家的用户访问前台商城",
+      "keywords": [
+        "屏蔽国家访问"
+      ],
+      "doc": "docs/waimaoya/plugins/blockaccess.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "blog",
+      "name": "博客插件",
+      "addons_type": 1,
+      "type": 1,
+      "is_b2c": true,
+      "is_b2b": true,
+      "pages": [
+        {
+          "path": "/addons/blog/collection",
+          "name": "博客专辑"
+        },
+        {
+          "path": "/addons/blog/collection/info",
+          "name": "专辑信息"
+        },
+        {
+          "path": "/addons/blog/collection/add",
+          "name": "新建专辑"
+        },
+        {
+          "path": "/addons/blog/article",
+          "name": "博客文章"
+        },
+        {
+          "path": "/addons/blog/article/info",
+          "name": "文章信息"
+        },
+        {
+          "path": "/addons/blog/article/add",
+          "name": "文章信息"
+        }
+      ],
+      "summary": "博客系统插件",
+      "keywords": [
+        "博客插件",
+        "博客系统插件",
+        "博客专辑",
+        "专辑信息",
+        "新建专辑",
+        "博客文章",
+        "文章信息"
+      ],
+      "doc": "docs/waimaoya/plugins/blog.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "cfsaas",
+      "name": "CloudFlare SaaS",
+      "addons_type": 1,
+      "type": 1,
+      "is_b2c": true,
+      "is_b2b": true,
+      "pages": [
+        {
+          "path": "/addons/saas/config",
+          "name": "基础配置"
+        }
+      ],
+      "summary": "cloudflare saas模式，实现一个pro账号拖百个独立站，节省成本",
+      "keywords": [
+        "CloudFlare",
+        "SaaS",
+        "cloudflare",
+        "saas模式",
+        "节省成本",
+        "基础配置"
+      ],
+      "doc": "docs/waimaoya/plugins/cfsaas.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "countryredirect",
+      "name": "顾客国家跳转",
+      "addons_type": 1,
+      "type": 1,
+      "is_b2c": true,
+      "is_b2b": true,
+      "pages": [
+        {
+          "path": "/addons/countryredirect",
+          "name": "顾客国家跳转"
+        }
+      ],
+      "summary": "检测顾客的浏览器，IP国家，进而跳转到某个地址",
+      "keywords": [
+        "顾客国家跳转",
+        "检测顾客的浏览器",
+        "IP国家",
+        "进而跳转到某个地址"
+      ],
+      "doc": "docs/waimaoya/plugins/countryredirect.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "customervip",
+      "name": "会员等级",
+      "addons_type": 1,
+      "type": 1,
+      "is_b2c": true,
+      "is_b2b": true,
+      "pages": [
+        {
+          "path": "/addons/customer-vip",
+          "name": "自定义文件"
+        },
+        {
+          "path": "/addons/customer-vip-info",
+          "name": "会员等级配置"
+        }
+      ],
+      "summary": "不同的会员等级，显示不同的商品价格",
+      "keywords": [
+        "会员等级",
+        "不同的会员等级",
+        "显示不同的商品价格",
+        "自定义文件",
+        "会员等级配置"
+      ],
+      "doc": "docs/waimaoya/plugins/customervip.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "customfile",
+      "name": "自定义文件",
+      "addons_type": 1,
+      "type": 1,
+      "is_b2c": true,
+      "is_b2b": true,
+      "pages": [
+        {
+          "path": "/addons/custom-file",
+          "name": "自定义文件"
+        },
+        {
+          "path": "/addons/custom-file-edit",
+          "name": "自定义文件"
+        }
+      ],
+      "summary": "创建可以直接url访问的文件",
+      "keywords": [
+        "自定义文件"
+      ],
+      "doc": "docs/waimaoya/plugins/customfile.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "fileupload",
+      "name": "文件上传助手",
+      "addons_type": 1,
+      "type": 1,
+      "is_b2c": true,
+      "is_b2b": true,
+      "pages": [
+        {
+          "path": "/addons/fileupload/list",
+          "name": "文件列表"
+        }
+      ],
+      "summary": "文件上传助手",
+      "keywords": [
+        "文件上传助手",
+        "文件列表"
+      ],
+      "doc": "docs/waimaoya/plugins/fileupload.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "gcookie",
+      "name": "Cookie意见征求",
+      "addons_type": 1,
+      "type": 1,
+      "is_b2c": true,
+      "is_b2b": true,
+      "pages": [
+        {
+          "path": "/addons/cookie/setting",
+          "name": "Cookie意见征求"
+        }
+      ],
+      "summary": "前台商城google等使用cookie，征求用户意见的底部弹窗",
+      "keywords": [
+        "Cookie意见征求",
+        "征求用户意见的底部弹窗"
+      ],
+      "doc": "docs/waimaoya/plugins/gcookie.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "generatesku",
+      "name": "sku批量生成",
+      "addons_type": 1,
+      "type": 1,
+      "is_b2c": true,
+      "is_b2b": true,
+      "pages": [
+        {
+          "path": "/addons/generatesku",
+          "name": "SKU批量生成"
+        }
+      ],
+      "summary": "批量生成商品的sku",
+      "keywords": [
+        "sku批量生成",
+        "批量生成商品的sku",
+        "SKU批量生成"
+      ],
+      "doc": "docs/waimaoya/plugins/generatesku.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "goseo",
+      "name": "Google SEO结构化数据",
+      "addons_type": 1,
+      "type": 1,
+      "is_b2c": true,
+      "is_b2b": true,
+      "pages": [
+        {
+          "path": "/addons/google/seo",
+          "name": "Google SEO"
+        }
+      ],
+      "summary": "Google SEO结构化数据",
+      "keywords": [
+        "Google",
+        "SEO结构化数据",
+        "Google SEO"
+      ],
+      "doc": "docs/waimaoya/plugins/goseo.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "imagetowebp",
+      "name": "图片格式转webp",
+      "addons_type": 1,
+      "type": 1,
+      "is_b2c": true,
+      "is_b2b": true,
+      "pages": [
+        {
+          "path": "/addons/imagetowebp/config",
+          "name": "图片转webp"
+        },
+        {
+          "path": "/addons/imagetowebp/task",
+          "name": "批量转换任务"
+        }
+      ],
+      "summary": "上传png，jpg等格式图片，自动转换成体积更小的webp，支持商品图片批量转换webp格式",
+      "keywords": [
+        "图片格式转webp",
+        "上传png",
+        "jpg等格式图片",
+        "图片转webp",
+        "批量转换任务"
+      ],
+      "doc": "docs/waimaoya/plugins/imagetowebp.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "imgdataclear",
+      "name": "图片数据清除",
+      "addons_type": 1,
+      "type": 1,
+      "is_b2c": true,
+      "is_b2b": true,
+      "pages": [
+        {
+          "path": "/addons/imgdataclear",
+          "name": "图片数据批量清理"
+        }
+      ],
+      "summary": "将找不到图片文件的数据清除",
+      "keywords": [
+        "图片数据清除",
+        "图片数据批量清理"
+      ],
+      "doc": "docs/waimaoya/plugins/imgdataclear.md",
+      "hasGuide": false
+    },
+    {
+      "category": "plugin",
+      "identity": "insurance",
+      "name": "订单保险",
+      "addons_type": 1,
+      "type": 1,
+      "is_b2c": true,
+      "is_b2b": false,
+      "pages": [
+        {
+          "path": "/addons/insurance",
+          "name": "订单保险"
+        }
+      ],
+      "summary": "订单结账加入保险功能，额外赚取订单利润",
+      "keywords": [
+        "订单保险",
+        "订单结账加入保险功能",
+        "额外赚取订单利润"
+      ],
+      "doc": "docs/waimaoya/plugins/insurance.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "japancheckout",
+      "name": "日本订单结账页",
+      "addons_type": 1,
+      "type": 1,
+      "is_b2c": true,
+      "is_b2b": false,
+      "pages": [
+        {
+          "path": "/addons/japancheckout/setting",
+          "name": "日本订单结账页"
+        }
+      ],
+      "summary": "针对日本国家用户习惯的订单结账页UI以及功能",
+      "keywords": [
+        "日本订单结账页"
+      ],
+      "doc": "docs/waimaoya/plugins/japancheckout.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "notice",
+      "name": "消息通知",
+      "addons_type": 1,
+      "type": 1,
+      "is_b2c": true,
+      "is_b2b": true,
+      "pages": [
+        {
+          "path": "/addons/email/list",
+          "name": "邮件模板"
+        },
+        {
+          "path": "/addons/email/detail",
+          "name": "模板详情"
+        },
+        {
+          "path": "/addons/email/setting",
+          "name": "邮件设置"
+        },
+        {
+          "path": "/addons/sms/setting",
+          "name": "短信设置"
+        }
+      ],
+      "summary": "邮件等消息通知",
+      "keywords": [
+        "消息通知",
+        "邮件等消息通知",
+        "邮件模板",
+        "模板详情",
+        "邮件设置",
+        "短信设置"
+      ],
+      "doc": "docs/waimaoya/plugins/notice.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "openapi",
+      "name": "开放 Api",
+      "addons_type": 1,
+      "type": 1,
+      "is_b2c": true,
+      "is_b2b": true,
+      "pages": [
+        {
+          "path": "/addons/openapi/list",
+          "name": "开放Api"
+        },
+        {
+          "path": "/addons/openapi/add-api",
+          "name": "添加权限"
+        }
+      ],
+      "summary": "开放 Api",
+      "keywords": [
+        "开放",
+        "Api",
+        "开放Api",
+        "添加权限"
+      ],
+      "doc": "docs/waimaoya/plugins/openapi.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "orderinvoice",
+      "name": "订单发票invoice",
+      "addons_type": 1,
+      "type": 1,
+      "is_b2c": true,
+      "is_b2b": false,
+      "pages": [
+        {
+          "path": "/addons/orderinvoice/config",
+          "name": "基础配置"
+        },
+        {
+          "path": "/addons/orderinvoice/template",
+          "name": "发票模板"
+        }
+      ],
+      "summary": "已支付订单，生成pdf格式的invoice发票文件",
+      "keywords": [
+        "订单发票invoice",
+        "已支付订单",
+        "基础配置",
+        "发票模板"
+      ],
+      "doc": "docs/waimaoya/plugins/orderinvoice.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "orderremark",
+      "name": "订单结账备注",
+      "addons_type": 1,
+      "type": 1,
+      "is_b2c": true,
+      "is_b2b": false,
+      "pages": [
+        {
+          "path": "/addons/orderremark/setting",
+          "name": "基础设置"
+        },
+        {
+          "path": "/addons/orderremark/list",
+          "name": "备注配置列表"
+        },
+        {
+          "path": "/addons/orderremark/operate",
+          "name": "订单备注配置"
+        }
+      ],
+      "summary": "订单结账，填写备注，身份证，税号等",
+      "keywords": [
+        "订单结账备注",
+        "订单结账",
+        "填写备注",
+        "身份证",
+        "税号等",
+        "基础设置",
+        "备注配置列表",
+        "订单备注配置"
+      ],
+      "doc": "docs/waimaoya/plugins/orderremark.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "proddescdiy",
+      "name": "商品描述装修",
+      "addons_type": 1,
+      "type": 1,
+      "is_b2c": true,
+      "is_b2b": true,
+      "pages": [
+        {
+          "path": "/addons/proddescdiy",
+          "name": "商品描述装修"
+        }
+      ],
+      "summary": "类似于模版装修，商品描述支持装修卡片组装",
+      "keywords": [
+        "商品描述装修",
+        "类似于模版装修",
+        "商品描述支持装修卡片组装"
+      ],
+      "doc": "docs/waimaoya/plugins/proddescdiy.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "prodfaq",
+      "name": "商品常见问答",
+      "addons_type": 1,
+      "type": 1,
+      "is_b2c": true,
+      "is_b2b": true,
+      "pages": [
+        {
+          "path": "/addons/prodfaq/setting",
+          "name": "基础设置"
+        },
+        {
+          "path": "/addons/prodfaq/list",
+          "name": "常见问答列表"
+        },
+        {
+          "path": "/addons/prodfaq/info",
+          "name": "配置方案"
+        }
+      ],
+      "summary": "商品的常见问题解答",
+      "keywords": [
+        "商品常见问答",
+        "商品的常见问题解答",
+        "基础设置",
+        "常见问答列表",
+        "配置方案"
+      ],
+      "doc": "docs/waimaoya/plugins/prodfaq.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "prodfavorite",
+      "name": "商品收藏",
+      "addons_type": 1,
+      "type": 1,
+      "is_b2c": true,
+      "is_b2b": true,
+      "pages": [
+        {
+          "path": "/addons/prodfavorite/config",
+          "name": "基础配置"
+        },
+        {
+          "path": "/addons/prodfavorite/list",
+          "name": "商品收藏排行"
+        }
+      ],
+      "summary": "对商品收藏， 支持多个收藏夹，支持游客收藏商品，支持收藏夹分享链接",
+      "keywords": [
+        "商品收藏",
+        "对商品收藏",
+        "支持多个收藏夹",
+        "支持游客收藏商品",
+        "支持收藏夹分享链接",
+        "基础配置",
+        "商品收藏排行"
+      ],
+      "doc": "docs/waimaoya/plugins/prodfavorite.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "prodlabel",
+      "name": "商品标签",
+      "addons_type": 1,
+      "type": 1,
+      "is_b2c": true,
+      "is_b2b": true,
+      "pages": [
+        {
+          "path": "/addons/prodlabel/list",
+          "name": "角标列表"
+        },
+        {
+          "path": "/addons/prodlabel/operate",
+          "name": "商品标签操作"
+        },
+        {
+          "path": "/addons/prodlabel/task",
+          "name": "批量设置"
+        }
+      ],
+      "summary": "在专辑商品列表，搜索页面显示商品标签",
+      "keywords": [
+        "商品标签",
+        "在专辑商品列表",
+        "搜索页面显示商品标签",
+        "角标列表",
+        "商品标签操作",
+        "批量设置"
+      ],
+      "doc": "docs/waimaoya/plugins/prodlabel.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "prodlistattr",
+      "name": "商品列表描述",
+      "addons_type": 1,
+      "type": 1,
+      "is_b2c": true,
+      "is_b2b": true,
+      "pages": [
+        {
+          "path": "/addons/prod-list-attr",
+          "name": "商品列表描述"
+        }
+      ],
+      "summary": "商品的简短描述，列表形式展示在商品图片右侧",
+      "keywords": [
+        "商品列表描述",
+        "商品的简短描述"
+      ],
+      "doc": "docs/waimaoya/plugins/prodlistattr.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "prodtwoimage",
+      "name": "商品移入换图",
+      "addons_type": 1,
+      "type": 1,
+      "is_b2c": true,
+      "is_b2b": true,
+      "pages": [
+        {
+          "path": "/addons/prodtwoimage",
+          "name": "商品移入换图"
+        }
+      ],
+      "summary": "商品列表，鼠标移入图片切换另一张图片",
+      "keywords": [
+        "商品移入换图",
+        "商品列表"
+      ],
+      "doc": "docs/waimaoya/plugins/prodtwoimage.md",
+      "hasGuide": false
+    },
+    {
+      "category": "plugin",
+      "identity": "prodviewed",
+      "name": "商品浏览记录",
+      "addons_type": 1,
+      "type": 1,
+      "is_b2c": true,
+      "is_b2b": true,
+      "pages": [
+        {
+          "path": "/addons/prodviewed/setting",
+          "name": "基础设置"
+        }
+      ],
+      "summary": "顾客浏览商品的历史记录",
+      "keywords": [
+        "商品浏览记录",
+        "顾客浏览商品的历史记录",
+        "基础设置"
+      ],
+      "doc": "docs/waimaoya/plugins/prodviewed.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "scripttag",
+      "name": "自定义代码",
+      "addons_type": 1,
+      "type": 1,
+      "is_b2c": true,
+      "is_b2b": true,
+      "pages": [
+        {
+          "path": "/addons/scripttag/list",
+          "name": "自定义代码"
+        },
+        {
+          "path": "/addons/scripttag/info",
+          "name": "代码详情"
+        }
+      ],
+      "summary": "将html，script代码加入到商城的顶部和底部",
+      "keywords": [
+        "自定义代码",
+        "将html",
+        "代码详情"
+      ],
+      "doc": "docs/waimaoya/plugins/scripttag.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "sitemap",
+      "name": "Sitemap",
+      "addons_type": 1,
+      "type": 1,
+      "is_b2c": true,
+      "is_b2b": true,
+      "pages": [
+        {
+          "path": "/addons/sitemap/task",
+          "name": "生成sitemap"
+        }
+      ],
+      "summary": "Google Sitemap 网站地图",
+      "keywords": [
+        "Sitemap",
+        "Google",
+        "网站地图",
+        "生成sitemap"
+      ],
+      "doc": "docs/waimaoya/plugins/sitemap.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "siteseo",
+      "name": "网站SEO",
+      "addons_type": 1,
+      "type": 1,
+      "is_b2c": true,
+      "is_b2b": true,
+      "pages": [
+        {
+          "path": "/addons/seo/website",
+          "name": "网站SEO"
+        }
+      ],
+      "summary": "网站首页添加SEO信息",
+      "keywords": [
+        "网站SEO",
+        "网站首页添加SEO信息"
+      ],
+      "doc": "docs/waimaoya/plugins/siteseo.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "variantremark",
+      "name": "规格属性说明",
+      "addons_type": 1,
+      "type": 1,
+      "is_b2c": true,
+      "is_b2b": false,
+      "pages": [
+        {
+          "path": "/addons/variantremark/list",
+          "name": "规格属性说明"
+        },
+        {
+          "path": "/addons/variantremark/info",
+          "name": "属性说明信息"
+        }
+      ],
+      "summary": "商品详情页，对商品规格属性进行详细说明",
+      "keywords": [
+        "规格属性说明",
+        "商品详情页",
+        "属性说明信息"
+      ],
+      "doc": "docs/waimaoya/plugins/variantremark.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "webhook",
+      "name": "Webhook",
+      "addons_type": 1,
+      "type": 1,
+      "is_b2c": true,
+      "is_b2b": false,
+      "pages": [
+        {
+          "path": "/addons/webhook/setting",
+          "name": "基础设置"
+        },
+        {
+          "path": "/addons/webhook/list",
+          "name": "webhook订阅"
+        },
+        {
+          "path": "/addons/webhook/info",
+          "name": "订阅详情"
+        },
+        {
+          "path": "/addons/webhook/detail",
+          "name": "网络钩子"
+        },
+        {
+          "path": "/addons/webhook/push",
+          "name": "Webhook推送"
+        },
+        {
+          "path": "/addons/webhook/push-info",
+          "name": "推送详情"
+        }
+      ],
+      "summary": "Webhook网络钩子",
+      "keywords": [
+        "Webhook",
+        "Webhook网络钩子",
+        "基础设置",
+        "webhook订阅",
+        "订阅详情",
+        "网络钩子",
+        "Webhook推送",
+        "推送详情"
+      ],
+      "doc": "docs/waimaoya/plugins/webhook.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "aliylbbrecommend",
+      "name": "1688商品推荐",
+      "addons_type": 1,
+      "type": 2,
+      "is_b2c": true,
+      "is_b2b": true,
+      "pages": [
+        {
+          "path": "/addons/ali-recommend",
+          "name": "1688商品推荐"
+        }
+      ],
+      "summary": "在商品详情页，商品专辑页面，进行1688相关商品的推荐（通过商品的副标题或标题）",
+      "keywords": [
+        "1688商品推荐",
+        "在商品详情页",
+        "商品专辑页面",
+        "通过商品的副标题或标题"
+      ],
+      "doc": "docs/waimaoya/plugins/aliylbbrecommend.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "aliylbbsearch",
+      "name": "1688Api搜索",
+      "addons_type": 1,
+      "type": 2,
+      "is_b2c": true,
+      "is_b2b": true,
+      "pages": [
+        {
+          "path": "/addons/ali-search",
+          "name": "1688Api搜索"
+        }
+      ],
+      "summary": "前台商城使用1688Api搜索，自动同步创建商品",
+      "keywords": [
+        "1688Api搜索",
+        "自动同步创建商品"
+      ],
+      "doc": "docs/waimaoya/plugins/aliylbbsearch.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "atmosphere",
+      "name": "节日装扮",
+      "addons_type": 1,
+      "type": 2,
+      "is_b2c": true,
+      "is_b2b": true,
+      "pages": [
+        {
+          "path": "/addons/atmosphere/list",
+          "name": "装扮配置列表"
+        },
+        {
+          "path": "/addons/atmosphere/info",
+          "name": "配置方案"
+        }
+      ],
+      "summary": "圣诞节等节日，加入节日装扮元素，显示在首页等页面，烘托节日气氛",
+      "keywords": [
+        "节日装扮",
+        "圣诞节等节日",
+        "加入节日装扮元素",
+        "显示在首页等页面",
+        "烘托节日气氛",
+        "装扮配置列表",
+        "配置方案"
+      ],
+      "doc": "docs/waimaoya/plugins/atmosphere.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "autoaddress",
+      "name": "地址信息自动补全",
+      "addons_type": 1,
+      "type": 2,
+      "is_b2c": true,
+      "is_b2b": false,
+      "pages": [
+        {
+          "path": "/addons/autoAddress",
+          "name": "自动补全"
+        }
+      ],
+      "summary": "订单结账，地址信息自动补全",
+      "keywords": [
+        "地址信息自动补全",
+        "订单结账",
+        "自动补全"
+      ],
+      "doc": "docs/waimaoya/plugins/autoaddress.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "b2binquiresheet",
+      "name": "B2B询价表",
+      "addons_type": 1,
+      "type": 2,
+      "is_b2c": false,
+      "is_b2b": true,
+      "pages": [
+        {
+          "path": "/addons/inquire-sheet/config",
+          "name": "B2B询盘表"
+        }
+      ],
+      "summary": "对多个商品同时询价",
+      "keywords": [
+        "B2B询价表",
+        "对多个商品同时询价",
+        "B2B询盘表"
+      ],
+      "doc": "docs/waimaoya/plugins/b2binquiresheet.md",
+      "hasGuide": false
+    },
+    {
+      "category": "plugin",
+      "identity": "b2cinquire",
+      "name": "商品在线询盘",
+      "addons_type": 1,
+      "type": 2,
+      "is_b2c": true,
+      "is_b2b": false,
+      "pages": [
+        {
+          "path": "/addons/inquire/config",
+          "name": "询盘设置"
+        },
+        {
+          "path": "/addons/inquire/list",
+          "name": "询盘列表"
+        },
+        {
+          "path": "/addons/inquire/detail",
+          "name": "询盘详情"
+        },
+        {
+          "path": "/addons/inquire/recyclebin",
+          "name": "回收站"
+        }
+      ],
+      "summary": "商品页面发起询盘，类似于B2B的询盘",
+      "keywords": [
+        "商品在线询盘",
+        "商品页面发起询盘",
+        "类似于B2B的询盘",
+        "询盘设置",
+        "询盘列表",
+        "询盘详情",
+        "回收站"
+      ],
+      "doc": "docs/waimaoya/plugins/b2cinquire.md",
+      "hasGuide": false
+    },
+    {
+      "category": "plugin",
+      "identity": "barrage",
+      "name": "商品购买弹幕",
+      "addons_type": 1,
+      "type": 2,
+      "is_b2c": true,
+      "is_b2b": false,
+      "pages": [
+        {
+          "path": "/addons/barrage/config",
+          "name": "基础设置"
+        }
+      ],
+      "summary": "商品详情页，显示商品购买记录的弹幕，营造热销的气氛",
+      "keywords": [
+        "商品购买弹幕",
+        "商品详情页",
+        "显示商品购买记录的弹幕",
+        "营造热销的气氛",
+        "基础设置"
+      ],
+      "doc": "docs/waimaoya/plugins/barrage.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "blockprice",
+      "name": "屏蔽价格",
+      "addons_type": 1,
+      "type": 2,
+      "is_b2c": true,
+      "is_b2b": false,
+      "pages": [
+        {
+          "path": "/addons/blockprice/config",
+          "name": "商品价格屏蔽"
+        }
+      ],
+      "summary": "不显示商品价格，或者登录账号后才显示商品价格",
+      "keywords": [
+        "屏蔽价格",
+        "不显示商品价格",
+        "商品价格屏蔽"
+      ],
+      "doc": "docs/waimaoya/plugins/blockprice.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "cartlimit",
+      "name": "商品加购限制",
+      "addons_type": 1,
+      "type": 2,
+      "is_b2c": true,
+      "is_b2b": false,
+      "pages": [
+        {
+          "path": "/addons/cartlimit/config",
+          "name": "基础配置"
+        }
+      ],
+      "summary": "设置商品加入购物车的最小个数，以及购物车生成订单的最低金额",
+      "keywords": [
+        "商品加购限制",
+        "基础配置"
+      ],
+      "doc": "docs/waimaoya/plugins/cartlimit.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "cloudstorage",
+      "name": "云图片存储",
+      "addons_type": 1,
+      "type": 2,
+      "is_b2c": true,
+      "is_b2b": true,
+      "pages": [
+        {
+          "path": "/addons/cloudstorage/setting",
+          "name": "云存储配置"
+        },
+        {
+          "path": "/addons/cloudstorage/task",
+          "name": "批量同步"
+        },
+        {
+          "path": "/addons/cloudstorage/resize",
+          "name": "S3图片缩略图"
+        }
+      ],
+      "summary": "阿里云，七牛云等OSS存储图片",
+      "keywords": [
+        "云图片存储",
+        "阿里云",
+        "七牛云等OSS存储图片",
+        "云存储配置",
+        "批量同步",
+        "S3图片缩略图"
+      ],
+      "doc": "docs/waimaoya/plugins/cloudstorage.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "colladvertise",
+      "name": "专辑商品广告",
+      "addons_type": 1,
+      "type": 2,
+      "is_b2c": true,
+      "is_b2b": false,
+      "pages": [
+        {
+          "path": "/addons/colladvertise/list",
+          "name": "专辑广告列表"
+        },
+        {
+          "path": "/addons/colladvertise/info",
+          "name": "专辑广告方案"
+        }
+      ],
+      "summary": "在专辑页面，在商品列表中嵌入自定义的广告内容",
+      "keywords": [
+        "专辑商品广告",
+        "在专辑页面",
+        "专辑广告列表",
+        "专辑广告方案"
+      ],
+      "doc": "docs/waimaoya/plugins/colladvertise.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "collsort",
+      "name": "专辑商品动态排序",
+      "addons_type": 1,
+      "type": 2,
+      "is_b2c": true,
+      "is_b2b": false,
+      "pages": [
+        {
+          "path": "/addons/collsort/setting",
+          "name": "基础配置"
+        }
+      ],
+      "summary": "通过在专辑url中加入showspu参数，进而决定将那几个商品置顶",
+      "keywords": [
+        "专辑商品动态排序",
+        "进而决定将那几个商品置顶",
+        "基础配置"
+      ],
+      "doc": "docs/waimaoya/plugins/collsort.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "collvariantimage",
+      "name": "专辑商品规格图",
+      "addons_type": 1,
+      "type": 2,
+      "is_b2c": true,
+      "is_b2b": true,
+      "pages": [
+        {
+          "path": "/addons/collvariantimage/config",
+          "name": "基础配置"
+        }
+      ],
+      "summary": "专辑商品列表页面，显示变体图，以及通过变体图切换商品主图",
+      "keywords": [
+        "专辑商品规格图",
+        "专辑商品列表页面",
+        "显示变体图",
+        "基础配置"
+      ],
+      "doc": "docs/waimaoya/plugins/collvariantimage.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "colorcard",
+      "name": "商品属性色卡",
+      "addons_type": 1,
+      "type": 2,
+      "is_b2c": true,
+      "is_b2b": false,
+      "pages": [
+        {
+          "path": "/addons/colorcard/config",
+          "name": "商品属性色卡"
+        },
+        {
+          "path": "/addons/colorcard/list",
+          "name": "属性色卡列表"
+        },
+        {
+          "path": "/addons/colorcard/info",
+          "name": "属性色卡信息"
+        }
+      ],
+      "summary": "商品详情页，商品规格属性子项以色卡的形式显示，同时也支持商品自定义属性的文字选项类型",
+      "keywords": [
+        "商品属性色卡",
+        "商品详情页",
+        "属性色卡列表",
+        "属性色卡信息"
+      ],
+      "doc": "docs/waimaoya/plugins/colorcard.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "contactsform",
+      "name": " Contacts自定义表单",
+      "addons_type": 1,
+      "type": 2,
+      "is_b2c": true,
+      "is_b2b": true,
+      "pages": [
+        {
+          "path": "/addons/contactsform/config",
+          "name": "基础设置"
+        },
+        {
+          "path": "/addons/contactsform/list",
+          "name": "表单列表"
+        },
+        {
+          "path": "/addons/contactsform/info",
+          "name": "表单配置"
+        }
+      ],
+      "summary": "前台商城contacts页面，自定义表单里面的属性，支持输入框，下拉条，文本框，上传文件等多种",
+      "keywords": [
+        "自定义表单里面的属性",
+        "支持输入框",
+        "下拉条",
+        "文本框",
+        "上传文件等多种",
+        "基础设置",
+        "表单列表",
+        "表单配置"
+      ],
+      "doc": "docs/waimaoya/plugins/contactsform.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "currency",
+      "name": "多货币",
+      "addons_type": 1,
+      "type": 2,
+      "is_b2c": true,
+      "is_b2b": true,
+      "pages": [
+        {
+          "path": "/addons/currency",
+          "name": "多货币"
+        }
+      ],
+      "summary": "多货币插件",
+      "keywords": [
+        "多货币",
+        "多货币插件"
+      ],
+      "doc": "docs/waimaoya/plugins/currency.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "emailrecall",
+      "name": "订单强化召回",
+      "addons_type": 1,
+      "type": 2,
+      "is_b2c": true,
+      "is_b2b": false,
+      "pages": [
+        {
+          "path": "/addons/emailrecall/config",
+          "name": "基础设置"
+        },
+        {
+          "path": "/addons/emailrecall/activities-list",
+          "name": "营销活动"
+        },
+        {
+          "path": "/addons/emailrecall/activities-info",
+          "name": "营销活动"
+        },
+        {
+          "path": "/addons/emailrecall/message-list",
+          "name": "消息模板"
+        },
+        {
+          "path": "/addons/emailrecall/message-info",
+          "name": "配置方案"
+        },
+        {
+          "path": "/addons/emailrecall/order-activity-list",
+          "name": "营销订单"
+        },
+        {
+          "path": "/addons/emailrecall/order-activity-info",
+          "name": "营销订单详情"
+        }
+      ],
+      "summary": "未支付订单，通过强化的邮件发送逻辑，提高转化率",
+      "keywords": [
+        "订单强化召回",
+        "未支付订单",
+        "通过强化的邮件发送逻辑",
+        "提高转化率",
+        "基础设置",
+        "营销活动",
+        "消息模板",
+        "配置方案",
+        "营销订单",
+        "营销订单详情"
+      ],
+      "doc": "docs/waimaoya/plugins/emailrecall.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "fblogin",
+      "name": "Facebook登录",
+      "addons_type": 1,
+      "type": 2,
+      "is_b2c": true,
+      "is_b2b": true,
+      "pages": [
+        {
+          "path": "/addons/facebook/login",
+          "name": "Facebook登录"
+        }
+      ],
+      "summary": "用户通过Facebook快捷登录账号",
+      "keywords": [
+        "Facebook登录"
+      ],
+      "doc": "docs/waimaoya/plugins/fblogin.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "fixedcart",
+      "name": "购物车悬浮栏",
+      "addons_type": 1,
+      "type": 2,
+      "is_b2c": true,
+      "is_b2b": false,
+      "pages": [
+        {
+          "path": "/addons/fixedcart/setting",
+          "name": "购物车悬浮栏"
+        }
+      ],
+      "summary": "商品详情页，加入购物车栏在底部悬浮",
+      "keywords": [
+        "购物车悬浮栏",
+        "商品详情页",
+        "加入购物车栏在底部悬浮"
+      ],
+      "doc": "docs/waimaoya/plugins/fixedcart.md",
+      "hasGuide": false
+    },
+    {
+      "category": "plugin",
+      "identity": "googlelogin",
+      "name": "Google登录",
+      "addons_type": 1,
+      "type": 2,
+      "is_b2c": true,
+      "is_b2b": true,
+      "pages": [
+        {
+          "path": "/addons/google/login",
+          "name": "Google登录"
+        }
+      ],
+      "summary": "用户通过Google快捷登录账号",
+      "keywords": [
+        "Google登录"
+      ],
+      "doc": "docs/waimaoya/plugins/googlelogin.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "groupbuy",
+      "name": "商品组合购买",
+      "addons_type": 1,
+      "type": 2,
+      "is_b2c": true,
+      "is_b2b": false,
+      "pages": [
+        {
+          "path": "/addons/groupbuy/list",
+          "name": "搭配方案列表"
+        },
+        {
+          "path": "/addons/groupbuy/info",
+          "name": "搭配方案"
+        }
+      ],
+      "summary": "一次将多个商品同时加入购物车，进行组合整体购买",
+      "keywords": [
+        "商品组合购买",
+        "进行组合整体购买",
+        "搭配方案列表",
+        "搭配方案"
+      ],
+      "doc": "docs/waimaoya/plugins/groupbuy.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "ipcloak",
+      "name": "同域双库斗篷",
+      "addons_type": 1,
+      "type": 2,
+      "is_b2c": true,
+      "is_b2b": true,
+      "pages": [
+        {
+          "path": "/addons/ipcloak",
+          "name": "基础设置"
+        },
+        {
+          "path": "/addons/ipcloak/manage",
+          "name": "斗篷配置"
+        },
+        {
+          "path": "/addons/ipcloak/param",
+          "name": "广告参数"
+        },
+        {
+          "path": "/addons/ipcloak/param-info",
+          "name": "参数详情"
+        }
+      ],
+      "summary": "同域双库Ip斗篷，特定访问入口防三方钓鱼",
+      "keywords": [
+        "同域双库斗篷",
+        "同域双库Ip斗篷",
+        "特定访问入口防三方钓鱼",
+        "基础设置",
+        "斗篷配置",
+        "广告参数",
+        "参数详情"
+      ],
+      "doc": "docs/waimaoya/plugins/ipcloak.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "judge",
+      "name": "Judge评论",
+      "addons_type": 1,
+      "type": 2,
+      "is_b2c": true,
+      "is_b2b": false,
+      "pages": [],
+      "summary": "Judge评论对接",
+      "keywords": [
+        "Judge评论",
+        "Judge评论对接"
+      ],
+      "doc": "docs/waimaoya/plugins/judge.md",
+      "hasGuide": false
+    },
+    {
+      "category": "plugin",
+      "identity": "language",
+      "name": "多语言插件",
+      "addons_type": 1,
+      "type": 2,
+      "is_b2c": true,
+      "is_b2b": true,
+      "pages": [
+        {
+          "path": "/addons/language",
+          "name": "多语言配置"
+        },
+        {
+          "path": "/addons/language/product",
+          "name": "商品列表"
+        },
+        {
+          "path": "/addons/language/product/translate",
+          "name": "商品列表"
+        },
+        {
+          "path": "/addons/language/variant",
+          "name": "商品变体"
+        },
+        {
+          "path": "/addons/language/product/type",
+          "name": "商品类型"
+        },
+        {
+          "path": "/addons/language/collection",
+          "name": "商品专辑"
+        },
+        {
+          "path": "/addons/language/collection/translate",
+          "name": "专辑翻译"
+        },
+        {
+          "path": "/addons/language/blog-article",
+          "name": "博客文章"
+        },
+        {
+          "path": "/addons/language/blog-article/translate",
+          "name": "文章翻译"
+        },
+        {
+          "path": "/addons/language/blog-collection",
+          "name": "博客专辑"
+        },
+        {
+          "path": "/addons/language/blog-collection/translate",
+          "name": "专辑翻译"
+        },
+        {
+          "path": "/addons/language/page",
+          "name": "自定义页面"
+        },
+        {
+          "path": "/addons/language/page/translate",
+          "name": "自定义页翻译"
+        },
+        {
+          "path": "/addons/language/menu-item",
+          "name": "菜单列表"
+        },
+        {
+          "path": "/addons/language/menu-item/info",
+          "name": "菜单目录结构"
+        },
+        {
+          "path": "/addons/language/menu-item/translate",
+          "name": "菜单翻译"
+        },
+        {
+          "path": "/addons/language/seo",
+          "name": "SEO翻译（首页）"
+        },
+        {
+          "path": "/addons/language/translate",
+          "name": "翻译Api配置"
+        },
+        {
+          "path": "/addons/language/batch",
+          "name": "批量翻译"
+        }
+      ],
+      "summary": "多语言插件",
+      "keywords": [
+        "多语言插件",
+        "多语言配置",
+        "商品列表",
+        "商品变体",
+        "商品类型",
+        "商品专辑",
+        "专辑翻译",
+        "博客文章",
+        "文章翻译",
+        "博客专辑",
+        "自定义页面",
+        "自定义页翻译",
+        "菜单列表",
+        "菜单目录结构",
+        "菜单翻译",
+        "SEO翻译（首页）",
+        "翻译Api配置",
+        "批量翻译"
+      ],
+      "doc": "docs/waimaoya/plugins/language.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "livechat",
+      "name": "在线聊天",
+      "addons_type": 1,
+      "type": 2,
+      "is_b2c": true,
+      "is_b2b": true,
+      "pages": [
+        {
+          "path": "/addons/livechat",
+          "name": "在线聊天"
+        }
+      ],
+      "summary": "在线聊天",
+      "keywords": [
+        "在线聊天"
+      ],
+      "doc": "docs/waimaoya/plugins/livechat.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "notifications",
+      "name": "浏览器桌面通知",
+      "addons_type": 1,
+      "type": 2,
+      "is_b2c": true,
+      "is_b2b": true,
+      "pages": [
+        {
+          "path": "/addons/notifications/config",
+          "name": "通知设置"
+        },
+        {
+          "path": "/addons/notifications/list",
+          "name": "webhook订阅"
+        },
+        {
+          "path": "/addons/notifications/details",
+          "name": "订阅详情"
+        },
+        {
+          "path": "/addons/notifications/task-list",
+          "name": "任务列表"
+        },
+        {
+          "path": "/addons/notifications/task-details",
+          "name": "任务详情"
+        },
+        {
+          "path": "/addons/notifications/add-task",
+          "name": "添加任务"
+        }
+      ],
+      "summary": "推送商品数据，在pc，手机浏览器显示消息",
+      "keywords": [
+        "浏览器桌面通知",
+        "推送商品数据",
+        "在pc",
+        "手机浏览器显示消息",
+        "通知设置",
+        "webhook订阅",
+        "订阅详情",
+        "任务列表",
+        "任务详情",
+        "添加任务"
+      ],
+      "doc": "docs/waimaoya/plugins/notifications.md",
+      "hasGuide": false
+    },
+    {
+      "category": "plugin",
+      "identity": "ordertips",
+      "name": "订单小费",
+      "addons_type": 1,
+      "type": 2,
+      "is_b2c": true,
+      "is_b2b": false,
+      "pages": [
+        {
+          "path": "/addons/ordertips/config",
+          "name": "订单小费"
+        }
+      ],
+      "summary": "订单中添加小费功能，顾客根据需要给与额外的订单小费",
+      "keywords": [
+        "订单小费",
+        "订单中添加小费功能"
+      ],
+      "doc": "docs/waimaoya/plugins/ordertips.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "plc",
+      "name": "偏移量PLC",
+      "addons_type": 1,
+      "type": 2,
+      "is_b2c": true,
+      "is_b2b": true,
+      "pages": [
+        {
+          "path": "/addons/plc/config",
+          "name": "基础配置"
+        },
+        {
+          "path": "/addons/plc/computed",
+          "name": "偏移量计算"
+        },
+        {
+          "path": "/addons/plc/list",
+          "name": "PLC列表"
+        },
+        {
+          "path": "/addons/plc/info",
+          "name": "偏移量PLC"
+        }
+      ],
+      "summary": "提前通过脚本计算前台商城的高度，进而解决浏览器偏移量PLC问题，提高客户体验以及google网站评分",
+      "keywords": [
+        "偏移量PLC",
+        "基础配置",
+        "偏移量计算",
+        "PLC列表"
+      ],
+      "doc": "docs/waimaoya/plugins/plc.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "popup",
+      "name": "弹窗公告",
+      "addons_type": 1,
+      "type": 2,
+      "is_b2c": true,
+      "is_b2b": false,
+      "pages": [
+        {
+          "path": "/addons/popup/list",
+          "name": "公告弹窗"
+        },
+        {
+          "path": "/addons/popup/operation",
+          "name": "操作"
+        }
+      ],
+      "summary": "顾客进入商城弹出订阅，优惠券等活动公告",
+      "keywords": [
+        "弹窗公告",
+        "顾客进入商城弹出订阅",
+        "优惠券等活动公告",
+        "公告弹窗",
+        "操作"
+      ],
+      "doc": "docs/waimaoya/plugins/popup.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "prodattr",
+      "name": "商品附加属性",
+      "addons_type": 1,
+      "type": 2,
+      "is_b2c": true,
+      "is_b2b": true,
+      "pages": [
+        {
+          "path": "/addons/prodattr/config",
+          "name": "基础设置"
+        },
+        {
+          "path": "/addons/prodattr/list",
+          "name": "属性列表"
+        },
+        {
+          "path": "/addons/prodattr/info",
+          "name": "商品属性"
+        },
+        {
+          "path": "/addons/prodattr/task",
+          "name": "批量设置"
+        }
+      ],
+      "summary": "对商品增加更多的描述性属性",
+      "keywords": [
+        "商品附加属性",
+        "基础设置",
+        "属性列表",
+        "商品属性",
+        "批量设置"
+      ],
+      "doc": "docs/waimaoya/plugins/prodattr.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "prodban",
+      "name": "商品禁售",
+      "addons_type": 1,
+      "type": 2,
+      "is_b2c": true,
+      "is_b2b": false,
+      "pages": [
+        {
+          "path": "/addons/prodban/config",
+          "name": "基础配置"
+        },
+        {
+          "path": "/addons/prodban/list",
+          "name": "禁售列表"
+        },
+        {
+          "path": "/addons/prodban/edit",
+          "name": "编辑方案"
+        },
+        {
+          "path": "/addons/prodban/add",
+          "name": "新建方案"
+        }
+      ],
+      "summary": "禁止特定商品：在特定国家销售、使用特定货运方式、或通过特定支付方式交易。",
+      "keywords": [
+        "商品禁售",
+        "禁止特定商品",
+        "在特定国家销售",
+        "使用特定货运方式",
+        "或通过特定支付方式交易",
+        "基础配置",
+        "禁售列表",
+        "编辑方案",
+        "新建方案"
+      ],
+      "doc": "docs/waimaoya/plugins/prodban.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "prodbtmodify",
+      "name": "批量编辑",
+      "addons_type": 1,
+      "type": 2,
+      "is_b2c": true,
+      "is_b2b": true,
+      "pages": [
+        {
+          "path": "/addons/modify/product",
+          "name": "商品编辑"
+        },
+        {
+          "path": "/addons/modify/page",
+          "name": "自定义页编辑"
+        },
+        {
+          "path": "/addons/modify/blog-article",
+          "name": "博客文章编辑"
+        }
+      ],
+      "summary": "批量编辑商品价格，标题，描述，博客文章，自定义页面等",
+      "keywords": [
+        "批量编辑",
+        "批量编辑商品价格",
+        "标题",
+        "描述",
+        "博客文章",
+        "自定义页面等",
+        "商品编辑",
+        "自定义页编辑",
+        "博客文章编辑"
+      ],
+      "doc": "docs/waimaoya/plugins/prodbtmodify.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "prodcollection",
+      "name": "商品专辑列表",
+      "addons_type": 1,
+      "type": 2,
+      "is_b2c": true,
+      "is_b2b": true,
+      "pages": [
+        {
+          "path": "/addons/prodcollection/config",
+          "name": "基础配置"
+        },
+        {
+          "path": "/addons/prodcollection/list",
+          "name": "自定义专辑过滤"
+        },
+        {
+          "path": "/addons/prodcollection-album/list",
+          "name": "专辑列表页"
+        }
+      ],
+      "summary": "加入显示所有商品的专辑页，以及在商品专辑页面，显示其他的专辑列表信息，方便用户点击进行切换专辑",
+      "keywords": [
+        "商品专辑列表",
+        "加入显示所有商品的专辑页",
+        "以及在商品专辑页面",
+        "显示其他的专辑列表信息",
+        "方便用户点击进行切换专辑",
+        "基础配置",
+        "自定义专辑过滤",
+        "专辑列表页"
+      ],
+      "doc": "docs/waimaoya/plugins/prodcollection.md",
+      "hasGuide": false
+    },
+    {
+      "category": "plugin",
+      "identity": "prodcsvedit",
+      "name": "商品在线表格编辑",
+      "addons_type": 1,
+      "type": 2,
+      "is_b2c": true,
+      "is_b2b": true,
+      "pages": [
+        {
+          "path": "/addons/prodcsvedit/page",
+          "name": "商品在线表格编辑"
+        }
+      ],
+      "summary": "通过在线表格的方式，对多个商品数据进行批量编辑",
+      "keywords": [
+        "商品在线表格编辑",
+        "通过在线表格的方式"
+      ],
+      "doc": "docs/waimaoya/plugins/prodcsvedit.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "proddlfile",
+      "name": "商品说明文件下载",
+      "addons_type": 1,
+      "type": 2,
+      "is_b2c": true,
+      "is_b2b": true,
+      "pages": [
+        {
+          "path": "/addons/proddlfile/list",
+          "name": "说明文件下载"
+        },
+        {
+          "path": "/addons/proddlfile/group/info",
+          "name": "商品文件"
+        }
+      ],
+      "summary": "为每个商品设置单独的下载说明文件",
+      "keywords": [
+        "商品说明文件下载",
+        "说明文件下载",
+        "商品文件"
+      ],
+      "doc": "docs/waimaoya/plugins/proddlfile.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "prodgroup",
+      "name": "商品组",
+      "addons_type": 1,
+      "type": 2,
+      "is_b2c": true,
+      "is_b2b": false,
+      "pages": [
+        {
+          "path": "/addons/prodgroup/list",
+          "name": "商品组列表"
+        },
+        {
+          "path": "/addons/prodgroup/info",
+          "name": "商品组"
+        }
+      ],
+      "summary": "将多个商品设置成一个组，前台商品详情页可以查看组之内的其他商品，点击后直接跳转到其他商品页",
+      "keywords": [
+        "商品组",
+        "将多个商品设置成一个组",
+        "商品组列表"
+      ],
+      "doc": "docs/waimaoya/plugins/prodgroup.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "prodreview",
+      "name": "商品评论汇总",
+      "addons_type": 1,
+      "type": 2,
+      "is_b2c": true,
+      "is_b2b": false,
+      "pages": [
+        {
+          "path": "/addons/prodreview/setting",
+          "name": "基础设置"
+        },
+        {
+          "path": "/addons/prodreview/list",
+          "name": "评论菜单列表"
+        },
+        {
+          "path": "/addons/prodreview/info",
+          "name": "评论菜单"
+        }
+      ],
+      "summary": "将商品的评论进行汇总，放到一个页面展示",
+      "keywords": [
+        "商品评论汇总",
+        "将商品的评论进行汇总",
+        "放到一个页面展示",
+        "基础设置",
+        "评论菜单列表",
+        "评论菜单"
+      ],
+      "doc": "docs/waimaoya/plugins/prodreview.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "prodshipping",
+      "name": "商品详情页运费",
+      "addons_type": 1,
+      "type": 2,
+      "is_b2c": true,
+      "is_b2b": false,
+      "pages": [
+        {
+          "path": "/addons/prodshipping/setting",
+          "name": "基础设置"
+        },
+        {
+          "path": "/addons/prodshipping/list",
+          "name": "运费方案列表"
+        },
+        {
+          "path": "/addons/prodshipping/info",
+          "name": "配置方案"
+        }
+      ],
+      "summary": "商品详情页，展示物流运费信息",
+      "keywords": [
+        "商品详情页运费",
+        "商品详情页",
+        "展示物流运费信息",
+        "基础设置",
+        "运费方案列表",
+        "配置方案"
+      ],
+      "doc": "docs/waimaoya/plugins/prodshipping.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "prodvideo",
+      "name": "商品视频",
+      "addons_type": 1,
+      "type": 2,
+      "is_b2c": true,
+      "is_b2b": true,
+      "pages": [
+        {
+          "path": "/addons/prodvideo",
+          "name": "商品视频"
+        }
+      ],
+      "summary": "商品视频",
+      "keywords": [
+        "商品视频"
+      ],
+      "doc": "docs/waimaoya/plugins/prodvideo.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "searchbar",
+      "name": "高级搜索栏",
+      "addons_type": 1,
+      "type": 2,
+      "is_b2c": true,
+      "is_b2b": false,
+      "pages": [
+        {
+          "path": "/addons/searchbar/config",
+          "name": "基础配置"
+        },
+        {
+          "path": "/addons/searchbar/list",
+          "name": "搜索配置列表"
+        },
+        {
+          "path": "/addons/searchbar/info",
+          "name": "配置详情"
+        }
+      ],
+      "summary": "搜索输入框的顶部，显示多个栏目，每个栏目可对应站内搜索，站内专辑搜索，以及1688搜索等，顾客点击不同的栏目进而切换不同的搜索方式",
+      "keywords": [
+        "高级搜索栏",
+        "搜索输入框的顶部",
+        "显示多个栏目",
+        "每个栏目可对应站内搜索",
+        "站内专辑搜索",
+        "以及1688搜索等",
+        "基础配置",
+        "搜索配置列表",
+        "配置详情"
+      ],
+      "doc": "docs/waimaoya/plugins/searchbar.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "searchengines",
+      "name": "搜索引擎",
+      "addons_type": 1,
+      "type": 2,
+      "is_b2c": true,
+      "is_b2b": true,
+      "pages": [
+        {
+          "path": "/addons/searchengines/config",
+          "name": "基础设置"
+        },
+        {
+          "path": "/addons/searchengines/collection-list",
+          "name": "搜索表"
+        },
+        {
+          "path": "/addons/searchengines/collection-info",
+          "name": "表数据详情"
+        },
+        {
+          "path": "/addons/searchengines/collection-sync",
+          "name": "数据同步"
+        },
+        {
+          "path": "/addons/searchengines/collection-create",
+          "name": "创建搜索表"
+        }
+      ],
+      "summary": "专业搜索引擎工具，替代mysql，进行关键词搜索，专辑商品列表，商品图片搜索推荐商品等，极大提升店铺性能",
+      "keywords": [
+        "搜索引擎",
+        "专业搜索引擎工具",
+        "替代mysql",
+        "进行关键词搜索",
+        "专辑商品列表",
+        "商品图片搜索推荐商品等",
+        "极大提升店铺性能",
+        "基础设置",
+        "搜索表",
+        "表数据详情",
+        "数据同步",
+        "创建搜索表"
+      ],
+      "doc": "docs/waimaoya/plugins/searchengines.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "securepay",
+      "name": "支付安全徽标",
+      "addons_type": 1,
+      "type": 2,
+      "is_b2c": true,
+      "is_b2b": true,
+      "pages": [
+        {
+          "path": "/addons/securepay/emblem",
+          "name": "信任徽章"
+        },
+        {
+          "path": "/addons/securepay/emblem-config",
+          "name": "配置方案"
+        },
+        {
+          "path": "/addons/securepay/netsecurity",
+          "name": "网站安全"
+        },
+        {
+          "path": "/addons/securepay/netsecurity-config",
+          "name": "配置方案"
+        }
+      ],
+      "summary": "显示商城支持的支付图标，以及安全徽标",
+      "keywords": [
+        "支付安全徽标",
+        "显示商城支持的支付图标",
+        "以及安全徽标",
+        "信任徽章",
+        "配置方案",
+        "网站安全"
+      ],
+      "doc": "docs/waimaoya/plugins/securepay.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "shortvideo",
+      "name": "短视频",
+      "addons_type": 1,
+      "type": 2,
+      "is_b2c": true,
+      "is_b2b": true,
+      "pages": [
+        {
+          "path": "/addons/shortvideo/list",
+          "name": "短视频列表"
+        },
+        {
+          "path": "/addons/shortvideo/info",
+          "name": "短视频方案"
+        }
+      ],
+      "summary": "通过短视频的方式做商品介绍，提高转化率",
+      "keywords": [
+        "短视频",
+        "提高转化率",
+        "短视频列表",
+        "短视频方案"
+      ],
+      "doc": "docs/waimaoya/plugins/shortvideo.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "sitecloak",
+      "name": "站点斗篷",
+      "addons_type": 1,
+      "type": 2,
+      "is_b2c": true,
+      "is_b2b": false,
+      "pages": [
+        {
+          "path": "/addons/sitecloak",
+          "name": "基础设置"
+        },
+        {
+          "path": "/addons/sitecloak/manage",
+          "name": "斗篷配置"
+        },
+        {
+          "path": "/addons/sitecloak/param",
+          "name": "广告参数"
+        },
+        {
+          "path": "/addons/sitecloak/param-info",
+          "name": "参数详情"
+        }
+      ],
+      "summary": "同域双库，根据斗篷切换站点内容",
+      "keywords": [
+        "站点斗篷",
+        "同域双库",
+        "根据斗篷切换站点内容",
+        "基础设置",
+        "斗篷配置",
+        "广告参数",
+        "参数详情"
+      ],
+      "doc": "docs/waimaoya/plugins/sitecloak.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "sizechart",
+      "name": "尺码表",
+      "addons_type": 1,
+      "type": 2,
+      "is_b2c": true,
+      "is_b2b": true,
+      "pages": [
+        {
+          "path": "/addons/sizechart/list",
+          "name": "尺码表"
+        },
+        {
+          "path": "/addons/sizechart/operate",
+          "name": "尺码表操作"
+        },
+        {
+          "path": "/addons/sizechart/setting",
+          "name": "尺码表设置"
+        }
+      ],
+      "summary": "用于服装等一些长度，重量等尺码表",
+      "keywords": [
+        "尺码表",
+        "用于服装等一些长度",
+        "重量等尺码表",
+        "尺码表操作",
+        "尺码表设置"
+      ],
+      "doc": "docs/waimaoya/plugins/sizechart.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "thirdbuy",
+      "name": "电商平台导流",
+      "addons_type": 1,
+      "type": 2,
+      "is_b2c": true,
+      "is_b2b": true,
+      "pages": [
+        {
+          "path": "/addons/thirdbuy/setting",
+          "name": "基础设置"
+        },
+        {
+          "path": "/addons/thirdbuy-type-list",
+          "name": "平台类型"
+        },
+        {
+          "path": "/addons/thirdbuy-type-info",
+          "name": "平台信息"
+        },
+        {
+          "path": "/addons/thirdbuy/list",
+          "name": "平台导流"
+        },
+        {
+          "path": "/addons/thirdbuy/operate",
+          "name": "平台管理"
+        },
+        {
+          "path": "/addons/thirdbuy/goods",
+          "name": "商品管理"
+        }
+      ],
+      "summary": "独立站导流，点击导流按钮跳转到amazon等电商平台",
+      "keywords": [
+        "电商平台导流",
+        "独立站导流",
+        "基础设置",
+        "平台类型",
+        "平台信息",
+        "平台导流",
+        "平台管理",
+        "商品管理"
+      ],
+      "doc": "docs/waimaoya/plugins/thirdbuy.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "tracking",
+      "name": "物流追踪",
+      "addons_type": 1,
+      "type": 2,
+      "is_b2c": true,
+      "is_b2b": false,
+      "pages": [
+        {
+          "path": "/addons/tracking/setting",
+          "name": "物流追踪"
+        }
+      ],
+      "summary": "订单包裹的物流追踪信息",
+      "keywords": [
+        "物流追踪",
+        "订单包裹的物流追踪信息"
+      ],
+      "doc": "docs/waimaoya/plugins/tracking.md",
+      "hasGuide": false
+    },
+    {
+      "category": "plugin",
+      "identity": "variantfold",
+      "name": "规格属性折叠",
+      "addons_type": 1,
+      "type": 2,
+      "is_b2c": true,
+      "is_b2b": false,
+      "pages": [
+        {
+          "path": "/addons/variantfold/config",
+          "name": "规格属性折叠"
+        }
+      ],
+      "summary": "手机h5模式下，对商品的规格属性，自定义属性进行折叠处理",
+      "keywords": [
+        "规格属性折叠",
+        "手机h5模式下",
+        "对商品的规格属性",
+        "自定义属性进行折叠处理"
+      ],
+      "doc": "docs/waimaoya/plugins/variantfold.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "variantimage",
+      "name": "商品规格图片",
+      "addons_type": 1,
+      "type": 2,
+      "is_b2c": true,
+      "is_b2b": false,
+      "pages": [
+        {
+          "path": "/addons/variant-image",
+          "name": "商品规格图片"
+        }
+      ],
+      "summary": "前台商城商品规格以图片形式展示",
+      "keywords": [
+        "商品规格图片"
+      ],
+      "doc": "docs/waimaoya/plugins/variantimage.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "variantmutilimage",
+      "name": "商品规格多图",
+      "addons_type": 1,
+      "type": 2,
+      "is_b2c": true,
+      "is_b2b": false,
+      "pages": [
+        {
+          "path": "/addons/variantmutilimage",
+          "name": "商品规格多图"
+        }
+      ],
+      "summary": "商品的每一个规格，支持添加多张图片，商品详情页点击规格，只显示规格对应的多张图片，而不是商品的全部图片",
+      "keywords": [
+        "商品规格多图",
+        "商品的每一个规格",
+        "支持添加多张图片",
+        "商品详情页点击规格",
+        "只显示规格对应的多张图片",
+        "而不是商品的全部图片"
+      ],
+      "doc": "docs/waimaoya/plugins/variantmutilimage.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "virtualshipping",
+      "name": "虚拟物流",
+      "addons_type": 1,
+      "type": 2,
+      "is_b2c": true,
+      "is_b2b": false,
+      "pages": [
+        {
+          "path": "/addons/virtualshipping/setting",
+          "name": "基础设置"
+        },
+        {
+          "path": "/addons/virtualshipping/list",
+          "name": "物流节点列表"
+        },
+        {
+          "path": "/addons/virtualshipping/info",
+          "name": "配置信息"
+        }
+      ],
+      "summary": "订单未发货前，展示一些虚拟的物流信息",
+      "keywords": [
+        "虚拟物流",
+        "订单未发货前",
+        "展示一些虚拟的物流信息",
+        "基础设置",
+        "物流节点列表",
+        "配置信息"
+      ],
+      "doc": "docs/waimaoya/plugins/virtualshipping.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "waterfallreview",
+      "name": "瀑布流评论",
+      "addons_type": 1,
+      "type": 2,
+      "is_b2c": true,
+      "is_b2b": false,
+      "pages": [
+        {
+          "path": "/addons/waterfallreview",
+          "name": "基础设置"
+        }
+      ],
+      "summary": "商品详情页，以瀑布流的方式显示商品评论信息",
+      "keywords": [
+        "瀑布流评论",
+        "商品详情页",
+        "基础设置"
+      ],
+      "doc": "docs/waimaoya/plugins/waterfallreview.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "webimglocal",
+      "name": "商品网络图转本地",
+      "addons_type": 1,
+      "type": 2,
+      "is_b2c": true,
+      "is_b2b": true,
+      "pages": [
+        {
+          "path": "/addons/webimglocal/config",
+          "name": "商品网络图转本地"
+        }
+      ],
+      "summary": "对于采集的alibaba，1688等平台的商品，图片还是平台的网络图片，您可以通过该插件将其保存到本地的存储",
+      "keywords": [
+        "商品网络图转本地",
+        "对于采集的alibaba",
+        "1688等平台的商品",
+        "图片还是平台的网络图片"
+      ],
+      "doc": "docs/waimaoya/plugins/webimglocal.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "wechat",
+      "name": "微信H5登录与分享",
+      "addons_type": 1,
+      "type": 2,
+      "is_b2c": true,
+      "is_b2b": true,
+      "pages": [
+        {
+          "path": "/addons/wechat",
+          "name": "微信"
+        }
+      ],
+      "summary": "微信H5账号登录与微信分享",
+      "keywords": [
+        "微信H5登录与分享",
+        "微信"
+      ],
+      "doc": "docs/waimaoya/plugins/wechat.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "wholesale",
+      "name": "商品批发价格",
+      "addons_type": 1,
+      "type": 2,
+      "is_b2c": true,
+      "is_b2b": true,
+      "pages": [
+        {
+          "path": "/addons/wholesale",
+          "name": "商品批发价格"
+        }
+      ],
+      "summary": "购买商品多个数量，可以享受更优惠的批发价格",
+      "keywords": [
+        "商品批发价格",
+        "购买商品多个数量",
+        "可以享受更优惠的批发价格"
+      ],
+      "doc": "docs/waimaoya/plugins/wholesale.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "affiliate",
+      "name": "网站联盟营销",
+      "addons_type": 1,
+      "type": 3,
+      "is_b2c": true,
+      "is_b2b": false,
+      "pages": [
+        {
+          "path": "/addons/affiliate/setting",
+          "name": "基础设置"
+        },
+        {
+          "path": "/addons/affiliate/page-config",
+          "name": "自定义页配置"
+        },
+        {
+          "path": "/addons/affiliate-management/list",
+          "name": "网盟商管理"
+        },
+        {
+          "path": "/addons/affiliate-management/info",
+          "name": "网盟商详情"
+        },
+        {
+          "path": "/addons/affiliate-level/list",
+          "name": "网盟商级别管理"
+        },
+        {
+          "path": "/addons/affiliate-level/info",
+          "name": "配置方案"
+        },
+        {
+          "path": "/addons/affiliate/withdrawal",
+          "name": "提现管理"
+        },
+        {
+          "path": "/addons/affiliate/order",
+          "name": "订单收益"
+        },
+        {
+          "path": "/addons/affiliate/statistical",
+          "name": "统计信息"
+        }
+      ],
+      "summary": "网站联盟营销",
+      "keywords": [
+        "网站联盟营销",
+        "基础设置",
+        "自定义页配置",
+        "网盟商管理",
+        "网盟商详情",
+        "网盟商级别管理",
+        "配置方案",
+        "提现管理",
+        "订单收益",
+        "统计信息"
+      ],
+      "doc": "docs/waimaoya/plugins/affiliate.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "bing",
+      "name": "Bing 必应",
+      "addons_type": 1,
+      "type": 3,
+      "is_b2c": true,
+      "is_b2b": true,
+      "pages": [
+        {
+          "path": "/addons/bing/feed",
+          "name": "Bing"
+        },
+        {
+          "path": "/addons/bing/feed/info",
+          "name": "Feed详情"
+        },
+        {
+          "path": "/addons/bing/config",
+          "name": "Bing 配置"
+        },
+        {
+          "path": "/addons/bing/clarity",
+          "name": "屏幕录制"
+        }
+      ],
+      "summary": "必应feed",
+      "keywords": [
+        "Bing",
+        "必应",
+        "必应feed",
+        "Feed详情",
+        "Bing 配置",
+        "屏幕录制"
+      ],
+      "doc": "docs/waimaoya/plugins/bing.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "facebook",
+      "name": "Facebook",
+      "addons_type": 1,
+      "type": 3,
+      "is_b2c": true,
+      "is_b2b": false,
+      "pages": [
+        {
+          "path": "/addons/facebook/setting",
+          "name": "Facebook"
+        },
+        {
+          "path": "/addons/facebook/feed",
+          "name": " Feed"
+        },
+        {
+          "path": "/addons/facebook/feed/info",
+          "name": "Feed详情"
+        }
+      ],
+      "summary": "Facebook像素，Facebook Feed",
+      "keywords": [
+        "Facebook",
+        "Facebook像素",
+        "Facebook",
+        "Feed",
+        " Feed",
+        "Feed详情"
+      ],
+      "doc": "docs/waimaoya/plugins/facebook.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "goaffpro",
+      "name": "GOAFFPRO",
+      "addons_type": 1,
+      "type": 3,
+      "is_b2c": true,
+      "is_b2b": false,
+      "pages": [
+        {
+          "path": "/addons/goaffpro",
+          "name": "GOAFFPRO"
+        }
+      ],
+      "summary": "GOAFFPRO联盟营销",
+      "keywords": [
+        "GOAFFPRO",
+        "GOAFFPRO联盟营销"
+      ],
+      "doc": "docs/waimaoya/plugins/goaffpro.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "google",
+      "name": "Google",
+      "addons_type": 1,
+      "type": 3,
+      "is_b2c": true,
+      "is_b2b": true,
+      "pages": [
+        {
+          "path": "/addons/google/analysis",
+          "name": "Analysis"
+        },
+        {
+          "path": "/addons/google/advertise",
+          "name": " Advertise"
+        },
+        {
+          "path": "/addons/google/feed",
+          "name": " Feed"
+        },
+        {
+          "path": "/addons/google/feed/info",
+          "name": "Feed详情"
+        }
+      ],
+      "summary": "Google Analysis，Google Advertise,Google Merchant Center等对接",
+      "keywords": [
+        "Google",
+        "Analysis",
+        "Merchant",
+        "Center等对接",
+        " Advertise",
+        " Feed",
+        "Feed详情"
+      ],
+      "doc": "docs/waimaoya/plugins/google.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "mambasms",
+      "name": "MambaSMS邮件营销",
+      "addons_type": 1,
+      "type": 3,
+      "is_b2c": true,
+      "is_b2b": false,
+      "pages": [
+        {
+          "path": "/addons/mambasms/config",
+          "name": "基础配置"
+        },
+        {
+          "path": "/addons/mambasms/task",
+          "name": "数据同步"
+        }
+      ],
+      "summary": "MambaSMS强大的短信邮件营销，帮你更深触达用户，精细化自动营销，更简单，更高效",
+      "keywords": [
+        "MambaSMS邮件营销",
+        "帮你更深触达用户",
+        "精细化自动营销",
+        "更简单",
+        "更高效",
+        "基础配置",
+        "数据同步"
+      ],
+      "doc": "docs/waimaoya/plugins/mambasms.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "omnisend",
+      "name": "Omnisend邮件营销",
+      "addons_type": 1,
+      "type": 3,
+      "is_b2c": true,
+      "is_b2b": false,
+      "pages": [
+        {
+          "path": "/addons/omnisend/config",
+          "name": "基础配置"
+        },
+        {
+          "path": "/addons/omnisend/task",
+          "name": "数据同步"
+        }
+      ],
+      "summary": "面向电商企业的营销自动化平台，主要帮助店铺通过邮件、短信等方式来推广产品、提高销售和保持客户互动",
+      "keywords": [
+        "Omnisend邮件营销",
+        "主要帮助店铺通过邮件",
+        "短信等方式来推广产品",
+        "提高销售和保持客户互动",
+        "基础配置",
+        "数据同步"
+      ],
+      "doc": "docs/waimaoya/plugins/omnisend.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "pinterest",
+      "name": "Pinterest",
+      "addons_type": 1,
+      "type": 3,
+      "is_b2c": true,
+      "is_b2b": false,
+      "pages": [
+        {
+          "path": "/addons/pinterest/rss-feed",
+          "name": "Rss Feed"
+        },
+        {
+          "path": "/addons/pinterest/rss-feed/info",
+          "name": "Feed详情"
+        },
+        {
+          "path": "/addons/pinterest/feed",
+          "name": "目录 Feed"
+        },
+        {
+          "path": "/addons/pinterest/feed/info",
+          "name": "Feed详情"
+        },
+        {
+          "path": "/addons/pinterest/config",
+          "name": "Pinterest 配置"
+        }
+      ],
+      "summary": "Pinterest feed",
+      "keywords": [
+        "Pinterest",
+        "feed",
+        "Rss Feed",
+        "Feed详情",
+        "目录 Feed",
+        "Pinterest 配置"
+      ],
+      "doc": "docs/waimaoya/plugins/pinterest.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "rebate",
+      "name": "满减活动",
+      "addons_type": 1,
+      "type": 3,
+      "is_b2c": true,
+      "is_b2b": false,
+      "pages": [
+        {
+          "path": "/addons/rebate/list",
+          "name": "满减活动"
+        },
+        {
+          "path": "/addons/rebate/info",
+          "name": "活动详情"
+        }
+      ],
+      "summary": "满减活动",
+      "keywords": [
+        "满减活动",
+        "活动详情"
+      ],
+      "doc": "docs/waimaoya/plugins/rebate.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "seckill",
+      "name": "限时促销",
+      "addons_type": 1,
+      "type": 3,
+      "is_b2c": true,
+      "is_b2b": false,
+      "pages": [
+        {
+          "path": "/addons/seckill/list",
+          "name": "限时促销"
+        },
+        {
+          "path": "/addons/seckill/info",
+          "name": "活动详情"
+        }
+      ],
+      "summary": "限时促销",
+      "keywords": [
+        "限时促销",
+        "活动详情"
+      ],
+      "doc": "docs/waimaoya/plugins/seckill.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "shareasale",
+      "name": "ShareASale",
+      "addons_type": 1,
+      "type": 3,
+      "is_b2c": true,
+      "is_b2b": false,
+      "pages": [
+        {
+          "path": "/addons/shareASale",
+          "name": "ShareASale"
+        }
+      ],
+      "summary": "ShareASale联盟营销平台对接",
+      "keywords": [
+        "ShareASale"
+      ],
+      "doc": "docs/waimaoya/plugins/shareasale.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "simprosysapis",
+      "name": "simprosysapis",
+      "addons_type": 1,
+      "type": 3,
+      "is_b2c": true,
+      "is_b2b": false,
+      "pages": [
+        {
+          "path": "/addons/simprosysapis/config",
+          "name": "基础配置"
+        },
+        {
+          "path": "/addons/simprosysapis/task",
+          "name": "数据同步"
+        }
+      ],
+      "summary": "同步商品与订单至Simprosys，即可自动生成多平台Feed，且Feed生成能力更强大",
+      "keywords": [
+        "且Feed生成能力更强大",
+        "基础配置",
+        "数据同步"
+      ],
+      "doc": "docs/waimaoya/plugins/simprosysapis.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "tiktok",
+      "name": "Tiktok",
+      "addons_type": 1,
+      "type": 3,
+      "is_b2c": true,
+      "is_b2b": false,
+      "pages": [
+        {
+          "path": "/addons/tiktok",
+          "name": "TikTok"
+        }
+      ],
+      "summary": "Tiktok像素",
+      "keywords": [
+        "Tiktok",
+        "Tiktok像素",
+        "TikTok"
+      ],
+      "doc": "docs/waimaoya/plugins/tiktok.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "aliylbb",
+      "name": "1688供货平台",
+      "addons_type": 1,
+      "type": 5,
+      "is_b2c": true,
+      "is_b2b": true,
+      "pages": [
+        {
+          "path": "/addons/alibaba/config",
+          "name": "授权管理"
+        },
+        {
+          "path": "/addons/alibaba/purchasing",
+          "name": "代采模式"
+        }
+      ],
+      "summary": "对接1688的商品和订单api，全面实现一键铺货",
+      "keywords": [
+        "1688供货平台",
+        "全面实现一键铺货",
+        "授权管理",
+        "代采模式"
+      ],
+      "doc": "docs/waimaoya/plugins/aliylbb.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "cjalibaba",
+      "name": "采集alibaba",
+      "addons_type": 1,
+      "type": 5,
+      "is_b2c": true,
+      "is_b2b": true,
+      "pages": [
+        {
+          "path": "/addons/cjalibaba/config",
+          "name": "采集配置"
+        },
+        {
+          "path": "/addons/cjalibaba/code",
+          "name": "采集执行代码"
+        },
+        {
+          "path": "/addons/cjalibaba/list",
+          "name": "采集链接列表"
+        }
+      ],
+      "summary": "采集alibaba",
+      "keywords": [
+        "采集alibaba",
+        "采集配置",
+        "采集执行代码",
+        "采集链接列表"
+      ],
+      "doc": "docs/waimaoya/plugins/cjalibaba.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "cjshopify",
+      "name": "采集shopify ",
+      "addons_type": 1,
+      "type": 5,
+      "is_b2c": true,
+      "is_b2b": true,
+      "pages": [
+        {
+          "path": "/addons/cjshopify/config",
+          "name": "采集shopify"
+        }
+      ],
+      "summary": "采集shopify店铺的商品数据，同步到商城",
+      "keywords": [
+        "采集shopify",
+        "同步到商城"
+      ],
+      "doc": "docs/waimaoya/plugins/cjshopify.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "cjshopifycsv",
+      "name": "采集shopify导出csv",
+      "addons_type": 1,
+      "type": 5,
+      "is_b2c": true,
+      "is_b2b": true,
+      "pages": [
+        {
+          "path": "/addons/shopifycsv/setting",
+          "name": "shopify采集"
+        }
+      ],
+      "summary": "采集shopify店铺商品数据，导出csv表格文件",
+      "keywords": [
+        "导出csv表格文件",
+        "shopify采集"
+      ],
+      "doc": "docs/waimaoya/plugins/cjshopifycsv.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "excelimport",
+      "name": "产品采集数据导入",
+      "addons_type": 1,
+      "type": 5,
+      "is_b2c": true,
+      "is_b2b": false,
+      "pages": [
+        {
+          "path": "/addons/import",
+          "name": "采集导入"
+        }
+      ],
+      "summary": "产品数据采集Excel导入",
+      "keywords": [
+        "产品采集数据导入",
+        "采集导入"
+      ],
+      "doc": "docs/waimaoya/plugins/excelimport.md",
+      "hasGuide": false
+    },
+    {
+      "category": "plugin",
+      "identity": "excelimportdxm",
+      "name": "店小秘商品导入",
+      "addons_type": 1,
+      "type": 5,
+      "is_b2c": true,
+      "is_b2b": true,
+      "pages": [
+        {
+          "path": "/addons/dxm-import",
+          "name": "店小秘商品导入"
+        }
+      ],
+      "summary": "店小秘ERP导出商品Excel表格，导入waimaoya系统",
+      "keywords": [
+        "店小秘商品导入",
+        "导入waimaoya系统"
+      ],
+      "doc": "docs/waimaoya/plugins/excelimportdxm.md",
+      "hasGuide": false
+    },
+    {
+      "category": "plugin",
+      "identity": "orderairexport",
+      "name": "云汇订单导出",
+      "addons_type": 1,
+      "type": 5,
+      "is_b2c": true,
+      "is_b2b": false,
+      "pages": [
+        {
+          "path": "/addons/orderairexport",
+          "name": "云汇订单导出"
+        }
+      ],
+      "summary": "云汇订单导出",
+      "keywords": [
+        "云汇订单导出"
+      ],
+      "doc": "docs/waimaoya/plugins/orderairexport.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "prodlangimport",
+      "name": "商品多语言导入",
+      "addons_type": 1,
+      "type": 5,
+      "is_b2c": true,
+      "is_b2b": true,
+      "pages": [
+        {
+          "path": "/addons/prod-lang-import",
+          "name": "商品多语言导入"
+        }
+      ],
+      "summary": "多语言格式的商品csv表格，导入商城系统",
+      "keywords": [
+        "商品多语言导入",
+        "导入商城系统"
+      ],
+      "doc": "docs/waimaoya/plugins/prodlangimport.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "prodqtysync",
+      "name": "商品库存csv更新",
+      "addons_type": 1,
+      "type": 5,
+      "is_b2c": true,
+      "is_b2b": false,
+      "pages": [
+        {
+          "path": "/addons/prodqtysync",
+          "name": "基础设置"
+        }
+      ],
+      "summary": "通过csv表格导入，更新商品库存",
+      "keywords": [
+        "商品库存csv更新",
+        "通过csv表格导入",
+        "更新商品库存",
+        "基础设置"
+      ],
+      "doc": "docs/waimaoya/plugins/prodqtysync.md",
+      "hasGuide": false
+    },
+    {
+      "category": "plugin",
+      "identity": "shopify",
+      "name": "shopify数据同步",
+      "addons_type": 1,
+      "type": 5,
+      "is_b2c": true,
+      "is_b2b": false,
+      "pages": [
+        {
+          "path": "/addons/shopify/setting",
+          "name": "Shopify配置"
+        },
+        {
+          "path": "/addons/shopify/task",
+          "name": "批量同步"
+        }
+      ],
+      "summary": "同步shopify数据到waimaoya，包括订单，产品，用户等数据",
+      "keywords": [
+        "shopify数据同步",
+        "包括订单",
+        "产品",
+        "用户等数据",
+        "Shopify配置",
+        "批量同步"
+      ],
+      "doc": "docs/waimaoya/plugins/shopify.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "shopifyexport",
+      "name": "shopify格式表格导出",
+      "addons_type": 1,
+      "type": 5,
+      "is_b2c": true,
+      "is_b2b": false,
+      "pages": [
+        {
+          "path": "/addons/shopifyexport",
+          "name": "shopify格式表格导出"
+        }
+      ],
+      "summary": "导出shopify格式的商品数据表格",
+      "keywords": [
+        "shopify格式表格导出"
+      ],
+      "doc": "docs/waimaoya/plugins/shopifyexport.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "storesync",
+      "name": "店铺数据同步",
+      "addons_type": 1,
+      "type": 5,
+      "is_b2c": true,
+      "is_b2b": false,
+      "pages": [
+        {
+          "path": "/addons/storesync",
+          "name": "店铺数据同步"
+        }
+      ],
+      "summary": "A店铺的商品等数据，同步到B店铺",
+      "keywords": [
+        "店铺数据同步",
+        "A店铺的商品等数据",
+        "同步到B店铺"
+      ],
+      "doc": "docs/waimaoya/plugins/storesync.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "additionattr",
+      "name": "商品自定义属性",
+      "addons_type": 1,
+      "type": 8,
+      "is_b2c": true,
+      "is_b2b": false,
+      "pages": [
+        {
+          "path": "/addons/additionattr/group/list",
+          "name": "商品自定义属性"
+        },
+        {
+          "path": "/addons/additionattr/group/info",
+          "name": "属性组信息"
+        }
+      ],
+      "summary": "用户在商城商品详情页，可以上传图片，填写文字，复选框勾选等等",
+      "keywords": [
+        "商品自定义属性",
+        "用户在商城商品详情页",
+        "可以上传图片",
+        "填写文字",
+        "复选框勾选等等",
+        "属性组信息"
+      ],
+      "doc": "docs/waimaoya/plugins/additionattr.md",
+      "hasGuide": false
+    },
+    {
+      "category": "plugin",
+      "identity": "customeow",
+      "name": "商品POD定制",
+      "addons_type": 1,
+      "type": 8,
+      "is_b2c": true,
+      "is_b2b": false,
+      "pages": [
+        {
+          "path": "/addons/customeow/config",
+          "name": "基础配置"
+        },
+        {
+          "path": "/addons/customeow/list",
+          "name": "定制SKU列表"
+        }
+      ],
+      "summary": "Customeow是强有力的商品定制工具，通过对接定制喵来实现商品的定制，譬如：杯子上面印上客户自己照片，音乐盒定制自己的专属音乐等",
+      "keywords": [
+        "商品POD定制",
+        "譬如",
+        "杯子上面印上客户自己照片",
+        "基础配置",
+        "定制SKU列表"
+      ],
+      "doc": "docs/waimaoya/plugins/customeow.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "dressattr",
+      "name": "礼服自定义属性",
+      "addons_type": 1,
+      "type": 8,
+      "is_b2c": true,
+      "is_b2b": false,
+      "pages": [
+        {
+          "path": "/addons/dressattr",
+          "name": "基础设置"
+        }
+      ],
+      "summary": "针对礼服婚纱等服装类商品的自定义属性",
+      "keywords": [
+        "礼服自定义属性",
+        "基础设置"
+      ],
+      "doc": "docs/waimaoya/plugins/dressattr.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "glasses",
+      "name": "眼镜定制",
+      "addons_type": 1,
+      "type": 8,
+      "is_b2c": true,
+      "is_b2b": false,
+      "pages": [
+        {
+          "path": "/addons/glasses",
+          "name": "眼镜定制"
+        },
+        {
+          "path": "/addons/glasses/config",
+          "name": "眼镜配置"
+        },
+        {
+          "path": "/addons/glasses/setting",
+          "name": "配置信息"
+        },
+        {
+          "path": "/addons/glasses/history",
+          "name": "处方历史"
+        },
+        {
+          "path": "/addons/glasses/history/info",
+          "name": "处方详细"
+        },
+        {
+          "path": "/addons/glasses/color",
+          "name": "镜片功能颜色"
+        }
+      ],
+      "summary": "眼镜定制",
+      "keywords": [
+        "眼镜定制",
+        "眼镜配置",
+        "配置信息",
+        "处方历史",
+        "处方详细",
+        "镜片功能颜色"
+      ],
+      "doc": "docs/waimaoya/plugins/glasses.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "payafteruse",
+      "name": "先用后付",
+      "addons_type": 1,
+      "type": 8,
+      "is_b2c": true,
+      "is_b2b": false,
+      "pages": [
+        {
+          "path": "/addons/payafteruse/setting",
+          "name": "基础设置"
+        },
+        {
+          "path": "/addons/payafteruse/order-list",
+          "name": "订单列表"
+        },
+        {
+          "path": "/addons/payafteruse/bill-list",
+          "name": "账单列表"
+        },
+        {
+          "path": "/addons/payafteruse/bill-info",
+          "name": "账单详情"
+        },
+        {
+          "path": "/addons/payafteruse/audit-order-list",
+          "name": "待审核订单"
+        },
+        {
+          "path": "/addons/payafteruse/customer-statistics",
+          "name": "顾客统计"
+        }
+      ],
+      "summary": "先下单使用，后续按照账期结算",
+      "keywords": [
+        "先用后付",
+        "先下单使用",
+        "后续按照账期结算",
+        "基础设置",
+        "订单列表",
+        "账单列表",
+        "账单详情",
+        "待审核订单",
+        "顾客统计"
+      ],
+      "doc": "docs/waimaoya/plugins/payafteruse.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "pod",
+      "name": "POD定制",
+      "addons_type": 1,
+      "type": 8,
+      "is_b2c": true,
+      "is_b2b": false,
+      "pages": [],
+      "summary": "POD（Print on Demand）定制是一种按需打印的技术，允许商家在接收到订单后才进行生产和发货",
+      "keywords": [
+        "POD定制",
+        "POD",
+        "Print",
+        "on",
+        "Demand",
+        "定制是一种按需打印的技术"
+      ],
+      "doc": "docs/waimaoya/plugins/pod.md",
+      "hasGuide": false
+    },
+    {
+      "category": "plugin",
+      "identity": "specialxingyun",
+      "name": "定制-行云",
+      "addons_type": 1,
+      "type": 8,
+      "is_b2c": true,
+      "is_b2b": false,
+      "pages": [
+        {
+          "path": "/addons/specialxingyun",
+          "name": "定制分销"
+        }
+      ],
+      "summary": "定制-行云",
+      "keywords": [
+        "定制",
+        "行云",
+        "定制分销"
+      ],
+      "doc": "docs/waimaoya/plugins/specialxingyun.md",
+      "hasGuide": false
+    },
+    {
+      "category": "plugin",
+      "identity": "boya",
+      "name": "博雅支付",
+      "addons_type": 1,
+      "type": 9,
+      "is_b2c": true,
+      "is_b2b": false,
+      "pages": [
+        {
+          "path": "/addons/boya/config",
+          "name": "设置"
+        }
+      ],
+      "summary": "Boya（博雅支付）专注于为特殊产品提供合规的国际支付解决方案，支持 PayPal、Visa、Mastercard。",
+      "keywords": [
+        "博雅支付",
+        "Boya",
+        "支持",
+        "PayPal",
+        "Visa",
+        "Mastercard",
+        "设置"
+      ],
+      "doc": "docs/waimaoya/plugins/boya.md",
+      "hasGuide": false
+    },
+    {
+      "category": "plugin",
+      "identity": "koipay",
+      "name": "锦鲤支付",
+      "addons_type": 1,
+      "type": 9,
+      "is_b2c": true,
+      "is_b2b": false,
+      "pages": [
+        {
+          "path": "/addons/koipay/config",
+          "name": "设置"
+        }
+      ],
+      "summary": "锦鲤支付专注为跨境产品与出海商户提供合规的国际支付解决方案，支持 PayPal 及 Visa、Mastercard 等主流卡组织，同时覆盖多种本地支付方式，帮助产品快速接入并提升支付成功率。",
+      "keywords": [
+        "锦鲤支付",
+        "支持",
+        "PayPal",
+        "Visa",
+        "Mastercard",
+        "等主流卡组织",
+        "同时覆盖多种本地支付方式",
+        "设置"
+      ],
+      "doc": "docs/waimaoya/plugins/koipay.md",
+      "hasGuide": false
+    },
+    {
+      "category": "plugin",
+      "identity": "lulutong",
+      "name": "路路通支付",
+      "addons_type": 1,
+      "type": 9,
+      "is_b2c": true,
+      "is_b2b": false,
+      "pages": [
+        {
+          "path": "/addons/lulutong/config",
+          "name": "设置"
+        }
+      ],
+      "summary": "路路通是连接支付公司与购物系统的中转平台，帮助支付公司快速、低成本完成系统接入",
+      "keywords": [
+        "路路通支付",
+        "帮助支付公司快速",
+        "低成本完成系统接入",
+        "设置"
+      ],
+      "doc": "docs/waimaoya/plugins/lulutong.md",
+      "hasGuide": false
+    },
+    {
+      "category": "plugin",
+      "identity": "netnewpower",
+      "name": "netnewpower",
+      "addons_type": 1,
+      "type": 9,
+      "is_b2c": true,
+      "is_b2b": false,
+      "pages": [
+        {
+          "path": "/addons/netnewpower/config",
+          "name": "在线聊天"
+        }
+      ],
+      "summary": "新动力集成支付",
+      "keywords": [
+        "netnewpower",
+        "新动力集成支付",
+        "在线聊天"
+      ],
+      "doc": "docs/waimaoya/plugins/netnewpower.md",
+      "hasGuide": false
+    },
+    {
+      "category": "plugin",
+      "identity": "offlinepay",
+      "name": "线下支付",
+      "addons_type": 1,
+      "type": 9,
+      "is_b2c": true,
+      "is_b2b": false,
+      "pages": [
+        {
+          "path": "/addons/offlinepay",
+          "name": "线下支付"
+        }
+      ],
+      "summary": "通过展示银行卡信息，用户线下打款的支付方式",
+      "keywords": [
+        "线下支付",
+        "通过展示银行卡信息",
+        "用户线下打款的支付方式"
+      ],
+      "doc": "docs/waimaoya/plugins/offlinepay.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "paypalrandom",
+      "name": "Paypal轮询支付",
+      "addons_type": 1,
+      "type": 9,
+      "is_b2c": true,
+      "is_b2b": false,
+      "pages": [
+        {
+          "path": "/addons/paypalrandom/config",
+          "name": "基础设置"
+        },
+        {
+          "path": "/addons/paypalrandom/list",
+          "name": "轮询列表"
+        },
+        {
+          "path": "/addons/paypalrandom/info",
+          "name": "配置方案"
+        }
+      ],
+      "summary": "配置多个paypal账号，前台商城订单支付随机指定一个paypal账号收款",
+      "keywords": [
+        "Paypal轮询支付",
+        "配置多个paypal账号",
+        "基础设置",
+        "轮询列表",
+        "配置方案"
+      ],
+      "doc": "docs/waimaoya/plugins/paypalrandom.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "payzl",
+      "name": "payzl",
+      "addons_type": 1,
+      "type": 9,
+      "is_b2c": true,
+      "is_b2b": false,
+      "pages": [
+        {
+          "path": "/addons/payzl/config",
+          "name": "Payzl"
+        }
+      ],
+      "summary": "payzl支付方式",
+      "keywords": [
+        "payzl",
+        "payzl支付方式",
+        "Payzl"
+      ],
+      "doc": "docs/waimaoya/plugins/payzl.md",
+      "hasGuide": false
+    },
+    {
+      "category": "plugin",
+      "identity": "erpbanma",
+      "name": "斑马ERP",
+      "addons_type": 1,
+      "type": 10,
+      "is_b2c": true,
+      "is_b2b": false,
+      "pages": [
+        {
+          "path": "/addons/erp-banma",
+          "name": "斑马"
+        }
+      ],
+      "summary": "通过斑马ERP处理商城订单发货",
+      "keywords": [
+        "斑马ERP",
+        "斑马"
+      ],
+      "doc": "docs/waimaoya/plugins/erpbanma.md",
+      "hasGuide": false
+    },
+    {
+      "category": "plugin",
+      "identity": "erpdianxiaomi",
+      "name": "店小秘ERP",
+      "addons_type": 1,
+      "type": 10,
+      "is_b2c": true,
+      "is_b2b": false,
+      "pages": [
+        {
+          "path": "/addons/erp-dianxiaomi",
+          "name": "店小秘"
+        }
+      ],
+      "summary": "通过店小秘erp处理商城订单发货",
+      "keywords": [
+        "店小秘ERP",
+        "店小秘"
+      ],
+      "doc": "docs/waimaoya/plugins/erpdianxiaomi.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "erpeccang",
+      "name": "易仓ERP",
+      "addons_type": 1,
+      "type": 10,
+      "is_b2c": true,
+      "is_b2b": false,
+      "pages": [
+        {
+          "path": "/addons/erp-eccang",
+          "name": "易仓"
+        }
+      ],
+      "summary": "通过易仓erp处理商城订单发货",
+      "keywords": [
+        "易仓ERP",
+        "易仓"
+      ],
+      "doc": "docs/waimaoya/plugins/erpeccang.md",
+      "hasGuide": false
+    },
+    {
+      "category": "plugin",
+      "identity": "erpjst",
+      "name": "聚水潭 ERP",
+      "addons_type": 1,
+      "type": 10,
+      "is_b2c": true,
+      "is_b2b": false,
+      "pages": [
+        {
+          "path": "/addons/erp-jst",
+          "name": "聚水潭"
+        }
+      ],
+      "summary": "通过聚水潭erp对接订单数据1",
+      "keywords": [
+        "聚水潭",
+        "ERP"
+      ],
+      "doc": "docs/waimaoya/plugins/erpjst.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "erpmabang",
+      "name": "马帮ERP",
+      "addons_type": 1,
+      "type": 10,
+      "is_b2c": true,
+      "is_b2b": false,
+      "pages": [
+        {
+          "path": "/addons/erp-mabang",
+          "name": "马帮"
+        }
+      ],
+      "summary": "通过马帮erp处理商城订单发货",
+      "keywords": [
+        "马帮ERP",
+        "马帮"
+      ],
+      "doc": "docs/waimaoya/plugins/erpmabang.md",
+      "hasGuide": false
+    },
+    {
+      "category": "plugin",
+      "identity": "erpmango",
+      "name": "芒果店长ERP",
+      "addons_type": 1,
+      "type": 10,
+      "is_b2c": true,
+      "is_b2b": false,
+      "pages": [
+        {
+          "path": "/addons/erp-mango",
+          "name": "芒果店长"
+        }
+      ],
+      "summary": "通过芒果店长erp处理商城订单发货",
+      "keywords": [
+        "芒果店长ERP",
+        "芒果店长"
+      ],
+      "doc": "docs/waimaoya/plugins/erpmango.md",
+      "hasGuide": false
+    },
+    {
+      "category": "plugin",
+      "identity": "aiproddesc",
+      "name": "AI商品描述生成11",
+      "addons_type": 1,
+      "type": 11,
+      "is_b2c": true,
+      "is_b2b": true,
+      "pages": [
+        {
+          "path": "/addons/aiproddesc/template",
+          "name": "描述模板"
+        },
+        {
+          "path": "/addons/aiproddesc/task",
+          "name": "生成描述任务"
+        }
+      ],
+      "summary": "通过商品的标题和描述基本信息，通过chatgpt生成商品的描述",
+      "keywords": [
+        "AI商品描述生成11",
+        "描述模板",
+        "生成描述任务"
+      ],
+      "doc": "docs/waimaoya/plugins/aiproddesc.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "aiprodimageedit",
+      "name": "AI智能创图",
+      "addons_type": 1,
+      "type": 11,
+      "is_b2c": true,
+      "is_b2b": true,
+      "pages": [
+        {
+          "path": "/addons/aiprodimageedit/config",
+          "name": "基础配置"
+        },
+        {
+          "path": "/addons/aiprodimageedit/template",
+          "name": "文字命令模版"
+        },
+        {
+          "path": "/addons/aiprodimageedit/task",
+          "name": "AI批量创图"
+        }
+      ],
+      "summary": "通过一个原始图，加一段修改的文字，通过Gemini 2.5 Flash Image生成新的商品图",
+      "keywords": [
+        "AI智能创图",
+        "通过一个原始图",
+        "加一段修改的文字",
+        "通过Gemini",
+        "2.5",
+        "Flash",
+        "Image生成新的商品图",
+        "基础配置",
+        "文字命令模版",
+        "AI批量创图"
+      ],
+      "doc": "docs/waimaoya/plugins/aiprodimageedit.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "aiprodimgmerge",
+      "name": "商品智能拼图",
+      "addons_type": 1,
+      "type": 11,
+      "is_b2c": true,
+      "is_b2b": true,
+      "pages": [
+        {
+          "path": "/addons/aiprodimgmerge/config",
+          "name": "基础配置"
+        },
+        {
+          "path": "/addons/aiprodimgmerge/task",
+          "name": "智能拼图任务"
+        }
+      ],
+      "summary": "将多个商品图片，拼成一个原创图片，进而发布到pinterest等平台",
+      "keywords": [
+        "商品智能拼图",
+        "将多个商品图片",
+        "拼成一个原创图片",
+        "基础配置",
+        "智能拼图任务"
+      ],
+      "doc": "docs/waimaoya/plugins/aiprodimgmerge.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "aiprodmeta",
+      "name": "AI商品Meta生成",
+      "addons_type": 1,
+      "type": 11,
+      "is_b2c": true,
+      "is_b2b": true,
+      "pages": [
+        {
+          "path": "/addons/aiprodmeta/template",
+          "name": "Meta模板"
+        },
+        {
+          "path": "/addons/aiprodmeta/task",
+          "name": "生成Meta任务"
+        }
+      ],
+      "summary": "通过商品的标题和描述基本信息，通过chatgpt生成商品的meta title，meta description，meta keywords等",
+      "keywords": [
+        "AI商品Meta生成",
+        "title",
+        "meta",
+        "description",
+        "keywords等",
+        "Meta模板",
+        "生成Meta任务"
+      ],
+      "doc": "docs/waimaoya/plugins/aiprodmeta.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "aiprodtitle",
+      "name": "AI商品标题生成",
+      "addons_type": 1,
+      "type": 11,
+      "is_b2c": true,
+      "is_b2b": true,
+      "pages": [
+        {
+          "path": "/addons/aiprodtitle/template",
+          "name": "基础配置"
+        },
+        {
+          "path": "/addons/aiprodtitle/task",
+          "name": "生成标题任务"
+        }
+      ],
+      "summary": "通过商品的标题和描述基本信息，通过chatgpt生成商品的标题",
+      "keywords": [
+        "AI商品标题生成",
+        "基础配置",
+        "生成标题任务"
+      ],
+      "doc": "docs/waimaoya/plugins/aiprodtitle.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "aiproduct",
+      "name": "AI商品数据生成",
+      "addons_type": 1,
+      "type": 11,
+      "is_b2c": true,
+      "is_b2b": true,
+      "pages": [
+        {
+          "path": "/addons/aiproduct/config",
+          "name": "基础配置"
+        },
+        {
+          "path": "/addons/aiproduct/title",
+          "name": "文字模板"
+        },
+        {
+          "path": "/addons/aiproduct/desc",
+          "name": "描述模板"
+        },
+        {
+          "path": "/addons/aiproduct/img",
+          "name": "图片文字模板"
+        },
+        {
+          "path": "/addons/aiproduct/product-list",
+          "name": "系统商品"
+        },
+        {
+          "path": "/addons/aiproduct/product-info",
+          "name": "商品数据详情"
+        },
+        {
+          "path": "/addons/aiproduct/product-task",
+          "name": "商品数据生成"
+        },
+        {
+          "path": "/addons/aiproduct/img-list",
+          "name": "上传商品"
+        },
+        {
+          "path": "/addons/aiproduct/img-info",
+          "name": "商品图片详情"
+        },
+        {
+          "path": "/addons/aiproduct/product-img-list",
+          "name": "商品数据列表"
+        },
+        {
+          "path": "/addons/aiproduct/product-img-info",
+          "name": "商品数据详情"
+        }
+      ],
+      "summary": "AI智能化一键式处理商品数据，无论采集还是自己上传的商品数据，通过AI处理标题，描述，图片，生成多份商品数据，同步到多个店铺或csv表格导出商品数据",
+      "keywords": [
+        "AI商品数据生成",
+        "通过AI处理标题",
+        "描述",
+        "图片",
+        "生成多份商品数据",
+        "基础配置",
+        "文字模板",
+        "描述模板",
+        "图片文字模板",
+        "系统商品",
+        "商品数据详情",
+        "商品数据生成",
+        "上传商品",
+        "商品图片详情",
+        "商品数据列表"
+      ],
+      "doc": "docs/waimaoya/plugins/aiproduct.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "aiprodvideo",
+      "name": "AI图片生成视频",
+      "addons_type": 1,
+      "type": 11,
+      "is_b2c": true,
+      "is_b2b": true,
+      "pages": [
+        {
+          "path": "/addons/aiprodvideo/task",
+          "name": "生成视频任务"
+        }
+      ],
+      "summary": "多张商品图片，生成视频文件，进而发布到pinterest，youtube等平台",
+      "keywords": [
+        "AI图片生成视频",
+        "多张商品图片",
+        "生成视频文件",
+        "youtube等平台",
+        "生成视频任务"
+      ],
+      "doc": "docs/waimaoya/plugins/aiprodvideo.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "aiprospector",
+      "name": "AI客户数据挖掘",
+      "addons_type": 1,
+      "type": 11,
+      "is_b2c": true,
+      "is_b2b": true,
+      "pages": [
+        {
+          "path": "/addons/aiprospector/company-list",
+          "name": "公司信息"
+        },
+        {
+          "path": "/addons/aiprospector/company-info",
+          "name": "公司详情"
+        },
+        {
+          "path": "/addons/aiprospector/category-list",
+          "name": "公司分类"
+        },
+        {
+          "path": "/addons/aiprospector/completion-task",
+          "name": "AI企信补全"
+        },
+        {
+          "path": "/addons/aiprospector/mining-task",
+          "name": "AI企新挖掘"
+        },
+        {
+          "path": "/addons/aiprospector/setting",
+          "name": "基础配置"
+        },
+        {
+          "path": "/addons/aiprospector/log-list",
+          "name": "日志管理"
+        },
+        {
+          "path": "/addons/aiprospector/log-info",
+          "name": "日志详情"
+        }
+      ],
+      "summary": "AI客户数据挖掘",
+      "keywords": [
+        "AI客户数据挖掘",
+        "公司信息",
+        "公司详情",
+        "公司分类",
+        "AI企信补全",
+        "AI企新挖掘",
+        "基础配置",
+        "日志管理",
+        "日志详情"
+      ],
+      "doc": "docs/waimaoya/plugins/aiprospector.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "aisite",
+      "name": "AI智能建站",
+      "addons_type": 1,
+      "type": 11,
+      "is_b2c": true,
+      "is_b2b": true,
+      "pages": [
+        {
+          "path": "/addons/aisite/config",
+          "name": "基础配置"
+        },
+        {
+          "path": "/addons/aisite/list",
+          "name": "AI建站任务列表"
+        },
+        {
+          "path": "/addons/aisite/info",
+          "name": "AI建站任务详情"
+        }
+      ],
+      "summary": "AI智能化一键式快速生成网站",
+      "keywords": [
+        "AI智能建站",
+        "基础配置",
+        "AI建站任务列表",
+        "AI建站任务详情"
+      ],
+      "doc": "docs/waimaoya/plugins/aisite.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "aitheme",
+      "name": "AI模板装修",
+      "addons_type": 1,
+      "type": 11,
+      "is_b2c": true,
+      "is_b2b": true,
+      "pages": [
+        {
+          "path": "/addons/aitheme/page",
+          "name": "基础配置"
+        },
+        {
+          "path": "/addons/aitheme/list",
+          "name": "装修任务列表"
+        },
+        {
+          "path": "/addons/aitheme/info",
+          "name": "装修配置详情"
+        }
+      ],
+      "summary": "AI智能化模板装修",
+      "keywords": [
+        "AI模板装修",
+        "AI智能化模板装修",
+        "基础配置",
+        "装修任务列表",
+        "装修配置详情"
+      ],
+      "doc": "docs/waimaoya/plugins/aitheme.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "autoblog",
+      "name": "博客自动生成",
+      "addons_type": 1,
+      "type": 11,
+      "is_b2c": true,
+      "is_b2b": true,
+      "pages": [
+        {
+          "path": "/addons/autoblog/list",
+          "name": "Task列表"
+        },
+        {
+          "path": "/addons/autoblog/info",
+          "name": "Task信息"
+        }
+      ],
+      "summary": "博客自动生成",
+      "keywords": [
+        "博客自动生成",
+        "Task列表",
+        "Task信息"
+      ],
+      "doc": "docs/waimaoya/plugins/autoblog.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "autoreview",
+      "name": "评论自动生成",
+      "addons_type": 1,
+      "type": 11,
+      "is_b2c": true,
+      "is_b2b": false,
+      "pages": [
+        {
+          "path": "/addons/autoreview/theme-list",
+          "name": "评论模板"
+        },
+        {
+          "path": "/addons/autoreview/theme-info",
+          "name": "配置方案"
+        },
+        {
+          "path": "/addons/autoreview/task-list",
+          "name": "Task列表"
+        },
+        {
+          "path": "/addons/autoreview/task-info",
+          "name": "Task信息"
+        }
+      ],
+      "summary": "评论自动生成",
+      "keywords": [
+        "评论自动生成",
+        "评论模板",
+        "配置方案",
+        "Task列表",
+        "Task信息"
+      ],
+      "doc": "docs/waimaoya/plugins/autoreview.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "chatgpt",
+      "name": "OpenAi ChatGPT",
+      "addons_type": 1,
+      "type": 11,
+      "is_b2c": true,
+      "is_b2b": true,
+      "pages": [
+        {
+          "path": "/addons/openAI/templates",
+          "name": "OpenAI工具"
+        },
+        {
+          "path": "/addons/openAI/config",
+          "name": "基础配置"
+        },
+        {
+          "path": "/addons/openAI/module",
+          "name": "模块"
+        },
+        {
+          "path": "/addons/ChatGPT",
+          "name": "ChatGPT"
+        },
+        {
+          "path": "/addons/openAI/module/picture",
+          "name": "生成图片"
+        },
+        {
+          "path": "/addons/chatgpt-store",
+          "name": "店铺余额"
+        },
+        {
+          "path": "/addons/chatgpt-log",
+          "name": "消费日志"
+        },
+        {
+          "path": "/addons/chatgpt/consumption-info",
+          "name": "消费明细"
+        }
+      ],
+      "summary": "ChatGPT",
+      "keywords": [
+        "OpenAi",
+        "ChatGPT",
+        "OpenAI工具",
+        "基础配置",
+        "模块",
+        "生成图片",
+        "店铺余额",
+        "消费日志",
+        "消费明细"
+      ],
+      "doc": "docs/waimaoya/plugins/chatgpt.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "chatgpthelper",
+      "name": "AI编辑助手",
+      "addons_type": 1,
+      "type": 11,
+      "is_b2c": true,
+      "is_b2b": true,
+      "pages": [
+        {
+          "path": "/addons/chatgpt/ai-template",
+          "name": "文字模板"
+        },
+        {
+          "path": "/addons/chatgpt/b2c-email",
+          "name": "AI编辑助手"
+        },
+        {
+          "path": "/addons/chatgpt/b2b-email",
+          "name": "AI编辑助手"
+        },
+        {
+          "path": "/addons/chatgpt/marketing",
+          "name": "营销推广"
+        },
+        {
+          "path": "/addons/chatgpt/translate",
+          "name": "翻译助手"
+        }
+      ],
+      "summary": "AI编辑助手",
+      "keywords": [
+        "AI编辑助手",
+        "文字模板",
+        "营销推广",
+        "翻译助手"
+      ],
+      "doc": "docs/waimaoya/plugins/chatgpthelper.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "cutoutimage",
+      "name": "图片抠图加背景",
+      "addons_type": 1,
+      "type": 11,
+      "is_b2c": true,
+      "is_b2b": true,
+      "pages": [
+        {
+          "path": "/addons/cutoutimage/config",
+          "name": "AI抠图配置"
+        },
+        {
+          "path": "/addons/cutoutimage/task",
+          "name": "AI批量抠图"
+        }
+      ],
+      "summary": "商品图片人物抠图，以及图片加入自定义背景色",
+      "keywords": [
+        "图片抠图加背景",
+        "商品图片人物抠图",
+        "以及图片加入自定义背景色",
+        "AI抠图配置",
+        "AI批量抠图"
+      ],
+      "doc": "docs/waimaoya/plugins/cutoutimage.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "doctor",
+      "name": "AI网站体检",
+      "addons_type": 1,
+      "type": 11,
+      "is_b2c": true,
+      "is_b2b": true,
+      "pages": [
+        {
+          "path": "/addons/doctor",
+          "name": "基础设置"
+        }
+      ],
+      "summary": "智能检测商城系统的配置参数和业务数据",
+      "keywords": [
+        "AI网站体检",
+        "基础设置"
+      ],
+      "doc": "docs/waimaoya/plugins/doctor.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "translateimage",
+      "name": "图片翻译",
+      "addons_type": 1,
+      "type": 11,
+      "is_b2c": true,
+      "is_b2b": true,
+      "pages": [
+        {
+          "path": "/addons/translateimage/config",
+          "name": "图片翻译配置"
+        },
+        {
+          "path": "/addons/translateimage/task",
+          "name": "图片批量翻译"
+        }
+      ],
+      "summary": "通过阿里云等翻译工具，进行商品图片的翻译",
+      "keywords": [
+        "图片翻译",
+        "通过阿里云等翻译工具",
+        "进行商品图片的翻译",
+        "图片翻译配置",
+        "图片批量翻译"
+      ],
+      "doc": "docs/waimaoya/plugins/translateimage.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "brand_theme",
+      "name": "品牌站模板",
+      "addons_type": 2,
+      "type": 7,
+      "is_b2c": true,
+      "is_b2b": false,
+      "pages": [],
+      "summary": "品牌站模板",
+      "keywords": [
+        "品牌站模板"
+      ],
+      "doc": "docs/waimaoya/plugins/brand_theme.md",
+      "hasGuide": false
+    },
+    {
+      "category": "plugin",
+      "identity": "new_default_theme",
+      "name": "B2C New Mirox模版",
+      "addons_type": 2,
+      "type": 7,
+      "is_b2c": true,
+      "is_b2b": false,
+      "pages": [],
+      "summary": "B2C New Mirox模版，重构后支持liquid模版开发的新模版",
+      "keywords": [
+        "B2C",
+        "New",
+        "Mirox模版"
+      ],
+      "doc": "docs/waimaoya/plugins/new_default_theme.md",
+      "hasGuide": false
+    },
+    {
+      "category": "plugin",
+      "identity": "new_default_theme_b2b",
+      "name": "B2B New Birox模板",
+      "addons_type": 2,
+      "type": 7,
+      "is_b2c": false,
+      "is_b2b": true,
+      "pages": [],
+      "summary": "B2B New Miron模板",
+      "keywords": [
+        "B2B",
+        "New",
+        "Birox模板",
+        "Miron模板"
+      ],
+      "doc": "docs/waimaoya/plugins/new_default_theme_b2b.md",
+      "hasGuide": false
+    },
+    {
+      "category": "plugin",
+      "identity": "platform_theme",
+      "name": "综合站模板-默认",
+      "addons_type": 2,
+      "type": 7,
+      "is_b2c": true,
+      "is_b2b": false,
+      "pages": [],
+      "summary": "综合站模板",
+      "keywords": [
+        "综合站模板",
+        "默认"
+      ],
+      "doc": "docs/waimaoya/plugins/platform_theme.md",
+      "hasGuide": false
+    },
+    {
+      "category": "plugin",
+      "identity": "theme_b2b_fly",
+      "name": "B2B FLY模板",
+      "addons_type": 2,
+      "type": 7,
+      "is_b2c": false,
+      "is_b2b": true,
+      "pages": [],
+      "summary": "B2B Fly模板",
+      "keywords": [
+        "B2B",
+        "FLY模板",
+        "Fly模板"
+      ],
+      "doc": "docs/waimaoya/plugins/theme_b2b_fly.md",
+      "hasGuide": false
+    },
+    {
+      "category": "plugin",
+      "identity": "theme_b2b_official",
+      "name": "企业官网模板-cn",
+      "addons_type": 2,
+      "type": 7,
+      "is_b2c": false,
+      "is_b2b": true,
+      "pages": [],
+      "summary": "企业官网模板-cn",
+      "keywords": [
+        "企业官网模板",
+        "cn"
+      ],
+      "doc": "docs/waimaoya/plugins/theme_b2b_official.md",
+      "hasGuide": false
+    },
+    {
+      "category": "plugin",
+      "identity": "theme_b2b_sky",
+      "name": "B2B Sky模板",
+      "addons_type": 2,
+      "type": 7,
+      "is_b2c": false,
+      "is_b2b": true,
+      "pages": [],
+      "summary": "B2B Sky模板",
+      "keywords": [
+        "B2B",
+        "Sky模板"
+      ],
+      "doc": "docs/waimaoya/plugins/theme_b2b_sky.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "theme_b2c_air",
+      "name": "B2C AIR 模版",
+      "addons_type": 2,
+      "type": 7,
+      "is_b2c": true,
+      "is_b2b": false,
+      "pages": [],
+      "summary": "B2C AIR模板",
+      "keywords": [
+        "B2C",
+        "AIR",
+        "模版",
+        "AIR模板"
+      ],
+      "doc": "docs/waimaoya/plugins/theme_b2c_air.md",
+      "hasGuide": false
+    },
+    {
+      "category": "plugin",
+      "identity": "theme_b2c_ell",
+      "name": "B2C 大类模板",
+      "addons_type": 2,
+      "type": 7,
+      "is_b2c": true,
+      "is_b2b": false,
+      "pages": [],
+      "summary": "B2C ELL模板",
+      "keywords": [
+        "B2C",
+        "大类模板",
+        "ELL模板"
+      ],
+      "doc": "docs/waimaoya/plugins/theme_b2c_ell.md",
+      "hasGuide": true
+    },
+    {
+      "category": "plugin",
+      "identity": "theme_b2c_grey",
+      "name": "B2C 暗黑风格模板",
+      "addons_type": 2,
+      "type": 7,
+      "is_b2c": true,
+      "is_b2b": false,
+      "pages": [],
+      "summary": "B2c Grey模板",
+      "keywords": [
+        "B2C",
+        "暗黑风格模板",
+        "B2c",
+        "Grey模板"
+      ],
+      "doc": "docs/waimaoya/plugins/theme_b2c_grey.md",
+      "hasGuide": false
+    },
+    {
+      "category": "plugin",
+      "identity": "theme_b2c_las",
+      "name": "B2C LAS模板",
+      "addons_type": 2,
+      "type": 7,
+      "is_b2c": true,
+      "is_b2b": false,
+      "pages": [],
+      "summary": "B2c LAS模板",
+      "keywords": [
+        "B2C",
+        "LAS模板",
+        "B2c"
+      ],
+      "doc": "docs/waimaoya/plugins/theme_b2c_las.md",
+      "hasGuide": false
+    },
+    {
+      "category": "plugin",
+      "identity": "theme_b2c_vog",
+      "name": "B2C Vog模板",
+      "addons_type": 2,
+      "type": 7,
+      "is_b2c": true,
+      "is_b2b": false,
+      "pages": [],
+      "summary": "B2C VOG模板",
+      "keywords": [
+        "B2C",
+        "Vog模板",
+        "VOG模板"
+      ],
+      "doc": "docs/waimaoya/plugins/theme_b2c_vog.md",
+      "hasGuide": false
+    }
+  ],
+  "system": [
+    {
+      "category": "system",
+      "identity": "addons",
+      "name": "应用",
+      "is_b2c": true,
+      "is_b2b": true,
+      "pages": [
+        {
+          "path": "/addons/list",
+          "name": "应用列表",
+          "is_b2c": true,
+          "is_b2b": true
+        }
+      ],
+      "summary": "应用：应用列表与插件入口。",
+      "keywords": [
+        "应用",
+        "应用列表与插件入口",
+        "应用列表"
+      ],
+      "doc": "docs/waimaoya/system/addons.md",
+      "hasGuide": false
+    },
+    {
+      "category": "system",
+      "identity": "ai_menu",
+      "name": "AI",
+      "is_b2c": true,
+      "is_b2b": true,
+      "pages": [
+        {
+          "path": "/ai-config/agent",
+          "name": "询价",
+          "is_b2c": true,
+          "is_b2b": true
+        },
+        {
+          "path": "/ai-config/doctor",
+          "name": "AI网站体检",
+          "is_b2c": true,
+          "is_b2b": true
+        },
+        {
+          "path": "/ai-config/model",
+          "name": "AI模型配置",
+          "is_b2c": true,
+          "is_b2b": true
+        },
+        {
+          "path": "/ai-config/set-model",
+          "name": "AI模型配置",
+          "is_b2c": true,
+          "is_b2b": true
+        },
+        {
+          "path": "/ai-config/setting-model",
+          "name": "AI模型配置",
+          "is_b2c": true,
+          "is_b2b": true
+        }
+      ],
+      "summary": "AI：AI 配置与智能功能入口。",
+      "keywords": [
+        "AI",
+        "配置与智能功能入口",
+        "询价",
+        "AI网站体检",
+        "AI模型配置"
+      ],
+      "doc": "docs/waimaoya/system/ai_menu.md",
+      "hasGuide": true
+    },
+    {
+      "category": "system",
+      "identity": "customer",
+      "name": "顾客",
+      "is_b2c": true,
+      "is_b2b": true,
+      "pages": [
+        {
+          "path": "/customer/list",
+          "name": "顾客列表",
+          "is_b2c": true,
+          "is_b2b": true
+        },
+        {
+          "path": "/customer/info",
+          "name": "顾客信息",
+          "is_b2c": true,
+          "is_b2b": true
+        },
+        {
+          "path": "/customer/message",
+          "name": "顾客留言",
+          "is_b2c": true,
+          "is_b2b": true
+        },
+        {
+          "path": "/customer/message/info",
+          "name": "顾客留言",
+          "is_b2c": true,
+          "is_b2b": true
+        },
+        {
+          "path": "/customer/contacts/info",
+          "name": "顾客留言",
+          "is_b2c": true,
+          "is_b2b": true
+        },
+        {
+          "path": "/customer/contacts/message",
+          "name": "顾客留言",
+          "is_b2c": true,
+          "is_b2b": true
+        }
+      ],
+      "summary": "顾客管理：顾客列表、顾客留言。",
+      "keywords": [
+        "顾客管理",
+        "顾客列表",
+        "顾客留言",
+        "顾客信息"
+      ],
+      "doc": "docs/waimaoya/system/customer.md",
+      "hasGuide": true
+    },
+    {
+      "category": "system",
+      "identity": "discount",
+      "name": "折扣",
+      "is_b2c": true,
+      "is_b2b": false,
+      "pages": [
+        {
+          "path": "/discount/coupon/list",
+          "name": "优惠券",
+          "is_b2c": true,
+          "is_b2b": false
+        },
+        {
+          "path": "/discount/coupon/info",
+          "name": "添加优惠码",
+          "is_b2c": true,
+          "is_b2b": false
+        },
+        {
+          "path": "/discount/coupon/overview",
+          "name": "概览",
+          "is_b2c": true,
+          "is_b2b": false
+        },
+        {
+          "path": "/discount/coupon/overviewItem",
+          "name": "数据明细",
+          "is_b2c": true,
+          "is_b2b": false
+        }
+      ],
+      "summary": "折扣（仅 B2C）：优惠券等促销管理。",
+      "keywords": [
+        "折扣",
+        "B2C",
+        "优惠券等促销管理",
+        "优惠券",
+        "添加优惠码",
+        "概览",
+        "数据明细"
+      ],
+      "doc": "docs/waimaoya/system/discount.md",
+      "hasGuide": true
+    },
+    {
+      "category": "system",
+      "identity": "finance",
+      "name": "财务",
+      "is_b2c": true,
+      "is_b2b": true,
+      "pages": [
+        {
+          "path": "/finance/package",
+          "name": "店铺套餐",
+          "is_b2c": true,
+          "is_b2b": true
+        },
+        {
+          "path": "/finance/order/list",
+          "name": "订单管理",
+          "is_b2c": true,
+          "is_b2b": true
+        },
+        {
+          "path": "/finance/order/detail",
+          "name": "订单详情",
+          "is_b2c": true,
+          "is_b2b": true
+        }
+      ],
+      "summary": "财务管理：财务相关页面。",
+      "keywords": [
+        "财务管理",
+        "财务相关页面",
+        "店铺套餐",
+        "订单管理",
+        "订单详情"
+      ],
+      "doc": "docs/waimaoya/system/finance.md",
+      "hasGuide": false
+    },
+    {
+      "category": "system",
+      "identity": "order",
+      "name": "订单",
+      "is_b2c": true,
+      "is_b2b": false,
+      "pages": [
+        {
+          "path": "/order/audit/list",
+          "name": "待审核订单",
+          "is_b2c": true,
+          "is_b2b": false
+        },
+        {
+          "path": "/order/dealing/list",
+          "name": "待处理订单",
+          "is_b2c": true,
+          "is_b2b": false
+        },
+        {
+          "path": "/order/undealt/list",
+          "name": "未完成订单",
+          "is_b2c": true,
+          "is_b2b": false
+        },
+        {
+          "path": "/order/refund/list",
+          "name": "售后订单",
+          "is_b2c": true,
+          "is_b2b": false
+        },
+        {
+          "path": "/order/create",
+          "name": "创建订单",
+          "is_b2c": true,
+          "is_b2b": false
+        },
+        {
+          "path": "/order/detail/:type",
+          "name": "订单详情",
+          "is_b2c": true,
+          "is_b2b": false
+        },
+        {
+          "path": "/order/refund",
+          "name": "退货&退款",
+          "is_b2c": true,
+          "is_b2b": false
+        }
+      ],
+      "summary": "订单管理：待处理/未完成/售后订单、发货、退款退货等。",
+      "keywords": [
+        "订单管理",
+        "待处理",
+        "未完成",
+        "售后订单",
+        "发货",
+        "退款退货等",
+        "待审核订单",
+        "待处理订单",
+        "未完成订单",
+        "创建订单",
+        "订单详情",
+        "退货&退款"
+      ],
+      "doc": "docs/waimaoya/system/order.md",
+      "hasGuide": true
+    },
+    {
+      "category": "system",
+      "identity": "products",
+      "name": "商品",
+      "is_b2c": true,
+      "is_b2b": true,
+      "pages": [
+        {
+          "path": "/products/sku",
+          "name": "SKU自动生成功能",
+          "is_b2c": true,
+          "is_b2b": true
+        },
+        {
+          "path": "/products/list",
+          "name": "商品管理",
+          "is_b2c": true,
+          "is_b2b": true
+        },
+        {
+          "path": "/products/category/list",
+          "name": "商品专辑",
+          "is_b2c": true,
+          "is_b2b": true
+        },
+        {
+          "path": "/products/category/add",
+          "name": "新建专辑",
+          "is_b2c": true,
+          "is_b2b": true
+        },
+        {
+          "path": "/products/category/edit",
+          "name": "编辑专辑",
+          "is_b2c": true,
+          "is_b2b": true
+        },
+        {
+          "path": "/products/recycle",
+          "name": "商品回收站",
+          "is_b2c": true,
+          "is_b2b": true
+        },
+        {
+          "path": "/products/reviews",
+          "name": "商品评论",
+          "is_b2c": true,
+          "is_b2b": false
+        },
+        {
+          "path": "/products/reviews/info",
+          "name": "评论信息",
+          "is_b2c": true,
+          "is_b2b": false
+        },
+        {
+          "path": "/products/reviews/setting",
+          "name": "评论设置",
+          "is_b2c": true,
+          "is_b2b": false
+        },
+        {
+          "path": "/products/add",
+          "name": "添加商品",
+          "is_b2c": true,
+          "is_b2b": true
+        },
+        {
+          "path": "/products/edit",
+          "name": "编辑商品",
+          "is_b2c": true,
+          "is_b2b": true
+        },
+        {
+          "path": "/products/bulk-edit",
+          "name": "表格批量编辑",
+          "is_b2c": true,
+          "is_b2b": true
+        }
+      ],
+      "summary": "商品管理：商品列表、专辑、回收站、导入导出等。",
+      "keywords": [
+        "商品管理",
+        "商品列表",
+        "专辑",
+        "回收站",
+        "导入导出等",
+        "SKU自动生成功能",
+        "商品专辑",
+        "新建专辑",
+        "编辑专辑",
+        "商品回收站",
+        "商品评论",
+        "评论信息",
+        "评论设置",
+        "添加商品",
+        "编辑商品",
+        "表格批量编辑"
+      ],
+      "doc": "docs/waimaoya/system/products.md",
+      "hasGuide": true
+    },
+    {
+      "category": "system",
+      "identity": "quote",
+      "name": "询盘",
+      "is_b2c": false,
+      "is_b2b": true,
+      "pages": [
+        {
+          "path": "/quote/list",
+          "name": "询盘",
+          "is_b2c": false,
+          "is_b2b": true
+        },
+        {
+          "path": "/quote/recyclebin",
+          "name": "回收站",
+          "is_b2c": false,
+          "is_b2b": true
+        },
+        {
+          "path": "/quote/detail",
+          "name": "询盘详情",
+          "is_b2c": false,
+          "is_b2b": true
+        }
+      ],
+      "summary": "询盘（仅 B2B）：询价单管理、回收站、详情。",
+      "keywords": [
+        "询盘",
+        "B2B",
+        "询价单管理",
+        "回收站",
+        "详情",
+        "询盘详情"
+      ],
+      "doc": "docs/waimaoya/system/quote.md",
+      "hasGuide": true
+    },
+    {
+      "category": "system",
+      "identity": "setting",
+      "name": "设置",
+      "is_b2c": true,
+      "is_b2b": true,
+      "pages": [
+        {
+          "path": "/setting/shopInfo/base",
+          "name": "基础设置",
+          "is_b2c": true,
+          "is_b2b": true
+        },
+        {
+          "path": "/setting/shopInfo/advanced",
+          "name": "高级设置",
+          "is_b2c": true,
+          "is_b2b": true
+        },
+        {
+          "path": "/setting/shopInfo/base-B2B",
+          "name": "B2B设置",
+          "is_b2c": false,
+          "is_b2b": true
+        },
+        {
+          "path": "/setting/shipping/list",
+          "name": "物流设置",
+          "is_b2c": true,
+          "is_b2b": false
+        },
+        {
+          "path": "/setting/shipping/add",
+          "name": "添加运费",
+          "is_b2c": true,
+          "is_b2b": false
+        },
+        {
+          "path": "/setting/system/role",
+          "name": "角色管理",
+          "is_b2c": true,
+          "is_b2b": true
+        },
+        {
+          "path": "/setting/system/add-role",
+          "name": "添加角色",
+          "is_b2c": true,
+          "is_b2b": true
+        },
+        {
+          "path": "/setting/system/operator-list",
+          "name": "操作员管理",
+          "is_b2c": true,
+          "is_b2b": true
+        },
+        {
+          "path": "/setting/system/operator-add",
+          "name": "添加操作员",
+          "is_b2c": true,
+          "is_b2b": true
+        },
+        {
+          "path": "/setting/system/operator-detail",
+          "name": "操作员详情",
+          "is_b2c": true,
+          "is_b2b": true
+        },
+        {
+          "path": "/setting/system/log",
+          "name": "设置",
+          "is_b2c": true,
+          "is_b2b": true
+        },
+        {
+          "path": "/setting/task",
+          "name": "TASK管理",
+          "is_b2c": true,
+          "is_b2b": true
+        },
+        {
+          "path": "/setting/captcha",
+          "name": "验证码设置",
+          "is_b2c": true,
+          "is_b2b": true
+        },
+        {
+          "path": "/setting/payment/list",
+          "name": "支付设置",
+          "is_b2c": true,
+          "is_b2b": false
+        },
+        {
+          "path": "/setting/trade/config",
+          "name": "交易设置",
+          "is_b2c": true,
+          "is_b2b": false
+        },
+        {
+          "path": "/setting/country/config",
+          "name": "国家设置",
+          "is_b2c": true,
+          "is_b2b": false
+        },
+        {
+          "path": "/setting/domain",
+          "name": "域名设置",
+          "is_b2c": true,
+          "is_b2b": true
+        },
+        {
+          "path": "/setting/domain/info",
+          "name": "域名详情",
+          "is_b2c": true,
+          "is_b2b": true
+        },
+        {
+          "path": "/setting/domain/cf-info",
+          "name": "域名详情",
+          "is_b2c": true,
+          "is_b2b": true
+        },
+        {
+          "path": "/setting/payment/detail",
+          "name": "编辑",
+          "is_b2c": true,
+          "is_b2b": false
+        },
+        {
+          "path": "/account/changePassword",
+          "name": "修改密码",
+          "is_b2c": true,
+          "is_b2b": true
+        },
+        {
+          "path": "/setting/cache/config",
+          "name": "缓存配置",
+          "is_b2c": true,
+          "is_b2b": true
+        },
+        {
+          "path": "/setting/cache/refresh",
+          "name": "缓存刷新",
+          "is_b2c": true,
+          "is_b2b": true
+        },
+        {
+          "path": "/setting/tax/config",
+          "name": "税费设置",
+          "is_b2c": true,
+          "is_b2b": false
+        },
+        {
+          "path": "/setting/tax/basic",
+          "name": "基础税费方案",
+          "is_b2c": true,
+          "is_b2b": false
+        },
+        {
+          "path": "/setting/tax/basic/country",
+          "name": "国家/地区",
+          "is_b2c": true,
+          "is_b2b": false
+        },
+        {
+          "path": "/setting/tax/custom",
+          "name": "自定义税费方案",
+          "is_b2c": true,
+          "is_b2b": false
+        }
+      ],
+      "summary": "设置：基础/支付/税费/物流/权限/缓存等系统配置。",
+      "keywords": [
+        "设置",
+        "基础",
+        "支付",
+        "税费",
+        "物流",
+        "权限",
+        "缓存等系统配置",
+        "基础设置",
+        "高级设置",
+        "B2B设置",
+        "物流设置",
+        "添加运费",
+        "角色管理",
+        "添加角色",
+        "操作员管理",
+        "添加操作员",
+        "操作员详情",
+        "TASK管理",
+        "验证码设置",
+        "支付设置",
+        "交易设置",
+        "国家设置",
+        "域名设置",
+        "域名详情"
+      ],
+      "doc": "docs/waimaoya/system/setting.md",
+      "hasGuide": true
+    },
+    {
+      "category": "system",
+      "identity": "shop",
+      "name": "店铺",
+      "is_b2c": true,
+      "is_b2b": true,
+      "pages": [
+        {
+          "path": "/shop/theme",
+          "name": "主题装修",
+          "is_b2c": true,
+          "is_b2b": true
+        },
+        {
+          "path": "/shop/theme/languages",
+          "name": "编辑语言",
+          "is_b2c": true,
+          "is_b2b": true
+        },
+        {
+          "path": "/shop/theme/editor",
+          "name": "编辑语言",
+          "is_b2c": true,
+          "is_b2b": true
+        },
+        {
+          "path": "/shop/menus",
+          "name": "菜单导航",
+          "is_b2c": true,
+          "is_b2b": true
+        },
+        {
+          "path": "/shop/menus/:type",
+          "name": "菜单详情",
+          "is_b2c": true,
+          "is_b2b": true
+        },
+        {
+          "path": "/shop/redirect/list",
+          "name": "URL重定向",
+          "is_b2c": true,
+          "is_b2b": true
+        },
+        {
+          "path": "/shop/redirect/:type",
+          "name": "URL重定向",
+          "is_b2c": true,
+          "is_b2b": true
+        },
+        {
+          "path": "/shop/page/list",
+          "name": "自定义列表",
+          "is_b2c": true,
+          "is_b2b": true
+        },
+        {
+          "path": "/shop/page/:type",
+          "name": "自定义页详情",
+          "is_b2c": true,
+          "is_b2b": true
+        }
+      ],
+      "summary": "店铺管理：主题装修、菜单导航等。",
+      "keywords": [
+        "店铺管理",
+        "主题装修",
+        "菜单导航等",
+        "编辑语言",
+        "菜单导航",
+        "菜单详情",
+        "URL重定向",
+        "自定义列表",
+        "自定义页详情"
+      ],
+      "doc": "docs/waimaoya/system/shop.md",
+      "hasGuide": true
+    },
+    {
+      "category": "system",
+      "identity": "statistics",
+      "name": "数据",
+      "is_b2c": true,
+      "is_b2b": true,
+      "pages": [
+        {
+          "path": "/statistics/order",
+          "name": "订单分析",
+          "is_b2c": true,
+          "is_b2b": false
+        },
+        {
+          "path": "/statistics/product",
+          "name": "商品统计",
+          "is_b2c": true,
+          "is_b2b": true
+        },
+        {
+          "path": "/statistics/product/data",
+          "name": "商品数据",
+          "is_b2c": true,
+          "is_b2b": false
+        },
+        {
+          "path": "/statistics/customer",
+          "name": "顾客统计",
+          "is_b2c": true,
+          "is_b2b": true
+        }
+      ],
+      "summary": "数据：订单/商品等统计分析。",
+      "keywords": [
+        "数据",
+        "订单",
+        "商品等统计分析",
+        "订单分析",
+        "商品统计",
+        "商品数据",
+        "顾客统计"
+      ],
+      "doc": "docs/waimaoya/system/statistics.md",
+      "hasGuide": true
+    },
+    {
+      "category": "system",
+      "identity": "themeConfig",
+      "name": "装修配置",
+      "is_b2c": true,
+      "is_b2b": true,
+      "pages": [
+        {
+          "path": "/shop/theme/decoration",
+          "name": "装修配置页 走自己的单独路由  用自己的layout",
+          "is_b2c": true,
+          "is_b2b": true
+        },
+        {
+          "path": "/shop/theme/new-decoration",
+          "name": "装修配置页 走自己的单独路由  用自己的layout",
+          "is_b2c": true,
+          "is_b2b": true
+        }
+      ],
+      "summary": "装修配置：主题装修页面入口。",
+      "keywords": [
+        "装修配置",
+        "主题装修页面入口",
+        "装修配置页 走自己的单独路由  用自己的layout"
+      ],
+      "doc": "docs/waimaoya/system/themeConfig.md",
+      "hasGuide": false
+    }
+  ],
+  "ops": [
+    {
+      "category": "ops",
+      "id": "install",
+      "name": "install",
+      "sourceCount": 9,
+      "summary": "WaiMaoYa 环境配置-手动（不推荐！）",
+      "keywords": [
+        "install",
+        "WaiMaoYa",
+        "环境配置",
+        "手动",
+        "不推荐！",
+        "安装准备",
+        "redis队列自启动配置",
+        "ssl",
+        "宝塔中如何开启下载器",
+        "系统安装",
+        "安装",
+        "升级问题",
+        "宝塔环境安装和配置",
+        "安装ffmpeg"
+      ],
+      "doc": "docs/waimaoya/ops/install.md"
+    },
+    {
+      "category": "ops",
+      "id": "misc",
+      "name": "misc",
+      "sourceCount": 1,
+      "summary": "WaiMaoYa 系统安装",
+      "keywords": [
+        "misc",
+        "WaiMaoYa",
+        "系统安装"
+      ],
+      "doc": "docs/waimaoya/ops/misc.md"
+    },
+    {
+      "category": "ops",
+      "id": "about",
+      "name": "about",
+      "sourceCount": 1,
+      "summary": "WaiMaoYa 关于邮件营销",
+      "keywords": [
+        "about",
+        "WaiMaoYa",
+        "关于邮件营销"
+      ],
+      "doc": "docs/waimaoya/ops/about.md"
+    },
+    {
+      "category": "ops",
+      "id": "after",
+      "name": "after",
+      "sourceCount": 1,
+      "summary": "aftership Apikey申请",
+      "keywords": [
+        "after",
+        "aftership",
+        "Apikey申请"
+      ],
+      "doc": "docs/waimaoya/ops/after.md"
+    },
+    {
+      "category": "ops",
+      "id": "aliyun",
+      "name": "aliyun",
+      "sourceCount": 2,
+      "summary": "阿里云短信配置",
+      "keywords": [
+        "aliyun",
+        "阿里云短信配置",
+        "阿里云",
+        "Access",
+        "Key申请"
+      ],
+      "doc": "docs/waimaoya/ops/aliyun.md"
+    },
+    {
+      "category": "ops",
+      "id": "amazon",
+      "name": "amazon",
+      "sourceCount": 1,
+      "summary": "Amazon S3 Access Key申请",
+      "keywords": [
+        "amazon",
+        "Amazon",
+        "S3",
+        "Access",
+        "Key申请"
+      ],
+      "doc": "docs/waimaoya/ops/amazon.md"
+    },
+    {
+      "category": "ops",
+      "id": "amh",
+      "name": "amh",
+      "sourceCount": 1,
+      "summary": "WaiMaoYa 环境配置-AMH",
+      "keywords": [
+        "amh",
+        "WaiMaoYa",
+        "环境配置",
+        "AMH"
+      ],
+      "doc": "docs/waimaoya/ops/amh.md"
+    },
+    {
+      "category": "ops",
+      "id": "bing",
+      "name": "bing",
+      "sourceCount": 1,
+      "summary": "关于店铺绑定IP",
+      "keywords": [
+        "bing",
+        "关于店铺绑定IP"
+      ],
+      "doc": "docs/waimaoya/ops/bing.md"
+    },
+    {
+      "category": "ops",
+      "id": "bt",
+      "name": "bt",
+      "sourceCount": 8,
+      "summary": "宝塔-添加商家独立站域名",
+      "keywords": [
+        "bt",
+        "宝塔",
+        "添加商家独立站域名",
+        "nginx",
+        "access",
+        "log格式以及查看",
+        "独服",
+        "配置",
+        "独立服务器商",
+        "服务器配置",
+        "安装ssl证书",
+        "宝塔海外版",
+        "宝塔海外版部署"
+      ],
+      "doc": "docs/waimaoya/ops/bt.md"
+    },
+    {
+      "category": "ops",
+      "id": "build",
+      "name": "build",
+      "sourceCount": 1,
+      "summary": "如何购买&搭建代理服务器",
+      "keywords": [
+        "build",
+        "如何购买&搭建代理服务器"
+      ],
+      "doc": "docs/waimaoya/ops/build.md"
+    },
+    {
+      "category": "ops",
+      "id": "chat",
+      "name": "chat",
+      "sourceCount": 1,
+      "summary": "WaiMaoYa对接在线聊天工具Tidio",
+      "keywords": [
+        "chat"
+      ],
+      "doc": "docs/waimaoya/ops/chat.md"
+    },
+    {
+      "category": "ops",
+      "id": "chrome",
+      "name": "chrome",
+      "sourceCount": 1,
+      "summary": "浏览器桌面消息通知",
+      "keywords": [
+        "chrome",
+        "浏览器桌面消息通知"
+      ],
+      "doc": "docs/waimaoya/ops/chrome.md"
+    },
+    {
+      "category": "ops",
+      "id": "cron",
+      "name": "cron",
+      "sourceCount": 1,
+      "summary": "WaiMaoYa CRON不执行的原因",
+      "keywords": [
+        "cron",
+        "WaiMaoYa",
+        "CRON不执行的原因"
+      ],
+      "doc": "docs/waimaoya/ops/cron.md"
+    },
+    {
+      "category": "ops",
+      "id": "custom",
+      "name": "custom",
+      "sourceCount": 1,
+      "summary": "WaiMaoYa 自定义翻译api-语言简码对应表",
+      "keywords": [
+        "custom",
+        "WaiMaoYa",
+        "自定义翻译api",
+        "语言简码对应表"
+      ],
+      "doc": "docs/waimaoya/ops/custom.md"
+    },
+    {
+      "category": "ops",
+      "id": "developer",
+      "name": "developer",
+      "sourceCount": 1,
+      "summary": "waimaoya如何开启开发模式",
+      "keywords": [
+        "developer"
+      ],
+      "doc": "docs/waimaoya/ops/developer.md"
+    },
+    {
+      "category": "ops",
+      "id": "erp",
+      "name": "erp",
+      "sourceCount": 4,
+      "summary": "斑马erp对接",
+      "keywords": [
+        "erp",
+        "斑马erp对接",
+        "店小秘erp对接",
+        "马帮erp对接",
+        "芒果店长erp对接"
+      ],
+      "doc": "docs/waimaoya/ops/erp.md"
+    },
+    {
+      "category": "ops",
+      "id": "facebook",
+      "name": "facebook",
+      "sourceCount": 3,
+      "summary": "facebook login获取app id",
+      "keywords": [
+        "facebook",
+        "login获取app",
+        "id",
+        "设置转化api"
+      ],
+      "doc": "docs/waimaoya/ops/facebook.md"
+    },
+    {
+      "category": "ops",
+      "id": "google",
+      "name": "google",
+      "sourceCount": 4,
+      "summary": "Google Advertise 转化衡量",
+      "keywords": [
+        "google",
+        "Google",
+        "Advertise",
+        "转化衡量",
+        "Analysis",
+        "id和",
+        "client",
+        "secret",
+        "Map",
+        "Javascript",
+        "ApiKey申请"
+      ],
+      "doc": "docs/waimaoya/ops/google.md"
+    },
+    {
+      "category": "ops",
+      "id": "how",
+      "name": "how",
+      "sourceCount": 1,
+      "summary": "如何使用代理",
+      "keywords": [
+        "how",
+        "如何使用代理"
+      ],
+      "doc": "docs/waimaoya/ops/how.md"
+    },
+    {
+      "category": "ops",
+      "id": "https",
+      "name": "https",
+      "sourceCount": 1,
+      "summary": "HTTPS SSL配置",
+      "keywords": [
+        "https",
+        "HTTPS",
+        "SSL配置"
+      ],
+      "doc": "docs/waimaoya/ops/https.md"
+    },
+    {
+      "category": "ops",
+      "id": "ioncube",
+      "name": "ioncube",
+      "sourceCount": 1,
+      "summary": "如何安装php扩展安装 - ioncube",
+      "keywords": [
+        "ioncube",
+        "如何安装php扩展安装"
+      ],
+      "doc": "docs/waimaoya/ops/ioncube.md"
+    },
+    {
+      "category": "ops",
+      "id": "jst",
+      "name": "jst",
+      "sourceCount": 1,
+      "summary": "聚水潭ERP开放平台开通",
+      "keywords": [
+        "jst",
+        "聚水潭ERP开放平台开通"
+      ],
+      "doc": "docs/waimaoya/ops/jst.md"
+    },
+    {
+      "category": "ops",
+      "id": "mail",
+      "name": "mail",
+      "sourceCount": 1,
+      "summary": "邮件SMTP服务商",
+      "keywords": [
+        "mail",
+        "邮件SMTP服务商"
+      ],
+      "doc": "docs/waimaoya/ops/mail.md"
+    },
+    {
+      "category": "ops",
+      "id": "qiniu",
+      "name": "qiniu",
+      "sourceCount": 1,
+      "summary": "七牛云 Access Key申请",
+      "keywords": [
+        "qiniu",
+        "七牛云",
+        "Access",
+        "Key申请"
+      ],
+      "doc": "docs/waimaoya/ops/qiniu.md"
+    },
+    {
+      "category": "ops",
+      "id": "rapidapi",
+      "name": "rapidapi",
+      "sourceCount": 1,
+      "summary": "Rapidapi申请多语言翻译Api Key",
+      "keywords": [
+        "rapidapi",
+        "Key"
+      ],
+      "doc": "docs/waimaoya/ops/rapidapi.md"
+    },
+    {
+      "category": "ops",
+      "id": "robots",
+      "name": "robots",
+      "sourceCount": 1,
+      "summary": "robots.txt如何配置",
+      "keywords": [
+        "robots"
+      ],
+      "doc": "docs/waimaoya/ops/robots.md"
+    },
+    {
+      "category": "ops",
+      "id": "shopify",
+      "name": "shopify",
+      "sourceCount": 2,
+      "summary": "Shopify店铺，获取graphql clientId和secret",
+      "keywords": [
+        "shopify",
+        "Shopify店铺",
+        "获取graphql",
+        "shopify店铺",
+        "获取token"
+      ],
+      "doc": "docs/waimaoya/ops/shopify.md"
+    },
+    {
+      "category": "ops",
+      "id": "system",
+      "name": "system",
+      "sourceCount": 1,
+      "summary": "WaiMaoYa日志log体系",
+      "keywords": [
+        "system"
+      ],
+      "doc": "docs/waimaoya/ops/system.md"
+    },
+    {
+      "category": "ops",
+      "id": "tiktok",
+      "name": "tiktok",
+      "sourceCount": 1,
+      "summary": "tiktok获取Pixel Id",
+      "keywords": [
+        "tiktok",
+        "Id"
+      ],
+      "doc": "docs/waimaoya/ops/tiktok.md"
+    },
+    {
+      "category": "ops",
+      "id": "translate",
+      "name": "translate",
+      "sourceCount": 4,
+      "summary": "阿里云翻译-获取AccessKey Id和AccessKey Secret",
+      "keywords": [
+        "translate",
+        "阿里云翻译",
+        "获取AccessKey",
+        "Id和AccessKey",
+        "Secret",
+        "WaiMaoYa",
+        "多语言翻译引擎",
+        "百度翻译",
+        "腾讯翻译",
+        "云上曲率翻译"
+      ],
+      "doc": "docs/waimaoya/ops/translate.md"
+    },
+    {
+      "category": "ops",
+      "id": "use",
+      "name": "use",
+      "sourceCount": 3,
+      "summary": "WaiMaoYa账号权限体系",
+      "keywords": [
+        "use",
+        "WaiMaoYa账号权限体系",
+        "店铺域名使用自定义ssl"
+      ],
+      "doc": "docs/waimaoya/ops/use.md"
+    },
+    {
+      "category": "ops",
+      "id": "vulter",
+      "name": "vulter",
+      "sourceCount": 2,
+      "summary": "vultr如何购买服务器",
+      "keywords": [
+        "vulter",
+        "vultr如何购买服务器",
+        "vultr",
+        "centos7",
+        "无法使用yum"
+      ],
+      "doc": "docs/waimaoya/ops/vulter.md"
+    },
+    {
+      "category": "ops",
+      "id": "wechat",
+      "name": "wechat",
+      "sourceCount": 1,
+      "summary": "微信公众号获取AppId和AppSecret，以及配置",
+      "keywords": [
+        "wechat",
+        "以及配置"
+      ],
+      "doc": "docs/waimaoya/ops/wechat.md"
+    }
+  ],
+  "theme": [
+    {
+      "category": "theme",
+      "id": "intro",
+      "name": "Liquid 模板：intro",
+      "sourceCount": 11,
+      "summary": "Liquid模版介绍",
+      "keywords": [
+        "Liquid",
+        "模板",
+        "intro",
+        "Liquid模版介绍",
+        "【重要！】模版装修",
+        "数据存储",
+        "liquid",
+        "font字体",
+        "WaiMaoYa",
+        "Liquid模版",
+        "AI知识库",
+        "新架构模版",
+        "订单一页结账",
+        "Redis缓存配置",
+        "商家端后台",
+        "集成登录"
+      ],
+      "doc": "docs/waimaoya/theme/intro.md"
+    },
+    {
+      "category": "theme",
+      "id": "develop",
+      "name": "Liquid 模板：develop",
+      "sourceCount": 47,
+      "summary": "config-全局配置",
+      "keywords": [
+        "Liquid",
+        "模板",
+        "develop",
+        "config",
+        "全局配置",
+        "schema类型3",
+        "基本数据选择器",
+        "schema类型2",
+        "基本类型",
+        "schema类型4",
+        "业务数据选择器",
+        "schema类型1",
+        "文本显示",
+        "schema配置子项",
+        "schema",
+        "模版语法",
+        "Liquid模版文件结构",
+        "layout",
+        "模版入口文件",
+        "JS",
+        "HTML自定义标签",
+        "开发者模式",
+        "系统变量打印",
+        "liquid模版二次开发"
+      ],
+      "doc": "docs/waimaoya/theme/develop.md"
+    },
+    {
+      "category": "theme",
+      "id": "theme-diy",
+      "name": "Liquid 模板：theme-diy",
+      "sourceCount": 40,
+      "summary": "Mirox模版装修",
+      "keywords": [
+        "Liquid",
+        "模板",
+        "theme",
+        "diy",
+        "Mirox模版装修",
+        "定制功能",
+        "自定义模板库",
+        "mirox模版",
+        "装修市场",
+        "功能部分",
+        "演示站点",
+        "多种装修风格",
+        "自定义页面内容装修",
+        "商品演示数据",
+        "商品描述内容装修",
+        "通过tag",
+        "商品专辑页面属性过滤",
+        "商品tag",
+        "数据",
+        "店铺快速装修",
+        "装修",
+        "页面布局",
+        "Mirox",
+        "超级卡片"
+      ],
+      "doc": "docs/waimaoya/theme/theme-diy.md"
+    },
+    {
+      "category": "theme",
+      "id": "example",
+      "name": "Liquid 模板：example",
+      "sourceCount": 7,
+      "summary": "服务商：如何快速搭建waimaoya的B2C演示站点",
+      "keywords": [
+        "Liquid",
+        "模板",
+        "example",
+        "服务商",
+        "B2B",
+        "客户邮件群发",
+        "waimaoya系统",
+        "企业邮箱转发",
+        "Google企业邮箱",
+        "如何设置多个接收邮箱",
+        "waimaoya电商实战解析"
+      ],
+      "doc": "docs/waimaoya/theme/example.md"
+    }
+  ],
+  "misc": [
+    {
+      "category": "misc",
+      "id": "plugin-overview",
+      "name": "plugin-overview",
+      "sourceCount": 6,
+      "summary": "WaiMaoYa 基础应用",
+      "keywords": [
+        "plugin",
+        "overview",
+        "WaiMaoYa",
+        "基础应用",
+        "应用插件",
+        "AI",
+        "人工智能",
+        "营销推广",
+        "功能增强",
+        "同步工具"
+      ],
+      "doc": "docs/waimaoya/misc/plugin-overview.md"
+    },
+    {
+      "category": "misc",
+      "id": "page",
+      "name": "page",
+      "sourceCount": 2,
+      "summary": "WaiMaoYa 定制功能",
+      "keywords": [
+        "page",
+        "WaiMaoYa",
+        "定制功能",
+        "自定义页面"
+      ],
+      "doc": "docs/waimaoya/misc/page.md"
+    },
+    {
+      "category": "misc",
+      "id": "merchant-admin",
+      "name": "merchant-admin",
+      "sourceCount": 1,
+      "summary": "WaiMaoYa 商家端后台介绍",
+      "keywords": [
+        "merchant",
+        "admin",
+        "WaiMaoYa",
+        "商家端后台介绍"
+      ],
+      "doc": "docs/waimaoya/misc/merchant-admin.md"
+    },
+    {
+      "category": "misc",
+      "id": "theme-overview",
+      "name": "theme-overview",
+      "sourceCount": 1,
+      "summary": "模板",
+      "keywords": [
+        "theme",
+        "overview",
+        "模板"
+      ],
+      "doc": "docs/waimaoya/misc/theme-overview.md"
+    },
+    {
+      "category": "misc",
+      "id": "other",
+      "name": "other",
+      "sourceCount": 12,
+      "summary": "WaiMaoYa URL重定向",
+      "keywords": [
+        "other",
+        "WaiMaoYa",
+        "URL重定向",
+        "商家端后台操作",
+        "B2B",
+        "最佳实践二",
+        "waimaoya",
+        "如何设置Contacts",
+        "facebook",
+        "收集数据",
+        "前端商城",
+        "帮助中心",
+        "问答中心",
+        "QA",
+        "知识点导读",
+        "waimaoya",
+        "关于",
+        "5.0新架构"
+      ],
+      "doc": "docs/waimaoya/misc/other.md"
+    },
+    {
+      "category": "misc",
+      "id": "shop-console",
+      "name": "shop-console",
+      "sourceCount": 3,
+      "summary": "waimaoya刷新全部缓存",
+      "keywords": [
+        "shop",
+        "console",
+        "waimaoya刷新全部缓存",
+        "重置超级账户密码"
+      ],
+      "doc": "docs/waimaoya/misc/shop-console.md"
+    },
+    {
+      "category": "misc",
+      "id": "shop-front",
+      "name": "shop-front",
+      "sourceCount": 2,
+      "summary": "商城订单流程",
+      "keywords": [
+        "shop",
+        "front",
+        "商城订单流程",
+        "用户订单查询"
+      ],
+      "doc": "docs/waimaoya/misc/shop-front.md"
+    },
+    {
+      "category": "misc",
+      "id": "payment",
+      "name": "payment",
+      "sourceCount": 22,
+      "summary": "系统支持的支付方式：货到付款、PayPal、Stripe、Checkout、AsiaBill、OneRway、Wintopay、支付宝（Alipay）、Payssion、好易联（Easylink）、Oceanpayment（钱海）、Airwallex（空中云汇）、USEEPAY、KOMOJU、连连支付、线下支付、NetNewPower（新动力支付）、博雅支付、锦鲤支付、PayZL",
+      "keywords": [
+        "payment",
+        "支付配置",
+        "支付宝",
+        "waimaoya",
+        "asiabill",
+        "Checkout",
+        "货到付款",
+        "komoju",
+        "lianlianpay",
+        "WaiMaoYa支付配置",
+        "netnewpower",
+        "OnerWay",
+        "PayDollar",
+        "Paypal",
+        "如何获取Client",
+        "Id",
+        "Client",
+        "Secret",
+        "paypal",
+        "payssion",
+        "PingPong",
+        "如何配置stripe",
+        "useepay",
+        "wintopay",
+        "PayPal",
+        "Stripe",
+        "AsiaBill",
+        "OneRway",
+        "Wintopay",
+        "支付宝（Alipay）",
+        "Payssion",
+        "好易联（Easylink）",
+        "Oceanpayment（钱海）",
+        "Airwallex（空中云汇）",
+        "USEEPAY",
+        "KOMOJU",
+        "连连支付",
+        "线下支付",
+        "NetNewPower（新动力支付）",
+        "博雅支付"
+      ],
+      "doc": "docs/waimaoya/misc/payment.md"
+    },
+    {
+      "category": "misc",
+      "id": "cloudflare",
+      "name": "cloudflare",
+      "sourceCount": 43,
+      "summary": "cf saas模式，添加域名报错：A CNAME record with that host already exists.",
+      "keywords": [
+        "cloudflare",
+        "cf",
+        "saas模式",
+        "添加域名报错",
+        "CNAME",
+        "record",
+        "with",
+        "that",
+        "host",
+        "already",
+        "exists.",
+        "最佳实践",
+        "宝塔面板",
+        "站点添加域名",
+        "关于cloudflare",
+        "商家端后台配置店铺域名",
+        "货币刷新",
+        "Cloudflare",
+        "授权域名",
+        "引导端域名",
+        "商家域名",
+        "关于图片存储问题",
+        "如果不使用CF",
+        "该如何为店铺配置独立域名"
+      ],
+      "doc": "docs/waimaoya/misc/cloudflare.md"
+    },
+    {
+      "category": "misc",
+      "id": "note",
+      "name": "note",
+      "sourceCount": 2,
+      "summary": "跨境独立站神器 cloudflare",
+      "keywords": [
+        "note",
+        "跨境独立站神器",
+        "cloudflare"
+      ],
+      "doc": "docs/waimaoya/misc/note.md"
+    },
+    {
+      "category": "misc",
+      "id": "faq",
+      "name": "faq",
+      "sourceCount": 14,
+      "summary": "waimaoya如何设置logo，以及背景图",
+      "keywords": [
+        "faq",
+        "以及背景图",
+        "并设置域名以及独立IP",
+        "waimaoya",
+        "如何设置csv文件编码",
+        "如何删除订单",
+        "邮件无法发送",
+        "如何自定义google",
+        "feed的标题和描述",
+        "WaiMaoYa",
+        "系统图片无法上传的问题",
+        "关于waimaoya产品",
+        "如何防止店铺被关联？",
+        "订单统计数据不准确",
+        "GA",
+        "收集数据&&收集方式",
+        "waimaoya安装问题"
+      ],
+      "doc": "docs/waimaoya/misc/faq.md"
+    }
+  ],
+  "about": [
+    {
+      "category": "about",
+      "id": "about",
+      "name": "WaiMaoYa 系统介绍",
+      "summary": "WaiMaoYa 跨境独立站 SaaS 建站系统整体介绍",
+      "doc": "docs/waimaoya/about.md",
+      "hasGuide": true,
+      "sourceCount": 5
+    }
+  ]
+}

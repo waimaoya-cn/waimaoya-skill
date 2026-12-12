@@ -1,0 +1,448 @@
+{
+  "module": "product-review",
+  "label": "商品评论",
+  "apis": [
+    {
+      "id": "list",
+      "label": "评论列表",
+      "method": "GET",
+      "path": "/api/skill/product-review/get-review-list",
+      "note": "全部选填。支持ID/时间区间筛选。product可能为null。",
+      "params": {},
+      "params_query": {
+        "pageNum": {
+          "type": "int",
+          "required": false,
+          "note": "第几页，不填写则默认第 1 页"
+        },
+        "pageSize": {
+          "type": "int",
+          "required": false,
+          "note": "每页的数据个数，不填写则使用系统默认值"
+        },
+        "status": {
+          "type": "int",
+          "required": false,
+          "note": "评论状态。`1` = 审核通过（显示），`2` = 未审核（隐藏）"
+        },
+        "star": {
+          "type": "int",
+          "required": false,
+          "note": "评星，筛选指定星级的评论"
+        },
+        "review_content": {
+          "type": "string",
+          "required": false,
+          "note": "评论内容模糊搜索"
+        },
+        "is_image_review": {
+          "type": "int",
+          "required": false,
+          "note": "是否含图片评论。`1` = 是，`2` = 否"
+        },
+        "id_begin": {
+          "type": "int",
+          "required": false,
+          "note": "评论 ID 过滤区间下限，评论 ID 大于等于该值"
+        },
+        "id_end": {
+          "type": "int",
+          "required": false,
+          "note": "评论 ID 过滤区间上限，评论 ID 小于等于该值"
+        },
+        "created_at_begin": {
+          "type": "string",
+          "required": false,
+          "note": "评论创建时间过滤区间下限，创建时间大于等于该值，格式如 `2026-01-01 00:00:00"
+        },
+        "created_at_end": {
+          "type": "string",
+          "required": false,
+          "note": "评论创建时间过滤区间上限，创建时间小于等于该值，格式如 `2026-01-01 00:00:00"
+        }
+      },
+      "returns": "返回字段: code, message, data, total, pageSize, totalPage, list, id, shop_id, product_id, language_code, status"
+    },
+    {
+      "id": "info",
+      "label": "评论详情",
+      "method": "GET",
+      "path": "/api/skill/product-review/get-review-info",
+      "params": {},
+      "params_query": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "评论 ID"
+        }
+      },
+      "returns": "返回字段: code, message, data, id, shop_id, product_id, language_code, status, is_image_review, review_content, star, images"
+    },
+    {
+      "id": "create",
+      "label": "创建评论",
+      "method": "POST",
+      "path": "/api/skill/product-review/add-review",
+      "param_style": "json",
+      "params": {
+        "product_id": {
+          "type": "int",
+          "required": false,
+          "note": "与 product_handle 至少传一个；只传 handle 时系统解析商品 ID"
+        },
+        "product_handle": {
+          "type": "string",
+          "required": false,
+          "note": "商品 URL handle。`product_id` 为空时可通过 handle 解析商品 ID（`product_id` 与 `product_handle` 至少传一个）"
+        },
+        "review_content": {
+          "type": "string",
+          "required": true,
+          "note": "评论内容"
+        },
+        "star": {
+          "type": "int",
+          "required": true,
+          "note": "评星，取值范围 1~5"
+        },
+        "images": {
+          "type": "Array[Object]",
+          "required": false,
+          "note": "评论图片数组，每个元素为对象。详见下方 images 子项字段说明。图片需先调用 [图片-上传图片](docs/base-images/upload.md) 上传获取 `src` 路径"
+        },
+        "person_name": {
+          "type": "string",
+          "required": true,
+          "note": "评论人名称"
+        },
+        "likes_count": {
+          "type": "int",
+          "required": false,
+          "note": "点赞数"
+        },
+        "reviewed_at": {
+          "type": "string",
+          "required": false,
+          "note": "评论时间，格式如 `2026-05-21 10:30:00"
+        },
+        "verified_purchase": {
+          "type": "int",
+          "required": false,
+          "note": "是否显示 Verified Purchase 标志。`1` = 显示，`2` = 不显示"
+        },
+        "status": {
+          "type": "int",
+          "required": false,
+          "note": "发布状态。`1` = 发布（默认），`2` = 不发布。不填写默认为 `1"
+        },
+        "email": {
+          "type": "string",
+          "required": false,
+          "note": "评论人邮箱"
+        },
+        "reply_content": {
+          "type": "string",
+          "required": false,
+          "note": "回复内容"
+        },
+        "replyed_at": {
+          "type": "string",
+          "required": false,
+          "note": "回复时间，格式如 `2026-05-22 10:30:00"
+        },
+        "language_code": {
+          "type": "string",
+          "required": false,
+          "note": "语言简码，如 `en`、`cn`；语言简码，如 `en`、`cn"
+        },
+        "is_feature": {
+          "type": "int",
+          "required": false,
+          "note": "是否精选评论。`1` = 精选，`2` = 普通评论（默认）。不填写默认为 `2"
+        }
+      },
+      "note": "图片需先通过图片上传API获取src路径。",
+      "params_query": {},
+      "returns": "返回字段: code, message, data"
+    },
+    {
+      "id": "update",
+      "label": "更新评论",
+      "method": "POST",
+      "path": "/api/skill/product-review/update-review",
+      "param_style": "json",
+      "note": "⚠️ 全量更新：先get-info获取当前数据，修改后传全部15个必填字段。",
+      "params": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "评论 ID"
+        },
+        "product_id": {
+          "type": "int",
+          "required": false,
+          "note": "商品 ID。不传时系统自动沿用评论所属商品"
+        },
+        "review_content": {
+          "type": "string",
+          "required": true,
+          "note": "评论内容"
+        },
+        "star": {
+          "type": "int",
+          "required": true,
+          "note": "评星，取值范围 1~5"
+        },
+        "images": {
+          "type": "Array[Object]",
+          "required": true,
+          "note": "评论图片数组。详见下方 images 子项字段说明。图片需先调用 [图片-上传图片](docs/base-images/upload.md) 上传获取 `src` 路径，无图片时传空数组 `[]"
+        },
+        "person_name": {
+          "type": "string",
+          "required": true,
+          "note": "评论人名称"
+        },
+        "likes_count": {
+          "type": "int",
+          "required": true,
+          "note": "点赞数，无值时传 `0`；点赞数，无值时传 `0"
+        },
+        "reviewed_at": {
+          "type": "string",
+          "required": true,
+          "note": "评论时间，格式如 `2026-05-21 10:30:00"
+        },
+        "verified_purchase": {
+          "type": "int",
+          "required": true,
+          "note": "是否显示 Verified Purchase 标志。`1` = 显示，`2` = 不显示"
+        },
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "发布状态。`1` = 发布，`2` = 不发布"
+        },
+        "email": {
+          "type": "string",
+          "required": true,
+          "note": "评论人邮箱，无值时传空字符串 `\"\"`；评论人邮箱，无值时传空字符串 `\"\""
+        },
+        "reply_content": {
+          "type": "string",
+          "required": true,
+          "note": "回复内容，无值时传空字符串 `\"\"`；回复内容，无值时传空字符串 `\"\""
+        },
+        "replyed_at": {
+          "type": "string",
+          "required": true,
+          "note": "回复时间，格式如 `2026-05-21 10:30:00`，无值时传空字符串 `\"\""
+        },
+        "is_feature": {
+          "type": "int",
+          "required": true,
+          "note": "是否精选评论。`1` = 精选，`2` = 普通评论"
+        },
+        "language_code": {
+          "type": "string",
+          "required": true,
+          "note": "语言简码，无值时传空字符串 `\"\"`；语言简码，无值时传空字符串 `\"\""
+        },
+        "src": {
+          "type": "string",
+          "required": true,
+          "note": "图片路径。需先调用 [图片-上传图片](docs/base-images/upload.md) 上传图片获取"
+        },
+        "width": {
+          "type": "int",
+          "required": false,
+          "note": "图片宽度（px）"
+        },
+        "height": {
+          "type": "int",
+          "required": false,
+          "note": "图片高度（px）"
+        },
+        "ratio": {
+          "type": "number",
+          "required": false,
+          "note": "图片宽高比"
+        }
+      },
+      "params_query": {},
+      "returns": "返回字段: code, message, data"
+    },
+    {
+      "id": "delete",
+      "label": "删除评论",
+      "method": "POST",
+      "path": "/api/skill/product-review/delete-review",
+      "param_style": "json",
+      "danger": true,
+      "params": {
+        "review_ids": {
+          "type": "Array[int]",
+          "required": true,
+          "note": "评论 ID 数组，支持批量删除"
+        }
+      },
+      "note": "不可恢复，支持批量。",
+      "params_query": {},
+      "returns": "返回字段: code, message, data"
+    },
+    {
+      "id": "publish",
+      "label": "更改发布状态",
+      "method": "POST",
+      "path": "/api/skill/product-review/change-review-status",
+      "param_style": "json",
+      "params": {
+        "review_id": {
+          "type": "int",
+          "required": true,
+          "note": "评论 ID"
+        },
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "发布状态。`1` = 发布评论（前台可见），`2` = 取消发布评论（前台不可见）"
+        }
+      },
+      "note": "取消发布后前台不可见。",
+      "params_query": {},
+      "returns": "返回字段: code, message, data"
+    },
+    {
+      "id": "random_likes",
+      "label": "随机点赞",
+      "method": "POST",
+      "path": "/api/skill/product-review/review-random-likes",
+      "param_style": "json",
+      "params": {
+        "review_ids": {
+          "type": "Array[int]",
+          "required": true,
+          "note": "评论 ID 数组"
+        },
+        "min_likes_count": {
+          "type": "int",
+          "required": true,
+          "note": "随机点赞最小值"
+        },
+        "max_likes_count": {
+          "type": "int",
+          "required": true,
+          "note": "随机点赞最大值"
+        }
+      },
+      "note": "每条评论独立随机。min ≤ max。",
+      "params_query": {},
+      "returns": "返回字段: code, message, data"
+    },
+    {
+      "id": "reply",
+      "label": "评论回复",
+      "method": "POST",
+      "path": "/api/skill/product-review/reply-review",
+      "param_style": "json",
+      "params": {
+        "review_id": {
+          "type": "int",
+          "required": true,
+          "note": "评论 ID"
+        },
+        "reply_content": {
+          "type": "string",
+          "required": true,
+          "note": "回复内容"
+        }
+      },
+      "params_query": {},
+      "returns": "返回字段: code, message, data"
+    },
+    {
+      "id": "feature",
+      "label": "精选评论",
+      "method": "POST",
+      "path": "/api/skill/product-review/change-review-feature",
+      "param_style": "json",
+      "params": {
+        "review_id": {
+          "type": "int",
+          "required": true,
+          "note": "评论 ID"
+        },
+        "is_feature": {
+          "type": "int",
+          "required": true,
+          "note": "精选状态。`1` = 精选评论，`2` = 普通评论"
+        }
+      },
+      "note": "精选评论可在前台优先展示。",
+      "params_query": {},
+      "returns": "返回字段: code, message, data"
+    },
+    {
+      "id": "show_page_all",
+      "label": "设置汇总页显示",
+      "method": "POST",
+      "path": "/api/skill/product-review/change-show-in-review-page-all",
+      "param_style": "json",
+      "params": {
+        "review_id": {
+          "type": "int",
+          "required": true,
+          "note": "评论 ID"
+        },
+        "is_show_in_page_all": {
+          "type": "int",
+          "required": true,
+          "note": "`1` = 展示到评论汇总页面，`2` = 隐藏；1` = 展示到评论汇总页面，`2` = 隐藏"
+        }
+      },
+      "params_query": {},
+      "returns": "返回字段: code, message, data"
+    },
+    {
+      "id": "product_list",
+      "label": "商品评论列表",
+      "method": "GET",
+      "path": "/api/skill/product-review/get-product-review-list",
+      "params": {},
+      "note": "返回product+review_summary(平均星级/分布)+reviews+show_as_percent+less_than_x_show_percent。",
+      "params_query": {
+        "product_id": {
+          "type": "int",
+          "required": true,
+          "note": "商品 ID"
+        },
+        "pageNum": {
+          "type": "int",
+          "required": false,
+          "note": "第几页，不填写则默认第 1 页"
+        },
+        "pageSize": {
+          "type": "int",
+          "required": false,
+          "note": "每页的数据个数，不填写则使用系统默认值"
+        },
+        "review_content": {
+          "type": "string",
+          "required": false,
+          "note": "评论内容模糊搜索"
+        },
+        "star": {
+          "type": "int",
+          "required": false,
+          "note": "评星筛选"
+        },
+        "status": {
+          "type": "int",
+          "required": false,
+          "note": "评论状态。`1` = 审核通过（显示），`2` = 未审核（隐藏）"
+        }
+      },
+      "returns": "返回字段: code, message, data, product, review_summary, reviews, show_as_percent, less_than_x_show_percent, id, title, handle, image"
+    }
+  ]
+}

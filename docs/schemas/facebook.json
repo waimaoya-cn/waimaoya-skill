@@ -1,0 +1,199 @@
+{
+  "module": "facebook",
+  "label": "facebook插件",
+  "apis": [
+    {
+      "id": "get",
+      "label": "facebook-获取配置",
+      "method": "GET",
+      "path": "/api/skill/addons-facebook/get",
+      "params": {},
+      "note": "获取facebook像素配置列表（支持多pixel，不同页面不同pixel）。",
+      "returns": "[{ pixel_id, page_type, fca_status, fca_test_event_code, fca_access_token }]；返回字段: code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "set",
+      "label": "facebook-保存配置",
+      "method": "POST",
+      "path": "/api/skill/addons-facebook/set",
+      "params": {
+        "configs": {
+          "type": "Array",
+          "required": true,
+          "note": "配置数组，必填；像素配置数组（整体覆盖）",
+          "items": {
+            "pixel_id": {
+              "type": "string",
+              "required": true
+            },
+            "page_type": {
+              "type": "string",
+              "required": true,
+              "note": "all=全部页面；其他为具体页面类型"
+            },
+            "fca_status": {
+              "type": "int",
+              "required": true,
+              "note": "转化API 1开启 2关闭"
+            },
+            "fca_test_event_code": {
+              "type": "string",
+              "required": false,
+              "note": "转化API测试事件Code"
+            },
+            "fca_access_token": {
+              "type": "string",
+              "required": false,
+              "note": "转化API Access Token"
+            }
+          }
+        },
+        "pixel_id": {
+          "type": "string",
+          "required": true,
+          "note": "facebook pixel id"
+        },
+        "page_type": {
+          "type": "string",
+          "required": true,
+          "note": "绑定页面类型，all 代表全部页面类型，其他为具体的页面类型（如 home 就是首页），通过 [页面类型列表](docs/shop-info/page_types.md) 获取"
+        },
+        "fca_status": {
+          "type": "int",
+          "required": true,
+          "note": "转化 API 开启状态：1开启，2关闭"
+        },
+        "fca_test_event_code": {
+          "type": "string",
+          "required": false,
+          "note": "转化 API 测试事件 Code"
+        },
+        "fca_access_token": {
+          "type": "string",
+          "required": false,
+          "note": "转化 API Access Token"
+        }
+      },
+      "note": "⚠️ 整体覆盖（实测）：提交的configs替换全部像素配置，缺省configs会清空所有像素。必须先get再改再set，完整提交。",
+      "returns": "[object Object]；返回字段: code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "feed-list",
+      "label": "facebook-feed-列表",
+      "method": "GET",
+      "path": "/api/skill/addons-facebook/get-feed-list",
+      "params": {},
+      "note": "分页获取facebook feed列表。feed_type固定为2；feed_title_add_date在sub_attr（JSON串）内。feed_url相对路径需拼接public_url。",
+      "returns": "{ list: [{id,title,feed_type,feed_lang_code,feed_currency_code,product_type,collection_ids(JSON串),feed_url,auto_update,sub_attr,feed_zip_url}], total, pageSize, totalPage }；返回字段: code, data, message",
+      "params_query": {
+        "pageNum": {
+          "type": "int",
+          "required": false,
+          "note": "页码，从 1 开始，默认 1；页码，默认1"
+        },
+        "pageSize": {
+          "type": "int",
+          "required": false,
+          "note": "每页数量，默认 20；每页数量，默认20"
+        }
+      }
+    },
+    {
+      "id": "feed-info",
+      "label": "facebook-feed-详细",
+      "method": "GET",
+      "path": "/api/skill/addons-facebook/get-feed-info",
+      "params": {},
+      "note": "获取单个facebook feed详情（feed_title_add_date直接返回，不同于list的sub_attr）。可作为feed-save更新请求体参考。id空报102201001。",
+      "returns": "{id,title,feed_type,feed_title,feed_lang_code,feed_currency_code,default_brand_name,product_type,collection_ids(JSON串),feed_url,auto_update,feed_title_add_date}；返回字段: code, data, message",
+      "params_query": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "feed ID"
+        }
+      }
+    },
+    {
+      "id": "feed-save",
+      "label": "facebook-feed-保存",
+      "method": "POST",
+      "path": "/api/skill/addons-facebook/save-feed",
+      "params": {
+        "id": {
+          "type": "int",
+          "required": false,
+          "note": "feed ID，**更新时必传**，新增时无需传递；更新时必传；新增省略"
+        },
+        "title": {
+          "type": "string",
+          "required": true,
+          "note": "标题"
+        },
+        "feed_title": {
+          "type": "string",
+          "required": true,
+          "note": "feed xml 标题；feed xml标题（缺失报save fail）"
+        },
+        "feed_lang_code": {
+          "type": "string",
+          "required": true,
+          "note": "语言简码"
+        },
+        "feed_currency_code": {
+          "type": "string",
+          "required": true,
+          "note": "货币简码"
+        },
+        "default_brand_name": {
+          "type": "string",
+          "required": true,
+          "note": "默认品牌"
+        },
+        "product_type": {
+          "type": "int",
+          "required": true,
+          "note": "商品执行类型：1全部商品，2指定专辑；1全部商品 2指定专辑"
+        },
+        "collection_ids": {
+          "type": "json",
+          "required": false,
+          "note": "商品专辑 id 数组（product_type=2 时有效）；product_type=2时传专辑id数组；list/info返回JSON字符串"
+        },
+        "auto_update": {
+          "type": "int",
+          "required": true,
+          "note": "保持更新：1开启，2关闭。开启后，任务脚本每天将会自动更新一次 feed 文件；1每天自动更新 2关闭"
+        },
+        "feed_title_add_date": {
+          "type": "int",
+          "required": true,
+          "note": "feed_title 是否加入当前日期：1加入，2不加入；标题加当前日期：1是 2否"
+        }
+      },
+      "note": "新增（不带id）/更新（带id）facebook feed。⚠️ 更新必须全量提交（缺字段报102201002，实测）；default_brand_name API不强制（缺省存空串）但建议必填。feed_type固定2、feed_url系统生成。保存后需生成xml。",
+      "returns": "保存后的feed完整数据（含id）；返回字段: code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "feed-delete",
+      "label": "facebook-feed-删除",
+      "method": "POST",
+      "path": "/api/skill/addons-facebook/delete-feed",
+      "params": {
+        "ids": {
+          "type": "Array[int]",
+          "required": true,
+          "note": "feed ID 数组，如 `[6]`、`[6, 224]；feed ID数组"
+        }
+      },
+      "note": "批量删除facebook feed。ids非法报102201003；删除不存在id报102201004。",
+      "returns": "[object Object]；返回字段: code, data, message",
+      "danger": true,
+      "warning": "删除不可恢复",
+      "params_query": {}
+    }
+  ]
+}

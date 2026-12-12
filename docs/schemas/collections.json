@@ -1,0 +1,501 @@
+{
+  "module": "collections",
+  "label": "商品专辑",
+  "entry": "docs/collections.md",
+  "base_path": "/api/skill/product-collection",
+  "script": "collection/create.js (创建用独立脚本)",
+  "apis": [
+    {
+      "id": "list",
+      "label": "专辑列表",
+      "method": "GET",
+      "path": "/api/skill/product-collection/list",
+      "param_style": "query",
+      "params": {},
+      "params_query": {
+        "pageNum": {
+          "type": "int",
+          "required": false,
+          "note": "第几页，不填写则默认第 1 页"
+        },
+        "pageSize": {
+          "type": "int",
+          "required": false,
+          "note": "每页的数据个数，不填写则默认 20"
+        },
+        "title": {
+          "type": "string",
+          "required": false,
+          "note": "通过专辑标题进行模糊搜索"
+        },
+        "type": {
+          "type": "int",
+          "required": false,
+          "note": "专辑类型。`1` 手动专辑，`2` 自动专辑"
+        },
+        "created_at_begin": {
+          "type": "string",
+          "required": false,
+          "note": "创建时间过滤区间下限，格式：`2016-01-01 00:00:00"
+        },
+        "created_at_end": {
+          "type": "string",
+          "required": false,
+          "note": "创建时间过滤区间上限，格式：`2016-01-01 00:00:00"
+        }
+      },
+      "returns": "返回字段: code, message, data, total, pageSize, totalPage, list, id, type, title, handle, image"
+    },
+    {
+      "id": "info",
+      "label": "专辑详情",
+      "method": "GET",
+      "path": "/api/skill/product-collection/info",
+      "param_style": "query",
+      "params": {},
+      "params_query": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "专辑 ID"
+        }
+      },
+      "returns": "返回字段: code, message"
+    },
+    {
+      "id": "create",
+      "label": "创建专辑",
+      "method": "POST",
+      "path": "/api/skill/product-collection/create",
+      "note": "创建专辑（手动/自动）。⚠️ 涉及图片生成+SEO处理时推荐用 scripts/collection/create.js 封装流程；直接调用本接口需自行处理图片与SEO。",
+      "params": {
+        "title": {
+          "type": "string",
+          "required": true,
+          "note": "专辑标题"
+        },
+        "type": {
+          "type": "int",
+          "required": true,
+          "note": "条件类型（见下方支持列表）；专辑类型。`1` 手动（勾选商品 ID），`2` 自动（通过条件匹配商品）；1手动（勾选商品ID） 2自动（规则匹配）"
+        },
+        "handle": {
+          "type": "string",
+          "required": false,
+          "note": "专辑 URL handle。如果 handle 已存在，会自动追加随机数字后缀；URL handle，已存在时自动追加随机数字后缀"
+        },
+        "body_html": {
+          "type": "string",
+          "required": false,
+          "note": "专辑描述（HTML）"
+        },
+        "custom_url_info": {
+          "type": "Array",
+          "required": false,
+          "note": "自定义 URL 信息数组；自定义URL信息数组"
+        },
+        "meta_title": {
+          "type": "string",
+          "required": false,
+          "note": "SEO 标题。非独立编辑模式下从 `title` 取值即可；SEO标题；非独立编辑模式从title取值"
+        },
+        "meta_keywords": {
+          "type": "string",
+          "required": false,
+          "note": "SEO 关键字；SEO关键字"
+        },
+        "meta_description": {
+          "type": "string",
+          "required": false,
+          "note": "SEO 描述。非独立编辑模式下从 `body_html` 取值即可；SEO描述；非独立编辑模式从body_html取值"
+        },
+        "template_type": {
+          "type": "string",
+          "required": false,
+          "note": "新架构模板下的模板布局样式；新架构模板布局样式"
+        },
+        "image": {
+          "type": "string",
+          "required": false,
+          "note": "PC 端专辑图片 URL；PC端专辑图片URL"
+        },
+        "width": {
+          "type": "int",
+          "required": false,
+          "note": "PC 图片宽度（像素）；PC图片宽度"
+        },
+        "height": {
+          "type": "int",
+          "required": false,
+          "note": "PC 图片高度（像素）；PC图片高度"
+        },
+        "ratio": {
+          "type": "number",
+          "required": false,
+          "note": "PC 图片宽高比（可为小数）；PC图片宽高比"
+        },
+        "image_h5": {
+          "type": "string",
+          "required": false,
+          "note": "手机端专辑图片 URL；手机端专辑图片URL"
+        },
+        "width_h5": {
+          "type": "int",
+          "required": false,
+          "note": "手机端图片宽度（像素）；手机端图片宽度"
+        },
+        "height_h5": {
+          "type": "int",
+          "required": false,
+          "note": "手机端图片高度（像素）；手机端图片高度"
+        },
+        "ratio_h5": {
+          "type": "number",
+          "required": false,
+          "note": "手机端图片宽高比（可为小数）；手机端图片宽高比"
+        },
+        "automated_type": {
+          "type": "int",
+          "required": false,
+          "note": "规则匹配逻辑。`1` 满足全部条件（AND），`2` 满足任一条件（OR）；`type=2`（自动专辑）时必填；type=2时必填：1满足全部条件(AND) 2满足任一条件(OR)"
+        },
+        "automated_rules": {
+          "type": "Array",
+          "required": false,
+          "note": "自动分类的规则数组（见下方说明）；`type=2`（自动专辑）时必填且不能为空；type=2时必填且非空；规则数组[{key,type,value}]",
+          "items": {
+            "key": {
+              "type": "string",
+              "required": true,
+              "note": "商品字段属性（tag等）"
+            },
+            "type": {
+              "type": "string",
+              "required": true,
+              "note": "条件类型（is_equal_to等）"
+            },
+            "value": {
+              "type": "string",
+              "required": true,
+              "note": "条件值"
+            }
+          }
+        },
+        "translate_type": {
+          "type": "int",
+          "required": false,
+          "note": "翻译方式。`1` 强制翻译，`2` 只翻译多语言为空的部分，`3` 不翻译；1强制翻译 2只翻译空的多语言 3不翻译"
+        },
+        "key": {
+          "type": "string",
+          "required": false,
+          "note": "商品字段属性（见下方支持列表）"
+        },
+        "value": {
+          "type": "string",
+          "required": false,
+          "note": "条件值"
+        }
+      },
+      "returns": "创建的专辑对象（含id）；返回字段: code, message"
+    },
+    {
+      "id": "update",
+      "label": "更新专辑",
+      "method": "POST",
+      "path": "/api/skill/product-collection/update",
+      "param_style": "json",
+      "params": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "专辑 ID"
+        },
+        "type": {
+          "type": "string",
+          "required": true,
+          "note": "条件类型；专辑类型。`1` 手动，`2` 自动；**必须传入与专辑原类型一致的值**，否则更新失败"
+        },
+        "title": {
+          "type": "string",
+          "required": true,
+          "note": "专辑标题"
+        },
+        "handle": {
+          "type": "string",
+          "required": false,
+          "note": "专辑 URL handle。如果 handle 已存在，会自动追加随机数字后缀"
+        },
+        "body_html": {
+          "type": "string",
+          "required": false,
+          "note": "专辑描述（HTML）"
+        },
+        "meta_title": {
+          "type": "string",
+          "required": false,
+          "note": "SEO 标题。非独立编辑模式下从 `title` 取值即可"
+        },
+        "meta_keywords": {
+          "type": "string",
+          "required": false,
+          "note": "SEO 关键字"
+        },
+        "meta_description": {
+          "type": "string",
+          "required": false,
+          "note": "SEO 描述。非独立编辑模式下从 `body_html` 取值即可"
+        },
+        "template_type": {
+          "type": "string",
+          "required": false,
+          "note": "新架构模板下的模板布局样式"
+        },
+        "image": {
+          "type": "string",
+          "required": false,
+          "note": "PC 端专辑图片 URL"
+        },
+        "width": {
+          "type": "int",
+          "required": false,
+          "note": "PC 图片宽度（像素）"
+        },
+        "height": {
+          "type": "int",
+          "required": false,
+          "note": "PC 图片高度（像素）"
+        },
+        "ratio": {
+          "type": "number",
+          "required": false,
+          "note": "PC 图片宽高比（可为小数）"
+        },
+        "image_h5": {
+          "type": "string",
+          "required": false,
+          "note": "手机端专辑图片 URL"
+        },
+        "width_h5": {
+          "type": "int",
+          "required": false,
+          "note": "手机端图片宽度（像素）"
+        },
+        "height_h5": {
+          "type": "int",
+          "required": false,
+          "note": "手机端图片高度（像素）"
+        },
+        "ratio_h5": {
+          "type": "number",
+          "required": false,
+          "note": "手机端图片宽高比（可为小数）"
+        },
+        "automated_type": {
+          "type": "int",
+          "required": true,
+          "note": "规则匹配逻辑。`1` 满足全部条件（AND），`2` 满足任一条件（OR）；`type=2`（自动专辑）时必填"
+        },
+        "automated_rules": {
+          "type": "Array[Object]",
+          "required": true,
+          "note": "自动分类的规则数组（详见下方说明）；`type=2`（自动专辑）时必填且不能为空"
+        },
+        "translate_type": {
+          "type": "int",
+          "required": false,
+          "note": "翻译方式。`1` 强制翻译，`2` 只翻译多语言为空的部分，`3` 不翻译"
+        },
+        "key": {
+          "type": "string",
+          "required": true,
+          "note": "商品字段属性"
+        },
+        "value": {
+          "type": "string",
+          "required": true,
+          "note": "条件值"
+        }
+      },
+      "params_query": {},
+      "returns": "返回字段: code, message"
+    },
+    {
+      "id": "get_products",
+      "label": "专辑商品列表",
+      "method": "GET",
+      "path": "/api/skill/product-collection/get-collect-product-list",
+      "param_style": "query",
+      "params": {},
+      "params_query": {
+        "collection_id": {
+          "type": "int",
+          "required": true,
+          "note": "专辑 ID"
+        },
+        "pageNum": {
+          "type": "int",
+          "required": false,
+          "note": "第几页，不填写则默认第 1 页"
+        },
+        "pageSize": {
+          "type": "int",
+          "required": false,
+          "note": "每页的数据个数，不填写则使用系统默认值"
+        }
+      },
+      "returns": "返回字段: code, message, data, total, pageSize, totalPage, list, id, shop_id, product_id, position, id"
+    },
+    {
+      "id": "update_products",
+      "label": "批量增删专辑商品",
+      "method": "POST",
+      "path": "/api/skill/product-collection/update-collect-product",
+      "param_style": "json",
+      "params": {
+        "collection_id": {
+          "type": "int",
+          "required": true,
+          "note": "专辑 ID"
+        },
+        "add_product_ids": {
+          "type": "Array[int]",
+          "required": false,
+          "note": "新增到专辑的商品 ID 数组。与 `del_product_ids` 至少填写一个；新增到专辑的商品ID数组；与 del_product_ids 至少传一个"
+        },
+        "del_product_ids": {
+          "type": "Array[int]",
+          "required": false,
+          "note": "从专辑中删除的商品 ID 数组。与 `add_product_ids` 至少填写一个；从专辑删除的商品ID数组；与 add_product_ids 至少传一个"
+        }
+      },
+      "params_query": {},
+      "returns": "返回字段: code, message, data"
+    },
+    {
+      "id": "unbind_product",
+      "label": "解绑单个商品",
+      "method": "POST",
+      "path": "/api/skill/product-collection/unbind-collect-product",
+      "param_style": "json",
+      "params": {
+        "collection_id": {
+          "type": "int",
+          "required": true,
+          "note": "专辑 ID"
+        },
+        "product_id": {
+          "type": "int",
+          "required": true,
+          "note": "商品 ID"
+        }
+      },
+      "params_query": {},
+      "returns": "返回字段: code, message, data"
+    },
+    {
+      "id": "set_top",
+      "label": "置顶商品",
+      "method": "POST",
+      "path": "/api/skill/product-collection/set-product-top",
+      "param_style": "json",
+      "params": {
+        "collection_id": {
+          "type": "int",
+          "required": true,
+          "note": "专辑 ID"
+        },
+        "product_id": {
+          "type": "int",
+          "required": true,
+          "note": "商品 ID"
+        }
+      },
+      "params_query": {},
+      "returns": "返回字段: code, message, data"
+    },
+    {
+      "id": "unset_top",
+      "label": "取消置顶商品",
+      "method": "POST",
+      "path": "/api/skill/product-collection/unset-product-top",
+      "param_style": "json",
+      "params": {
+        "collection_id": {
+          "type": "int",
+          "required": true,
+          "note": "专辑 ID"
+        },
+        "product_id": {
+          "type": "int",
+          "required": true,
+          "note": "商品 ID"
+        }
+      },
+      "params_query": {},
+      "returns": "返回字段: code, message, data"
+    },
+    {
+      "id": "delete",
+      "label": "删除专辑",
+      "method": "POST",
+      "path": "/api/skill/product-collection/delete",
+      "param_style": "json",
+      "params": {
+        "ids": {
+          "type": "Array[int]",
+          "required": true,
+          "note": "专辑 ID 数组，支持批量删除"
+        }
+      },
+      "params_query": {},
+      "returns": "返回字段: code, message, data"
+    },
+    {
+      "id": "filter-all",
+      "label": "全部过滤属性",
+      "method": "GET",
+      "path": "/api/skill/product-collection/get-all-filter-attr",
+      "params": {},
+      "note": "无参数。返回系统支持的全部3种筛选条件(key+Label)：price/vendor/availability。用于查看可选范围。",
+      "params_query": {},
+      "returns": "返回字段: code, message, data, key, Label"
+    },
+    {
+      "id": "filter-current",
+      "label": "当前过滤属性",
+      "method": "GET",
+      "path": "/api/skill/product-collection/get-current-filter-attr",
+      "params": {},
+      "note": "无参数。返回店铺当前已启用的筛选条件。修改前先查此API获取当前配置。",
+      "params_query": {},
+      "returns": "返回字段: code, message, data, key, Label"
+    },
+    {
+      "id": "filter-save",
+      "label": "保存过滤属性",
+      "method": "POST",
+      "path": "/api/skill/product-collection/set-current-filter-attr",
+      "params": {
+        "filter_attrs": {
+          "type": "Array[Object]",
+          "required": true,
+          "note": "要启用的筛选条件数组，每项包含 `key` 和 `Label`。可选值从 [商品专辑筛选器-全部过滤属性](docs/collections/filter-all.md) 中获取；筛选条件数组，每项{key,Label}。key可选price/vendor/availability。全量覆盖。"
+        },
+        "key": {
+          "type": "string",
+          "required": true,
+          "note": "筛选条件标识。`price` = 按价格，`vendor` = 按供应商/品牌，`availability` = 按可用性"
+        },
+        "Label": {
+          "type": "string",
+          "required": true,
+          "note": "前台展示标签名"
+        }
+      },
+      "note": "⚠️ 全量覆盖。传入的即为最终生效配置，未传的条件将被关闭。先调filter-current+filter-all确认再保存。",
+      "danger": true,
+      "returns": "返回字段: code, message, data"
+    }
+  ]
+}

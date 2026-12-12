@@ -1,0 +1,198 @@
+{
+  "module": "virtualshipping",
+  "label": "虚拟物流",
+  "apis": [
+    {
+      "id": "get",
+      "label": "虚拟物流-获取配置",
+      "method": "GET",
+      "path": "/api/skill/addons-virtualshipping/get",
+      "params": {},
+      "note": "获取配置(status/title模块标题/icon_color_type/icon_color_value)。先get再set。",
+      "returns": "{ status, title, icon_color_type, icon_color_value }；返回字段: code, message, name, lang_params",
+      "params_query": {}
+    },
+    {
+      "id": "set",
+      "label": "虚拟物流-保存配置",
+      "method": "POST",
+      "path": "/api/skill/addons-virtualshipping/set",
+      "params": {
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "虚拟物流插件开启状态：1开启，2关闭；1=开启 2=关闭"
+        },
+        "title": {
+          "type": "object",
+          "required": true,
+          "note": "虚拟物流模块标题，支持多语言（含 `name` 默认文字和 `lang_params` 多语言翻译对象）；模块标题 {name, lang_params}多语言"
+        },
+        "icon_color_type": {
+          "type": "int",
+          "required": true,
+          "note": "最新节点图标颜色类型：1默认，2自定义；1=默认 2=自定义"
+        },
+        "icon_color_value": {
+          "type": "string",
+          "required": false,
+          "note": "最新节点图标自定义颜色，`icon_color_type` 值为 2 时必填且有效；icon_color_type=2时必填；最新节点图标颜色(推荐#0CE88C)"
+        },
+        "name": {
+          "type": "string",
+          "required": true,
+          "note": "默认文字"
+        },
+        "lang_params": {
+          "type": "Object",
+          "required": false,
+          "note": "多语言翻译对象（如 cn / en / ja / de / fr 等）"
+        }
+      },
+      "note": "保存基础配置。按字段更新，未提交字段保持原值（实测确认）。虚拟物流用于零库存模式，发货前显示备货流程信息，发货后隐藏。",
+      "returns": "[object Object]；返回字段: code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "list",
+      "label": "虚拟物流-列表",
+      "method": "GET",
+      "path": "/api/skill/addons-virtualshipping/list",
+      "params": {},
+      "note": "节点列表(无分页)。按trigger_time从小到大排序展示。",
+      "returns": "{ list: [节点] }；返回字段: code, message, name, lang_params",
+      "params_query": {}
+    },
+    {
+      "id": "info",
+      "label": "虚拟物流-详情",
+      "method": "GET",
+      "path": "/api/skill/addons-virtualshipping/info",
+      "params": {},
+      "note": "节点详情。更新前先info。",
+      "returns": "节点对象(直接返回，含 trigger_time/icon_type/icon_info/title/content)；返回字段: code, message, name, lang_params",
+      "params_query": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "虚拟物流节点 ID"
+        }
+      }
+    },
+    {
+      "id": "create",
+      "label": "虚拟物流-创建",
+      "method": "POST",
+      "path": "/api/skill/addons-virtualshipping/create",
+      "params": {
+        "trigger_time": {
+          "type": "int",
+          "required": true,
+          "note": "付款成功后多长时间后，显示该部分的虚拟物流，单位秒。如果值为 3600，则代表顾客付款 1 小时后则在订单详情页面显示该部分的虚拟物流信息；付款后多少秒显示该节点(如3600=1小时)"
+        },
+        "icon_type": {
+          "type": "int",
+          "required": true,
+          "note": "图标类型：1常用图标，2不使用图标；1=常用图标 2=不使用图标"
+        },
+        "icon_info": {
+          "type": "string",
+          "required": false,
+          "note": "图标值，`icon_type` 值为 1 时必填。可选值见下方图标对照表；icon_type=1时必填；图标值(见docs/virtualshipping/create.md对照表)"
+        },
+        "title": {
+          "type": "object",
+          "required": true,
+          "note": "节点标题，支持多语言（含 `name` 默认文字和 `lang_params` 多语言翻译对象）；节点标题 {name, lang_params}"
+        },
+        "content": {
+          "type": "object",
+          "required": true,
+          "note": "物流内容，支持多语言（含 `name` 默认文字和 `lang_params` 多语言翻译对象）；物流内容 {name, lang_params}"
+        },
+        "name": {
+          "type": "string",
+          "required": true,
+          "note": "默认文字"
+        },
+        "lang_params": {
+          "type": "Object",
+          "required": false,
+          "note": "多语言翻译对象（如 cn / en / ja / de / fr 等）"
+        }
+      },
+      "note": "创建虚拟物流节点。节点按trigger_time从小到大排序展示。",
+      "returns": "创建的节点对象(含id)；返回字段: code, message",
+      "params_query": {}
+    },
+    {
+      "id": "update",
+      "label": "虚拟物流-更新",
+      "method": "POST",
+      "path": "/api/skill/addons-virtualshipping/update",
+      "params": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "虚拟物流节点 ID"
+        },
+        "trigger_time": {
+          "type": "int",
+          "required": true,
+          "note": "付款成功后多长时间后，显示该部分的虚拟物流，单位秒。如果值为 3600，则代表顾客付款 1 小时后则在订单详情页面显示该部分的虚拟物流信息"
+        },
+        "icon_type": {
+          "type": "int",
+          "required": true,
+          "note": "图标类型：1常用图标，2不使用图标"
+        },
+        "icon_info": {
+          "type": "string",
+          "required": false,
+          "note": "图标值，`icon_type` 值为 1 时必填。可选值见下方图标对照表"
+        },
+        "title": {
+          "type": "object",
+          "required": true,
+          "note": "节点标题，支持多语言（含 `name` 默认文字和 `lang_params` 多语言翻译对象）"
+        },
+        "content": {
+          "type": "object",
+          "required": true,
+          "note": "物流内容，支持多语言（含 `name` 默认文字和 `lang_params` 多语言翻译对象）"
+        },
+        "name": {
+          "type": "string",
+          "required": true,
+          "note": "默认文字"
+        },
+        "lang_params": {
+          "type": "Object",
+          "required": false,
+          "note": "多语言翻译对象（如 cn / en / ja / de / fr 等）"
+        }
+      },
+      "note": "更新节点。先info。",
+      "returns": "更新后的节点对象；返回字段: code, message",
+      "params_query": {}
+    },
+    {
+      "id": "delete",
+      "label": "虚拟物流-删除",
+      "method": "POST",
+      "path": "/api/skill/addons-virtualshipping/delete",
+      "params": {
+        "ids": {
+          "type": "Array[int]",
+          "required": true,
+          "note": "虚拟物流节点 ID 数组，如 `[10]`、`[2, 5]"
+        }
+      },
+      "note": "批量删除。不可逆。",
+      "returns": "[object Object]；返回字段: code, data, message",
+      "danger": true,
+      "warning": "删除不可恢复",
+      "params_query": {}
+    }
+  ]
+}

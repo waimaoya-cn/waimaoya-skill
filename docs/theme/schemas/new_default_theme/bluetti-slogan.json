@@ -1,0 +1,197 @@
+{
+  "name": {
+    "text": "品牌宣言",
+    "lang_params": {
+      "en": "Brand slogan",
+      "tw": "品牌宣言"
+    }
+  },
+  "disabled_on": {
+    "groups": [
+      "header",
+      "footer"
+    ]
+  },
+  "settings": [
+    {
+      "type": "header",
+      "content": {
+        "text": "标题",
+        "lang_params": {
+          "en": "Header",
+          "tw": "標題"
+        }
+      }
+    },
+    {
+      "type": "language_input",
+      "id": "title",
+      "label": {
+        "text": "宣言标题",
+        "lang_params": {
+          "en": "Slogan",
+          "tw": "宣言標題"
+        }
+      },
+      "default": {
+        "text": "ENERGY INDEPENDENCE, STARTS HERE.",
+        "lang_params": {}
+      }
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "布局",
+        "lang_params": {
+          "en": "Layout",
+          "tw": "佈局"
+        }
+      }
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": {
+        "text": "上边距",
+        "lang_params": {
+          "en": "Padding top",
+          "tw": "上邊距"
+        }
+      },
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "default": 80
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": {
+        "text": "下边距",
+        "lang_params": {
+          "en": "Padding bottom",
+          "tw": "下邊距"
+        }
+      },
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "default": 80
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "高级",
+        "lang_params": {
+          "en": "Advanced",
+          "tw": "進階"
+        }
+      }
+    },
+    {
+      "type": "checkbox",
+      "id": "visibility",
+      "label": {
+        "text": "显示",
+        "lang_params": {
+          "en": "Visible",
+          "tw": "顯示"
+        }
+      },
+      "default": true
+    },
+    {
+      "type": "textarea",
+      "id": "custom_css",
+      "label": {
+        "text": "自定义CSS",
+        "lang_params": {
+          "en": "Custom CSS",
+          "tw": "自定義CSS"
+        }
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "type": "pillar",
+      "name": {
+        "text": "支柱",
+        "lang_params": {
+          "en": "Pillar",
+          "tw": "支柱"
+        }
+      },
+      "settings": [
+        {
+          "type": "language_input",
+          "id": "title",
+          "label": {
+            "text": "标题",
+            "lang_params": {
+              "en": "Title",
+              "tw": "標題"
+            }
+          }
+        },
+        {
+          "type": "language_input",
+          "id": "text",
+          "input_type": "textarea",
+          "rows": 4,
+          "label": {
+            "text": "描述",
+            "lang_params": {
+              "en": "Text",
+              "tw": "描述"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "card_type": "static",
+      "category": "文字",
+      "blocks": [
+        {
+          "type": "pillar",
+          "settings": {
+            "title": {
+              "text": "Creating a cleaner world",
+              "lang_params": {}
+            }
+          }
+        },
+        {
+          "type": "pillar",
+          "settings": {
+            "title": {
+              "text": "Leading technological trends",
+              "lang_params": {}
+            }
+          }
+        },
+        {
+          "type": "pillar",
+          "settings": {
+            "title": {
+              "text": "Safeguarding with our blue way",
+              "lang_params": {}
+            }
+          }
+        },
+        {
+          "type": "pillar",
+          "settings": {
+            "title": {
+              "text": "Spreading the love",
+              "lang_params": {}
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

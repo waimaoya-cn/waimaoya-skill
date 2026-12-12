@@ -1,0 +1,274 @@
+{
+  "module": "prodfaq",
+  "label": "商品常见问答",
+  "apis": [
+    {
+      "id": "get",
+      "label": "商品常见问答-获取配置",
+      "method": "GET",
+      "path": "/api/skill/addons-prodfaq/get",
+      "params": {},
+      "note": "获取全局配置(开关/风格/FAQ样式/TAB标题)。先get再set。",
+      "returns": "{ status, style, style_color, faq_type, title, first_is_expand }；返回字段: code, message",
+      "params_query": {}
+    },
+    {
+      "id": "set",
+      "label": "商品常见问答-保存配置",
+      "method": "POST",
+      "path": "/api/skill/addons-prodfaq/set",
+      "params": {
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "插件开启状态。`1` 开启，`2` 关闭；1=开启 2=关闭"
+        },
+        "style": {
+          "type": "int",
+          "required": true,
+          "note": "风格颜色。`1` 使用默认颜色，`2` 自定义颜色；1=默认颜色 2=自定义颜色"
+        },
+        "style_color": {
+          "type": "object",
+          "required": false,
+          "note": "自定义风格颜色，仅当 `style=2` 时有效；style=2时有效；6个颜色字段(primary_color/question_background/answer_background/question_color/answer_color/border_color)"
+        },
+        "faq_type": {
+          "type": "int",
+          "required": true,
+          "note": "FAQ 样式，共 6 种，可填写 `1` `2` `3` `4` `5` `6；FAQ样式 1~6"
+        },
+        "title": {
+          "type": "object",
+          "required": true,
+          "note": "TAB 名称，支持多语言；TAB名称 {name, lang_params}多语言"
+        },
+        "first_is_expand": {
+          "type": "int",
+          "required": true,
+          "note": "默认展开第一个回答。`1` 展开，`2` 不展开；1=默认展开第一个回答 2=不展开"
+        }
+      },
+      "note": "保存全局配置。按字段更新，未提交字段保持原值（实测确认）。",
+      "returns": "[object Object]；返回字段: code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "list",
+      "label": "商品常见问答-列表",
+      "method": "GET",
+      "path": "/api/skill/addons-prodfaq/list",
+      "params": {},
+      "note": "分页列表。",
+      "returns": "{ list:[], total, pageSize, totalPage }；返回字段: code, message",
+      "params_query": {
+        "pageNum": {
+          "type": "int",
+          "required": false,
+          "note": "页码，默认 `1`；页码，默认 `1"
+        },
+        "pageSize": {
+          "type": "int",
+          "required": false,
+          "note": "每页条数，默认 20"
+        }
+      }
+    },
+    {
+      "id": "info",
+      "label": "商品常见问答-详细",
+      "method": "GET",
+      "path": "/api/skill/addons-prodfaq/info",
+      "params": {},
+      "note": "QA组详情。更新前先info。",
+      "returns": "QA组对象(直接返回，含content数组)；返回字段: code, message",
+      "params_query": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "常见问答记录 ID，通过 [商品常见问答-列表](docs/prodfaq/list.md) 获取"
+        }
+      }
+    },
+    {
+      "id": "create",
+      "label": "商品常见问答-创建",
+      "method": "POST",
+      "path": "/api/skill/addons-prodfaq/create",
+      "params": {
+        "name": {
+          "type": "string",
+          "required": true,
+          "note": "方案名称"
+        },
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "开启状态。`1` 开启，`2` 关闭"
+        },
+        "position": {
+          "type": "int",
+          "required": true,
+          "note": "权重，`0` 为最小值，值越大排序越靠前。一个商品存在于多个常见问答时取权重最高的匹配；权重0起，越大越靠前；多组匹配时取权重最高"
+        },
+        "title": {
+          "type": "object",
+          "required": true,
+          "note": "FAQ 标题，支持多语言，前台商城商品详情页 FAQ 部分显示的 tab 标题；{name, lang_params}"
+        },
+        "product_type": {
+          "type": "int",
+          "required": true,
+          "note": "商品范围类型。`1` 全部商品，`2` 指定商品专辑，`3` 指定商品；1=全部商品 2=指定专辑 3=指定商品"
+        },
+        "product_value": {
+          "type": "Array[int]",
+          "required": true,
+          "note": "商品类型对应的值。`product_type=1` 时传空数组 `[]`；`product_type=2` 时传商品专辑 ID 数组，商品专辑id数组，通过api： [商品专辑-列表](docs/collections/list.md)得到商品专辑 ID 数组；`product_type=3` 时传商品 ID 数组，商品 ID通过api：[商品-列表](docs/products/api/product-list.md)；type=1空数组；2=专辑ID数组；3=商品ID数组"
+        },
+        "content": {
+          "type": "Array[Object]",
+          "required": true,
+          "note": "常见问题的详细内容列表；每项{question:{msg,lang_params}, answer:{msg,lang_params}}",
+          "items": {
+            "question.msg": {
+              "type": "string",
+              "required": true,
+              "note": "问题描述的默认文字"
+            },
+            "question.lang_params": {
+              "type": "Object",
+              "required": true,
+              "note": "问题描述的多语言。语言代码参考 [店铺支持的多语言列表](shop-info/languages.md)"
+            },
+            "answer.msg": {
+              "type": "string",
+              "required": true,
+              "note": "回答的默认文字"
+            },
+            "answer.lang_params": {
+              "type": "Object",
+              "required": true,
+              "note": "回答的多语言。语言代码参考 [店铺支持的多语言列表](shop-info/languages.md)"
+            }
+          }
+        }
+      },
+      "note": "创建QA组。content多语言结构为{msg,lang_params}，注意与title的{name,lang_params}不同。",
+      "returns": "创建的QA组对象；返回字段: code, message",
+      "params_query": {}
+    },
+    {
+      "id": "update",
+      "label": "商品常见问答-更新",
+      "method": "POST",
+      "path": "/api/skill/addons-prodfaq/update",
+      "params": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "常见问答记录 ID，通过 [商品常见问答-列表](docs/prodfaq/list.md) 获取"
+        },
+        "name": {
+          "type": "string",
+          "required": true,
+          "note": "方案名称"
+        },
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "开启状态。`1` 开启，`2` 关闭"
+        },
+        "position": {
+          "type": "int",
+          "required": true,
+          "note": "权重，`0` 为最小值，值越大排序越靠前。一个商品存在于多个常见问答时取权重最高的匹配"
+        },
+        "title": {
+          "type": "object",
+          "required": true,
+          "note": "FAQ 标题，支持多语言，前台商城商品详情页 FAQ 部分显示的 tab 标题"
+        },
+        "product_type": {
+          "type": "int",
+          "required": true,
+          "note": "商品范围类型。`1` 全部商品，`2` 指定商品专辑，`3` 指定商品"
+        },
+        "product_value": {
+          "type": "Array[int]",
+          "required": true,
+          "note": "商品类型对应的值。`product_type=1` 时传空数组 `[]`；`product_type=2` 时传商品专辑 ID 数组，商品专辑id数组，通过api： [商品专辑-列表](docs/collections/list.md)得到商品专辑 ID 数组；`product_type=3` 时传商品 ID 数组，商品 ID通过api：[商品-列表](docs/products/api/product-list.md)"
+        },
+        "content": {
+          "type": "Array[Object]",
+          "required": true,
+          "note": "常见问题的详细内容列表",
+          "items": {
+            "question.msg": {
+              "type": "string",
+              "required": true,
+              "note": "问题描述的默认文字"
+            },
+            "question.lang_params": {
+              "type": "Object",
+              "required": true,
+              "note": "问题描述的多语言"
+            },
+            "answer.msg": {
+              "type": "string",
+              "required": true,
+              "note": "回答的默认文字"
+            },
+            "answer.lang_params": {
+              "type": "Object",
+              "required": true,
+              "note": "回答的多语言"
+            }
+          }
+        }
+      },
+      "note": "全量更新。先info再改。",
+      "returns": "更新后的QA组对象；返回字段: code, message",
+      "params_query": {}
+    },
+    {
+      "id": "delete",
+      "label": "商品常见问答-删除",
+      "method": "POST",
+      "path": "/api/skill/addons-prodfaq/delete",
+      "params": {
+        "ids": {
+          "type": "Array[int]",
+          "required": true,
+          "note": "常见问答记录 ID 数组，支持批量删除。ID 通过 [商品常见问答-列表](docs/prodfaq/list.md) 获取"
+        }
+      },
+      "note": "批量删除。不可逆。",
+      "returns": "[object Object]；返回字段: code, data, message",
+      "danger": true,
+      "warning": "删除不可恢复",
+      "params_query": {}
+    },
+    {
+      "id": "change-status",
+      "label": "商品常见问答-更改状态",
+      "method": "POST",
+      "path": "/api/skill/addons-prodfaq/change-status",
+      "params": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "常见问答记录 ID，通过 [商品常见问答-列表](docs/prodfaq/list.md) 获取"
+        },
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "目标状态。`1` 开启，`2` 关闭"
+        }
+      },
+      "note": "开启/关闭单个QA组。",
+      "returns": "[object Object]；返回字段: code, data, message",
+      "params_query": {}
+    }
+  ]
+}

@@ -1,0 +1,208 @@
+{
+  "name": {
+    "text": "页脚",
+    "lang_params": {
+      "tw": "Footer",
+      "en": "頁尾"
+    }
+  },
+  "type": "footer",
+  "order": [
+    "footer-8AEwQXdYo2"
+  ],
+  "sections": {
+    "footer-8AEwQXdYo2": {
+      "type": "footer",
+      "blocks": {
+        "menu_Zujf6E": {
+          "name": {
+            "text": "菜单",
+            "lang_params": {
+              "en": "Menu",
+              "tw": "菜單"
+            }
+          },
+          "type": "menu",
+          "settings": {
+            "menu": {
+              "section_item_type": "menu",
+              "section_item_param": {
+                "id": 2,
+                "editId": 735,
+                "title": "Footer menu",
+                "handle": ""
+              },
+              "section_item_data": ""
+            },
+            "title": {
+              "text": "Our Services",
+              "lang_params": []
+            },
+            "width": "16%",
+            "order_first": false,
+            "open_default": false
+          }
+        },
+        "custom_text_JbeqHa": {
+          "name": {
+            "text": "自定义内容",
+            "lang_params": {
+              "en": "Custom content",
+              "tw": "自定義內容"
+            }
+          },
+          "type": "custom_text",
+          "settings": {
+            "title": {
+              "text": "",
+              "lang_params": []
+            },
+            "image": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            },
+            "image_max": "160px",
+            "description": {
+              "text": "It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently works.\n\n\n\nlogo\nIt was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently works.\n<br><br>\n<h3 class=\"rs-footer-stroke-text\">Since 2007</h3>\n",
+              "lang_params": []
+            },
+            "width": "33%",
+            "order_first": false,
+            "open_default": false
+          }
+        },
+        "menu_3PopSU": {
+          "name": {
+            "text": "菜单",
+            "lang_params": {
+              "en": "Menu",
+              "tw": "菜單"
+            }
+          },
+          "type": "menu",
+          "settings": {
+            "menu": {
+              "section_item_type": "menu",
+              "section_item_param": {
+                "id": 2,
+                "editId": 735,
+                "title": "Footer menu",
+                "handle": ""
+              },
+              "section_item_data": ""
+            },
+            "title": {
+              "text": "Company",
+              "lang_params": []
+            },
+            "width": "16%",
+            "order_first": false,
+            "open_default": false
+          }
+        },
+        "our_store_XRh4Q7": {
+          "name": {
+            "text": "关于",
+            "lang_params": {
+              "en": "About",
+              "tw": "關於"
+            }
+          },
+          "type": "our_store",
+          "settings": {
+            "title": {
+              "text": "Our store",
+              "lang_params": []
+            },
+            "description": {
+              "text": "<p>Find a location nearest you.</p>",
+              "lang_params": []
+            },
+            "show_email": true,
+            "show_phone": true,
+            "show_socials_link": true,
+            "width": "25%",
+            "order_first": false,
+            "open_default": false
+          }
+        }
+      },
+      "block_order": [
+        "custom_text_JbeqHa",
+        "menu_Zujf6E",
+        "menu_3PopSU",
+        "our_store_XRh4Q7"
+      ],
+      "settings": {
+        "cardID": "footer-8AEwQXdYo2",
+        "visibility": true,
+        "color_scheme": "scheme-kPxFk27qtn6l",
+        "design": "footer-2",
+        "container": "container-fluid",
+        "bordered": false,
+        "copyright": "© 2026 Industrie. Designed by RSTheme",
+        "show_country_selector": false,
+        "show_currency_selector": false,
+        "show_language_selector": false,
+        "show_social_links": false,
+        "enable_follow_on_shop": true,
+        "show_payment_icons": true,
+        "image_custom_payment": {
+          "image_src": "",
+          "image_alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "image_data": [],
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "payment_icons_width": 300,
+        "footer_bottom_color_scheme": "badge-hot",
+        "footer_bottom_menu": {
+          "section_item_type": "menu",
+          "section_item_param": {
+            "id": "",
+            "editId": "",
+            "title": "",
+            "handle": ""
+          },
+          "section_item_data": ""
+        },
+        "show_menu_item_divider": false,
+        "custom_css": ".rs-footer-stroke-text{\ncolor:#094177;\n    -webkit-text-stroke-width: 1px;\n    stroke-width: 1px;\n    -webkit-text-stroke-color:#507A7C;\n    stroke: #507A7C;\n    margin-bottom: 15px;\n}\n\n.f-footer .f-svg-icon--medium{\nwidth:16px;\nheight:16px;\n}\n\n.f-footer .f-footer--bottom-center{\nmargin-bottom:0;\ntext-align:center;\n} \n.f-footer .social-media-links--item{\nbackground:rgba(255,255,255,0.07);\n}\n.f-footer .f-footer--block-title{\nfont-size:24px;\n}\n@media screen and (max-width: 767px){\n.f-footer .f-footer--block-title{\nfont-size:20px;\n}\n}\n\n@media screen and (min-width: 1024px) {\n    .f-footer--bottom-inner {\n        padding: 26px 0 26px;\n    }\n}",
+        "wap_language": {
+          "section_item_type": "language",
+          "section_item_param": "",
+          "section_item_data": ""
+        },
+        "wap_currency": {
+          "section_item_type": "currency",
+          "section_item_param": "",
+          "section_item_data": ""
+        }
+      },
+      "name": {
+        "text": "页脚",
+        "lang_params": {
+          "en": "Footer",
+          "tw": "頁腳"
+        }
+      }
+    }
+  }
+}

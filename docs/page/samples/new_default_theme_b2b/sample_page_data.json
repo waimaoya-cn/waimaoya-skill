@@ -1,0 +1,302 @@
+[
+  {
+    "identity": "common",
+    "name": {
+      "text": "公共",
+      "lang_params": {
+        "en": "Common",
+        "tw": "公共"
+      }
+    },
+    "page_data": [
+      {
+        "identity": "common",
+        "name": {
+          "text": "标签样式",
+          "lang_params": {
+            "en": "Tab Style",
+            "tw": "標籤樣式"
+          }
+        },
+        "image": "__SITE_ATTACHMENT_BASE__/theme/market_page/market_cover/tab-style.webp",
+        "demo": ""
+      },
+      {
+        "identity": "services-style",
+        "name": {
+          "text": "服务风格 ",
+          "lang_params": {
+            "en": "Services Style",
+            "tw": "服務風格"
+          }
+        },
+        "image": "__SITE_ATTACHMENT_BASE__/theme/market_page/market_cover/services-style.webp",
+        "demo": ""
+      },
+      {
+        "identity": "pricing",
+        "name": {
+          "text": "产品定价",
+          "lang_params": {
+            "en": "Product pricing",
+            "tw": "產品定價"
+          }
+        },
+        "image": "__SITE_ATTACHMENT_BASE__/theme/market_page/market_cover/pricing-style.webp",
+        "demo": ""
+      },
+      {
+        "identity": "full-width",
+        "name": {
+          "text": "全宽",
+          "lang_params": {
+            "en": "Full Width",
+            "tw": "全寬"
+          }
+        },
+        "image": "__SITE_ATTACHMENT_BASE__/theme/market_page/market_cover/full-width.webp",
+        "demo": ""
+      },
+      {
+        "identity": "dark",
+        "name": {
+          "text": "暗黑",
+          "lang_params": {
+            "en": "Darkness",
+            "tw": "暗黑"
+          }
+        },
+        "image": "__SITE_ATTACHMENT_BASE__/theme/market_page/market_cover/dark.webp",
+        "demo": ""
+      },
+      {
+        "identity": "subscribe",
+        "name": {
+          "text": "邮件订阅",
+          "lang_params": {
+            "en": "Subscribe",
+            "tw": "郵件訂閱"
+          }
+        },
+        "image": "__SITE_ATTACHMENT_BASE__/theme/market_page/market_cover/subscribe.webp",
+        "demo": ""
+      },
+      {
+        "identity": "company-profile",
+        "name": {
+          "text": "公司介绍",
+          "lang_params": {
+            "en": "Company Profile",
+            "tw": "公司介紹"
+          }
+        },
+        "image": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/market/market-17.webp",
+        "demo": ""
+      },
+      {
+        "identity": "services",
+        "name": {
+          "text": "服务能力",
+          "lang_params": {
+            "en": "Services",
+            "tw": "服務能力"
+          }
+        },
+        "image": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/market/market-12.webp",
+        "demo": ""
+      },
+      {
+        "identity": "team",
+        "name": {
+          "text": "团队",
+          "lang_params": {
+            "en": "Team",
+            "tw": "團隊"
+          }
+        },
+        "image": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/market/market-5.webp",
+        "demo": ""
+      },
+      {
+        "identity": "faqs",
+        "name": {
+          "text": "常见问题",
+          "lang_params": {
+            "en": "FAQs",
+            "tw": "常見問題"
+          }
+        },
+        "image": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/market/market-4.webp",
+        "demo": ""
+      }
+    ]
+  },
+  {
+    "identity": "solar",
+    "name": {
+      "text": "Solar",
+      "lang_params": {
+        "en": "Solar",
+        "tw": ""
+      }
+    },
+    "page_data": [
+      {
+        "identity": "about-us",
+        "name": {
+          "text": "关于我们",
+          "lang_params": {
+            "en": "About us",
+            "tw": "關於我們"
+          }
+        },
+        "image": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/market_page/solar-about-us.jpg",
+        "demo": ""
+      },
+      {
+        "identity": "team",
+        "name": {
+          "text": "团队",
+          "lang_params": {
+            "en": "Team",
+            "tw": "團隊"
+          }
+        },
+        "image": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/market_page/solar-team.jpg",
+        "demo": ""
+      },
+      {
+        "identity": "careers",
+        "name": {
+          "text": "岗位",
+          "lang_params": {
+            "en": "Careers",
+            "tw": "崗位"
+          }
+        },
+        "image": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/market_page/solar-careers.jpg",
+        "demo": ""
+      },
+      {
+        "identity": "testimonials",
+        "name": {
+          "text": "客户反馈",
+          "lang_params": {
+            "en": "Testimonials",
+            "tw": "客戶回饋"
+          }
+        },
+        "image": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/market_page/solar-testimonials.jpg",
+        "demo": ""
+      },
+      {
+        "identity": "faq",
+        "name": {
+          "text": "FAQ",
+          "lang_params": {
+            "en": "FAQ",
+            "tw": "FAQ"
+          }
+        },
+        "image": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/market_page/solar-faq.jpg",
+        "demo": ""
+      },
+      {
+        "identity": "services-1",
+        "name": {
+          "text": "公司服务-1",
+          "lang_params": {
+            "en": "Services 1",
+            "tw": "公司服務-1"
+          }
+        },
+        "image": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/market_page/solar-services-1.jpg",
+        "demo": ""
+      },
+      {
+        "identity": "services-2",
+        "name": {
+          "text": "公司服务-2",
+          "lang_params": {
+            "en": "Services 2",
+            "tw": "公司服務-2"
+          }
+        },
+        "image": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/market_page/solar-services-2.jpg",
+        "demo": ""
+      },
+      {
+        "identity": "services-single",
+        "name": {
+          "text": "服务详情",
+          "lang_params": {
+            "en": "Services single",
+            "tw": "服務詳情"
+          }
+        },
+        "image": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/market_page/solar-services-single.jpg",
+        "demo": ""
+      },
+      {
+        "identity": "industries-we-serve",
+        "name": {
+          "text": "服务行业",
+          "lang_params": {
+            "en": "Industries We Serve",
+            "tw": "服務行業"
+          }
+        },
+        "image": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/market_page/solar-industries-we-serve.jpg",
+        "demo": ""
+      },
+      {
+        "identity": "project-default",
+        "name": {
+          "text": "项目-默认",
+          "lang_params": {
+            "en": "Project default",
+            "tw": "項目-默認"
+          }
+        },
+        "image": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/market_page/solar-project-default.jpg",
+        "demo": ""
+      },
+      {
+        "identity": "project-list",
+        "name": {
+          "text": "项目-列表",
+          "lang_params": {
+            "en": "Project list",
+            "tw": "項目-清單"
+          }
+        },
+        "image": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/market_page/solar-project-list.jpg",
+        "demo": ""
+      },
+      {
+        "identity": "project-slider",
+        "name": {
+          "text": "项目-轮播",
+          "lang_params": {
+            "en": "Project list",
+            "tw": "項目-輪播"
+          }
+        },
+        "image": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/market_page/solar-project-slider.jpg",
+        "demo": ""
+      },
+      {
+        "identity": "project-detail",
+        "name": {
+          "text": "项目-详细",
+          "lang_params": {
+            "en": "Project detail",
+            "tw": "項目-詳細"
+          }
+        },
+        "image": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/market_page/solar-project-detail.jpg",
+        "demo": ""
+      }
+    ]
+  }
+]

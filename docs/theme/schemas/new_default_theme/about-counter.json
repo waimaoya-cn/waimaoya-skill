@@ -1,0 +1,337 @@
+{
+  "name": {
+    "text": "关于我们统计",
+    "lang_params": {
+      "en": "About Counter",
+      "tw": "關於我們統計"
+    }
+  },
+  "disabled_on": {
+    "groups": [
+      "header",
+      "footer"
+    ]
+  },
+  "max_blocks": 6,
+  "settings": [
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": {
+        "text": "配色方案",
+        "lang_params": {
+          "en": "Color scheme",
+          "tw": "配色方案"
+        }
+      }
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "内容设置",
+        "lang_params": {
+          "en": "Content Settings",
+          "tw": "內容設定"
+        }
+      }
+    },
+    {
+      "type": "language_input",
+      "id": "section_title",
+      "label": {
+        "text": "左侧标题",
+        "lang_params": {
+          "en": "Section Title",
+          "tw": "左側標題"
+        }
+      },
+      "default": "About Us"
+    },
+    {
+      "type": "language_input",
+      "id": "section_description",
+      "input_type": "textarea",
+      "rows": 6,
+      "label": {
+        "text": "右侧描述",
+        "lang_params": {
+          "en": "Description",
+          "tw": "描述"
+        }
+      },
+      "default": "You can use this space to present your company's key statistical data, such as total sales volume, annual revenue, number of projects completed, satisfied customers served, or any other performance metrics that best reflect your business achievements."
+    },
+    {
+      "type": "range",
+      "id": "item_per_row",
+      "label": {
+        "text": "统计项每行显示数",
+        "lang_params": {
+          "en": "Items per row",
+          "tw": "統計項每行顯示數"
+        }
+      },
+      "min": 2,
+      "max": 6,
+      "step": 1,
+      "default": 4
+    },
+    {
+      "type": "range",
+      "id": "item_gap",
+      "label": {
+        "text": "列间距",
+        "lang_params": {
+          "en": "Column gap",
+          "tw": "列間距"
+        }
+      },
+      "min": 0,
+      "max": 50,
+      "step": 2,
+      "default": 30,
+      "unit": "px"
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "区块内边距",
+        "lang_params": {
+          "en": "Section Padding",
+          "tw": "區塊內邊距"
+        }
+      }
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": {
+        "text": "上边距",
+        "lang_params": {
+          "en": "Padding Top",
+          "tw": "上邊距"
+        }
+      },
+      "default": 50,
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": {
+        "text": "下边距",
+        "lang_params": {
+          "en": "Padding Bottom",
+          "tw": "下邊距"
+        }
+      },
+      "default": 50,
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "unit": "px"
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "高级设置",
+        "lang_params": {
+          "en": "Advanced",
+          "tw": "高級設置"
+        }
+      }
+    },
+    {
+      "type": "select",
+      "id": "animations",
+      "label": {
+        "text": "视图中可见的动画",
+        "lang_params": {
+          "en": "Visible in the view animation",
+          "tw": "視圖中可見的動畫"
+        }
+      },
+      "default": "inherit",
+      "options": [
+        {
+          "value": "inherit",
+          "label": {
+            "text": "继承全局设置",
+            "lang_params": {
+              "en": "Inherit global setting",
+              "tw": "繼承全局設置"
+            }
+          }
+        },
+        {
+          "value": "fade-in",
+          "label": {
+            "text": "淡入",
+            "lang_params": {
+              "en": "Fade in",
+              "tw": "淡入"
+            }
+          }
+        },
+        {
+          "value": "fade-in-up",
+          "label": {
+            "text": "向上淡入",
+            "lang_params": {
+              "en": "Fade in up",
+              "tw": "向上淡入"
+            }
+          }
+        },
+        {
+          "value": "fade-in-left",
+          "label": {
+            "text": "向左淡入",
+            "lang_params": {
+              "en": "Fade in left",
+              "tw": "向左淡入"
+            }
+          }
+        },
+        {
+          "value": "fade-in-right",
+          "label": {
+            "text": "向右淡入",
+            "lang_params": {
+              "en": "Fade in right",
+              "tw": "向右淡入"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "自定义属性",
+        "lang_params": {
+          "en": "Custom Attributes",
+          "tw": "自訂屬性"
+        }
+      }
+    },
+    {
+      "type": "text",
+      "id": "custom_class",
+      "label": {
+        "text": "自定义classes",
+        "lang_params": {
+          "en": "Custom classes",
+          "tw": "自訂classes"
+        }
+      }
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "自定义css代码",
+        "lang_params": {
+          "en": "Custom css code",
+          "tw": "自訂css程式碼"
+        }
+      }
+    },
+    {
+      "type": "text",
+      "id": "custom_css",
+      "input_type": "textarea",
+      "rows": 4,
+      "label": {
+        "text": "CSS仅限此卡片使用",
+        "lang_params": {
+          "en": "CSS is only used for this card",
+          "tw": "css僅此卡片使用"
+        }
+      },
+      "default": "",
+      "info": {
+        "text": "您可以在这里填写自定义css，譬如： h2 { font-size:20px }。若要将自定义样式添加到您的整个在线商店，请到全局配置里面添加css",
+        "lang_params": {
+          "en": "You can fill in custom CSS here, for example: h2 { font-size:20px }. To add custom styles to your entire online store, please add CSS in the global configuration",
+          "tw": "您可以在這裡填寫自訂css，譬如： h2 { font-size:20px }。若要將自訂樣式新增至您的整個線上商店，請到全域配置裡面新增css"
+        }
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "type": "counter",
+      "name": {
+        "text": "统计项",
+        "lang_params": {
+          "en": "Counter Item",
+          "tw": "統計項"
+        }
+      },
+      "settings": [
+        {
+          "type": "number",
+          "id": "number",
+          "label": {
+            "text": "数字",
+            "lang_params": {
+              "en": "Number",
+              "tw": "數字"
+            }
+          },
+          "default": "100"
+        },
+        {
+          "type": "text",
+          "id": "suffix",
+          "label": {
+            "text": "后缀",
+            "lang_params": {
+              "en": "Suffix",
+              "tw": "後綴"
+            }
+          },
+          "default": "K+"
+        },
+        {
+          "type": "language_input",
+          "id": "title",
+          "label": {
+            "text": "标题",
+            "lang_params": {
+              "en": "Title",
+              "tw": "標題"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": {
+        "text": "关于我们统计",
+        "lang_params": {
+          "en": "About Counter",
+          "tw": "關於我們統計"
+        }
+      },
+      "card_type": "static",
+      "category": "",
+      "blocks": [
+        {
+          "type": "counter"
+        },
+        {
+          "type": "counter"
+        },
+        {
+          "type": "counter"
+        }
+      ]
+    }
+  ]
+}

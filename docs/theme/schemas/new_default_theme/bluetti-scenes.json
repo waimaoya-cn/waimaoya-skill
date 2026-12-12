@@ -1,0 +1,279 @@
+{
+  "name": {
+    "text": "场景分类",
+    "lang_params": {
+      "en": "Scenes grid",
+      "tw": "場景分類"
+    }
+  },
+  "disabled_on": {
+    "groups": [
+      "header",
+      "footer"
+    ]
+  },
+  "settings": [
+    {
+      "type": "header",
+      "content": {
+        "text": "标题",
+        "lang_params": {
+          "en": "Header",
+          "tw": "標題"
+        }
+      }
+    },
+    {
+      "type": "language_input",
+      "id": "heading",
+      "label": {
+        "text": "标题",
+        "lang_params": {
+          "en": "Heading",
+          "tw": "標題"
+        }
+      },
+      "default": {
+        "text": "One stop to get all kinds of power solutions",
+        "lang_params": {}
+      }
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "布局",
+        "lang_params": {
+          "en": "Layout",
+          "tw": "佈局"
+        }
+      }
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": {
+        "text": "上边距",
+        "lang_params": {
+          "en": "Padding top",
+          "tw": "上邊距"
+        }
+      },
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "default": 60
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": {
+        "text": "下边距",
+        "lang_params": {
+          "en": "Padding bottom",
+          "tw": "下邊距"
+        }
+      },
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "default": 60
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "高级",
+        "lang_params": {
+          "en": "Advanced",
+          "tw": "進階"
+        }
+      }
+    },
+    {
+      "type": "checkbox",
+      "id": "visibility",
+      "label": {
+        "text": "显示",
+        "lang_params": {
+          "en": "Visible",
+          "tw": "顯示"
+        }
+      },
+      "default": true
+    },
+    {
+      "type": "textarea",
+      "id": "custom_css",
+      "label": {
+        "text": "自定义CSS",
+        "lang_params": {
+          "en": "Custom CSS",
+          "tw": "自定義CSS"
+        }
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "type": "scene",
+      "name": {
+        "text": "场景卡片",
+        "lang_params": {
+          "en": "Scene card",
+          "tw": "場景卡片"
+        }
+      },
+      "settings": [
+        {
+          "type": "language_input",
+          "id": "title",
+          "label": {
+            "text": "标题",
+            "lang_params": {
+              "en": "Title",
+              "tw": "標題"
+            }
+          }
+        },
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": {
+            "text": "图片",
+            "lang_params": {
+              "en": "Image",
+              "tw": "圖片"
+            }
+          }
+        },
+        {
+          "type": "url",
+          "id": "link",
+          "label": {
+            "text": "链接",
+            "lang_params": {
+              "en": "Link",
+              "tw": "連結"
+            }
+          }
+        },
+        {
+          "type": "select",
+          "id": "size",
+          "label": {
+            "text": "卡片尺寸",
+            "lang_params": {
+              "en": "Card size",
+              "tw": "卡片尺寸"
+            }
+          },
+          "default": "outdoor",
+          "options": [
+            {
+              "value": "home",
+              "label": {
+                "text": "大卡",
+                "lang_params": {
+                  "en": "Large",
+                  "tw": "大卡"
+                }
+              }
+            },
+            {
+              "value": "rving",
+              "label": {
+                "text": "宽卡",
+                "lang_params": {
+                  "en": "Wide",
+                  "tw": "寬卡"
+                }
+              }
+            },
+            {
+              "value": "outdoor",
+              "label": {
+                "text": "小卡",
+                "lang_params": {
+                  "en": "Small",
+                  "tw": "小卡"
+                }
+              }
+            },
+            {
+              "value": "power",
+              "label": {
+                "text": "小卡",
+                "lang_params": {
+                  "en": "Small",
+                  "tw": "小卡"
+                }
+              }
+            },
+            {
+              "value": "sun",
+              "label": {
+                "text": "小卡",
+                "lang_params": {
+                  "en": "Small",
+                  "tw": "小卡"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "card_type": "static",
+      "category": "图片",
+      "blocks": [
+        {
+          "type": "scene",
+          "settings": {
+            "title": {
+              "text": "Home Backup",
+              "lang_params": {}
+            }
+          }
+        },
+        {
+          "type": "scene",
+          "settings": {
+            "title": {
+              "text": "RVing & Road Trips",
+              "lang_params": {}
+            }
+          }
+        },
+        {
+          "type": "scene",
+          "settings": {
+            "title": {
+              "text": "Outdoor Exploration",
+              "lang_params": {}
+            }
+          }
+        },
+        {
+          "type": "scene",
+          "settings": {
+            "title": {
+              "text": "Power Goes Off, Life Goes On",
+              "lang_params": {}
+            }
+          }
+        },
+        {
+          "type": "scene",
+          "settings": {
+            "title": {
+              "text": "Catch More Sun, Own Your Power",
+              "lang_params": {}
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,343 @@
+{
+  "sections": {
+    "info-card-list-QW2r2viBg6": {
+      "type": "info-card-list",
+      "blocks": {
+        "info_card_1": {
+          "name": {
+            "text": "信息卡片",
+            "lang_params": {
+              "en": "Info card",
+              "tw": "資訊卡片"
+            }
+          },
+          "type": "info_card",
+          "settings": {
+            "color_scheme": null,
+            "title": {
+              "text": "Solar Installation Technician\n",
+              "lang_params": []
+            },
+            "sub_title": {
+              "text": "",
+              "lang_params": []
+            },
+            "text": {
+              "text": "Join our field team to install cutting-edge solar systems on residential rooftops.\n\n",
+              "lang_params": []
+            },
+            "tags": {
+              "text": "On-site,Full-time",
+              "lang_params": []
+            },
+            "button_text": {
+              "text": "Get a Quote",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "text_size": "medium",
+            "button_style": "f-button--primary",
+            "button_size": " "
+          }
+        },
+        "info_card_2": {
+          "name": {
+            "text": "信息卡片",
+            "lang_params": {
+              "en": "Info card",
+              "tw": "資訊卡片"
+            }
+          },
+          "type": "info_card",
+          "settings": {
+            "color_scheme": null,
+            "title": {
+              "text": "Solar Design Engineer",
+              "lang_params": []
+            },
+            "sub_title": {
+              "text": "",
+              "lang_params": []
+            },
+            "text": {
+              "text": "Create efficient solar panel layouts and ensure systems meet performance requirements.",
+              "lang_params": []
+            },
+            "tags": {
+              "text": "Remote,Full-time",
+              "lang_params": []
+            },
+            "button_text": {
+              "text": "Get a Quote",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "text_size": "medium",
+            "button_style": "f-button--primary",
+            "button_size": " "
+          }
+        },
+        "info_card_3": {
+          "name": {
+            "text": "信息卡片",
+            "lang_params": {
+              "en": "Info card",
+              "tw": "資訊卡片"
+            }
+          },
+          "type": "info_card",
+          "settings": {
+            "color_scheme": null,
+            "title": {
+              "text": "Renewable Energy Sales Executive\n",
+              "lang_params": []
+            },
+            "sub_title": {
+              "text": "",
+              "lang_params": []
+            },
+            "text": {
+              "text": "Help homeowners understand and adopt solar energy through strategic sales efforts.\n\n",
+              "lang_params": []
+            },
+            "tags": {
+              "text": "Remote,Commission + Base",
+              "lang_params": []
+            },
+            "button_text": {
+              "text": "Get a Quote",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "text_size": "medium",
+            "button_style": "f-button--primary",
+            "button_size": " "
+          }
+        },
+        "info_card_D1e10O": {
+          "name": {
+            "text": "信息卡片",
+            "lang_params": {
+              "en": "Info card",
+              "tw": "資訊卡片"
+            }
+          },
+          "type": "info_card",
+          "settings": {
+            "color_scheme": null,
+            "title": {
+              "text": "Field Operations Manager\n",
+              "lang_params": []
+            },
+            "sub_title": {
+              "text": "",
+              "lang_params": []
+            },
+            "text": {
+              "text": "Oversee installation teams and manage daily field operations to ensure smooth execution.\n\n",
+              "lang_params": []
+            },
+            "tags": {
+              "text": "On-site,Full-time",
+              "lang_params": []
+            },
+            "button_text": {
+              "text": "Get a Quote",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "text_size": "medium",
+            "button_style": "f-button--primary",
+            "button_size": " "
+          }
+        },
+        "info_card_ssqzJs": {
+          "name": {
+            "text": "信息卡片",
+            "lang_params": {
+              "en": "Info card",
+              "tw": "資訊卡片"
+            }
+          },
+          "type": "info_card",
+          "settings": {
+            "color_scheme": null,
+            "title": {
+              "text": "Customer Support Specialist\n",
+              "lang_params": []
+            },
+            "sub_title": {
+              "text": "",
+              "lang_params": []
+            },
+            "text": {
+              "text": "Assist customers with inquiries about solar products, billing, and technical support.\n\n",
+              "lang_params": []
+            },
+            "tags": {
+              "text": "Remote,Part-time",
+              "lang_params": []
+            },
+            "button_text": {
+              "text": "Get a Quote",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "text_size": "medium",
+            "button_style": "f-button--primary",
+            "button_size": " "
+          }
+        },
+        "info_card_yzSKBn": {
+          "name": {
+            "text": "信息卡片",
+            "lang_params": {
+              "en": "Info card",
+              "tw": "資訊卡片"
+            }
+          },
+          "type": "info_card",
+          "settings": {
+            "color_scheme": null,
+            "title": {
+              "text": "Project Manager – Solar Installations\n",
+              "lang_params": []
+            },
+            "sub_title": {
+              "text": "",
+              "lang_params": []
+            },
+            "text": {
+              "text": "Coordinate installation timelines, resource allocation, and client communications.\n\n",
+              "lang_params": []
+            },
+            "tags": {
+              "text": "Hybrid,Full-time",
+              "lang_params": []
+            },
+            "button_text": {
+              "text": "Get a Quote",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "text_size": "medium",
+            "button_style": "f-button--primary",
+            "button_size": " "
+          }
+        },
+        "info_card_BobjZK": {
+          "name": {
+            "text": "信息卡片",
+            "lang_params": {
+              "en": "Info card",
+              "tw": "資訊卡片"
+            }
+          },
+          "type": "info_card",
+          "settings": {
+            "color_scheme": null,
+            "title": {
+              "text": "Solar Marketing Coordinator\n",
+              "lang_params": []
+            },
+            "sub_title": {
+              "text": "",
+              "lang_params": []
+            },
+            "text": {
+              "text": "Ensure timely delivery and inventory management of solar equipment and materials.\n\n",
+              "lang_params": []
+            },
+            "tags": {
+              "text": "On-site,Full-time",
+              "lang_params": []
+            },
+            "button_text": {
+              "text": "Get a Quote",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "text_size": "medium",
+            "button_style": "f-button--primary",
+            "button_size": " "
+          }
+        }
+      },
+      "block_order": [
+        "info_card_1",
+        "info_card_2",
+        "info_card_3",
+        "info_card_D1e10O",
+        "info_card_ssqzJs",
+        "info_card_yzSKBn",
+        "info_card_BobjZK"
+      ],
+      "settings": {
+        "cardID": "info-card-list-QW2r2viBg6",
+        "visibility": true,
+        "heading": {
+          "text": "",
+          "lang_params": []
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "header_alignment": "center",
+        "container": "container-fluid",
+        "color_scheme": null,
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "信息卡片",
+        "lang_params": {
+          "en": "Info card",
+          "tw": "資訊卡片"
+        }
+      }
+    }
+  },
+  "order": [
+    "info-card-list-QW2r2viBg6"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "type": "object",
+  "required": ["title", "variants"],
+  "properties": {
+    "_id": { "type": "string" },
+    "title": { "type": "string" },
+    "spu": { "type": "string" },
+    "images": { "type": "array", "items": { "type": "object", "required": ["src"] } },
+    "variants": { "type": "array", "minItems": 1, "items": { "type": "object", "required": ["price"] } },
+    "options": { "type": "array", "maxItems": 3, "items": { "type": "object", "required": ["name", "position", "items"] } }
+  }
+}

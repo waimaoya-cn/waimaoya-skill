@@ -1,0 +1,415 @@
+{
+  "sections": {
+    "custom-content-1lo60zs2ms": {
+      "type": "custom-content",
+      "blocks": {
+        "image_U5afDt": {
+          "name": {
+            "text": "图片",
+            "lang_params": {
+              "en": "Image",
+              "tw": "圖片"
+            }
+          },
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/diy/15/image/2026/02/24/61a781b0eeb52ae05d2724fb6d24284e.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 1500,
+              "height": 625,
+              "ratio": "2.40",
+              "type": ""
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "width": "100%",
+            "alignment": "center",
+            "animations": "inherit"
+          }
+        }
+      },
+      "block_order": [
+        "image_U5afDt"
+      ],
+      "settings": {
+        "cardID": "custom-content-1lo60zs2ms",
+        "visibility": true,
+        "heading": {
+          "text": "Coffee can be roasted better, brewed <br/> better and, most importantly.",
+          "lang_params": { }
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "description": {
+          "text": "<a href=\"#\" class=\"no-underline m-button m-button--link\">Discover Now</a>",
+          "lang_params": []
+        },
+        "header_alignment": "center",
+        "container": "container",
+        "color_scheme": "default",
+        "content_color_scheme": "default",
+        "background_image": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "background_image_mobile": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "enable_parallax": false,
+        "parallax_direction": "vertical",
+        "gap": 30,
+        "gap_mobile": 16,
+        "use_scroll_mobile": false,
+        "padding_top": 2,
+        "padding_bottom": 0,
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "自定义版块",
+        "lang_params": {
+          "en": "Custom content",
+          "tw": "自定義板塊"
+        }
+      }
+    },
+    "featured-collection-wb4EQwJlqT": {
+      "type": "featured-collection",
+      "blocks": [],
+      "block_order": [],
+      "settings": {
+        "cardID": "featured-collection-wb4EQwJlqT",
+        "visibility": true,
+        "heading": {
+          "text": "Explore hidden coast coffees",
+          "lang_params": {}
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "description": {
+          "text": "",
+          "lang_params": []
+        },
+        "header_alignment": "center",
+        "color_scheme": "default",
+        "container": "container",
+        "collection": {
+          "section_item_type": "product_collection_products",
+          "section_item_param": {
+            "id": ""
+          },
+          "section_item_data": ""
+        },
+        "show_countdown": false,
+        "countdown_end_date": null,
+        "product_to_show": 9,
+        "items_per_row": 3,
+        "item_gap": 30,
+        "pcard_layout": " ",
+        "pcard_image_ratio": " ",
+        "hide_title": false,
+        "enable_slider": false,
+        "show_pagination": false,
+        "show_navigation": false,
+        "show_button_on_header": null,
+        "show_button_on_bottom": null,
+        "button_text": {
+          "text": "Shop more",
+          "lang_params": {}
+        },
+        "button_style": "f-button--primary",
+        "button_size": " ",
+        "mobile_disable_slider": false,
+        "use_scroll_mobile": false,
+        "item_gap_mobile": 10,
+        "padding_top": 100,
+        "padding_bottom": 100,
+        "animations": "inherit",
+        "custom_class": "f-custom-featured-collection",
+        "custom_css": ""
+      },
+      "name": {
+        "text": "精选商品系列",
+        "lang_params": {
+          "en": "Featured collection",
+          "tw": "精選商品系列"
+        }
+      }
+    },
+    "collection-list-jJVUVBVGQj": {
+      "type": "collection-list",
+      "blocks": {
+        "collection_block_1": {
+          "name": {
+            "text": "专辑",
+            "lang_params": {
+              "en": "Collection",
+              "tw": "專輯"
+            }
+          },
+          "type": "collection_block",
+          "settings": {
+            "collection": {
+              "section_item_type": "product_collection",
+              "section_item_param": {
+                "id": "",
+                "title": "",
+                "handle": ""
+              },
+              "section_item_data": ""
+            },
+            "title": {
+              "text": "Single Origin",
+              "lang_params": []
+            },
+            "item_image": {
+              "src": "__SITE_ATTACHMENT_BASE__/diy/15/image/2026/02/25/aa8c2f0ff07b2eecc4b67da2fc44529c.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 533,
+              "height": 334,
+              "ratio": "1.60",
+              "type": ""
+            }
+          }
+        },
+        "collection_block_2": {
+          "name": {
+            "text": "专辑",
+            "lang_params": {
+              "en": "Collection",
+              "tw": "專輯"
+            }
+          },
+          "type": "collection_block",
+          "settings": {
+            "collection": {
+              "section_item_type": "product_collection",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            },
+            "title": {
+              "text": "Blends Coffee",
+              "lang_params": []
+            },
+            "item_image": {
+              "src": "__SITE_ATTACHMENT_BASE__/diy/15/image/2026/02/25/d0733820fdb59ab90b9c435686388bda.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 533,
+              "height": 334,
+              "ratio": "1.60",
+              "type": ""
+            }
+          }
+        },
+        "collection_block_3": {
+          "name": {
+            "text": "专辑",
+            "lang_params": {
+              "en": "Collection",
+              "tw": "專輯"
+            }
+          },
+          "type": "collection_block",
+          "settings": {
+            "collection": {
+              "section_item_type": "product_collection",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            },
+            "title": {
+              "text": "Blends Coffee",
+              "lang_params": []
+            },
+            "item_image": {
+              "src": "__SITE_ATTACHMENT_BASE__/diy/15/image/2026/02/25/5fb45d36d8f16ed43ac8f4c85ecca797.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 533,
+              "height": 334,
+              "ratio": "1.60",
+              "type": ""
+            }
+          }
+        }
+      },
+      "block_order": [
+        "collection_block_1",
+        "collection_block_2",
+        "collection_block_3"
+      ],
+      "settings": {
+        "cardID": "collection-list-jJVUVBVGQj",
+        "visibility": true,
+        "heading": {
+          "text": "Which is for you?",
+          "lang_params": {}
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "description": {
+          "text": "",
+          "lang_params": []
+        },
+        "button_label": {
+          "text": "",
+          "lang_params": []
+        },
+        "button_link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "button_style": "f-button--primary",
+        "header_alignment": "center",
+        "color_scheme": "default",
+        "container": "container",
+        "layout": "grid",
+        "expanded": true,
+        "card_style": "standard",
+        "text_alignment": "center",
+        "hover_effect": "scaling-up",
+        "article_image_aspect_ratio": "4/3",
+        "image_cropping": true,
+        "image_rounded": false,
+        "items_per_row": 3,
+        "item_gap": 30,
+        "enable_slider": false,
+        "show_pagination": false,
+        "show_navigation": false,
+        "autorotate": false,
+        "autorotate_speed": 5,
+        "mobile_disable_slider": false,
+        "use_scroll_mobile": true,
+        "mobile_gap": 10,
+        "hidden_slide_control_mobile": false,
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "animations": "inherit",
+        "custom_class": "f-custom-collection-list",
+        "custom_css": ""
+      },
+      "name": {
+        "text": "专辑列表",
+        "lang_params": {
+          "en": "Collection list",
+          "tw": "專輯列表"
+        }
+      }
+    },
+    "custom-content-370qp8T1si": {
+      "type": "custom-content",
+      "blocks": [],
+      "block_order": [],
+      "settings": {
+        "cardID": "custom-content-370qp8T1si",
+        "visibility": true,
+        "heading": {
+          "text": "“If you can’t get to paradise, I’ll bring it to you”",
+          "lang_params": { }
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "description": {
+          "text": "- Don The Beachcomber",
+          "lang_params": []
+        },
+        "header_alignment": "center",
+        "container": "container",
+        "color_scheme": "default",
+        "content_color_scheme": "default",
+        "background_image": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "background_image_mobile": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "enable_parallax": false,
+        "parallax_direction": "vertical",
+        "gap": 30,
+        "gap_mobile": 16,
+        "use_scroll_mobile": false,
+        "padding_top": 60,
+        "padding_bottom": 0,
+        "custom_class": "f-custom-content-section",
+        "custom_css": ""
+      },
+      "name": {
+        "text": "自定义版块",
+        "lang_params": {
+          "en": "Custom content",
+          "tw": "自定義板塊"
+        }
+      }
+    }
+  },
+  "order": [
+    "custom-content-1lo60zs2ms",
+    "featured-collection-wb4EQwJlqT",
+    "collection-list-jJVUVBVGQj",
+    "custom-content-370qp8T1si"
+  ]
+}

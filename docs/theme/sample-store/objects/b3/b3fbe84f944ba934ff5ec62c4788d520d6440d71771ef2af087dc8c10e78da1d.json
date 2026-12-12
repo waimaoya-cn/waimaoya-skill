@@ -1,0 +1,165 @@
+{
+  "name": {
+    "text": "页头",
+    "lang_params": {
+      "tw": "Header",
+      "en": "頁頭"
+    }
+  },
+  "type": "header",
+  "order": [
+    "header-oPWcuGAeRu"
+  ],
+  "sections": {
+    "header-oPWcuGAeRu": {
+      "type": "header",
+      "blocks": {
+        "topbar_w9vjlr": {
+          "name": {
+            "text": "顶部栏",
+            "lang_params": {
+              "en": "Top Bar",
+              "tw": "頂部欄"
+            }
+          },
+          "type": "topbar",
+          "settings": {
+            "color_scheme": "default",
+            "show_divider": false,
+            "transparent_on_top": true,
+            "show_phone_numb": true,
+            "show_email": true,
+            "show_social_links": true,
+            "show_currency_switcher": true,
+            "show_language_switcher": true,
+            "alert_message": {
+              "text": "",
+              "lang_params": []
+            },
+            "show_stores_page": false
+          }
+        }
+      },
+      "block_order": [
+        "topbar_w9vjlr"
+      ],
+      "settings": {
+        "cardID": "header-oPWcuGAeRu",
+        "visibility": true,
+        "color_scheme": "scheme-hxTsltNzq7yz",
+        "color_scheme_menu": "default",
+        "header_design": "logo-left-menu-center",
+        "container": "container-fluid",
+        "sticky_header": "on_scroll_up",
+        "transparent_on_top": true,
+        "transparent_text_color": "#ffffff",
+        "logo_text": "SHOP NAME",
+        "logo": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "logo_mobile": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": 1200,
+          "height": 468,
+          "ratio": 2.5641,
+          "type": "image/png"
+        },
+        "logo_transparent": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "logo_max_width": 160,
+        "sticky_logo_max_width": 160,
+        "mobile_logo_max_width": 115,
+        "main_menu": {
+          "section_item_type": "menu",
+          "section_item_param": {
+            "id": 1,
+            "editId": "",
+            "title": "Header menu",
+            "handle": ""
+          },
+          "section_item_data": ""
+        },
+        "secondary_menu": {
+          "section_item_type": "menu",
+          "section_item_param": {
+            "id": "",
+            "editId": "",
+            "title": "",
+            "handle": ""
+          },
+          "section_item_data": ""
+        },
+        "mobile_menu": {
+          "section_item_type": "menu",
+          "section_item_param": {
+            "id": "",
+            "editId": "",
+            "title": "",
+            "handle": ""
+          },
+          "section_item_data": ""
+        },
+        "uppercase_parent_level": false,
+        "show_menu_column_divider": false,
+        "search": "show_icon",
+        "show_account_icon": true,
+        "show_cart_icon": true,
+        "show_wishlist_icon": false,
+        "show_currency_switcher": false,
+        "show_language_switcher": false,
+        "mb_show_currency_switcher": true,
+        "mb_show_language_switcher": true,
+        "custom_css": ".f-header.stuck.transparent-on-top .f-header__desktop{\nbackground:rgba(22, 53, 99, 0.65);\n    backdrop-filter: blur(10px);\n}\n.f-topbar.transparent-on-top{\nbackground-color:rgba(22, 53, 99, 0.1);\n}\n.f-header .f-menu__item--dropdown:hover .f-mega-menu{\nbackground: #ffffff;\n}\n.f-header .f-sub-menu__item > a{\ncolor:#222222;\n}",
+        "wap_language": {
+          "section_item_type": "language",
+          "section_item_param": "",
+          "section_item_data": ""
+        },
+        "wap_currency": {
+          "section_item_type": "currency",
+          "section_item_param": "",
+          "section_item_data": ""
+        },
+        "custom_class": null,
+        "show_inquiry_icon": true,
+        "transparent_scope": "specified_pages",
+        "transparent_pages": "home,contacts,search,product,blog_article,blog_collection,inquiry,page",
+        "transparent_home": true,
+        "transparent_product": true,
+        "transparent_collection": false,
+        "transparent_page": true,
+        "transparent_blog_collection": true,
+        "transparent_blog_article": true,
+        "transparent_contacts": true
+      },
+      "name": {
+        "text": "页头",
+        "lang_params": {
+          "en": "Header",
+          "tw": "頁首"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-contact",
+      "settings": {
+        "container": "container",
+        "cardID": "main",
+        "visibility": false,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "blocks": [],
+      "block_order": [],
+      "name": {
+        "text": "Contact信息",
+        "lang_params": {
+          "en": "Contact Information",
+          "tw": "Contact資訊"
+        }
+      }
+    },
+    "contact-form": {
+      "type": "contact-form",
+      "blocks": {
+        "text-block-1": {
+          "type": "textblock",
+          "settings": {
+            "title": {
+              "text": "Address",
+              "lang_params": []
+            },
+            "content": {
+              "text": "<p>7895 Qingdao Shandong, CN, <a href=\"#\">See Our Stores</a></p>",
+              "lang_params": []
+            }
+          }
+        },
+        "text-block-2": {
+          "type": "textblock",
+          "settings": {
+            "title": {
+              "text": "Information",
+              "lang_params": []
+            },
+            "content": {
+              "text": "<p>+86 18688888888</p><p>customer@example.com</p>",
+              "lang_params": []
+            }
+          }
+        },
+        "text-block-3": {
+          "type": "socialmedia",
+          "settings": {
+            "title": {
+              "text": "Social Media",
+              "lang_params": []
+            }
+          }
+        },
+        "text-block-4": {
+          "type": "textblock",
+          "settings": {
+            "title": {
+              "text": "We're Open",
+              "lang_params": []
+            },
+            "content": {
+              "text": "<p>Our store has re-opened for shopping, exchanges</p><p>Every day 11am to 7pm</p>",
+              "lang_params": []
+            }
+          }
+        }
+      },
+      "block_order": [
+        "text-block-1",
+        "text-block-2",
+        "text-block-3",
+        "text-block-4"
+      ],
+      "settings": {
+        "container": "container-fluid",
+        "title": {
+          "text": "We would love to hear from you.",
+          "lang_params": []
+        },
+        "description": {
+          "text": "<p>If you’ve got great products your making or looking to work with us then drop us a line.</p>",
+          "lang_params": []
+        },
+        "show_name": true,
+        "show_phone": true,
+        "animations": "inherit",
+        "cardID": "contact-form",
+        "visibility": true,
+        "wap_selector_contact_us": {
+          "section_item_type": "selector_contact_us",
+          "section_item_param": "",
+          "section_item_data": ""
+        },
+        "basic_configuration": {
+          "background_color": "#FFFFFF",
+          "backgroundColor_custom": 2,
+          "backgroundColor_custom_color": "#F0F2F5",
+          "background_fixed": 2,
+          "background_image": {
+            "image_src": "",
+            "image_alt": {
+              "text": "",
+              "lang_params": []
+            }
+          },
+          "pc": {
+            "background_blend_mode": "normal",
+            "background_position": "center",
+            "background_repeat": "no-repeat",
+            "background_size": "contain"
+          },
+          "pad": {
+            "background_blend_mode": "normal",
+            "background_position": "center",
+            "background_repeat": "no-repeat",
+            "background_size": "contain"
+          },
+          "wap": {
+            "background_blend_mode": "normal",
+            "background_position": "center",
+            "background_repeat": "no-repeat",
+            "background_size": "contain"
+          },
+          "p_padding_t": 20,
+          "p_padding_b": 20,
+          "p_padding_l": 0,
+          "p_padding_r": 0,
+          "pad_padding_t": 15,
+          "pad_padding_b": 15,
+          "pad_padding_l": 0,
+          "pad_padding_r": 0,
+          "m_padding_t": 10,
+          "m_padding_b": 10,
+          "m_padding_l": 0,
+          "m_padding_r": 0
+        },
+        "custom_css": ""
+      }
+    }
+  },
+  "order": [
+    "main",
+    "contact-form"
+  ]
+}

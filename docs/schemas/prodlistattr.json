@@ -1,0 +1,47 @@
+{
+  "module": "prodlistattr",
+  "label": "商品列表描述",
+  "apis": [
+    {
+      "id": "get",
+      "label": "商品列表描述-获取配置",
+      "method": "GET",
+      "path": "/api/skill/addons-prodlistattr/get",
+      "params": {},
+      "note": "获取配置(status/position)。position仅vue模版有效。先get再set。",
+      "returns": "{ status, position }；返回字段: code, message",
+      "params_query": {}
+    },
+    {
+      "id": "set",
+      "label": "商品列表描述-保存配置",
+      "method": "POST",
+      "path": "/api/skill/addons-prodlistattr/set",
+      "params": {
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "插件「商品列表描述」开启状态，1开启，2关闭；1=开启 2=关闭"
+        },
+        "position": {
+          "type": "int",
+          "required": false,
+          "note": "显示位置，仅在 vue 模版中使用；新架构模版（mirox、birox）有着更强的子卡片配置，因此不使用该配置。位置的可选值可通过 [商品列表描述-位置列表](docs/prodlistattr/positions.md) 接口获取；显示位置(仅vue模版)；来自positions接口的code"
+        }
+      },
+      "note": "保存配置。按字段更新，未提交字段保持原值（实测确认；官方文档标全量更新但实测为按字段）。position仅vue模版有效(mirox/birox用子卡片)。",
+      "returns": "[object Object]；返回字段: code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "positions",
+      "label": "商品列表描述-位置列表",
+      "method": "GET",
+      "path": "/api/skill/addons-prodlistattr/positions",
+      "params": {},
+      "note": "显示位置可选列表(code 1~5)。set的position用code。",
+      "returns": "[{text, code}]（code 1~5，实测确认）",
+      "params_query": {}
+    }
+  ]
+}

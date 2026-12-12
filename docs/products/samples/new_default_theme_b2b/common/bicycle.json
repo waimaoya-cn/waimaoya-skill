@@ -1,0 +1,1595 @@
+{
+  "sections": {
+    "rich-text-BUgC8zY5vu": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_1": {
+          "name": {
+            "text": "标题",
+            "lang_params": {
+              "en": "Heading",
+              "tw": "標題"
+            }
+          },
+          "type": "heading",
+          "settings": {
+            "heading": {
+              "text": "Our ultimate electric bike",
+              "lang_params": {}
+            },
+            "heading_size": "h2"
+          }
+        },
+        "text_2": {
+          "name": {
+            "text": "文本",
+            "lang_params": {
+              "en": "Text",
+              "tw": "文本"
+            }
+          },
+          "type": "text",
+          "settings": {
+            "text": {
+              "text": "<p>The S6 and S6 Open have been meticulously crafted to achieve a perfect harmony between riders and the road, incorporating the innovative achievements of five generations and eleven years of electric bike development. Every detail has been re-conceived or completely </p>\n\n<p>redesigned, representing our final expression in all our creations.</p>\n\n<p>What the world is saying</p>\n\n<p>\"The effortless cool S6 still leads the trend of technologically advanced electric bikes\" - Stuff\n\"The McLaren of electric bikes.\" — Highsnobiety</p>\n",
+              "lang_params": {}
+            }
+          }
+        }
+      },
+      "block_order": [
+        "heading_1",
+        "text_2"
+      ],
+      "settings": {
+        "cardID": "rich-text-BUgC8zY5vu",
+        "visibility": true,
+        "container": "container-fluid",
+        "color_scheme": "dark",
+        "content_alignment": "center",
+        "image_1": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": {}
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "image_2": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": {}
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "image_3": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": {}
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "padding_top": 100,
+        "padding_bottom": 10,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ".f-section-my{\nmargin-top:0;\nmargin-bottom:0;\n}"
+      },
+      "name": {
+        "text": "富文本",
+        "lang_params": {
+          "en": "Rich text",
+          "tw": "富文本"
+        }
+      }
+    },
+    "custom-content-3ZvRSybTtA": {
+      "type": "custom-content",
+      "blocks": {
+        "image_NWeDzc": {
+          "name": {
+            "text": "图片",
+            "lang_params": {
+              "en": "Image",
+              "tw": "圖片"
+            }
+          },
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/bicycle/masonry_1_b74d009529.webp",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": 2848,
+              "height": 1602,
+              "ratio": "1.78",
+              "type": ""
+            },
+            "mb_background": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "width": "100%",
+            "alignment": "center",
+            "animations": "inherit",
+            "block_custom_class": null
+          }
+        },
+        "image_2ZHbHf": {
+          "name": {
+            "text": "图片",
+            "lang_params": {
+              "en": "Image",
+              "tw": "圖片"
+            }
+          },
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/bicycle/masonry_2_f2b6e1095f.webp",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": 1416,
+              "height": 1416,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "mb_background": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "width": "50%",
+            "alignment": "center",
+            "animations": "inherit",
+            "block_custom_class": null
+          }
+        },
+        "image_bqaL6x": {
+          "name": {
+            "text": "图片",
+            "lang_params": {
+              "en": "Image",
+              "tw": "圖片"
+            }
+          },
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/bicycle/masonry_3_0b0fab6777.webp",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": 1416,
+              "height": 1416,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "mb_background": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "width": "50%",
+            "alignment": "center",
+            "animations": "inherit",
+            "block_custom_class": null
+          }
+        }
+      },
+      "block_order": [
+        "image_NWeDzc",
+        "image_2ZHbHf",
+        "image_bqaL6x"
+      ],
+      "settings": {
+        "cardID": "custom-content-3ZvRSybTtA",
+        "visibility": true,
+        "heading": {
+          "text": "",
+          "lang_params": {}
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": {}
+        },
+        "description": {
+          "text": "",
+          "lang_params": {}
+        },
+        "header_alignment": "center",
+        "container": "w-full",
+        "color_scheme": "dark",
+        "content_color_scheme": null,
+        "background_image": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": {}
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "background_image_mobile": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": {}
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "enable_parallax": false,
+        "parallax_direction": "vertical",
+        "gap": 15,
+        "gap_mobile": 15,
+        "use_scroll_mobile": false,
+        "padding_top": 10,
+        "padding_bottom": 10,
+        "custom_class": null,
+        "custom_css": ".m\\:text-white .f-richtext__description{\ncolor:#FFFFFF;\n\n}"
+      },
+      "name": {
+        "text": "自定义版块",
+        "lang_params": {
+          "en": "Custom content",
+          "tw": "自定義板塊"
+        }
+      }
+    },
+    "custom-content-vCqKinC9zH": {
+      "type": "custom-content",
+      "blocks": {
+        "image_5JrYpu": {
+          "name": {
+            "text": "图片",
+            "lang_params": {
+              "en": "Image",
+              "tw": "圖片"
+            }
+          },
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/bicycle/viewer_d_s6_blue_1_side_000d520ba5.webp",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": 2368,
+              "height": 1332,
+              "ratio": "1.78",
+              "type": ""
+            },
+            "mb_background": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "width": "100%",
+            "alignment": "center",
+            "animations": "inherit",
+            "block_custom_class": null
+          }
+        },
+        "image_ZkMBCm": {
+          "name": {
+            "text": "图片",
+            "lang_params": {
+              "en": "Image",
+              "tw": "圖片"
+            }
+          },
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/bicycle/viewer_d_s6_blue_2_front_light_c7826e39c3.webp",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": 780,
+              "height": 780,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "mb_background": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "width": "33%",
+            "alignment": "center",
+            "animations": "inherit",
+            "block_custom_class": null
+          }
+        },
+        "image_SARiTP": {
+          "name": {
+            "text": "图片",
+            "lang_params": {
+              "en": "Image",
+              "tw": "圖片"
+            }
+          },
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/bicycle/viewer_d_s6_blue_3_handlebar_af310628c1.webp",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": 780,
+              "height": 780,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "mb_background": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "width": "33%",
+            "alignment": "center",
+            "animations": "inherit",
+            "block_custom_class": null
+          }
+        },
+        "image_Rgf1lr": {
+          "name": {
+            "text": "图片",
+            "lang_params": {
+              "en": "Image",
+              "tw": "圖片"
+            }
+          },
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/bicycle/viewer_d_s6_blue_4_back_light_a729b947bd.webp",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": 780,
+              "height": 780,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "mb_background": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "width": "33%",
+            "alignment": "center",
+            "animations": "inherit",
+            "block_custom_class": null
+          }
+        }
+      },
+      "block_order": [
+        "image_5JrYpu",
+        "image_ZkMBCm",
+        "image_SARiTP",
+        "image_Rgf1lr"
+      ],
+      "settings": {
+        "cardID": "custom-content-vCqKinC9zH",
+        "visibility": true,
+        "heading": {
+          "text": "Eyes lock. You roll.",
+          "lang_params": {}
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": {}
+        },
+        "description": {
+          "text": "More sleek. More minimal. More iconic than ever. With three new colourways designed to adapt to shifting city light, the S6 series stands out whenever you ride.",
+          "lang_params": {}
+        },
+        "header_alignment": "center",
+        "container": "container-fluid",
+        "color_scheme": "dark",
+        "content_color_scheme": null,
+        "background_image": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": {}
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "background_image_mobile": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": {}
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "enable_parallax": false,
+        "parallax_direction": "vertical",
+        "gap": 15,
+        "gap_mobile": 15,
+        "use_scroll_mobile": false,
+        "padding_top": 10,
+        "padding_bottom": 10,
+        "custom_class": null,
+        "custom_css": ".m\\:text-white .f-richtext__description{\ncolor:#FFFFFF;\n\n}"
+      },
+      "name": {
+        "text": "自定义版块",
+        "lang_params": {
+          "en": "Custom content",
+          "tw": "自定義板塊"
+        }
+      }
+    },
+    "rich-text-JJLPbjedgP": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_1": {
+          "name": {
+            "text": "标题",
+            "lang_params": {
+              "en": "Heading",
+              "tw": "標題"
+            }
+          },
+          "type": "heading",
+          "settings": {
+            "heading": {
+              "text": "Ridelike no other",
+              "lang_params": {}
+            },
+            "heading_size": "h2"
+          }
+        }
+      },
+      "block_order": [
+        "heading_1"
+      ],
+      "settings": {
+        "cardID": "rich-text-JJLPbjedgP",
+        "visibility": true,
+        "container": "container-fluid",
+        "color_scheme": "dark",
+        "content_alignment": "center",
+        "image_1": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": {}
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "image_2": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": {}
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "image_3": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": {}
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "padding_top": 50,
+        "padding_bottom": 10,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ".f-section-my{\nmargin-top:0;\nmargin-bottom:0;\n}"
+      },
+      "name": {
+        "text": "富文本",
+        "lang_params": {
+          "en": "Rich text",
+          "tw": "富文本"
+        }
+      }
+    },
+    "video-vyBzH82sSY": {
+      "type": "video",
+      "blocks": [],
+      "block_order": [],
+      "settings": {
+        "cardID": "video-vyBzH82sSY",
+        "visibility": true,
+        "container": "container-fluid",
+        "color_scheme": "dark",
+        "video_type": "__THEME_NATIVE_VIDEO_TYPE__",
+        "__THEME_NATIVE_VIDEO_FIELD__": {
+          "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/bicycle/4_Van_Moof_S6_60_16_X9_OLV_Website_Landing_V4_76bc5aec4d.mp4",
+          "alt": {
+            "text": "",
+            "lang_params": {}
+          }
+        },
+        "video_link": {
+          "id": "_9VUPq3SxOc",
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=_9VUPq3SxOc"
+        },
+        "ratio": "16:9",
+        "image": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": {}
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "video_title": {
+          "text": "",
+          "lang_params": {}
+        },
+        "text_size": "medium",
+        "text_color": "inherit",
+        "play_style": "solid",
+        "play_size": "medium",
+        "width": "650px",
+        "autoplay": true,
+        "loop": true,
+        "muted": true,
+        "show_controls": false,
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "视频",
+        "lang_params": {
+          "en": "Video",
+          "tw": "視頻"
+        }
+      }
+    },
+    "rich-text-RHMoX4A7Xl": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_1": {
+          "name": {
+            "text": "标题",
+            "lang_params": {
+              "en": "Heading",
+              "tw": "標題"
+            }
+          },
+          "type": "heading",
+          "settings": {
+            "heading": {
+              "text": "Powerful like no other\n",
+              "lang_params": {}
+            },
+            "heading_size": "h2"
+          }
+        },
+        "text_2": {
+          "name": {
+            "text": "文本",
+            "lang_params": {
+              "en": "Text",
+              "tw": "文本"
+            }
+          },
+          "type": "text",
+          "settings": {
+            "text": {
+              "text": "The feel of more power. None of the compromises. The S6 series hasn’t just been upgraded, it’s been unleashed.\n\n",
+              "lang_params": {}
+            }
+          }
+        }
+      },
+      "block_order": [
+        "heading_1",
+        "text_2"
+      ],
+      "settings": {
+        "cardID": "rich-text-RHMoX4A7Xl",
+        "visibility": true,
+        "container": "container-fluid",
+        "color_scheme": "dark",
+        "content_alignment": "center",
+        "image_1": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": {}
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "image_2": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": {}
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "image_3": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": {}
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "padding_top": 50,
+        "padding_bottom": 10,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ".f-section-my{\nmargin-top:0;\nmargin-bottom:0;\n}"
+      },
+      "name": {
+        "text": "富文本",
+        "lang_params": {
+          "en": "Rich text",
+          "tw": "富文本"
+        }
+      }
+    },
+    "video-Yvhh02MAPV": {
+      "type": "video",
+      "blocks": [],
+      "block_order": [],
+      "settings": {
+        "cardID": "video-Yvhh02MAPV",
+        "visibility": true,
+        "container": "container-fluid",
+        "color_scheme": "dark",
+        "video_type": "__THEME_NATIVE_VIDEO_TYPE__",
+        "__THEME_NATIVE_VIDEO_FIELD__": {
+          "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/bicycle/MAGIC_WEBSITE_BOOST_BUTTON_1920x1080_10_06_ba23620e4b.mp4",
+          "alt": {
+            "text": "",
+            "lang_params": {}
+          }
+        },
+        "video_link": {
+          "id": "_9VUPq3SxOc",
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=_9VUPq3SxOc"
+        },
+        "ratio": "16:9",
+        "image": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": {}
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "video_title": {
+          "text": "",
+          "lang_params": {}
+        },
+        "text_size": "medium",
+        "text_color": "inherit",
+        "play_style": "solid",
+        "play_size": "medium",
+        "width": "",
+        "autoplay": true,
+        "loop": true,
+        "muted": true,
+        "show_controls": false,
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "视频",
+        "lang_params": {
+          "en": "Video",
+          "tw": "視頻"
+        }
+      }
+    },
+    "multiple-image-with-text-list-WPoDiSH0Jg": {
+      "type": "multiple-image-with-text-list",
+      "blocks": {
+        "image_with_text_1": {
+          "name": {
+            "text": "图文",
+            "lang_params": {
+              "en": "Image with text",
+              "tw": "圖文"
+            }
+          },
+          "type": "image_with_text",
+          "settings": {
+            "color_scheme": null,
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/bicycle/dbl_feature_1a_7258df7634.webp",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": 1192,
+              "height": 892,
+              "ratio": "1.34",
+              "type": ""
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "image_icon": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            },
+            "title": {
+              "text": "The force behind the features\n\n",
+              "lang_params": {}
+            },
+            "sub_title": {
+              "text": "Control Core",
+              "lang_params": {}
+            },
+            "text": {
+              "text": "The brain at the core of every VanMoof ride. Control Core powers our most iconic features with next-gen precision. It’s the strongest system we’ve ever built, and it’s engineered for the long ride.",
+              "lang_params": {}
+            },
+            "text_size": "medium",
+            "text_alignment": "left",
+            "button_label": {
+              "text": "",
+              "lang_params": {}
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        },
+        "image_with_text_2": {
+          "name": {
+            "text": "图文",
+            "lang_params": {
+              "en": "Image with text",
+              "tw": "圖文"
+            }
+          },
+          "type": "image_with_text",
+          "settings": {
+            "color_scheme": null,
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/bicycle/dbl_feature_1b_93b53d5a46.webp",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": 1192,
+              "height": 892,
+              "ratio": "1.34",
+              "type": ""
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "image_icon": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            },
+            "title": {
+              "text": "Forget turbulence\n\n",
+              "lang_params": {}
+            },
+            "sub_title": {
+              "text": "Suspension Seatpost (Add-on)\n\n",
+              "lang_params": {}
+            },
+            "text": {
+              "text": "Real power isn’t just fast, it’s unfazed. The new Suspension Seatpost lets you glide through the city’s worst terrain without losing flow. Unshaken, unstirred.\n\n",
+              "lang_params": {}
+            },
+            "text_size": "medium",
+            "text_alignment": "left",
+            "button_label": {
+              "text": "",
+              "lang_params": {}
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        }
+      },
+      "block_order": [
+        "image_with_text_1",
+        "image_with_text_2"
+      ],
+      "settings": {
+        "cardID": "multiple-image-with-text-list-WPoDiSH0Jg",
+        "visibility": true,
+        "heading": {
+          "text": "",
+          "lang_params": {}
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": {}
+        },
+        "header_alignment": "center",
+        "container": "container-fluid",
+        "color_scheme": "dark",
+        "enable_sorting": false,
+        "card_layout": "content_below",
+        "item_per_row": 2,
+        "column_gap": 30,
+        "row_gap": 30,
+        "row_gap_mobile": 16,
+        "enable_slider": false,
+        "show_pagination": false,
+        "show_navigation": true,
+        "autorotate": false,
+        "autorotate_speed": 5,
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ".f-section-my{\nmargin-top:0;\nmargin-bottom:0;\n}"
+      },
+      "name": {
+        "text": "图文列表",
+        "lang_params": {
+          "en": "Image with text list",
+          "tw": "图文列表"
+        }
+      }
+    },
+    "rich-text-xCvZETcl9Q": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_1": {
+          "name": {
+            "text": "标题",
+            "lang_params": {
+              "en": "Heading",
+              "tw": "標題"
+            }
+          },
+          "type": "heading",
+          "settings": {
+            "heading": {
+              "text": "Smart like no other\n",
+              "lang_params": {}
+            },
+            "heading_size": "h2"
+          }
+        },
+        "text_2": {
+          "name": {
+            "text": "文本",
+            "lang_params": {
+              "en": "Text",
+              "tw": "文本"
+            }
+          },
+          "type": "text",
+          "settings": {
+            "text": {
+              "text": "Riding the S6 series is like having a co-pilot, minus the small talk.",
+              "lang_params": {}
+            }
+          }
+        }
+      },
+      "block_order": [
+        "heading_1",
+        "text_2"
+      ],
+      "settings": {
+        "cardID": "rich-text-xCvZETcl9Q",
+        "visibility": true,
+        "container": "container-fluid",
+        "color_scheme": "dark",
+        "content_alignment": "center",
+        "image_1": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": {}
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "image_2": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": {}
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "image_3": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": {}
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "padding_top": 50,
+        "padding_bottom": 100,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ".f-section-my{\nmargin-top:0;\nmargin-bottom:0;\n}"
+      },
+      "name": {
+        "text": "富文本",
+        "lang_params": {
+          "en": "Rich text",
+          "tw": "富文本"
+        }
+      }
+    },
+    "video-5IRonfGjSz": {
+      "type": "video",
+      "blocks": [],
+      "block_order": [],
+      "settings": {
+        "cardID": "video-5IRonfGjSz",
+        "visibility": true,
+        "container": "container-fluid",
+        "color_scheme": "dark",
+        "video_type": "__THEME_NATIVE_VIDEO_TYPE__",
+        "__THEME_NATIVE_VIDEO_FIELD__": {
+          "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/bicycle/MAGIC_WEBSITE_APP_1920x1080_10_06_83e3769088.mp4",
+          "alt": {
+            "text": "",
+            "lang_params": {}
+          }
+        },
+        "video_link": {
+          "id": "_9VUPq3SxOc",
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=_9VUPq3SxOc"
+        },
+        "ratio": "16:9",
+        "image": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": {}
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "video_title": {
+          "text": "",
+          "lang_params": {}
+        },
+        "text_size": "medium",
+        "text_color": "inherit",
+        "play_style": "solid",
+        "play_size": "medium",
+        "width": "",
+        "autoplay": true,
+        "loop": true,
+        "muted": true,
+        "show_controls": false,
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "视频",
+        "lang_params": {
+          "en": "Video",
+          "tw": "視頻"
+        }
+      }
+    },
+    "multiple-image-with-text-list-4qTr7f8nRo": {
+      "type": "multiple-image-with-text-list",
+      "blocks": {
+        "image_with_text_1": {
+          "name": {
+            "text": "图文",
+            "lang_params": {
+              "en": "Image with text",
+              "tw": "圖文"
+            }
+          },
+          "type": "image_with_text",
+          "settings": {
+            "color_scheme": null,
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/bicycle/feature_carousel_1_33aa7b04b8.webp",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": 1190,
+              "height": 892,
+              "ratio": "1.33",
+              "type": ""
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "image_icon": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            },
+            "title": {
+              "text": "Shifts like it knows the road",
+              "lang_params": {}
+            },
+            "sub_title": {
+              "text": "Autoshift Hub",
+              "lang_params": {}
+            },
+            "text": {
+              "text": "Say goodbye to the cumbersome shifting operation. The upgraded version reads your vehicle speed and adjusts automatically in real time, achieving smooth and intelligent power transmission experience.",
+              "lang_params": {}
+            },
+            "text_size": "medium",
+            "text_alignment": "left",
+            "button_label": {
+              "text": "",
+              "lang_params": {}
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        },
+        "image_with_text_xu4D6d": {
+          "name": {
+            "text": "图文",
+            "lang_params": {
+              "en": "Image with text",
+              "tw": "圖文"
+            }
+          },
+          "type": "image_with_text",
+          "settings": {
+            "color_scheme": null,
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/bicycle/feature_carousel_3_064ed0d3e6.webp",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": 1190,
+              "height": 892,
+              "ratio": "1.33",
+              "type": ""
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "image_icon": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            },
+            "title": {
+              "text": "Connection, no exception\n\n",
+              "lang_params": {}
+            },
+            "sub_title": {
+              "text": "Always On Tracking\n\n",
+              "lang_params": {}
+            },
+            "text": {
+              "text": "It knows where it is. Even when you don’t. With satellites and cell towers in sync, the S6 never drops off the grid.\n\n",
+              "lang_params": {}
+            },
+            "text_size": "medium",
+            "text_alignment": "left",
+            "button_label": {
+              "text": "",
+              "lang_params": {}
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        },
+        "image_with_text_PPGuiV": {
+          "name": {
+            "text": "图文",
+            "lang_params": {
+              "en": "Image with text",
+              "tw": "圖文"
+            }
+          },
+          "type": "image_with_text",
+          "settings": {
+            "color_scheme": null,
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/bicycle/feature_carousel_4_120bad828e.webp",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": 1190,
+              "height": 892,
+              "ratio": "1.33",
+              "type": ""
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "image_icon": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            },
+            "title": {
+              "text": "Data in daylight\n\n",
+              "lang_params": {}
+            },
+            "sub_title": {
+              "text": "Halo Light Display\n\n",
+              "lang_params": {}
+            },
+            "text": {
+              "text": "Brighter, sharper, simpler. The next-gen Halo Light Display glows stronger to deliver at-a-glance clarity in any light. It’s not just easier to see, it’s easier to understand. No squinting, no second-guessing.\n\n\n\n",
+              "lang_params": {}
+            },
+            "text_size": "medium",
+            "text_alignment": "left",
+            "button_label": {
+              "text": "",
+              "lang_params": {}
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        }
+      },
+      "block_order": [
+        "image_with_text_1",
+        "image_with_text_xu4D6d",
+        "image_with_text_PPGuiV"
+      ],
+      "settings": {
+        "cardID": "multiple-image-with-text-list-4qTr7f8nRo",
+        "visibility": true,
+        "heading": {
+          "text": "",
+          "lang_params": {}
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": {}
+        },
+        "header_alignment": "center",
+        "container": "container-fluid",
+        "color_scheme": "dark",
+        "enable_sorting": false,
+        "card_layout": "content_below",
+        "item_per_row": 2,
+        "column_gap": 30,
+        "row_gap": 30,
+        "row_gap_mobile": 16,
+        "enable_slider": true,
+        "show_pagination": false,
+        "show_navigation": true,
+        "autorotate": false,
+        "autorotate_speed": 5,
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ".f-section-my{\nmargin-top:0;\nmargin-bottom:0;\n}"
+      },
+      "name": {
+        "text": "图文列表",
+        "lang_params": {
+          "en": "Image with text list",
+          "tw": "图文列表"
+        }
+      }
+    },
+    "rich-text-pKlMwIbhXh": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_1": {
+          "name": {
+            "text": "标题",
+            "lang_params": {
+              "en": "Heading",
+              "tw": "標題"
+            }
+          },
+          "type": "heading",
+          "settings": {
+            "heading": {
+              "text": "The sounds of VanMoof, reimagined",
+              "lang_params": {}
+            },
+            "heading_size": "h2"
+          }
+        },
+        "text_2": {
+          "name": {
+            "text": "文本",
+            "lang_params": {
+              "en": "Text",
+              "tw": "文本"
+            }
+          },
+          "type": "text",
+          "settings": {
+            "text": {
+              "text": "Same spirit, fresh new frequencies. Every tone’s been carefully synthesised to feel right at home in the city . Subtle, smart, and unmistakably VanMoof. It’s less noise, more presence. A sonic signature that literally moves with you.\n\n",
+              "lang_params": {}
+            }
+          }
+        }
+      },
+      "block_order": [
+        "heading_1",
+        "text_2"
+      ],
+      "settings": {
+        "cardID": "rich-text-pKlMwIbhXh",
+        "visibility": true,
+        "container": "container-fluid",
+        "color_scheme": "dark",
+        "content_alignment": "center",
+        "image_1": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": {}
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "image_2": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": {}
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "image_3": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": {}
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "padding_top": 50,
+        "padding_bottom": 10,
+        "animations": "inherit",
+        "custom_class": "",
+        "custom_css": ".f-section-my{\nmargin-top:0;\nmargin-bottom:0;\n}"
+      },
+      "name": {
+        "text": "富文本",
+        "lang_params": {
+          "en": "Rich text",
+          "tw": "富文本"
+        }
+      }
+    },
+    "video-dU8U8vSAiH": {
+      "type": "video",
+      "blocks": [],
+      "block_order": [],
+      "settings": {
+        "cardID": "video-dU8U8vSAiH",
+        "visibility": true,
+        "container": "container-fluid",
+        "color_scheme": "dark",
+        "video_type": "external",
+        "__THEME_NATIVE_VIDEO_FIELD__": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": {}
+          }
+        },
+        "video_link": {
+          "id": "pz2NGEux-00",
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=pz2NGEux-00&source_ve_path=MTc4NDI0"
+        },
+        "ratio": "16:9",
+        "image": {
+          "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/bicycle/yt_splash_with_muse_6fde0a5270.webp",
+          "alt": {
+            "text": "",
+            "lang_params": {}
+          },
+          "width": 2396,
+          "height": 1344,
+          "ratio": "1.78",
+          "type": ""
+        },
+        "video_title": {
+          "text": "",
+          "lang_params": {}
+        },
+        "text_size": "medium",
+        "text_color": "inherit",
+        "play_style": "solid",
+        "play_size": "medium",
+        "width": "",
+        "autoplay": false,
+        "loop": true,
+        "muted": true,
+        "show_controls": false,
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "视频",
+        "lang_params": {
+          "en": "Video",
+          "tw": "視頻"
+        }
+      }
+    }
+  },
+  "order": [
+    "rich-text-BUgC8zY5vu",
+    "custom-content-3ZvRSybTtA",
+    "custom-content-vCqKinC9zH",
+    "rich-text-JJLPbjedgP",
+    "video-vyBzH82sSY",
+    "rich-text-RHMoX4A7Xl",
+    "video-Yvhh02MAPV",
+    "multiple-image-with-text-list-WPoDiSH0Jg",
+    "rich-text-xCvZETcl9Q",
+    "video-5IRonfGjSz",
+    "multiple-image-with-text-list-4qTr7f8nRo",
+    "rich-text-pKlMwIbhXh",
+    "video-dU8U8vSAiH"
+  ]
+}

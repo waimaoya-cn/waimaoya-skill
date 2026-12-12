@@ -1,0 +1,32 @@
+{
+  "module": "variantmutilimage",
+  "label": "商品规格多图",
+  "apis": [
+    {
+      "id": "get",
+      "label": "商品规格多图-获取配置",
+      "method": "GET",
+      "path": "/api/skill/addons-variantmutilimage/get",
+      "params": {},
+      "note": "获取开关状态。B2C专属插件。先get再set。",
+      "returns": "{ status }；返回字段: code, message",
+      "params_query": {}
+    },
+    {
+      "id": "set",
+      "label": "商品规格多图-保存配置",
+      "method": "POST",
+      "path": "/api/skill/addons-variantmutilimage/set",
+      "params": {
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "插件：商品规格多图，开启状态，`1` 开启，`2` 关闭；1=开启 2=关闭"
+        }
+      },
+      "note": "保存开关。按字段更新，status未提交保持原值（实测确认，区别于prodtwoimage的缺省即重置）。",
+      "returns": "[object Object]；返回字段: code, message, data",
+      "params_query": {}
+    }
+  ]
+}

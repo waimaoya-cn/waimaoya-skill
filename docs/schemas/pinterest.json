@@ -1,0 +1,294 @@
+{
+  "module": "pinterest",
+  "label": "pinterest插件",
+  "apis": [
+    {
+      "id": "ads-get",
+      "label": "pinterest-获取配置",
+      "method": "GET",
+      "path": "/api/skill/addons-pinterest/ads-get",
+      "params": {},
+      "note": "获取pinterest广告配置（开启状态/Tag ID）。仅B2C。",
+      "returns": "{ status, tag_id }；返回字段: code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "ads-set",
+      "label": "pinterest-保存配置",
+      "method": "POST",
+      "path": "/api/skill/addons-pinterest/ads-set",
+      "params": {
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "pinterest 开启状态：1开启，2关闭；1开启 2关闭（缺省提交时置2）"
+        },
+        "tag_id": {
+          "type": "string",
+          "required": true,
+          "note": "Pinterest Tag ID"
+        }
+      },
+      "note": "保存pinterest广告配置。开启后自动对PageVisit/AddToCart/Checkout打点。仅B2C。",
+      "returns": "[object Object]；返回字段: code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "catalog-feed-list",
+      "label": "pinterest-目录feed-列表",
+      "method": "GET",
+      "path": "/api/skill/addons-pinterest/get-feed-list",
+      "params": {},
+      "note": "分页获取目录feed（feed_type=3）列表。feed_url相对路径需拼接public_url。",
+      "returns": "{ list: [{id,title,feed_type,feed_lang_code,feed_currency_code,product_type,collection_ids(JSON串),feed_url,auto_update,google_product_category_type,default_google_product_category,image_type,feed_title_add_date}], total, pageSize, totalPage }；返回字段: code, data, message",
+      "params_query": {
+        "pageNum": {
+          "type": "int",
+          "required": false,
+          "note": "页码，从 1 开始，缺省为 1；页码，默认1"
+        },
+        "pageSize": {
+          "type": "int",
+          "required": false,
+          "note": "每页数量，缺省为 20；每页数量，默认20"
+        }
+      }
+    },
+    {
+      "id": "catalog-feed-info",
+      "label": "pinterest-目录feed-详细",
+      "method": "GET",
+      "path": "/api/skill/addons-pinterest/get-feed-info",
+      "params": {},
+      "note": "获取单个目录feed详情。可作为save请求体参考。id空报102301001。",
+      "returns": "{id,title,feed_type,feed_title,feed_lang_code,feed_currency_code,product_type,collection_ids(JSON串),feed_url,auto_update,google_product_category_type,default_google_product_category,image_type,feed_title_add_date}；返回字段: code, data, message",
+      "params_query": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "feed ID"
+        }
+      }
+    },
+    {
+      "id": "catalog-feed-save",
+      "label": "pinterest-目录feed-保存",
+      "method": "POST",
+      "path": "/api/skill/addons-pinterest/save-feed",
+      "params": {
+        "id": {
+          "type": "int",
+          "required": false,
+          "note": "feed ID，**更新时必传**，新增时无需传递；更新时必传；新增省略"
+        },
+        "title": {
+          "type": "string",
+          "required": false,
+          "note": "标题"
+        },
+        "feed_title": {
+          "type": "string",
+          "required": true,
+          "note": "pinterest feed xml title；feed xml标题"
+        },
+        "feed_lang_code": {
+          "type": "string",
+          "required": true,
+          "note": "语言简码"
+        },
+        "feed_currency_code": {
+          "type": "string",
+          "required": true,
+          "note": "货币简码"
+        },
+        "default_brand_name": {
+          "type": "string",
+          "required": false,
+          "note": "默认品牌"
+        },
+        "product_type": {
+          "type": "int",
+          "required": true,
+          "note": "商品类型：1全部商品，2指定专辑；1全部商品 2指定专辑"
+        },
+        "collection_ids": {
+          "type": "json",
+          "required": false,
+          "note": "商品专辑 id 数组（product_type=2 时必填，product_type=1 时传空数组或空字符串）；接口返回时为 JSON 字符串格式；product_type=2时传专辑id数组；返回为JSON字符串"
+        },
+        "auto_update": {
+          "type": "int",
+          "required": false,
+          "note": "保持更新：1开启，2关闭，默认 1。开启后，任务脚本每天将会自动更新一次 feed 文件；1每天自动更新 2关闭，默认1"
+        },
+        "feed_title_add_date": {
+          "type": "int",
+          "required": false,
+          "note": "feed_title 是否加入当前日期：1加入，2不加入；标题加日期：1是 2否"
+        },
+        "google_product_category_type": {
+          "type": "int",
+          "required": false,
+          "note": "Google 产品分类数据类型：1强制使用商品编辑的 product_category，2强制使用当前设置的默认 google product category，3如果商品有值则使用商品数据，否则使用默认的 google product category；1强制商品值 2强制默认 3有值用商品否则默认"
+        },
+        "default_google_product_category": {
+          "type": "json",
+          "required": false,
+          "note": "默认 Google 产品分类 ID，通过 [商品-google categorys](docs/products/api/product-google_categorys.md) 获取；不设置时传空字符串；默认google分类ID；不设置传空串（见product google categorys）"
+        },
+        "image_type": {
+          "type": "int",
+          "required": false,
+          "note": "图片类型：1使用商品默认图，2使用拼图（如果拼图不存在，则使用商品默认图）；1商品默认图 2拼图（无则默认图）"
+        }
+      },
+      "note": "新增（不带id）/更新（带id）目录feed。⚠️ 更新必须全量提交（缺feed_title等报102301002，实测）。feed_type固定3、feed_url系统生成。保存后需生成xml。",
+      "returns": "保存后的feed完整数据（含id）；返回字段: code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "catalog-feed-delete",
+      "label": "pinterest-目录feed-删除",
+      "method": "POST",
+      "path": "/api/skill/addons-pinterest/delete-feed",
+      "params": {
+        "ids": {
+          "type": "Array[int]",
+          "required": true,
+          "note": "feed ID 数组，如 `[129]`、`[129, 223]；feed ID数组"
+        }
+      },
+      "note": "批量删除目录feed。ids非法报102301003；不存在id报102301004。",
+      "returns": "[object Object]；返回字段: code, data, message",
+      "danger": true,
+      "warning": "删除不可恢复",
+      "params_query": {}
+    },
+    {
+      "id": "rss-feed-list",
+      "label": "pinterest-Rss feed-列表",
+      "method": "GET",
+      "path": "/api/skill/addons-pinterest/get-rss-feed-list",
+      "params": {},
+      "note": "分页获取Rss feed（feed_type=6）列表。ttl/image_type/feed_title_add_date在sub_attr（JSON串）内。",
+      "returns": "{ list: [{id,title,feed_type,feed_lang_code,product_type,collection_ids(JSON串),feed_url,auto_update,sub_attr,feed_zip_url}], total, pageSize, totalPage }；返回字段: code, data, message",
+      "params_query": {
+        "pageNum": {
+          "type": "int",
+          "required": false,
+          "note": "页码，从 1 开始，缺省为 1；页码，默认1"
+        },
+        "pageSize": {
+          "type": "int",
+          "required": false,
+          "note": "每页数量，缺省为 20；每页数量，默认20"
+        }
+      }
+    },
+    {
+      "id": "rss-feed-info",
+      "label": "pinterest-Rss feed-详细",
+      "method": "GET",
+      "path": "/api/skill/addons-pinterest/get-rss-feed-info",
+      "params": {},
+      "note": "获取单个Rss feed详情（ttl/image_type/feed_title_add_date直接返回）。",
+      "returns": "{id,title,feed_type,feed_title,feed_description,feed_lang_code,product_type,collection_ids(JSON串),feed_url,auto_update,ttl,image_type,feed_title_add_date}；返回字段: code, data, message",
+      "params_query": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "feed ID"
+        }
+      }
+    },
+    {
+      "id": "rss-feed-save",
+      "label": "pinterest-Rss feed-保存",
+      "method": "POST",
+      "path": "/api/skill/addons-pinterest/save-rss-feed",
+      "params": {
+        "id": {
+          "type": "int",
+          "required": false,
+          "note": "feed ID，**更新时必传**，新增时无需传递；更新时必传；新增省略"
+        },
+        "title": {
+          "type": "string",
+          "required": false,
+          "note": "标题"
+        },
+        "feed_title": {
+          "type": "string",
+          "required": true,
+          "note": "pinterest feed xml title；feed xml标题"
+        },
+        "feed_description": {
+          "type": "string",
+          "required": true,
+          "note": "pinterest feed xml description；feed xml描述"
+        },
+        "feed_lang_code": {
+          "type": "string",
+          "required": true,
+          "note": "语言简码"
+        },
+        "default_brand_name": {
+          "type": "string",
+          "required": false,
+          "note": "默认品牌"
+        },
+        "product_type": {
+          "type": "int",
+          "required": true,
+          "note": "商品类型：1全部商品，2指定专辑；1全部商品 2指定专辑"
+        },
+        "collection_ids": {
+          "type": "json",
+          "required": false,
+          "note": "商品专辑 id 数组（product_type=2 时必填，product_type=1 时传空数组或空字符串）；接口返回时为 JSON 字符串格式；product_type=2时传专辑id数组；返回为JSON字符串"
+        },
+        "auto_update": {
+          "type": "int",
+          "required": false,
+          "note": "保持更新：1开启，2关闭，默认 1。开启后，任务脚本每天将会自动更新一次 feed 文件；1每天自动更新 2关闭，默认1"
+        },
+        "ttl": {
+          "type": "int",
+          "required": false,
+          "note": "过期时间，单位：分钟（TTL = time to live），默认 1800。元素指定在 feed 源更新此 feed 之前，feed 可被缓存的分钟数，就是告诉 pinterest 这段时间不要来抓取。建议您根据商品的更新频率，尽量将时间设置的大一点，否则将导致 pinterest 爬虫频繁访问，给服务器带来压力。建议最小值：1440（分钟，即 24 小时），您可以根据商品的更新频率将这个值设置的更大一点，进而降低服务器压力；缓存过期分钟，默认1800；建议≥1440（24小时）降低爬虫压力"
+        },
+        "image_type": {
+          "type": "int",
+          "required": false,
+          "note": "图片类型：1使用商品默认图，2使用拼图（如果拼图不存在，则使用商品默认图）；1商品默认图 2拼图（无则默认图）"
+        },
+        "feed_title_add_date": {
+          "type": "int",
+          "required": false,
+          "note": "feed_title 是否加入当前日期：1加入，2不加入；标题加日期：1是 2否"
+        }
+      },
+      "note": "新增（不带id）/更新（带id）Rss feed。⚠️ 更新必须全量提交（缺必填报102301002）；feed_currency_code提交被忽略强制USD（实测）。feed_type固定6。保存后需生成xml。",
+      "returns": "保存后的feed完整数据（含id）；返回字段: code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "rss-feed-delete",
+      "label": "pinterest-Rssfeed-删除",
+      "method": "POST",
+      "path": "/api/skill/addons-pinterest/delete-rss-feed",
+      "params": {
+        "ids": {
+          "type": "Array[int]",
+          "required": true,
+          "note": "feed ID 数组，如 `[120]`、`[120, 219]；feed ID数组"
+        }
+      },
+      "note": "批量删除Rss feed。ids非法报102301003；不存在id报102301004。",
+      "returns": "[object Object]；返回字段: code, data, message",
+      "danger": true,
+      "warning": "删除不可恢复",
+      "params_query": {}
+    }
+  ]
+}

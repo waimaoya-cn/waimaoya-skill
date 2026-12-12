@@ -1,0 +1,659 @@
+{
+  "name": {
+    "text": "google地图",
+    "lang_params": {
+      "en": "Google Maps",
+      "tw": "google地图"
+    }
+  },
+  "disabled_on": {
+    "groups": [
+      "header",
+      "footer"
+    ]
+  },
+  "settings": [
+    {
+      "type": "header",
+      "content": {
+        "text": "通用设置",
+        "lang_params": {
+          "en": "General",
+          "tw": "一般設定"
+        }
+      }
+    },
+    {
+      "type": "select",
+      "id": "container",
+      "label": {
+        "text": "容器类型",
+        "lang_params": {
+          "en": "Container type",
+          "tw": "容器類型"
+        }
+      },
+      "default": "w-full",
+      "options": [
+        {
+          "value": "container-fluid",
+          "label": {
+            "text": "默认",
+            "lang_params": {
+              "en": "Default",
+              "tw": "預設"
+            }
+          }
+        },
+        {
+          "value": "w-full",
+          "label": {
+            "text": "全宽",
+            "lang_params": {
+              "en": "Full width",
+              "tw": "全寬度"
+            }
+          }
+        },
+        {
+          "value": "container",
+          "label": {
+            "text": "使用容器盒",
+            "lang_params": {
+              "en": "Use container box",
+              "tw": "使用容器盒"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": {
+        "text": "配色方案",
+        "lang_params": {
+          "en": "Color scheme",
+          "tw": "配色方案"
+        }
+      }
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "地图设置",
+        "lang_params": {
+          "en": "Maps settings",
+          "tw": "地圖設定"
+        }
+      }
+    },
+    {
+      "type": "select",
+      "id": "map_height",
+      "label": {
+        "text": "高度",
+        "lang_params": {
+          "en": "Height",
+          "tw": "高度"
+        }
+      },
+      "default": "medium",
+      "options": [
+        {
+          "value": "small",
+          "label": {
+            "text": "小",
+            "lang_params": {
+              "en": "Small",
+              "tw": "小"
+            }
+          }
+        },
+        {
+          "value": "medium",
+          "label": {
+            "text": "中",
+            "lang_params": {
+              "en": "Medium",
+              "tw": "中"
+            }
+          }
+        },
+        {
+          "value": "large",
+          "label": {
+            "text": "大",
+            "lang_params": {
+              "en": "Large",
+              "tw": "大"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "text": "Google地图必须拥有API密钥。点击下方主题设置来配置API密钥。",
+        "lang_params": {
+          "en": "Google maps must have API Key. Click Theme Settings bellow to setup API Key.",
+          "tw": "Google地圖必須擁有API密鑰。點擊下方主題設定來配置API密鑰。"
+        }
+      }
+    },
+    {
+      "type": "text",
+      "id": "textx",
+      "label": {
+        "text": "X坐标",
+        "lang_params": {
+          "en": "Coordinate X",
+          "tw": "X坐標"
+        }
+      },
+      "default": "40.6700",
+      "info": {
+        "text": "整数",
+        "lang_params": {
+          "en": "Integer",
+          "tw": "整數"
+        }
+      }
+    },
+    {
+      "type": "text",
+      "id": "texty",
+      "label": {
+        "text": "Y坐标",
+        "lang_params": {
+          "en": "Coordinate Y",
+          "tw": "Y坐標"
+        }
+      },
+      "default": "-73.9400",
+      "info": {
+        "text": "整数",
+        "lang_params": {
+          "en": "Integer",
+          "tw": "整數"
+        }
+      }
+    },
+    {
+      "type": "text",
+      "id": "zoom",
+      "label": {
+        "text": "缩放级别",
+        "lang_params": {
+          "en": "Zoom",
+          "tw": "縮放級別"
+        }
+      },
+      "default": "11"
+    },
+    {
+      "type": "textarea",
+      "id": "text2",
+      "label": {
+        "text": "地图文本",
+        "lang_params": {
+          "en": "Map Text",
+          "tw": "地圖文字"
+        }
+      },
+      "default": "New York"
+    },
+    {
+      "type": "select",
+      "id": "content_position",
+      "label": {
+        "text": "内容位置",
+        "lang_params": {
+          "en": "Content position",
+          "tw": "內容位置"
+        }
+      },
+      "default": "middle-left",
+      "options": [
+        {
+          "label": {
+            "text": "左上",
+            "lang_params": {
+              "en": "Top left",
+              "tw": "左上"
+            }
+          },
+          "value": "top-left"
+        },
+        {
+          "label": {
+            "text": "中上",
+            "lang_params": {
+              "en": "Top center",
+              "tw": "中上"
+            }
+          },
+          "value": "top-center"
+        },
+        {
+          "label": {
+            "text": "右上",
+            "lang_params": {
+              "en": "Top right",
+              "tw": "右上"
+            }
+          },
+          "value": "top-right"
+        },
+        {
+          "label": {
+            "text": "左中",
+            "lang_params": {
+              "en": "Middle left",
+              "tw": "左中"
+            }
+          },
+          "value": "middle-left"
+        },
+        {
+          "label": {
+            "text": "正中",
+            "lang_params": {
+              "en": "Middle center",
+              "tw": "正中"
+            }
+          },
+          "value": "middle-center"
+        },
+        {
+          "label": {
+            "text": "右中",
+            "lang_params": {
+              "en": "Middle right",
+              "tw": "右中"
+            }
+          },
+          "value": "middle-right"
+        },
+        {
+          "label": {
+            "text": "左下",
+            "lang_params": {
+              "en": "Bottom left",
+              "tw": "左下"
+            }
+          },
+          "value": "bottom-left"
+        },
+        {
+          "label": {
+            "text": "中下",
+            "lang_params": {
+              "en": "Bottom center",
+              "tw": "中下"
+            }
+          },
+          "value": "bottom-center"
+        },
+        {
+          "label": {
+            "text": "右下",
+            "lang_params": {
+              "en": "Bottom right",
+              "tw": "右下"
+            }
+          },
+          "value": "bottom-right"
+        }
+      ]
+    },
+    {
+      "type": "select",
+      "id": "text_alignment",
+      "label": {
+        "text": "内容对齐",
+        "lang_params": {
+          "en": "Content alignment",
+          "tw": "內容對齊"
+        }
+      },
+      "default": "left",
+      "options": [
+        {
+          "value": "left",
+          "label": {
+            "text": "左对齐",
+            "lang_params": {
+              "en": "Left",
+              "tw": "左對齊"
+            }
+          }
+        },
+        {
+          "value": "center",
+          "label": {
+            "text": "居中",
+            "lang_params": {
+              "en": "Center",
+              "tw": "居中"
+            }
+          }
+        },
+        {
+          "value": "right",
+          "label": {
+            "text": "右对齐",
+            "lang_params": {
+              "en": "Right",
+              "tw": "右對齊"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "checkbox",
+      "id": "use_content_in_container",
+      "label": {
+        "text": "在容器盒中使用内容",
+        "lang_params": {
+          "en": "Use content in container box",
+          "tw": "在容器盒中使用內容"
+        }
+      },
+      "default": false
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "动画效果",
+        "lang_params": {
+          "en": "Animations",
+          "tw": "動畫效果"
+        }
+      }
+    },
+    {
+      "type": "select",
+      "id": "animations",
+      "label": {
+        "text": "视图中可见动画",
+        "lang_params": {
+          "en": "Visible in the view animation",
+          "tw": "視圖中的可見動畫"
+        }
+      },
+      "default": "inherit",
+      "options": [
+        {
+          "value": "inherit",
+          "label": {
+            "text": "继承全局设置",
+            "lang_params": {
+              "en": "Inherit global setting",
+              "tw": "繼承全局設定"
+            }
+          }
+        },
+        {
+          "value": "fade-in",
+          "label": {
+            "text": "淡入",
+            "lang_params": {
+              "en": "Fade in",
+              "tw": "淡入"
+            }
+          }
+        },
+        {
+          "value": "fade-in-up",
+          "label": {
+            "text": "向上淡入",
+            "lang_params": {
+              "en": "Fade in up",
+              "tw": "向上淡入"
+            }
+          }
+        },
+        {
+          "value": "fade-in-left",
+          "label": {
+            "text": "向左淡入",
+            "lang_params": {
+              "en": "Fade in left",
+              "tw": "向左淡入"
+            }
+          }
+        },
+        {
+          "value": "fade-in-right",
+          "label": {
+            "text": "向右淡入",
+            "lang_params": {
+              "en": "Fade in right",
+              "tw": "向右淡入"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "自定义属性",
+        "lang_params": {
+          "en": "Custom Attributes",
+          "tw": "自訂屬性"
+        }
+      }
+    },
+    {
+      "type": "text",
+      "id": "custom_class",
+      "label": {
+        "text": "自定义classes",
+        "lang_params": {
+          "en": "Custom classes",
+          "tw": "自訂classes"
+        }
+      }
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "自定义css代码",
+        "lang_params": {
+          "en": "Custom css code",
+          "tw": "自訂css程式碼"
+        }
+      }
+    },
+    {
+      "type": "text",
+      "id": "custom_css",
+      "input_type": "textarea",
+      "rows": 4,
+      "label": {
+        "text": "CSS仅限此卡片使用",
+        "lang_params": {
+          "en": "CSS is only used for this card",
+          "tw": "css僅此卡片使用"
+        }
+      },
+      "default": "",
+      "info": {
+        "text": "您可以在这里填写自定义css，譬如： h2 { font-size:20px }。若要将自定义样式添加到您的整个在线商店，请到全局配置里面添加css",
+        "lang_params": {
+          "en": "You can fill in custom CSS here, for example: h2 { font-size:20px }. To add custom styles to your entire online store, please add CSS in the global configuration",
+          "tw": "您可以在這裡填寫自訂css，譬如： h2 { font-size:20px }。若要將自訂樣式新增至您的整個線上商店，請到全域配置裡面新增css"
+        }
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "type": "heading",
+      "name": "Heading",
+      "settings": [
+        {
+          "type": "language_input",
+          "id": "heading",
+          "label": {
+            "text": "标题",
+            "lang_params": {
+              "en": "Heading",
+              "tw": "標題"
+            }
+          },
+          "default": "Our store"
+        }
+      ]
+    },
+    {
+      "type": "subheading",
+      "name": "Sub heading",
+      "settings": [
+        {
+          "type": "language_input",
+          "id": "subheading",
+          "label": {
+            "text": "副标题",
+            "lang_params": {
+              "en": "Subheading",
+              "tw": "副標題"
+            }
+          },
+          "default": "Subheading"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "name": "Text",
+      "settings": [
+        {
+          "type": "language_input",
+          "id": "text",
+          "input_type": "textarea",
+          "rows": 4,
+          "label": {
+            "text": "文本",
+            "lang_params": {
+              "en": "Text",
+              "tw": "文本"
+            }
+          },
+          "default": "<p>620 King Street West<br>Toronto, ON M5V 1M7, Canada</p><p>Mon - Fri, 8:30am - 10:30pm<br>Saturday, 8:30am - 10:30pm<br>Sunday, 8:30am - 10:30pm</p>"
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "name": "Button",
+      "settings": [
+        {
+          "type": "language_input",
+          "id": "button_label",
+          "label": {
+            "text": "按钮文字",
+            "lang_params": {
+              "en": "Button label",
+              "tw": "按鈕文字"
+            }
+          },
+          "default": "Get directions"
+        },
+        {
+          "type": "url",
+          "id": "button_link",
+          "label": {
+            "text": "按钮链接",
+            "lang_params": {
+              "en": "Button link",
+              "tw": "按鈕連結"
+            }
+          }
+        },
+        {
+          "type": "select",
+          "id": "button_style",
+          "label": {
+            "text": "按钮样式",
+            "lang_params": {
+              "en": "Button style",
+              "tw": "按鈕樣式"
+            }
+          },
+          "options": [
+            {
+              "value": "f-button--primary",
+              "label": {
+                "text": "主要按钮",
+                "lang_params": {
+                  "en": "Primary button",
+                  "tw": "主要按鈕"
+                }
+              }
+            },
+            {
+              "value": "f-button--secondary",
+              "label": {
+                "text": "次要按钮",
+                "lang_params": {
+                  "en": "Secondary button",
+                  "tw": "次要按鈕"
+                }
+              }
+            },
+            {
+              "value": "f-button--white",
+              "label": {
+                "text": "白色按钮",
+                "lang_params": {
+                  "en": "White button",
+                  "tw": "白色按鈕"
+                }
+              }
+            },
+            {
+              "value": "f-button--link",
+              "label": {
+                "text": "下划线按钮",
+                "lang_params": {
+                  "en": "Underline button",
+                  "tw": "底線按鈕"
+                }
+              }
+            }
+          ],
+          "default": "f-button--primary"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": {
+        "text": "google地图",
+        "lang_params": {
+          "en": "Google map",
+          "tw": "google地图"
+        }
+      },
+      "card_type": "static",
+      "category": "",
+      "blocks": [
+        {
+          "type": "heading"
+        },
+        {
+          "type": "text"
+        },
+        {
+          "type": "button"
+        }
+      ]
+    }
+  ]
+}

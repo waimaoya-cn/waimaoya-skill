@@ -1,0 +1,361 @@
+{
+  "module": "seckill",
+  "label": "限时促销",
+  "apis": [
+    {
+      "id": "end-task",
+      "label": "限时促销-停止活动",
+      "method": "POST",
+      "path": "/api/skill/addons-seckill/end-seckill",
+      "note": "手动结束限时促销活动。结束后商品价格将恢复为原来的售价。",
+      "returns": "code, data, message",
+      "params": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "限时促销活动 ID"
+        }
+      }
+    },
+    {
+      "id": "get-product-list",
+      "label": "限时促销-得到商品列表",
+      "method": "POST",
+      "path": "/api/skill/addons-seckill/get-product-list",
+      "note": "根据商品 ID 数组获取商品信息列表（含变体数据），用于前台渲染商品列表表格。",
+      "returns": "code, data, message",
+      "params": {
+        "product_ids": {
+          "type": "Array",
+          "required": true,
+          "note": "商品 ID 数组"
+        }
+      }
+    },
+    {
+      "id": "get-selected-collection-ids",
+      "label": "限时促销-已勾选商品专辑",
+      "method": "POST",
+      "path": "/api/skill/addons-seckill/get-selected-collection-ids",
+      "note": "适用范围选择**商品专辑**时，点击按钮弹窗显示专辑列表，通过该 api 查询哪些专辑被其他的促销活动占用了，进行返回。",
+      "returns": "code, data, message",
+      "params": {
+        "begin_at": {
+          "type": "string",
+          "required": true,
+          "note": "活动开始时间，格式 `YYYY-MM-DD HH:mm:ss`"
+        },
+        "end_at": {
+          "type": "string",
+          "required": true,
+          "note": "活动结束时间，长期有效时传空字符串"
+        },
+        "is_long_time": {
+          "type": "int",
+          "required": true,
+          "note": "是否长期有效：1长期有效，2非长期有效"
+        },
+        "collection_ids": {
+          "type": "Array",
+          "required": true,
+          "note": "商品专辑 ID 数组（弹窗列表中的专辑 id）"
+        },
+        "id": {
+          "type": "int",
+          "required": false,
+          "note": "当前活动 ID（编辑已有活动时传，排除自身）"
+        }
+      }
+    },
+    {
+      "id": "get-selected-collection-product-ids",
+      "label": "限时促销-得到专辑下的商品列表",
+      "method": "POST",
+      "path": "/api/skill/addons-seckill/get-selected-collection-product-ids",
+      "note": "商品专辑场景下，选择专辑后，前端将选择的专辑 id 汇总比较提交到该 api，该 api 返回商品 ids 数组。前端拿到商品 ids 数组后，调用 [限时促销-得到商品列表](docs/seckill/get-product-list.md) 获取相应的商品数据。",
+      "returns": "code, data, message",
+      "params": {
+        "begin_at": {
+          "type": "string",
+          "required": true,
+          "note": "活动开始时间，格式 `YYYY-MM-DD HH:mm:ss`"
+        },
+        "end_at": {
+          "type": "string",
+          "required": true,
+          "note": "活动结束时间，长期有效时传空字符串"
+        },
+        "is_long_time": {
+          "type": "int",
+          "required": true,
+          "note": "是否长期有效：1长期有效，2非长期有效"
+        },
+        "collection_ids": {
+          "type": "Array",
+          "required": true,
+          "note": "商品专辑 ID 数组（勾选的专辑 id）"
+        },
+        "id": {
+          "type": "int",
+          "required": false,
+          "note": "当前活动 ID（编辑已有活动时传，排除自身）"
+        }
+      }
+    },
+    {
+      "id": "get-selected-product-ids",
+      "label": "限时促销-已勾选商品",
+      "method": "POST",
+      "path": "/api/skill/addons-seckill/get-selected-product-ids",
+      "note": "适用范围选择**指定商品**时，点击按钮弹窗显示商品列表，通过该 api 查询哪些商品被其他的促销活动占用了，进行返回。",
+      "returns": "code, data, message",
+      "params": {
+        "begin_at": {
+          "type": "string",
+          "required": true,
+          "note": "活动开始时间，格式 `YYYY-MM-DD HH:mm:ss`"
+        },
+        "end_at": {
+          "type": "string",
+          "required": true,
+          "note": "活动结束时间，长期有效时传空字符串"
+        },
+        "is_long_time": {
+          "type": "int",
+          "required": true,
+          "note": "是否长期有效：1长期有效，2非长期有效"
+        },
+        "product_ids": {
+          "type": "Array",
+          "required": true,
+          "note": "商品 ID 数组（弹窗列表中的商品 id）"
+        },
+        "id": {
+          "type": "int",
+          "required": false,
+          "note": "当前活动 ID（编辑已有活动时传，排除自身）"
+        }
+      }
+    },
+    {
+      "id": "info",
+      "label": "限时促销-详细",
+      "method": "GET",
+      "path": "/api/skill/addons-seckill/info",
+      "note": "根据活动 ID 获取单个限时促销活动的完整详情（含活动配置、商品列表、变体促销信息）。",
+      "returns": "code, data, message",
+      "params_query": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "限时促销活动 ID"
+        }
+      }
+    },
+    {
+      "id": "list",
+      "label": "限时促销-列表",
+      "method": "GET",
+      "path": "/api/skill/addons-seckill/list",
+      "note": "分页获取限时促销活动列表，支持按名称、状态、促销类型筛选。",
+      "returns": "code, data, message",
+      "params_query": {
+        "pageNum": {
+          "type": "int",
+          "required": false,
+          "note": "页码，从 1 开始，默认 1"
+        },
+        "pageSize": {
+          "type": "int",
+          "required": false,
+          "note": "每页数量，默认 20"
+        },
+        "isAll": {
+          "type": "int",
+          "required": false,
+          "note": "是否返回全部活动：传 1 返回全部（不分页），不传按分页返回"
+        },
+        "name": {
+          "type": "string",
+          "required": false,
+          "note": "按活动名称搜索"
+        },
+        "seckill_status": {
+          "type": "int",
+          "required": false,
+          "note": "活动状态筛选：1未开始，2进行中，3已结束。不传返回全部状态"
+        },
+        "seckill_type": {
+          "type": "int",
+          "required": false,
+          "note": "促销类型：1固定折扣，2固定减价，3固定价格"
+        }
+      }
+    },
+    {
+      "id": "save",
+      "label": "限时促销-保存",
+      "method": "POST",
+      "path": "/api/skill/addons-seckill/save",
+      "note": "新增或更新限时促销活动。携带 `id` 为更新已有活动，不带 `id` 为新增活动。",
+      "returns": "code, data, message",
+      "params": {
+        "id": {
+          "type": "int",
+          "required": false,
+          "note": "活动 ID，**更新时必传**，创建时不填"
+        },
+        "name": {
+          "type": "string",
+          "required": true,
+          "note": "活动名称，最大长度 25 字符"
+        },
+        "begin_at": {
+          "type": "string",
+          "required": true,
+          "note": "活动开始时间，格式 `YYYY-MM-DD HH:mm:ss`，编辑时不可修改"
+        },
+        "end_at": {
+          "type": "string",
+          "required": true,
+          "note": "结束时间，格式 `YYYY-MM-DD HH:mm:ss`；长期有效（is_long_time=1）时传空字符串 `\"\"` 或 `0`"
+        },
+        "is_long_time": {
+          "type": "int",
+          "required": true,
+          "note": "是否长期有效：1=长期有效（活动永不结束，不展示倒计时），2=非长期有效（需设置结束时间）"
+        },
+        "seckill_type": {
+          "type": "int",
+          "required": true,
+          "note": "促销类型：1=固定折扣，2=固定减价，3=固定价格，编辑时不可切换"
+        },
+        "product_type": {
+          "type": "int",
+          "required": true,
+          "note": "适用范围：2=商品专辑，3=指定商品（**注意：没有 1**）"
+        },
+        "product_value": {
+          "type": "Array",
+          "required": true,
+          "note": "当 product_type=2 时存储商品专辑 id 数组（如 `[403]`）；product_type=3 时传空数组 `[]`"
+        },
+        "product_variants": {
+          "type": "Array",
+          "required": true,
+          "note": "商品促销信息数组，详见下方说明"
+        },
+        "product_sort": {
+          "type": "int",
+          "required": true,
+          "note": "排序方式：1A-Z，2Z-A，3价格从低到高，4价格从高到低，5销量从高到低，6实际销量从高到低"
+        },
+        "product_id": {
+          "type": "int",
+          "required": true,
+          "note": "商品 ID"
+        },
+        "variant_id": {
+          "type": "int",
+          "required": true,
+          "note": "变体 ID（SKU ID）"
+        },
+        "discount_value": {
+          "type": "int",
+          "required": true,
+          "note": "折扣值，含义取决于 seckill_type：1（固定折扣）为折扣百分比，2（固定减价）为减价金额，3（固定价格）为促销价格。传小数会被后端取整，请传整数"
+        },
+        "default_sale_count": {
+          "type": "int",
+          "required": true,
+          "note": "默认销量（用于进度条计算），传 `0` 表示使用系统默认值"
+        },
+        "stock_type": {
+          "type": "int",
+          "required": true,
+          "note": "库存类型：1=同商品库存，2=自定义库存"
+        },
+        "stock_qty_count": {
+          "type": "int",
+          "required": true,
+          "note": "自定义库存数量，当 stock_type=2 时有效，stock_type=1 时传 `0`"
+        },
+        "banner_image": {
+          "type": "string",
+          "required": true,
+          "note": "Banner 图片路径，推荐尺寸 1920 × 300 px"
+        },
+        "banner_image_show_type": {
+          "type": "int",
+          "required": true,
+          "note": "Banner 显示方式：1=两边留白（居中），2=铺满全屏"
+        },
+        "banner_text_status": {
+          "type": "int",
+          "required": true,
+          "note": "文字横幅开关：1=开启，2=关闭"
+        },
+        "banner_text_title": {
+          "type": "Object",
+          "required": true,
+          "note": "促销文案，支持多语言（name + lang_params）"
+        },
+        "banner_text_color_type": {
+          "type": "int",
+          "required": true,
+          "note": "横幅配色类型：1=默认，2=自定义"
+        },
+        "banner_text_color_value": {
+          "type": "Object",
+          "required": true,
+          "note": "横幅自定义配色（timeType/text_color/countdown 等）"
+        },
+        "sale_bar_status": {
+          "type": "int",
+          "required": true,
+          "note": "进度条开关：1=开启，2=关闭"
+        },
+        "sale_bar_show_type": {
+          "type": "int",
+          "required": true,
+          "note": "进度条展示方式：1=百分比，2=数字"
+        },
+        "sale_bar_color_value": {
+          "type": "Object",
+          "required": true,
+          "note": "进度条配色（含左上角标签颜色）"
+        },
+        "product_detail_color_type": {
+          "type": "int",
+          "required": true,
+          "note": "详情页横幅配色类型：1=默认，2=自定义"
+        },
+        "product_detail_color_value": {
+          "type": "Object",
+          "required": true,
+          "note": "详情页横幅配色"
+        },
+        "product_detail_title": {
+          "type": "Object",
+          "required": true,
+          "note": "详情页促销文案，支持多语言"
+        },
+        "product_detail_sale_bar_status": {
+          "type": "int",
+          "required": true,
+          "note": "详情页进度条开关：1=开启，2=关闭"
+        },
+        "product_detail_sale_bar_show_type": {
+          "type": "int",
+          "required": true,
+          "note": "详情页进度条展示方式：1=百分比，2=数字"
+        },
+        "product_detail_sale_bar_color_value": {
+          "type": "Object",
+          "required": true,
+          "note": "详情页进度条配色（仅背景色和渐变色）"
+        }
+      }
+    }
+  ]
+}

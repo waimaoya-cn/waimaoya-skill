@@ -1,0 +1,25 @@
+{
+  "name": "waimaoya-site-manager-v6",
+  "version": "6.0.0",
+  "private": true,
+  "description": "WaiMaoYa independent-site management skill runtime",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "pretest": "node scripts/base/release-hygiene-tests.js",
+    "audit:release": "node scripts/base/release-hygiene.js",
+    "check": "node scripts/base/selfcheck.js",
+    "test": "node scripts/base/framework-tests.js && node scripts/base/content-mode-policy-tests.js && node scripts/base/product-translation-policy-tests.js && node scripts/builder/workflow-tests.js && node scripts/builder/delivery-tests.js && node scripts/base/portability-tests.js && node scripts/theme/render-preview-tests.js && node scripts/theme/preview-entry-tests.js && node scripts/base/release-audit-tests.js && node scripts/base/v6-contract-tests.js && node scripts/geo/knowledge-tests.js",
+    "compat": "node scripts/base/framework-tests.js && node scripts/base/content-mode-policy-tests.js && node scripts/base/product-translation-policy-tests.js && node scripts/builder/workflow-tests.js && node scripts/builder/delivery-tests.js && node scripts/base/portability-tests.js && node scripts/base/release-audit-tests.js && node scripts/base/v6-contract-tests.js",
+    "audit:api": "node scripts/base/api-contract-audit.js",
+    "release-check": "node scripts/base/release-check.js",
+    "build": "node scripts/base/build-package.js",
+    "test:images": "node scripts/builder/delivery-tests.js --images",
+    "test:browser": "node scripts/theme/experience-browser-tests.js",
+    "test:portability": "node scripts/base/portability-tests.js"
+  },
+  "dependencies": {
+    "@resvg/resvg-js": "^2.6.2"
+  }
+}

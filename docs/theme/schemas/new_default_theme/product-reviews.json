@@ -1,0 +1,152 @@
+{
+  "name": {
+    "text": "商品评论",
+    "lang_params": {
+      "en": "Product reviews",
+      "tw": "商品評論"
+    }
+  },
+  "enabled_on": {
+    "templates": [
+      "product"
+    ]
+  },
+  "settings": [
+    {
+      "type": "paragraph",
+      "content": {
+        "text": "如需使用瀑布流样式，请前往插件「瀑布流评论」配置。[点击配置](/addons/waterfallreview)",
+        "lang_params": {
+          "en": "If you need to use the waterfall flow style, please go to the plugin 'Waterfall Flow Comments' to configure. [Click to configure](/addons/waterfallreview)",
+          "tw": "如需使用瀑布流样式，請前往插件「瀑布流評論」配置。[點擊配置](/addons/waterfallreview)"
+        }
+      }
+    },
+    {
+      "type": "select",
+      "id": "container",
+      "label": {
+        "text": "容器类型",
+        "lang_params": {
+          "en": "Container type",
+          "tw": "容器類型"
+        }
+      },
+      "default": "container",
+      "options": [
+        {
+          "value": "container",
+          "label": {
+            "text": "固定宽度",
+            "lang_params": {
+              "en": "Fixed width",
+              "tw": "固定寬度"
+            }
+          }
+        },
+        {
+          "value": "container-fluid",
+          "label": {
+            "text": "拉伸宽度",
+            "lang_params": {
+              "en": "Stretched width",
+              "tw": "拉伸寬度"
+            }
+          }
+        },
+        {
+          "value": "container-narrow",
+          "label": {
+            "text": "窄宽度",
+            "lang_params": {
+              "en": "Narrow width",
+              "tw": "窄寬度"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "language_input",
+      "id": "heading",
+      "label": {
+        "text": "标题",
+        "lang_params": {
+          "en": "Heading",
+          "tw": "標題"
+        }
+      },
+      "default": "Reviews",
+      "placeholder": {
+        "text": "评论",
+        "lang_params": {
+          "en": "Reviews",
+          "tw": "評論"
+        }
+      }
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "自定义属性",
+        "lang_params": {
+          "en": "Custom Attributes",
+          "tw": "自訂屬性"
+        }
+      }
+    },
+    {
+      "type": "text",
+      "id": "custom_class",
+      "label": {
+        "text": "自定义classes",
+        "lang_params": {
+          "en": "Custom classes",
+          "tw": "自訂classes"
+        }
+      }
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "自定义css代码",
+        "lang_params": {
+          "en": "Custom css code",
+          "tw": "自訂css程式碼"
+        }
+      }
+    },
+    {
+      "type": "text",
+      "id": "custom_css",
+      "input_type": "textarea",
+      "rows": 4,
+      "label": {
+        "text": "CSS仅限此卡片使用",
+        "lang_params": {
+          "en": "CSS is only used for this card",
+          "tw": "css僅此卡片使用"
+        }
+      },
+      "default": "",
+      "info": {
+        "text": "您可以在这里填写自定义css，譬如： h2 { font-size:20px }。若要将自定义样式添加到您的整个在线商店，请到全局配置里面添加css",
+        "lang_params": {
+          "en": "You can fill in custom CSS here, for example: h2 { font-size:20px }. To add custom styles to your entire online store, please add CSS in the global configuration",
+          "tw": "您可以在這裡填寫自訂css，譬如： h2 { font-size:20px }。若要將自訂樣式新增至您的整個線上商店，請到全域配置裡面新增css"
+        }
+      }
+    }
+  ],
+  "presets": [
+    {
+      "name": {
+        "text": "商品评论",
+        "lang_params": {
+          "en": "Product reviews",
+          "tw": "商品評論"
+        }
+      }
+    }
+  ]
+}

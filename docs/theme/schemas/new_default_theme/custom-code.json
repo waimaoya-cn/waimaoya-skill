@@ -1,0 +1,54 @@
+{
+  "name": {
+    "text": "自定义CSS代码",
+    "lang_params": {
+      "en": "Custom css code",
+      "tw": "自定義CSS代碼"
+    }
+  },
+  "disabled_on": {
+    "groups": [
+      "header",
+      "footer"
+    ]
+  },
+  "settings": [
+    {
+      "type": "textarea",
+      "id": "custom_css",
+      "label": {
+        "text": "在此输入您的代码",
+        "lang_params": {
+          "en": "Enter your code here",
+          "tw": "在此輸入您的代碼"
+        }
+      },
+      "info": {
+        "text": "注意：拖动此部分，并将其放在页面部分列表的顶部。",
+        "lang_params": {
+          "en": "Note: Drag this section, and drop it at the top of the page's list of sections.",
+          "tw": "注意：拖曳此部分，並將其放在頁面部分列表的頂部。"
+        }
+      }
+    }
+  ],
+  "presets": [
+    {
+      "name": {
+        "text": "自定义CSS代码",
+        "lang_params": {
+          "en": "Custom css code",
+          "tw": "自定義CSS代碼"
+        }
+      },
+      "card_type": "css",
+      "category": {
+        "text": "高级",
+        "lang_params": {
+          "en": "Advanced",
+          "tw": "進階"
+        }
+      }
+    }
+  ]
+}

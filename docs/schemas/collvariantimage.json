@@ -1,0 +1,42 @@
+{
+  "module": "collvariantimage",
+  "label": "专辑规格主图",
+  "apis": [
+    {
+      "id": "get",
+      "label": "专辑规格主图-获取配置",
+      "method": "GET",
+      "path": "/api/skill/addons-collvariantimage/get",
+      "params": {},
+      "note": "获取配置(status插件开关/url_image_status URL参数指定规格图/variant_image_status 商品规格图显示)。先get再set。",
+      "returns": "{ status, url_image_status, variant_image_status }；返回字段: code, message",
+      "params_query": {}
+    },
+    {
+      "id": "set",
+      "label": "专辑规格主图-保存配置",
+      "method": "POST",
+      "path": "/api/skill/addons-collvariantimage/set",
+      "params": {
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "专辑规格主图插件开启状态，1开启，2关闭；1=开启 2=关闭"
+        },
+        "url_image_status": {
+          "type": "int",
+          "required": true,
+          "note": "URL参数指定规格图，1开启，2关闭。前台商城「商品专辑页」通过 url 参数（譬如 `?mycolor=red`），显示商品属性名为 color、属性值为 red 的商品规格图；1=开启 2=关闭；URL参数指定规格图"
+        },
+        "variant_image_status": {
+          "type": "int",
+          "required": true,
+          "note": "商品规格图显示，1开启，2关闭。商品专辑及专辑列表页面，显示规格图切换按钮；1=开启 2=关闭；商品规格图显示"
+        }
+      },
+      "note": "保存配置。按字段更新，未提交字段保持原值（实测确认）。3字段均必填(仅1/2)。URL参数规则：规格名color→?mycolor=值；规格名带空格(dress color)→?mydress_color=值(空格转下划线)。",
+      "returns": "[object Object]；返回字段: code, data, message",
+      "params_query": {}
+    }
+  ]
+}

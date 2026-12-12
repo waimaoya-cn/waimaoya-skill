@@ -1,0 +1,95 @@
+{
+  "module": "wechat",
+  "label": "微信h5登录与分享",
+  "apis": [
+    {
+      "id": "get",
+      "label": "微信h5登录与分享-获取配置",
+      "method": "GET",
+      "path": "/api/skill/addons-wechat/get",
+      "note": "获取微信 H5 登录与分享插件的配置信息（微信公众号 AppId/AppSecret、登录/分享开关、各页面分享内容）。",
+      "returns": "code, data, message, en, text, language_name",
+      "params_query": {}
+    },
+    {
+      "id": "set",
+      "label": "微信h5登录与分享-保存配置",
+      "method": "POST",
+      "path": "/api/skill/addons-wechat/set",
+      "note": "保存微信 H5 登录与分享插件的配置信息（微信公众号 AppId/AppSecret、登录/分享开关、各页面分享内容）。",
+      "returns": "code, data, message",
+      "params": {
+        "app_id": {
+          "type": "string",
+          "required": true,
+          "note": "微信 App ID"
+        },
+        "app_secret": {
+          "type": "string",
+          "required": true,
+          "note": "微信 App Secret"
+        },
+        "is_h5_login": {
+          "type": "int",
+          "required": true,
+          "note": "H5 微信登录：1开启，2关闭"
+        },
+        "is_h5_share": {
+          "type": "int",
+          "required": true,
+          "note": "H5 微信分享：1开启，2关闭"
+        },
+        "home_title": {
+          "type": "Object",
+          "required": true,
+          "note": "分享首页-标题，支持多语言"
+        },
+        "home_desc": {
+          "type": "Object",
+          "required": true,
+          "note": "分享首页-描述，支持多语言"
+        },
+        "home_image": {
+          "type": "string",
+          "required": false,
+          "note": "分享首页-图片"
+        },
+        "coll_desc": {
+          "type": "Object",
+          "required": false,
+          "note": "分享专辑页-描述，支持多语言"
+        },
+        "coll_image": {
+          "type": "string",
+          "required": false,
+          "note": "分享专辑页-图片"
+        },
+        "page_image": {
+          "type": "string",
+          "required": false,
+          "note": "分享自定义页-图片"
+        },
+        "blog_image": {
+          "type": "string",
+          "required": false,
+          "note": "分享博客文章页-图片"
+        },
+        "en": {
+          "type": "string",
+          "required": false,
+          "note": "英文内容"
+        },
+        "text": {
+          "type": "string",
+          "required": false,
+          "note": "默认语言内容"
+        },
+        "language_name": {
+          "type": "Object",
+          "required": false,
+          "note": "各语言内容，key 为语言代码（fr/ko/ja/de/tw/it/lo/th/cn/en 等）"
+        }
+      }
+    }
+  ]
+}

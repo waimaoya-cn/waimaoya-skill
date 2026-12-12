@@ -1,0 +1,62 @@
+{
+  "module": "blockprice",
+  "label": "屏蔽价格",
+  "apis": [
+    {
+      "id": "get",
+      "label": "屏蔽价格-获取配置",
+      "method": "GET",
+      "path": "/api/skill/addons-blockprice/get",
+      "params": {},
+      "note": "获取配置(status/type屏蔽方式/list_desc_status/text缺省文字)。先get再set。",
+      "returns": "{ status, type, list_desc_status, text }；返回字段: code, message, name, lang_params, color",
+      "params_query": {}
+    },
+    {
+      "id": "set",
+      "label": "屏蔽价格-保存配置",
+      "method": "POST",
+      "path": "/api/skill/addons-blockprice/set",
+      "params": {
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "屏蔽价格插件开启状态，1开启，2关闭；1=开启 2=关闭"
+        },
+        "type": {
+          "type": "int",
+          "required": true,
+          "note": "屏蔽方式：1屏蔽价格，2登录后显示商品价格（不登录则屏蔽价格）；1=屏蔽价格(登录也看不到) 2=登录后显示价格"
+        },
+        "list_desc_status": {
+          "type": "int",
+          "required": true,
+          "note": "商品列表描述是否显示：1屏蔽，2不屏蔽（显示）。这里指的是前台商城，商品详情页，是否显示商品列表描述信息（前台商城商品详情页屏蔽「商品列表描述」配置）；1=屏蔽列表描述 2=不屏蔽(显示)"
+        },
+        "text": {
+          "type": "object",
+          "required": true,
+          "note": "屏蔽后缺省文字，支持多语言，下面详细说明；屏蔽后缺省文字 {name, lang_params, color}"
+        },
+        "name": {
+          "type": "string",
+          "required": false,
+          "note": "屏蔽后缺省默认文字"
+        },
+        "lang_params": {
+          "type": "Object",
+          "required": false,
+          "note": "多语言翻译对象（如 en / ja / tw / it / de / fr）。店铺支持的多语言列表可通过 [店铺支持的多语言列表](docs/shop-info/languages.md) 获取"
+        },
+        "color": {
+          "type": "string",
+          "required": false,
+          "note": "文字颜色（如 rgba(230, 2, 226, 1)）"
+        }
+      },
+      "note": "保存配置。按字段更新，未提交字段保持原值（实测确认）。保存后需刷新缓存前台生效。B2C隐藏价格：游客不显示/登录后显示。",
+      "returns": "[object Object]；返回字段: code, data, message",
+      "params_query": {}
+    }
+  ]
+}

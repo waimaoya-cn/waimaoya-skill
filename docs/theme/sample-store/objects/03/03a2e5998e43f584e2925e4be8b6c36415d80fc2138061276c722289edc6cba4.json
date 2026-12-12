@@ -1,0 +1,894 @@
+{
+  "sections": {
+    "slider-DSzWjtHH6H": {
+      "type": "slider",
+      "blocks": {
+        "slider_item_1": {
+          "name": {
+            "text": "图片幻灯片",
+            "lang_params": {
+              "en": "Image slide",
+              "tw": "圖片幻燈片"
+            }
+          },
+          "type": "slider_item",
+          "settings": {
+            "background": {
+              "src": "https://demo.minimog.co/cdn/shop/files/3_f2e064d9-6757-4361-a00b-a804609743a1.jpg?v=1628328728&width=1800",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 1800,
+              "height": 628,
+              "ratio": "2.87",
+              "type": ""
+            },
+            "mb_background": {
+              "src": "https://demo.minimog.co/cdn/shop/files/mb3_906ceb74-c1ab-4c13-a992-63f3b665f21f.jpg?v=1628329052&width=1000",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 1000,
+              "height": 800,
+              "ratio": "1.25",
+              "type": ""
+            },
+            "content_in_container": false,
+            "content_position": "right middle",
+            "text_alignment": "left",
+            "text_size": "large",
+            "text_color": "white",
+            "subheading": {
+              "text": "",
+              "lang_params": []
+            },
+            "title": {
+              "text": "CRAFTED WITH<br>\nEXCELLENT.",
+              "lang_params": []
+            },
+            "description": {
+              "text": "Time flies. Our watch will make you fly too.",
+              "lang_params": []
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_text": {
+              "text": "SHOP NOW",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--secondary",
+            "button_size": " ",
+            "second_button_text": {
+              "text": "",
+              "lang_params": []
+            },
+            "second_button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "second_button_style": "f-button--primary",
+            "second_button_size": " ",
+            "show_footer": false,
+            "footer_alignment": "end",
+            "footer_text": {
+              "text": "New Collection",
+              "lang_params": []
+            },
+            "footer_button": {
+              "text": "Shop Now",
+              "lang_params": []
+            },
+            "footer_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "enable_preload_image": null
+          }
+        },
+        "slider_item_2": {
+          "name": {
+            "text": "图片幻灯片",
+            "lang_params": {
+              "en": "Image slide",
+              "tw": "圖片幻燈片"
+            }
+          },
+          "type": "slider_item",
+          "settings": {
+            "background": {
+              "src": "https://demo.minimog.co/cdn/shop/files/1_428b79e9-1eff-4cbf-aa0e-cc02979a0377.jpg?v=1628328726&width=1800",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 1800,
+              "height": 628,
+              "ratio": "2.87",
+              "type": ""
+            },
+            "mb_background": {
+              "src": "https://demo.minimog.co/cdn/shop/files/mb1_07e3e8a8-862a-40ce-a502-03eb80f7a43b.jpg?v=1628328907&width=1000",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 1000,
+              "height": 800,
+              "ratio": "1.25",
+              "type": ""
+            },
+            "content_in_container": false,
+            "content_position": "right middle",
+            "text_alignment": "left",
+            "text_size": "large",
+            "text_color": "white",
+            "subheading": {
+              "text": "",
+              "lang_params": []
+            },
+            "title": {
+              "text": "DESIGNED TO<br>\nPERFORM.",
+              "lang_params": []
+            },
+            "description": {
+              "text": "Like its namesake flower, the Mini Tulipano is simple.",
+              "lang_params": []
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_text": {
+              "text": "SHOP NOW",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--secondary",
+            "button_size": " ",
+            "second_button_text": {
+              "text": "",
+              "lang_params": []
+            },
+            "second_button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "second_button_style": "f-button--primary",
+            "second_button_size": " ",
+            "show_footer": false,
+            "footer_alignment": "end",
+            "footer_text": {
+              "text": "New Collection",
+              "lang_params": []
+            },
+            "footer_button": {
+              "text": "Shop Now",
+              "lang_params": []
+            },
+            "footer_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "enable_preload_image": null
+          }
+        },
+        "slider_item_3": {
+          "name": {
+            "text": "图片幻灯片",
+            "lang_params": {
+              "en": "Image slide",
+              "tw": "圖片幻燈片"
+            }
+          },
+          "type": "slider_item",
+          "settings": {
+            "background": {
+              "src": "https://demo.minimog.co/cdn/shop/files/2_61e5d632-fd34-4a5f-b4dd-6a750fd2c4b1.jpg?v=1628328726&width=1800",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 1800,
+              "height": 628,
+              "ratio": "2.87",
+              "type": ""
+            },
+            "mb_background": {
+              "src": "https://demo.minimog.co/cdn/shop/files/mb2_0ca0613a-df1f-4c28-9fa9-204ec6687a01.jpg?v=1628329052&width=1000",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 1000,
+              "height": 800,
+              "ratio": "1.25",
+              "type": ""
+            },
+            "content_in_container": false,
+            "content_position": "right middle",
+            "text_alignment": "left",
+            "text_size": "large",
+            "text_color": "white",
+            "subheading": {
+              "text": "",
+              "lang_params": []
+            },
+            "title": {
+              "text": "WEAR YOUR<br>\nSTYLE.",
+              "lang_params": []
+            },
+            "description": {
+              "text": "Get the fashion that matters with time.",
+              "lang_params": []
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_text": {
+              "text": "SHOP NOW",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--secondary",
+            "button_size": " ",
+            "second_button_text": {
+              "text": "",
+              "lang_params": []
+            },
+            "second_button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "second_button_style": "f-button--primary",
+            "second_button_size": " ",
+            "show_footer": false,
+            "footer_alignment": "end",
+            "footer_text": {
+              "text": "New Collection",
+              "lang_params": []
+            },
+            "footer_button": {
+              "text": "Shop Now",
+              "lang_params": []
+            },
+            "footer_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "enable_preload_image": null
+          }
+        }
+      },
+      "block_order": [
+        "slider_item_1",
+        "slider_item_2",
+        "slider_item_3"
+      ],
+      "settings": {
+        "cardID": "slider-DSzWjtHH6H",
+        "visibility": true,
+        "container": "container-fluid",
+        "slideshow_height": "adapt",
+        "show_overlay": false,
+        "dots_position": "bottom",
+        "dots_color": "light",
+        "show_dots": true,
+        "show_arrows": false,
+        "autorotate": false,
+        "autorotate_speed": 5,
+        "use_content_above": false,
+        "animations": "inherit",
+        "custom_class": "f-custom-slideshow",
+        "custom_css": ""
+      },
+      "name": {
+        "text": "幻灯片",
+        "lang_params": {
+          "en": "Slideshow",
+          "tw": "幻燈片"
+        }
+      }
+    },
+    "collection-list-5NJ9XdenVb": {
+      "type": "collection-list",
+      "blocks": {
+        "collection_block_1": {
+          "name": {
+            "text": "专辑",
+            "lang_params": {
+              "en": "Collection",
+              "tw": "專輯"
+            }
+          },
+          "type": "collection_block",
+          "settings": {
+            "collection": {
+              "section_item_type": "product_collection",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            },
+            "title": {
+              "text": "Choronos",
+              "lang_params": []
+            },
+            "item_image": {
+              "src": "https://demo.minimog.co/cdn/shop/files/4_af4859e2-340c-4c52-b824-b490c8457023.jpg?v=1628328825&width=533",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 395,
+              "height": 234,
+              "ratio": "1.69",
+              "type": ""
+            }
+          }
+        },
+        "collection_block_2": {
+          "name": {
+            "text": "专辑",
+            "lang_params": {
+              "en": "Collection",
+              "tw": "專輯"
+            }
+          },
+          "type": "collection_block",
+          "settings": {
+            "collection": {
+              "section_item_type": "product_collection",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            },
+            "title": {
+              "text": "Altitude",
+              "lang_params": []
+            },
+            "item_image": {
+              "src": "https://demo.minimog.co/cdn/shop/files/5_c888dc82-545b-4f0b-b794-027ab43587f7.jpg?v=1628328826&width=533",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 394,
+              "height": 235,
+              "ratio": "1.68",
+              "type": ""
+            }
+          }
+        },
+        "collection_block_3": {
+          "name": {
+            "text": "专辑",
+            "lang_params": {
+              "en": "Collection",
+              "tw": "專輯"
+            }
+          },
+          "type": "collection_block",
+          "settings": {
+            "collection": {
+              "section_item_type": "product_collection",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            },
+            "title": {
+              "text": "Rogue",
+              "lang_params": []
+            },
+            "item_image": {
+              "src": "https://demo.minimog.co/cdn/shop/files/6_451d7472-ce88-408d-b7cf-975178639640.jpg?v=1628328826&width=533",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 785,
+              "height": 469,
+              "ratio": "1.67",
+              "type": ""
+            }
+          }
+        }
+      },
+      "block_order": [
+        "collection_block_1",
+        "collection_block_2",
+        "collection_block_3"
+      ],
+      "settings": {
+        "cardID": "collection-list-5NJ9XdenVb",
+        "visibility": true,
+        "heading": {
+          "text": "SHOP BY CATEGORY",
+          "lang_params": { }
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "description": {
+          "text": "",
+          "lang_params": []
+        },
+        "button_label": {
+          "text": "",
+          "lang_params": []
+        },
+        "button_link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "button_style": "f-button--primary",
+        "header_alignment": "center",
+        "color_scheme": "default",
+        "container": "container-fluid",
+        "layout": "grid",
+        "expanded": true,
+        "card_style": "standard",
+        "text_alignment": "left",
+        "hover_effect": "scaling-down",
+        "article_image_aspect_ratio": "4/3",
+        "image_cropping": true,
+        "image_rounded": false,
+        "items_per_row": 3,
+        "item_gap": 30,
+        "enable_slider": false,
+        "show_pagination": false,
+        "show_navigation": false,
+        "autorotate": false,
+        "autorotate_speed": 5,
+        "mobile_disable_slider": false,
+        "use_scroll_mobile": true,
+        "mobile_gap": 16,
+        "hidden_slide_control_mobile": false,
+        "padding_top": 100,
+        "padding_bottom": 0,
+        "animations": "inherit",
+        "custom_class": "f-custom-collection-list",
+        "custom_css": ""
+      },
+      "name": {
+        "text": "专辑列表",
+        "lang_params": {
+          "en": "Collection list",
+          "tw": "專輯列表"
+        }
+      }
+    },
+    "featured-collection-DmS6QHMRHh": {
+      "type": "featured-collection",
+      "blocks": [],
+      "block_order": [],
+      "settings": {
+        "cardID": "featured-collection-DmS6QHMRHh",
+        "visibility": true,
+        "heading": {
+          "text": "TRENDING NOW",
+          "lang_params": {  }
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "description": {
+          "text": "",
+          "lang_params": []
+        },
+        "header_alignment": "center",
+        "color_scheme": "default",
+        "container": "container-fluid",
+        "collection": {
+          "section_item_type": "product_collection_products",
+          "section_item_param": {
+            "id": "",
+            "title": "",
+            "handle": ""
+          },
+          "section_item_data": ""
+        },
+        "show_countdown": false,
+        "countdown_end_date": null,
+        "product_to_show": 5,
+        "items_per_row": 5,
+        "item_gap": 30,
+        "pcard_layout": " ",
+        "pcard_image_ratio": " ",
+        "hide_title": false,
+        "enable_slider": false,
+        "show_pagination": false,
+        "show_navigation": true,
+        "show_button_on_header": null,
+        "show_button_on_bottom": true,
+        "button_text": {
+          "text": "SHOP NOW",
+          "lang_params": { }
+        },
+        "button_style": "f-button--primary",
+        "button_size": " ",
+        "mobile_disable_slider": false,
+        "use_scroll_mobile": true,
+        "item_gap_mobile": 16,
+        "padding_top": 100,
+        "padding_bottom": 0,
+        "animations": "inherit",
+        "custom_class": "f-button-all-full-mb",
+        "custom_css": ""
+      },
+      "name": {
+        "text": "精选商品系列",
+        "lang_params": {
+          "en": "Featured collection",
+          "tw": "精選商品系列"
+        }
+      }
+    },
+    "image-with-text-ArZf9Akubw": {
+      "type": "image-with-text",
+      "blocks": [],
+      "block_order": [],
+      "settings": {
+        "cardID": "image-with-text-ArZf9Akubw",
+        "visibility": true,
+        "heading": {
+          "text": "",
+          "lang_params": []
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "container": "container",
+        "color_scheme": "default",
+        "item_gap": 100,
+        "item_gap_mobile": 30,
+        "layout": "right",
+        "image_column_size": "6",
+        "image_overlap": null,
+        "show_image_reverse": null,
+        "hover_effect": false,
+        "image_animation": "none",
+        "image": {
+          "src": "https://demo.minimog.co/cdn/shop/files/7_e4d540e1-d8a7-42e9-af56-ecde366ea2ba.png?v=1628328827&width=720",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": 720,
+          "height": 726,
+          "ratio": "0.99",
+          "type": ""
+        },
+        "link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "image_2": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "link_2": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "second_image_offset_top": 10,
+        "title": {
+          "text": "<span class=\"leading-tight\">LEATHER<br>ESSENTIALS</span>",
+          "lang_params": { }
+        },
+        "sub_title": {
+          "text": "",
+          "lang_params": []
+        },
+        "text": {
+          "text": "There are literally thousands of watchmakers around the world, the goal at Minigear is to introduce the timepieces that are worthy of your attention and possess the quality.",
+          "lang_params": { }
+        },
+        "text_size": "medium",
+        "content_alignment": "left",
+        "button_label": {
+          "text": "SHOP NOW",
+          "lang_params": { }
+        },
+        "button_link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "button_style": "f-button--primary",
+        "button_size": " ",
+        "padding_top": 100,
+        "padding_bottom": 100,
+        "animations": "inherit",
+        "custom_class": "f-custom-image-with-text",
+        "custom_css": ""
+      },
+      "name": {
+        "text": "图文模块",
+        "lang_params": {
+          "en": "Image with text",
+          "tw": "圖文模塊"
+        }
+      }
+    },
+    "image-with-text-2-s3Tc26RnH9": {
+      "type": "image-with-text-2",
+      "blocks": [],
+      "block_order": [],
+      "settings": {
+        "cardID": "image-with-text-2-s3Tc26RnH9",
+        "visibility": true,
+        "color_scheme": "dark",
+        "container": "container-fluid",
+        "hero_size": "adapt",
+        "show_overlay": true,
+        "image": {
+          "src": "https://demo.minimog.co/cdn/shop/files/8_00b6c257-947e-4a55-95fd-80e3d7f3b417.jpg?v=1628328826&width=2000",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": 2000,
+          "height": 581,
+          "ratio": "3.44",
+          "type": ""
+        },
+        "image_link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "parallax": false,
+        "parallax_direction": "vertical",
+        "content_in_container": false,
+        "content_position": "center middle",
+        "text_alignment": "center",
+        "text_size": "large",
+        "text_color": "white",
+        "title": {
+          "text": "<div class=\"font-bold\">GET YOUR EPIC TIME</div>",
+          "lang_params": []
+        },
+        "subtitle": {
+          "text": "",
+          "lang_params": []
+        },
+        "text": {
+          "text": "Inspiration through dedicated craftsmanship.",
+          "lang_params": []
+        },
+        "button_label": {
+          "text": "ABOUT US",
+          "lang_params": []
+        },
+        "button_link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "button_style": "f-button--secondary",
+        "button_size": " ",
+        "text_alignment_mobile": "center",
+        "mb_image": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "use_content_above": false,
+        "animations": "inherit",
+        "enable_bg_zoom_effect": false,
+        "custom_class": "f-custom-hero m-button-all-full-mb",
+        "custom_css": ""
+      },
+      "name": {
+        "text": "图文叠加",
+        "lang_params": {
+          "en": "Image with text overlay",
+          "tw": "圖文疊加"
+        }
+      }
+    },
+    "blog-posts-8425de4TwS": {
+      "type": "blog-posts",
+      "blocks": [],
+      "block_order": [],
+      "settings": {
+        "cardID": "blog-posts-8425de4TwS",
+        "visibility": true,
+        "heading": {
+          "text": "OUR JOURNAL",
+          "lang_params": { }
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "description": {
+          "text": "",
+          "lang_params": []
+        },
+        "header_alignment": "center",
+        "container": "container",
+        "color_scheme": "default",
+        "blog": {
+          "section_item_type": "blog_collection_articles",
+          "section_item_param": {
+            "id": "",
+            "title": ""
+          },
+          "section_item_data": ""
+        },
+        "limit": 3,
+        "column": 3,
+        "column_gap": 30,
+        "mobile_gap": 30,
+        "article_image_aspect_ratio": "16/9",
+        "image_cropping": true,
+        "article_align_content": "text-left",
+        "article_show_date": true,
+        "article_show_button": true,
+        "show_button_on_header": null,
+        "button_link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "button_text": {
+          "text": "View More",
+          "lang_params": []
+        },
+        "button_style": "f-button--primary",
+        "button_size": " ",
+        "use_scroll_mobile": false,
+        "padding_top": 100,
+        "padding_bottom": 100,
+        "animations": "inherit",
+        "custom_class": "f-custom-blog-post",
+        "custom_css": ""
+      },
+      "name": {
+        "text": "博客文章",
+        "lang_params": {
+          "en": "Blog posts",
+          "tw": "部落格文章"
+        }
+      }
+    },
+    "newsletter-OZbIfPF2iQ": {
+      "type": "newsletter",
+      "blocks": [],
+      "block_order": [],
+      "settings": {
+        "cardID": "newsletter-OZbIfPF2iQ",
+        "visibility": true,
+        "container": "w-full",
+        "color_scheme": "dark",
+        "form_layout": "vertical",
+        "form_design": "2",
+        "heading": {
+          "text": "JOIN THE CORE CLUB",
+          "lang_params": []
+        },
+        "description": {
+          "text": "",
+          "lang_params": []
+        },
+        "text_size": "h2",
+        "email_placeholder": {
+          "text": "Enter your email address",
+          "lang_params": []
+        },
+        "submit_button": {
+          "text": "Subscribe",
+          "lang_params": []
+        },
+        "text_color": "white",
+        "show_icon": false,
+        "icon_img": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "icon_img_width": "30",
+        "show_agreement": false,
+        "padding_top": 60,
+        "padding_bottom": 60,
+        "animations": "inherit",
+        "custom_class": "f-custom-newsletter",
+        "custom_css": ""
+      },
+      "name": {
+        "text": "邮件订阅",
+        "lang_params": {
+          "en": "Newsletter",
+          "tw": "郵件訂閱"
+        }
+      }
+    }
+  },
+  "order": [
+    "slider-DSzWjtHH6H",
+    "collection-list-5NJ9XdenVb",
+    "featured-collection-DmS6QHMRHh",
+    "image-with-text-ArZf9Akubw",
+    "image-with-text-2-s3Tc26RnH9",
+    "blog-posts-8425de4TwS",
+    "newsletter-OZbIfPF2iQ"
+  ]
+}

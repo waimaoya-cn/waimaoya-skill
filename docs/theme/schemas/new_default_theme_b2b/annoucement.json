@@ -1,0 +1,286 @@
+{
+  "name": {
+    "text": "公告栏",
+    "lang_params": {
+      "tw": "公告欄",
+      "en": "Announcement bar"
+    }
+  },
+  "enabled_on": {
+    "groups": [
+      "header"
+    ]
+  },
+  "settings": [
+    {
+      "type": "select",
+      "id": "container",
+      "label": {
+        "text": "容器类型",
+        "lang_params": {
+          "en": "Container type",
+          "tw": "容器類型"
+        }
+      },
+      "default": "w-full",
+      "options": [
+        {
+          "value": "container-fluid",
+          "label": {
+            "text": "默认",
+            "lang_params": {
+              "en": "Default",
+              "tw": "默認"
+            }
+          }
+        },
+        {
+          "value": "w-full",
+          "label": {
+            "text": "全宽",
+            "lang_params": {
+              "en": "Full width",
+              "tw": "全寬"
+            }
+          }
+        },
+        {
+          "value": "container",
+          "label": {
+            "text": "使用容器盒",
+            "lang_params": {
+              "en": "Use container box",
+              "tw": "使用容器盒"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": {
+        "text": "配色方案",
+        "lang_params": {
+          "en": "Color scheme",
+          "tw": "配色方案"
+        }
+      },
+      "default": "badge-sale"
+    },
+    {
+      "type": "checkbox",
+      "id": "homepage_only",
+      "default": true,
+      "label": {
+        "text": "只在首页显示",
+        "lang_params": {
+          "tw": "只在首頁顯示",
+          "en": "Home page only"
+        }
+      }
+    },
+    {
+      "type": "checkbox",
+      "id": "show_close",
+      "default": true,
+      "label": {
+        "text": "显示关闭按钮",
+        "lang_params": {
+          "tw": "顯示關閉按鈕",
+          "en": "Show close button"
+        }
+      }
+    },
+    {
+      "type": "checkbox",
+      "id": "show_divider",
+      "default": false,
+      "label": {
+        "text": "显示分隔线",
+        "lang_params": {
+          "tw": "顯示分隔符",
+          "en": "Show divider"
+        }
+      }
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "滑块设置",
+        "lang_params": {
+          "tw": "滑塊設定",
+          "en": "Slider settings"
+        }
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "text": "滑块在超过2个项目时工作",
+        "lang_params": {
+          "tw": "滑塊在超過2個項目時工作",
+          "en": "Slider work when more than more 2 items"
+        }
+      }
+    },
+    {
+      "type": "checkbox",
+      "id": "show_nav",
+      "default": false,
+      "label": {
+        "text": "显示导航",
+        "lang_params": {
+          "tw": "显示导航",
+          "en": "Show navigation"
+        }
+      }
+    },
+    {
+      "type": "checkbox",
+      "id": "autorotate",
+      "default": false,
+      "label": {
+        "text": "自动切换",
+        "lang_params": {
+          "tw": "自动切换",
+          "en": "Auto-rotate slides"
+        }
+      }
+    },
+    {
+      "type": "range",
+      "id": "autorotate_speed",
+      "label": {
+        "text": "切换间隔",
+        "lang_params": {
+          "tw": "切換間隔",
+          "en": "Change slides every"
+        }
+      },
+      "max": 10,
+      "min": 2,
+      "step": 1,
+      "unit": "s",
+      "default": 3
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "自定义属性",
+        "lang_params": {
+          "en": "Custom Attributes",
+          "tw": "自訂屬性"
+        }
+      }
+    },
+    {
+      "type": "text",
+      "id": "custom_class",
+      "label": {
+        "text": "自定义classes",
+        "lang_params": {
+          "en": "Custom classes",
+          "tw": "自訂classes"
+        }
+      }
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "自定义css代码",
+        "lang_params": {
+          "en": "Custom css code",
+          "tw": "自訂css程式碼"
+        }
+      }
+    },
+    {
+      "type": "text",
+      "id": "custom_css",
+      "input_type": "textarea",
+      "rows": 4,
+      "label": {
+        "text": "CSS仅限此卡片使用",
+        "lang_params": {
+          "en": "CSS is only used for this card",
+          "tw": "css僅此卡片使用"
+        }
+      },
+      "default": "",
+      "info": {
+        "text": "您可以在这里填写自定义css，譬如： h2 { font-size:20px }。若要将自定义样式添加到您的整个在线商店，请到全局配置里面添加css",
+        "lang_params": {
+          "en": "You can fill in custom CSS here, for example: h2 { font-size:20px }. To add custom styles to your entire online store, please add CSS in the global configuration",
+          "tw": "您可以在這裡填寫自訂css，譬如： h2 { font-size:20px }。若要將自訂樣式新增至您的整個線上商店，請到全域配置裡面新增css"
+        }
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "type": "item",
+      "name": {
+        "text": "公告",
+        "lang_params": {
+          "tw": "公告",
+          "en": "Announcement item"
+        }
+      },
+      "settings": [
+        {
+          "type": "language_input",
+          "id": "message",
+          "input_type": "textarea",
+          "rows": 4,
+          "label": {
+            "text": "內容",
+            "lang_params": {
+              "tw": "內容",
+              "en": "Message"
+            }
+          },
+          "default": {
+            "text": "Free shipping for all orders from $60+",
+            "lang_params": {}
+          }
+        },
+        {
+          "type": "url",
+          "id": "message_link",
+          "label": {
+            "text": "跳转链接",
+            "lang_params": {
+              "tw": "跳轉連結",
+              "en": "Message link"
+            }
+          },
+          "default": {
+            "url_type": "",
+            "url_value": "",
+            "object_id": "",
+            "object_title": ""
+          }
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": {
+        "text": "公告栏",
+        "lang_params": {
+          "tw": "公告欄",
+          "en": "announcement"
+        }
+      },
+      "card_type": "static",
+      "category": "",
+      "blocks": [
+        {
+          "type": "item"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "module": "imagetowebp",
+  "label": "图片格式转webp",
+  "apis": [
+    {
+      "id": "get",
+      "label": "图片格式转webp-获取配置",
+      "method": "GET",
+      "path": "/api/skill/addons-imagetowebp/get",
+      "params": {},
+      "note": "获取插件配置（自动转换开关/图片质量）。先get再set。",
+      "returns": "{ auto_status, quality }；返回字段: code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "set",
+      "label": "图片格式转webp-保存配置",
+      "method": "POST",
+      "path": "/api/skill/addons-imagetowebp/set",
+      "params": {
+        "auto_status": {
+          "type": "int",
+          "required": true,
+          "note": "上传图片自动转 webp 开启状态：1开启，2关闭；1开启 2关闭"
+        },
+        "quality": {
+          "type": "int",
+          "required": true,
+          "note": "图片质量，范围：10-100，数字越大，质量越高（体积越大），可在输入框直接输入数字，也可以下拉条选择；图片质量10-100；越界（≤0或>100）重置为90"
+        }
+      },
+      "note": "保存插件配置。⚠️ 全量覆盖（实测）：只传auto_status时quality会被重置为90，两个字段必须一起传。开启后上传jpg/png自动转webp。",
+      "returns": "[object Object]；返回字段: code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "add-task",
+      "label": "图片格式转webp-Add Task",
+      "method": "POST",
+      "path": "/api/skill/addons-imagetowebp/add-task",
+      "params": {
+        "product_type": {
+          "type": "int",
+          "required": true,
+          "note": "商品选择：1代表全部商品，2代表专辑商品，3代表指定商品；1全部商品 2专辑商品 3指定商品"
+        },
+        "product_value": {
+          "type": "Array",
+          "required": false,
+          "note": "商品范围值：product_type=2，这里存储商品专辑 id 数组；product_type=3，这里存储商品 id 数组（数组格式）；product_type=1 时为空数组；product_type=2专辑id数组；=3商品id数组；=1空数组"
+        },
+        "origin_image_is_delete": {
+          "type": "int",
+          "required": true,
+          "note": "原始图片文件是否删除：1是，2否；1删除原始jpg/png 2保留原图"
+        }
+      },
+      "note": "提交批量转换任务：已有商品图片（仅jpg/png）转webp。product_type=1影响全部商品，慎用；origin_image_is_delete=1删除原图不可逆；CF Pro用户需先关闭CF Pro自动转webp。⚠️范围校验宽松（实测）：product_type=3但product_value为空仍返回200且不转换，请按类型传ID数组。",
+      "returns": "[object Object]；返回字段: code, data, message",
+      "danger": true,
+      "warning": "批量转换图片任务；product_type=1影响全部商品；删除原图不可逆",
+      "params_query": {}
+    }
+  ]
+}

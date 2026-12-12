@@ -1,0 +1,32 @@
+{
+  "module": "collsort",
+  "label": "专辑商品动态排序",
+  "apis": [
+    {
+      "id": "get",
+      "label": "专辑商品动态排序-获取配置",
+      "method": "GET",
+      "path": "/api/skill/addons-collsort/get",
+      "params": {},
+      "note": "获取插件开关状态。先get再set。从未保存过时默认status=2。",
+      "returns": "{ status }（1开启 2关闭）；返回字段: code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "set",
+      "label": "专辑商品动态排序-保存配置",
+      "method": "POST",
+      "path": "/api/skill/addons-collsort/set",
+      "params": {
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "插件开关状态：1开启，2关闭；1开启 2关闭；API不校验取值范围（实测），只应传1/2"
+        }
+      },
+      "note": "保存插件开关。⚠️ API不校验status合法性（实测：传3会被保存），空提交返回200但不改动配置；只应传1/2，非法值会破坏前台排序功能。",
+      "returns": "[object Object]；返回字段: code, data, message",
+      "params_query": {}
+    }
+  ]
+}

@@ -1,0 +1,2185 @@
+{
+  "sections": {
+    "slider-yz9rX7S2nt": {
+      "type": "slider",
+      "blocks": {
+        "slider_item_1": {
+          "name": {
+            "text": "图片幻灯片",
+            "lang_params": {
+              "en": "Image slide",
+              "tw": "圖片幻燈片"
+            }
+          },
+          "type": "slider_item",
+          "settings": {
+            "background": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/banner/1.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 2000,
+              "height": 1333,
+              "ratio": "1.50",
+              "type": ""
+            },
+            "mb_background": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            },
+            "content_in_container": true,
+            "content_position": "left middle",
+            "text_alignment": "left",
+            "text_size": "large",
+            "text_color": "white",
+            "subheading": {
+              "text": "Solar Energy Service",
+              "lang_params": []
+            },
+            "title": {
+              "text": "Clean Solar Energy",
+              "lang_params": []
+            },
+            "description": {
+              "text": "Switch to solar today. Clean power, long-term <br>\nsavings,and a brighter future for you and the planet.",
+              "lang_params": []
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_text": {
+              "text": "Get a Quote",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--primary",
+            "button_size": " ",
+            "second_button_text": {
+              "text": "",
+              "lang_params": []
+            },
+            "second_button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "second_button_style": "f-button--primary",
+            "second_button_size": " ",
+            "show_footer": true,
+            "footer_alignment": "end",
+            "footer_text": {
+              "text": "Energy Independence",
+              "lang_params": []
+            },
+            "footer_button": {
+              "text": "",
+              "lang_params": []
+            },
+            "footer_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "enable_preload_image": null
+          }
+        },
+        "slider_item_2": {
+          "name": {
+            "text": "图片幻灯片",
+            "lang_params": {
+              "en": "Image slide",
+              "tw": "圖片幻燈片"
+            }
+          },
+          "type": "slider_item",
+          "settings": {
+            "background": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/banner/2.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 2000,
+              "height": 1333,
+              "ratio": "1.50",
+              "type": ""
+            },
+            "mb_background": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            },
+            "content_in_container": false,
+            "content_position": "left middle",
+            "text_alignment": "left",
+            "text_size": "large",
+            "text_color": "white",
+            "subheading": {
+              "text": "Solar Energy Service",
+              "lang_params": []
+            },
+            "title": {
+              "text": "Energy Without Limits",
+              "lang_params": []
+            },
+            "description": {
+              "text": "Switch to solar today. Clean power, long-term <br>\nsavings,and a brighter future for you and the planet.",
+              "lang_params": []
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_text": {
+              "text": "Get a Quote",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--primary",
+            "button_size": " ",
+            "second_button_text": {
+              "text": "",
+              "lang_params": []
+            },
+            "second_button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "second_button_style": "f-button--primary",
+            "second_button_size": " ",
+            "show_footer": true,
+            "footer_alignment": "end",
+            "footer_text": {
+              "text": "Low Maintenance",
+              "lang_params": []
+            },
+            "footer_button": {
+              "text": "",
+              "lang_params": []
+            },
+            "footer_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "enable_preload_image": null
+          }
+        },
+        "slider_item_3": {
+          "name": {
+            "text": "图片幻灯片",
+            "lang_params": {
+              "en": "Image slide",
+              "tw": "圖片幻燈片"
+            }
+          },
+          "type": "slider_item",
+          "settings": {
+            "background": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/banner/4.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 2000,
+              "height": 1200,
+              "ratio": "1.67",
+              "type": ""
+            },
+            "mb_background": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            },
+            "content_in_container": false,
+            "content_position": "left middle",
+            "text_alignment": "left",
+            "text_size": "large",
+            "text_color": "white",
+            "subheading": {
+              "text": "Solar Energy Service",
+              "lang_params": []
+            },
+            "title": {
+              "text": "New Collection",
+              "lang_params": []
+            },
+            "description": {
+              "text": "Switch to solar today. Clean power, long-term <br>\nsavings,and a brighter future for you and the planet.",
+              "lang_params": []
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_text": {
+              "text": "Get a Quote",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--primary",
+            "button_size": " ",
+            "second_button_text": {
+              "text": "",
+              "lang_params": []
+            },
+            "second_button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "second_button_style": "f-button--primary",
+            "second_button_size": " ",
+            "show_footer": true,
+            "footer_alignment": "end",
+            "footer_text": {
+              "text": "Clean & Renewable Energy",
+              "lang_params": []
+            },
+            "footer_button": {
+              "text": "",
+              "lang_params": []
+            },
+            "footer_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "enable_preload_image": null
+          }
+        }
+      },
+      "block_order": [
+        "slider_item_1",
+        "slider_item_2",
+        "slider_item_3"
+      ],
+      "settings": {
+        "cardID": "slider-yz9rX7S2nt",
+        "visibility": true,
+        "container": "w-full",
+        "slideshow_height": "fullscreen",
+        "show_overlay": true,
+        "dots_position": "bottom",
+        "dots_color": "light",
+        "show_dots": true,
+        "show_arrows": true,
+        "autorotate": false,
+        "autorotate_speed": 5,
+        "use_content_above": true,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": "@media only screen and (min-width: 1025px) {\n.f-slide__title{\nfont-size:84px;\n}\n}",
+        "effect": "cube"
+      },
+      "name": {
+        "text": "幻灯片",
+        "lang_params": {
+          "en": "Slideshow",
+          "tw": "幻燈片"
+        }
+      }
+    },
+    "image-overlay-content-1-P5xPgydqkF": {
+      "type": "image-overlay-content-1",
+      "blocks": {
+        "feature_1": {
+          "name": {
+            "text": "卖点",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "賣點"
+            }
+          },
+          "type": "feature",
+          "settings": {
+            "text": {
+              "text": "Save money by generating your own power.",
+              "lang_params": []
+            }
+          }
+        },
+        "feature_2": {
+          "name": {
+            "text": "卖点",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "賣點"
+            }
+          },
+          "type": "feature",
+          "settings": {
+            "text": {
+              "text": "Reduce your carbon footprint and protect the planet.",
+              "lang_params": []
+            }
+          }
+        },
+        "feature_3": {
+          "name": {
+            "text": "卖点",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "賣點"
+            }
+          },
+          "type": "feature",
+          "settings": {
+            "text": {
+              "text": "Solar homes often see a higher resale value.",
+              "lang_params": []
+            }
+          }
+        },
+        "feature_4": {
+          "name": {
+            "text": "卖点",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "賣點"
+            }
+          },
+          "type": "feature",
+          "settings": {
+            "text": {
+              "text": "Reduce reliance on the grid and rising utility costs.",
+              "lang_params": []
+            }
+          }
+        }
+      },
+      "block_order": [
+        "feature_1",
+        "feature_2",
+        "feature_3",
+        "feature_4"
+      ],
+      "settings": {
+        "cardID": "image-overlay-content-1-P5xPgydqkF",
+        "visibility": true,
+        "color_scheme": null,
+        "main_image": {
+          "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/misc/l1.jpg",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": 2000,
+          "height": 1271,
+          "ratio": "1.57",
+          "type": ""
+        },
+        "main_image_width": 95,
+        "secondary_image": {
+          "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/about/s6.webp",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": 1000,
+          "height": 1000,
+          "ratio": "1.00",
+          "type": ""
+        },
+        "secondary_image_width": 50,
+        "margin_px": 100,
+        "sub_image_on_top": true,
+        "subheading": {
+          "text": "Professional Workers",
+          "lang_params": []
+        },
+        "heading": {
+          "text": "Expert Solar Installation",
+          "lang_params": []
+        },
+        "description": {
+          "text": "At Solaria, we provide safe, efficient, and certified solar panel installation services designed to meet your unique energy needs. Our process begins with a thorough consultation and site assessment to ensure that every system we install is optimized for maximum performance and long-term savings. Whether you're looking to power a residential rooftop or a large-scale commercial facility, our team of experienced professionals is equipped with the latest technology and industry best practices to deliver a seamless installation experience.\n",
+          "lang_params": []
+        },
+        "button_text": {
+          "text": "Get a Quote",
+          "lang_params": []
+        },
+        "button_link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "button_style": "f-button--primary",
+        "button_size": " ",
+        "padding_top": 40,
+        "padding_bottom": 40,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": null
+      },
+      "name": {
+        "text": "图片叠加图文-1",
+        "lang_params": {
+          "en": "Image Overlay Content-1",
+          "tw": "圖片疊加圖文-1"
+        }
+      }
+    },
+    "multiple-image-with-text-list-cb9wHcZus6": {
+      "type": "multiple-image-with-text-list",
+      "blocks": {
+        "image_with_text_1": {
+          "name": {
+            "text": "图文",
+            "lang_params": {
+              "en": "Image with text",
+              "tw": "圖文"
+            }
+          },
+          "type": "image_with_text",
+          "settings": {
+            "color_scheme": "scheme-hxTsltNzq7yz",
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/icon-box/1.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 600,
+              "height": 600,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "image_icon": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/logo/logo-icon.png",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 346,
+              "height": 350,
+              "ratio": "0.99",
+              "type": ""
+            },
+            "title": {
+              "text": "Talk about your brand",
+              "lang_params": []
+            },
+            "sub_title": {
+              "text": "",
+              "lang_params": []
+            },
+            "text": {
+              "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+              "lang_params": []
+            },
+            "text_size": "medium",
+            "text_alignment": "left",
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        },
+        "image_with_text_2": {
+          "name": {
+            "text": "图文",
+            "lang_params": {
+              "en": "Image with text",
+              "tw": "圖文"
+            }
+          },
+          "type": "image_with_text",
+          "settings": {
+            "color_scheme": "scheme-hxTsltNzq7yz",
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/icon-box/2.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 600,
+              "height": 600,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "image_icon": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/logo/logo-icon.png",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 346,
+              "height": 350,
+              "ratio": "0.99",
+              "type": ""
+            },
+            "title": {
+              "text": "Talk about your brand",
+              "lang_params": []
+            },
+            "sub_title": {
+              "text": "",
+              "lang_params": []
+            },
+            "text": {
+              "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+              "lang_params": []
+            },
+            "text_size": "medium",
+            "text_alignment": "left",
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        },
+        "image_with_text_3": {
+          "name": {
+            "text": "图文",
+            "lang_params": {
+              "en": "Image with text",
+              "tw": "圖文"
+            }
+          },
+          "type": "image_with_text",
+          "settings": {
+            "color_scheme": "scheme-hxTsltNzq7yz",
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/icon-box/3.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 600,
+              "height": 600,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "image_icon": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/logo/logo-icon.png",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 346,
+              "height": 350,
+              "ratio": "0.99",
+              "type": ""
+            },
+            "title": {
+              "text": "Talk about your brand",
+              "lang_params": []
+            },
+            "sub_title": {
+              "text": "",
+              "lang_params": []
+            },
+            "text": {
+              "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+              "lang_params": []
+            },
+            "text_size": "medium",
+            "text_alignment": "left",
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        },
+        "image_with_text_h5z4al": {
+          "name": {
+            "text": "图文",
+            "lang_params": {
+              "en": "Image with text",
+              "tw": "圖文"
+            }
+          },
+          "type": "image_with_text",
+          "settings": {
+            "color_scheme": "scheme-hxTsltNzq7yz",
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/icon-box/4.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 600,
+              "height": 600,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "image_icon": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/logo/logo-icon.png",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 346,
+              "height": 350,
+              "ratio": "0.99",
+              "type": ""
+            },
+            "title": {
+              "text": "Talk about your brand",
+              "lang_params": []
+            },
+            "sub_title": {
+              "text": "",
+              "lang_params": []
+            },
+            "text": {
+              "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+              "lang_params": []
+            },
+            "text_size": "medium",
+            "text_alignment": "left",
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        },
+        "image_with_text_DrGKrb": {
+          "name": {
+            "text": "图文",
+            "lang_params": {
+              "en": "Image with text",
+              "tw": "圖文"
+            }
+          },
+          "type": "image_with_text",
+          "settings": {
+            "color_scheme": "scheme-hxTsltNzq7yz",
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/icon-box/5.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 600,
+              "height": 600,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "image_icon": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/logo/logo-icon.png",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 346,
+              "height": 350,
+              "ratio": "0.99",
+              "type": ""
+            },
+            "title": {
+              "text": "Talk about your brand",
+              "lang_params": []
+            },
+            "sub_title": {
+              "text": "",
+              "lang_params": []
+            },
+            "text": {
+              "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+              "lang_params": []
+            },
+            "text_size": "medium",
+            "text_alignment": "left",
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        },
+        "image_with_text_qg9C8Q": {
+          "name": {
+            "text": "图文",
+            "lang_params": {
+              "en": "Image with text",
+              "tw": "圖文"
+            }
+          },
+          "type": "image_with_text",
+          "settings": {
+            "color_scheme": "scheme-hxTsltNzq7yz",
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/icon-box/6.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 600,
+              "height": 600,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "image_icon": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/logo/logo-icon.png",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 346,
+              "height": 350,
+              "ratio": "0.99",
+              "type": ""
+            },
+            "title": {
+              "text": "Talk about your brand",
+              "lang_params": []
+            },
+            "sub_title": {
+              "text": "",
+              "lang_params": []
+            },
+            "text": {
+              "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+              "lang_params": []
+            },
+            "text_size": "medium",
+            "text_alignment": "left",
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        }
+      },
+      "block_order": [
+        "image_with_text_1",
+        "image_with_text_2",
+        "image_with_text_3",
+        "image_with_text_h5z4al",
+        "image_with_text_DrGKrb",
+        "image_with_text_qg9C8Q"
+      ],
+      "settings": {
+        "cardID": "multiple-image-with-text-list-cb9wHcZus6",
+        "visibility": true,
+        "heading": {
+          "text": "",
+          "lang_params": []
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "header_alignment": "center",
+        "container": "container-fluid",
+        "color_scheme": null,
+        "enable_sorting": true,
+        "card_layout": "content_overlay_1",
+        "item_per_row": 3,
+        "column_gap": 30,
+        "row_gap": 30,
+        "row_gap_mobile": 16,
+        "enable_slider": false,
+        "show_pagination": false,
+        "show_navigation": true,
+        "autorotate": false,
+        "autorotate_speed": 5,
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "图文列表",
+        "lang_params": {
+          "en": "Image with text list",
+          "tw": "图文列表"
+        }
+      }
+    },
+    "icon-box-hVzKRGEXKO": {
+      "type": "icon-box",
+      "blocks": {
+        "iconbox_1": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": null,
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/blog/3.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 2000,
+              "height": 1333,
+              "ratio": "1.50",
+              "type": ""
+            },
+            "image_by_url": null,
+            "title": {
+              "text": "Standard Shipping Worldwide",
+              "lang_params": []
+            },
+            "description": {
+              "text": "<p>Tell about your service.</p>",
+              "lang_params": []
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        },
+        "iconbox_2": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": null,
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/blog/2.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 2000,
+              "height": 1333,
+              "ratio": "1.50",
+              "type": ""
+            },
+            "image_by_url": null,
+            "title": {
+              "text": "100% Safe & Secure Checkout",
+              "lang_params": []
+            },
+            "description": {
+              "text": "<p>Tell about your service.</p>",
+              "lang_params": []
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        },
+        "iconbox_3": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": null,
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/blog/3.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 2000,
+              "height": 1333,
+              "ratio": "1.50",
+              "type": ""
+            },
+            "image_by_url": null,
+            "title": {
+              "text": "24/7 online support",
+              "lang_params": []
+            },
+            "description": {
+              "text": "<p>Tell about your service.</p>",
+              "lang_params": []
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        },
+        "iconbox_hNt821": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": null,
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/blog/4.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 2000,
+              "height": 1333,
+              "ratio": "1.50",
+              "type": ""
+            },
+            "image_by_url": null,
+            "title": {
+              "text": "This is heading text",
+              "lang_params": []
+            },
+            "description": {
+              "text": "<p>Tell about your service.</p>",
+              "lang_params": []
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        },
+        "iconbox_BXrVRA": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": null,
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/blog/5.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 2000,
+              "height": 1333,
+              "ratio": "1.50",
+              "type": ""
+            },
+            "image_by_url": null,
+            "title": {
+              "text": "This is heading text",
+              "lang_params": []
+            },
+            "description": {
+              "text": "<p>Tell about your service.</p>",
+              "lang_params": []
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        },
+        "iconbox_r1Vj5B": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": null,
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/blog/6.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 2000,
+              "height": 1333,
+              "ratio": "1.50",
+              "type": ""
+            },
+            "image_by_url": null,
+            "title": {
+              "text": "This is heading text",
+              "lang_params": []
+            },
+            "description": {
+              "text": "<p>Tell about your service.</p>",
+              "lang_params": []
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        }
+      },
+      "block_order": [
+        "iconbox_1",
+        "iconbox_2",
+        "iconbox_3",
+        "iconbox_hNt821",
+        "iconbox_BXrVRA",
+        "iconbox_r1Vj5B"
+      ],
+      "settings": {
+        "cardID": "icon-box-hVzKRGEXKO",
+        "visibility": true,
+        "container": "container-fluid",
+        "color_scheme": null,
+        "heading": {
+          "text": "Reliable, Renewable, and<br>  <span style=\"opacity: .3;\"> Cost-Effective Energy </span>",
+          "lang_params": []
+        },
+        "heading_size": "h2",
+        "subheading": {
+          "text": "Our Solar Projects",
+          "lang_params": []
+        },
+        "description": {
+          "text": "Explore our latest solar installations—from residential rooftops to commercial <br> systems—each designed for maximum efficiency and sustainability.",
+          "lang_params": []
+        },
+        "header_alignment": "center",
+        "button_label": {
+          "text": "",
+          "lang_params": []
+        },
+        "button_link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "button_style": "f-button--primary",
+        "button_size": "f-button--small",
+        "item_per_row": 3,
+        "item_gap": 30,
+        "item_gap_mobile": 10,
+        "pcard_image_ratio": "1/1",
+        "card_style": "style-4",
+        "image_max_width": "",
+        "content_alignment": "start",
+        "hover_effect": "scaling-up",
+        "enable_slider": true,
+        "show_pagination": false,
+        "show_navigation": true,
+        "use_scroll_mobile": true,
+        "use_grid_column_mb": false,
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": "\n.f-icon-box--style-4::after{\n    content: '';\n    position: absolute;\n    z-index: 1;\n    left: 0;\n    top: 0;\n    width: 100%;\n    height: 100%;\n    background-color: rgba(22, 53, 99, 0.5);\n    opacity: 0;\n    transition: all 0.3s ease;\n    border-radius: var(--blocks-radius);\n    pointer-events: none;\n}\n\n.f-icon-box--style-4:hover::after {\n    opacity: 1;\n}\n.f-icon-box--style-4 .f-icon-box__content {\n    background-image: linear-gradient(0deg, rgb(22, 53, 99) 0%, rgba(22, 53, 99, 0) 100%);\n}"
+      },
+      "name": {
+        "text": "特色卡片",
+        "lang_params": {
+          "en": "Featured  card",
+          "tw": "特色卡片"
+        }
+      }
+    },
+    "multiple-image-with-text-list-lnYcU0O8V9": {
+      "type": "multiple-image-with-text-list",
+      "blocks": {
+        "image_with_text_1": {
+          "name": {
+            "text": "图文",
+            "lang_params": {
+              "en": "Image with text",
+              "tw": "圖文"
+            }
+          },
+          "type": "image_with_text",
+          "settings": {
+            "color_scheme": "scheme-hxTsltNzq7yz",
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/industries/1.jpg",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 600,
+              "height": 600,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "image_icon": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            },
+            "title": {
+              "text": "Residential",
+              "lang_params": []
+            },
+            "sub_title": {
+              "text": "",
+              "lang_params": []
+            },
+            "text": {
+              "text": "Homeowners lead the clean energy shift with efficient rooftop solar and battery backup. Our systems ensure lower bills and greater energy control.",
+              "lang_params": []
+            },
+            "text_size": "small",
+            "text_alignment": "center",
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        },
+        "image_with_text_2": {
+          "name": {
+            "text": "图文",
+            "lang_params": {
+              "en": "Image with text",
+              "tw": "圖文"
+            }
+          },
+          "type": "image_with_text",
+          "settings": {
+            "color_scheme": "scheme-hxTsltNzq7yz",
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/industries/2.jpg",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 600,
+              "height": 600,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "image_icon": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            },
+            "title": {
+              "text": "Commercial & Retail",
+              "lang_params": []
+            },
+            "sub_title": {
+              "text": "",
+              "lang_params": []
+            },
+            "text": {
+              "text": "Retail stores and offices save costs and boost property value with solar. Our solutions include EV charging and smart commercial lighting.",
+              "lang_params": []
+            },
+            "text_size": "small",
+            "text_alignment": "center",
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        },
+        "image_with_text_3": {
+          "name": {
+            "text": "图文",
+            "lang_params": {
+              "en": "Image with text",
+              "tw": "圖文"
+            }
+          },
+          "type": "image_with_text",
+          "settings": {
+            "color_scheme": "scheme-hxTsltNzq7yz",
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/industries/3.jpg",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 600,
+              "height": 600,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "image_icon": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            },
+            "title": {
+              "text": "Industrial",
+              "lang_params": []
+            },
+            "sub_title": {
+              "text": "",
+              "lang_params": []
+            },
+            "text": {
+              "text": "Factories and warehouses rely on high-capacity solar for stable, affordable power. We integrate systems with generators and industrial batteries.",
+              "lang_params": []
+            },
+            "text_size": "small",
+            "text_alignment": "center",
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        },
+        "image_with_text_bvJ7Kn": {
+          "name": {
+            "text": "图文",
+            "lang_params": {
+              "en": "Image with text",
+              "tw": "圖文"
+            }
+          },
+          "type": "image_with_text",
+          "settings": {
+            "color_scheme": "scheme-hxTsltNzq7yz",
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/industries/4.jpg",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 600,
+              "height": 600,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "image_icon": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            },
+            "title": {
+              "text": "Education",
+              "lang_params": []
+            },
+            "sub_title": {
+              "text": "",
+              "lang_params": []
+            },
+            "text": {
+              "text": "Schools and universities lower costs and inspire with solar-powered campuses. We also support learning with educational displays and tools.",
+              "lang_params": []
+            },
+            "text_size": "small",
+            "text_alignment": "center",
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        },
+        "image_with_text_QjT1Vv": {
+          "name": {
+            "text": "图文",
+            "lang_params": {
+              "en": "Image with text",
+              "tw": "圖文"
+            }
+          },
+          "type": "image_with_text",
+          "settings": {
+            "color_scheme": "scheme-hxTsltNzq7yz",
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/industries/5.jpg",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 600,
+              "height": 600,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "image_icon": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            },
+            "title": {
+              "text": "Healthcare",
+              "lang_params": []
+            },
+            "sub_title": {
+              "text": "",
+              "lang_params": []
+            },
+            "text": {
+              "text": "Clinics and hospitals need reliable power 24/7. Our solar backup systems provide uninterrupted operation and better patient safety.",
+              "lang_params": []
+            },
+            "text_size": "small",
+            "text_alignment": "center",
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        },
+        "image_with_text_XOqP4q": {
+          "name": {
+            "text": "图文",
+            "lang_params": {
+              "en": "Image with text",
+              "tw": "圖文"
+            }
+          },
+          "type": "image_with_text",
+          "settings": {
+            "color_scheme": "scheme-hxTsltNzq7yz",
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/industries/6.jpg",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 600,
+              "height": 600,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "image_icon": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            },
+            "title": {
+              "text": "Agriculture",
+              "lang_params": []
+            },
+            "sub_title": {
+              "text": "",
+              "lang_params": []
+            },
+            "text": {
+              "text": "Farms use solar to power irrigation, processing, and storage. Our rugged systems support off-grid and remote agricultural operations.",
+              "lang_params": []
+            },
+            "text_size": "small",
+            "text_alignment": "center",
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        },
+        "image_with_text_dKF7XO": {
+          "name": {
+            "text": "图文",
+            "lang_params": {
+              "en": "Image with text",
+              "tw": "圖文"
+            }
+          },
+          "type": "image_with_text",
+          "settings": {
+            "color_scheme": "scheme-hxTsltNzq7yz",
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/industries/7.jpg",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 600,
+              "height": 600,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "image_icon": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            },
+            "title": {
+              "text": "Government",
+              "lang_params": []
+            },
+            "sub_title": {
+              "text": "",
+              "lang_params": []
+            },
+            "text": {
+              "text": "We help government buildings, public lighting, and community spaces run on clean energy. Our team supports tenders and large-scale projects.",
+              "lang_params": []
+            },
+            "text_size": "small",
+            "text_alignment": "center",
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        },
+        "image_with_text_kySNMA": {
+          "name": {
+            "text": "图文",
+            "lang_params": {
+              "en": "Image with text",
+              "tw": "圖文"
+            }
+          },
+          "type": "image_with_text",
+          "settings": {
+            "color_scheme": "scheme-hxTsltNzq7yz",
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/industries/8.jpg",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 600,
+              "height": 600,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "image_icon": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            },
+            "title": {
+              "text": "Hospitality",
+              "lang_params": []
+            },
+            "sub_title": {
+              "text": "",
+              "lang_params": []
+            },
+            "text": {
+              "text": "Hotels and resorts reduce bills and boost their green image with solar. Our elegant systems power lighting, cooling, and more.",
+              "lang_params": []
+            },
+            "text_size": "small",
+            "text_alignment": "center",
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        }
+      },
+      "block_order": [
+        "image_with_text_1",
+        "image_with_text_2",
+        "image_with_text_3",
+        "image_with_text_bvJ7Kn",
+        "image_with_text_QjT1Vv",
+        "image_with_text_XOqP4q",
+        "image_with_text_dKF7XO",
+        "image_with_text_kySNMA"
+      ],
+      "settings": {
+        "cardID": "multiple-image-with-text-list-lnYcU0O8V9",
+        "visibility": true,
+        "heading": {
+          "text": "",
+          "lang_params": []
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "header_alignment": "center",
+        "container": "container-fluid",
+        "color_scheme": null,
+        "enable_sorting": false,
+        "card_layout": "content_overlay_2",
+        "item_per_row": 4,
+        "column_gap": 30,
+        "row_gap": 30,
+        "row_gap_mobile": 16,
+        "enable_slider": false,
+        "show_pagination": false,
+        "show_navigation": true,
+        "autorotate": false,
+        "autorotate_speed": 5,
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "图文列表",
+        "lang_params": {
+          "en": "Image with text list",
+          "tw": "图文列表"
+        }
+      }
+    },
+    "video-ZVdew1nja2": {
+      "type": "video",
+      "blocks": [],
+      "block_order": [],
+      "settings": {
+        "cardID": "video-ZVdew1nja2",
+        "visibility": true,
+        "container": "w-full",
+        "color_scheme": null,
+        "video_type": "__THEME_NATIVE_VIDEO_TYPE__",
+        "__THEME_NATIVE_VIDEO_FIELD__": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          }
+        },
+        "video_link": {
+          "id": "_9VUPq3SxOc",
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=_9VUPq3SxOc"
+        },
+        "ratio": "16:9",
+        "image": {
+          "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/banner/3.webp",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": 2000,
+          "height": 1200,
+          "ratio": "1.67",
+          "type": ""
+        },
+        "video_title": {
+          "text": "",
+          "lang_params": []
+        },
+        "text_size": "medium",
+        "text_color": "inherit",
+        "play_style": "solid",
+        "play_size": "medium",
+        "width": "",
+        "autoplay": false,
+        "loop": false,
+        "muted": false,
+        "show_controls": false,
+        "padding_top": 1,
+        "padding_bottom": 1,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "视频",
+        "lang_params": {
+          "en": "Video",
+          "tw": "視頻"
+        }
+      }
+    },
+    "icon-box-hbVjWJ2U3E": {
+      "type": "icon-box",
+      "blocks": {
+        "iconbox_1": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": null,
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/icon-box3/d2e3233f96de37b0dd8707d007df8002.png",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 200,
+              "height": 200,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "image_by_url": null,
+            "title": {
+              "text": "Need Our Services?",
+              "lang_params": []
+            },
+            "description": {
+              "text": "Call: +1 800 987 654\n\n",
+              "lang_params": []
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        },
+        "iconbox_2": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": null,
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/icon-box3/fbe080745d3170ab2bdb3e8b3f254ea3.png",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 200,
+              "height": 200,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "image_by_url": null,
+            "title": {
+              "text": "Work Hours",
+              "lang_params": []
+            },
+            "description": {
+              "text": "Mon to Sat 08:00 - 17:00\n\n",
+              "lang_params": []
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        },
+        "iconbox_3": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": null,
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/icon-box3/cd02b75a301110b0a8fa0b088ec58932.png",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 200,
+              "height": 200,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "image_by_url": null,
+            "title": {
+              "text": "Email Us",
+              "lang_params": []
+            },
+            "description": {
+              "text": "customer@example.com\n\n",
+              "lang_params": []
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        }
+      },
+      "block_order": [
+        "iconbox_1",
+        "iconbox_2",
+        "iconbox_3"
+      ],
+      "settings": {
+        "cardID": "icon-box-hbVjWJ2U3E",
+        "visibility": true,
+        "container": "container-fluid",
+        "color_scheme": "scheme-fG0DcHRJMQ3L",
+        "heading": {
+          "text": "",
+          "lang_params": []
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "description": {
+          "text": "",
+          "lang_params": []
+        },
+        "header_alignment": "center",
+        "button_label": {
+          "text": "",
+          "lang_params": []
+        },
+        "button_link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "button_style": "f-button--primary",
+        "button_size": "f-button--small",
+        "item_per_row": 3,
+        "item_gap": 30,
+        "item_gap_mobile": 10,
+        "pcard_image_ratio": "1/1",
+        "card_style": "horizontal",
+        "image_max_width": "60px",
+        "content_alignment": "start",
+        "hover_effect": "scaling-up",
+        "enable_slider": false,
+        "show_pagination": false,
+        "show_navigation": false,
+        "use_scroll_mobile": false,
+        "use_grid_column_mb": false,
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ".f-section-my {\nmargin-top:0;\nmargin-bottom:0\n}"
+      },
+      "name": {
+        "text": "特色卡片",
+        "lang_params": {
+          "en": "Featured  card",
+          "tw": "特色卡片"
+        }
+      }
+    }
+  },
+  "order": [
+    "slider-yz9rX7S2nt",
+    "image-overlay-content-1-P5xPgydqkF",
+    "multiple-image-with-text-list-cb9wHcZus6",
+    "icon-box-hVzKRGEXKO",
+    "multiple-image-with-text-list-lnYcU0O8V9",
+    "video-ZVdew1nja2",
+    "icon-box-hbVjWJ2U3E"
+  ]
+}

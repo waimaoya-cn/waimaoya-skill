@@ -1,0 +1,357 @@
+{
+  "sections": {
+    "image-overlay-content-2-zSls3dzi95": {
+      "type": "image-overlay-content-2",
+      "blocks": [],
+      "block_order": [],
+      "settings": {
+        "cardID": "image-overlay-content-2-zSls3dzi95",
+        "visibility": true,
+        "color_scheme": null,
+        "main_image": {
+          "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/about/s6.webp",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": 1000,
+          "height": 1000,
+          "ratio": "1.00",
+          "type": ""
+        },
+        "main_image_width": 90,
+        "secondary_image": {
+          "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/Image-with-text/s4.webp",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": 1000,
+          "height": 1000,
+          "ratio": "1.00",
+          "type": ""
+        },
+        "secondary_image_width": 50,
+        "margin_px": 50,
+        "sub_image_on_top": true,
+        "subheading": {
+          "text": "About Us",
+          "lang_params": []
+        },
+        "heading": {
+          "text": "Solar Solutions for Maximum Energy Savings\n",
+          "lang_params": []
+        },
+        "description": {
+          "text": "At Solaria, we are passionate about harnessing the power of the sun to create a cleaner, more sustainable future. Since our founding, we’ve been committed to making solar energy accessible and affordable for homeowners and businesses alike. Our team of experts specializes in designing and installing high-efficiency solar systems tailored to each customer’s unique energy needs, helping them reduce electricity bills while lowering their carbon footprint.\n<br><br>\n\nWe believe that switching to solar shouldn’t be complicated. That’s why we offer end-to-end solutions, from consultation and financing to installation and ongoing support. With a focus on quality, transparency, and customer satisfaction, Solaria is more than just a solar provider, we’re your long-term energy partner, dedicated to powering your world with confidence and care.",
+          "lang_params": []
+        },
+        "button_text": {
+          "text": "",
+          "lang_params": []
+        },
+        "button_link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "button_style": "f-button--primary",
+        "button_size": " ",
+        "item_per_row": 2,
+        "item_gap": 30,
+        "padding_top": 80,
+        "padding_bottom": 80,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": null
+      },
+      "name": {
+        "text": "图片叠加图文-2",
+        "lang_params": {
+          "en": "Image Overlay Content-2",
+          "tw": "圖片疊加圖文-2"
+        }
+      }
+    },
+    "team-members-oX5FhHOkiG": {
+      "type": "team-members",
+      "blocks": {
+        "image_with_text_1": {
+          "name": {
+            "text": "员工",
+            "lang_params": {
+              "en": "Employee",
+              "tw": "員工"
+            }
+          },
+          "type": "image_with_text",
+          "settings": {
+            "color_scheme": null,
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/about/1.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 500,
+              "height": 500,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "title": {
+              "text": "Thomas Bennett",
+              "lang_params": []
+            },
+            "sub_title": {
+              "text": "",
+              "lang_params": []
+            },
+            "text": {
+              "text": "<p>Solar Panel Installer</p>",
+              "lang_params": []
+            },
+            "social_twitter_link": "https://twitter.com/",
+            "social_facebook_link": "https://facebook.com/",
+            "social_pinterest_link": "https://www.pinterest.com/",
+            "social_instagram_link": null,
+            "social_snapchat_link": null,
+            "social_tumblr_link": null,
+            "social_youtube_link": null,
+            "social_vimeo_link": null,
+            "social_tiktok_link": null,
+            "social_discord_link": null,
+            "social_whatsapp_link": null,
+            "social_spotify_link": null,
+            "social_linkedin_link": null,
+            "social_line_link": null,
+            "text_size": "medium",
+            "text_alignment": "center"
+          }
+        },
+        "image_with_text_2": {
+          "name": {
+            "text": "员工",
+            "lang_params": {
+              "en": "Employee",
+              "tw": "員工"
+            }
+          },
+          "type": "image_with_text",
+          "settings": {
+            "color_scheme": null,
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/about/2.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 500,
+              "height": 500,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "title": {
+              "text": "Thomas Bennett",
+              "lang_params": []
+            },
+            "sub_title": {
+              "text": "",
+              "lang_params": []
+            },
+            "text": {
+              "text": "<p>Solar Panel Installer</p>",
+              "lang_params": []
+            },
+            "social_twitter_link": "https://twitter.com/",
+            "social_facebook_link": "https://facebook.com/",
+            "social_pinterest_link": "https://www.pinterest.com/",
+            "social_instagram_link": null,
+            "social_snapchat_link": null,
+            "social_tumblr_link": null,
+            "social_youtube_link": null,
+            "social_vimeo_link": null,
+            "social_tiktok_link": null,
+            "social_discord_link": null,
+            "social_whatsapp_link": null,
+            "social_spotify_link": null,
+            "social_linkedin_link": null,
+            "social_line_link": null,
+            "text_size": "medium",
+            "text_alignment": "center"
+          }
+        },
+        "image_with_text_3": {
+          "name": {
+            "text": "员工",
+            "lang_params": {
+              "en": "Employee",
+              "tw": "員工"
+            }
+          },
+          "type": "image_with_text",
+          "settings": {
+            "color_scheme": null,
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/about/3.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 500,
+              "height": 500,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "title": {
+              "text": "Thomas Bennett",
+              "lang_params": []
+            },
+            "sub_title": {
+              "text": "",
+              "lang_params": []
+            },
+            "text": {
+              "text": "<p>Solar Panel Installer</p>",
+              "lang_params": []
+            },
+            "social_twitter_link": "https://twitter.com/",
+            "social_facebook_link": "https://facebook.com/",
+            "social_pinterest_link": "https://www.pinterest.com/",
+            "social_instagram_link": null,
+            "social_snapchat_link": null,
+            "social_tumblr_link": null,
+            "social_youtube_link": null,
+            "social_vimeo_link": null,
+            "social_tiktok_link": null,
+            "social_discord_link": null,
+            "social_whatsapp_link": null,
+            "social_spotify_link": null,
+            "social_linkedin_link": null,
+            "social_line_link": null,
+            "text_size": "medium",
+            "text_alignment": "center"
+          }
+        },
+        "image_with_text_cJ25MY": {
+          "name": {
+            "text": "员工",
+            "lang_params": {
+              "en": "Employee",
+              "tw": "員工"
+            }
+          },
+          "type": "image_with_text",
+          "settings": {
+            "color_scheme": null,
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/about/4.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 500,
+              "height": 500,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "title": {
+              "text": "Thomas Bennett",
+              "lang_params": []
+            },
+            "sub_title": {
+              "text": "",
+              "lang_params": []
+            },
+            "text": {
+              "text": "<p>Solar Panel Installer</p>",
+              "lang_params": []
+            },
+            "social_twitter_link": "https://twitter.com/",
+            "social_facebook_link": "https://facebook.com/",
+            "social_pinterest_link": "https://www.pinterest.com/",
+            "social_instagram_link": null,
+            "social_snapchat_link": null,
+            "social_tumblr_link": null,
+            "social_youtube_link": null,
+            "social_vimeo_link": null,
+            "social_tiktok_link": null,
+            "social_discord_link": null,
+            "social_whatsapp_link": null,
+            "social_spotify_link": null,
+            "social_linkedin_link": null,
+            "social_line_link": null,
+            "text_size": "medium",
+            "text_alignment": "center"
+          }
+        }
+      },
+      "block_order": [
+        "image_with_text_1",
+        "image_with_text_2",
+        "image_with_text_3",
+        "image_with_text_cJ25MY"
+      ],
+      "settings": {
+        "cardID": "team-members-oX5FhHOkiG",
+        "visibility": true,
+        "heading": {
+          "text": "",
+          "lang_params": []
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "header_alignment": "center",
+        "container": "container-fluid",
+        "color_scheme": null,
+        "item_per_row": 4,
+        "column_gap": 30,
+        "row_gap": 30,
+        "row_gap_mobile": 30,
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "团队成员",
+        "lang_params": {
+          "en": "Team members",
+          "tw": "團隊成員"
+        }
+      }
+    }
+  },
+  "order": [
+    "image-overlay-content-2-zSls3dzi95",
+    "team-members-oX5FhHOkiG"
+  ]
+}

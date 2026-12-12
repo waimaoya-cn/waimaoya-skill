@@ -1,0 +1,284 @@
+{
+  "module": "tax",
+  "label": "系统税费",
+  "apis": [
+    {
+      "id": "base-list",
+      "label": "基础税费列表",
+      "method": "GET",
+      "path": "/api/skill/tax/get-base-tax-list",
+      "params": {},
+      "note": "获取所有基础税费方案。基础税费为兜底方案。",
+      "params_query": {},
+      "returns": "返回字段: code, message"
+    },
+    {
+      "id": "base-info",
+      "label": "基础税费详情",
+      "method": "GET",
+      "path": "/api/skill/tax/get-base-tax-info",
+      "params": {},
+      "note": "含国家税率列表。",
+      "params_query": {
+        "tax_base_id": {
+          "type": "int",
+          "required": true,
+          "note": "基础税费记录 ID，从 [系统-基础税费-列表](docs/tax/base-list.md)  返回值中的 `id` 获取"
+        }
+      },
+      "returns": "返回字段: code, message"
+    },
+    {
+      "id": "base-save",
+      "label": "保存基础税费",
+      "method": "POST",
+      "path": "/api/skill/tax/save-base-tax",
+      "params": {
+        "country_code": {
+          "type": "string",
+          "required": true,
+          "note": "国家简码，从 [得到国家和省列表](shop-info/country_list.md)  获取；国家简码，从 [得到国家和省列表](../shop-info/country_list.md)  获取；国家简码，从 [得到国家和省列表](docs/shop-info/country_list.md)  获取"
+        },
+        "country_tax": {
+          "type": "number",
+          "required": true,
+          "note": "该国家的默认税率（可小数）。如果未对省/州单独设置税率，将使用此默认税率"
+        },
+        "country_taxs": {
+          "type": "Array[Object]",
+          "required": false,
+          "note": "该国家各州/省的税率列表。可对不同的省/州设置不同的税率",
+          "items": {
+            "state_code": {
+              "type": "string",
+              "note": "省/州简码，从 [得到国家和省列表](shop-info/country_list.md)  返回的 `provinces` 中获取"
+            },
+            "tax": {
+              "type": "number",
+              "note": "该省/州对应的税率"
+            }
+          }
+        }
+      },
+      "note": "⚠️ 全量覆盖。先base-info获取当前数据，修改后再提交。",
+      "danger": true,
+      "params_query": {},
+      "returns": "返回字段: code, message, data"
+    },
+    {
+      "id": "base-change-status",
+      "label": "修改基础税费状态",
+      "method": "POST",
+      "path": "/api/skill/tax/change-base-tax-status",
+      "params": {
+        "country_code": {
+          "type": "string",
+          "required": true,
+          "note": "国家简码"
+        },
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "状态。`1` = 开启，`2` = 关闭"
+        }
+      },
+      "note": "仅修改状态。",
+      "danger": true,
+      "params_query": {},
+      "returns": "返回字段: code, message, data"
+    },
+    {
+      "id": "custom-list",
+      "label": "自定义税费方案列表",
+      "method": "GET",
+      "path": "/api/skill/tax/get-custom-tax-list",
+      "params": {},
+      "note": "获取所有自定义方案。自定义方案优先级高于基础税费。",
+      "params_query": {},
+      "returns": "返回字段: code, message"
+    },
+    {
+      "id": "custom-info",
+      "label": "自定义税费方案详情",
+      "method": "GET",
+      "path": "/api/skill/tax/get-custom-tax-info",
+      "params": {},
+      "note": "含国家税率列表。",
+      "params_query": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "自定义税费方案 ID"
+        }
+      },
+      "returns": "返回字段: code, message"
+    },
+    {
+      "id": "custom-create",
+      "label": "创建自定义税费方案",
+      "method": "POST",
+      "path": "/api/skill/tax/create-custom-tax",
+      "params": {
+        "title": {
+          "type": "string",
+          "required": true,
+          "note": "自定义税费方案名称"
+        }
+      },
+      "note": "新建时country_taxs[].id传\"\"。",
+      "danger": true,
+      "params_query": {},
+      "returns": "返回字段: code, message, data"
+    },
+    {
+      "id": "custom-update",
+      "label": "更新自定义税费方案名称",
+      "method": "POST",
+      "path": "/api/skill/tax/update-custom-tax",
+      "params": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "自定义税费方案 ID"
+        },
+        "title": {
+          "type": "string",
+          "required": true,
+          "note": "新的方案名称"
+        }
+      },
+      "note": "仅更新名称，不改税率和商品。",
+      "danger": true,
+      "params_query": {},
+      "returns": "返回字段: code, message, data"
+    },
+    {
+      "id": "custom-delete",
+      "label": "删除自定义税费方案",
+      "method": "POST",
+      "path": "/api/skill/tax/delete-custom-tax",
+      "params": {
+        "id": {
+          "type": "int",
+          "required": true
+        }
+      },
+      "note": "⚠️ 不可逆。一个商品只能属于一个自定义方案。",
+      "danger": true,
+      "params_query": {}
+    },
+    {
+      "id": "custom-country-tax-list",
+      "label": "自定义方案-国家税率列表",
+      "method": "GET",
+      "path": "/api/skill/tax/get-custom-tax-country-taxs",
+      "params": {},
+      "note": "获取指定方案的国家税率。",
+      "params_query": {
+        "tax_custom_id": {
+          "type": "int",
+          "required": true,
+          "note": "自定义税费方案 ID"
+        },
+        "pageNum": {
+          "type": "int",
+          "required": false,
+          "note": "页码，默认 `1`；页码，默认 `1"
+        },
+        "pageSize": {
+          "type": "int",
+          "required": false,
+          "note": "每页记录数"
+        }
+      },
+      "returns": "返回字段: code, message"
+    },
+    {
+      "id": "custom-country-tax-save",
+      "label": "自定义方案-保存国家税率",
+      "method": "POST",
+      "path": "/api/skill/tax/save-custom-tax-country-taxs",
+      "params": {
+        "tax_custom_id": {
+          "type": "int",
+          "required": true,
+          "note": "自定义税费方案 ID"
+        },
+        "country_taxs": {
+          "type": "Array[Object]",
+          "required": true,
+          "note": "国家/省税率配置数组",
+          "items": {
+            "type": {
+              "type": "int",
+              "note": "类型。`1` = 国家默认税率，`2` = 省/州税率"
+            },
+            "country_code": {
+              "type": "string",
+              "note": "国家简码，从 [得到国家和省列表](shop-info/country_list.md)  获取"
+            },
+            "state_code": {
+              "type": "string",
+              "note": "省/州简码。`type=1` 时传空字符串 `\"\"`；`type=2` 时填写省/州简码"
+            },
+            "tax": {
+              "type": "number",
+              "note": "税率值"
+            },
+            "id": {
+              "type": "string",
+              "note": "已有记录 ID。新建时传空字符串 `\"\"`，更新已有记录时传对应 ID"
+            }
+          }
+        }
+      },
+      "note": "⚠️ 全量覆盖。先custom-country-tax-list获取当前数据。",
+      "danger": true,
+      "params_query": {},
+      "returns": "返回字段: code, message, data"
+    },
+    {
+      "id": "custom-product-list",
+      "label": "自定义方案-关联商品列表",
+      "method": "GET",
+      "path": "/api/skill/tax/get-custom-tax-products",
+      "params": {},
+      "note": "分页查询方案已关联的商品列表。",
+      "params_query": {
+        "tax_custom_id": {
+          "type": "int",
+          "required": true,
+          "note": "自定义税费方案 ID"
+        }
+      },
+      "returns": "返回字段: code, message"
+    },
+    {
+      "id": "custom-product-update",
+      "label": "自定义方案-更新关联商品",
+      "method": "POST",
+      "path": "/api/skill/tax/update-custom-tax-products",
+      "params": {
+        "tax_custom_id": {
+          "type": "int",
+          "required": true,
+          "note": "自定义税费方案 ID"
+        },
+        "add_product_ids": {
+          "type": "Array[int]",
+          "required": false,
+          "note": "要新增关联的商品 ID 数组。不需要新增时传空数组 `[]"
+        },
+        "del_product_ids": {
+          "type": "Array[int]",
+          "required": false,
+          "note": "要移除关联的商品 ID 数组。不需要移除时传空数组 `[]"
+        }
+      },
+      "note": "全量更新关联商品。",
+      "danger": true,
+      "params_query": {},
+      "returns": "返回字段: code, message"
+    }
+  ]
+}

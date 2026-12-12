@@ -1,0 +1,444 @@
+{
+  "module": "theme",
+  "label": "模版装修",
+  "status": "active",
+  "apis": [
+    {
+      "id": "add-template-file",
+      "label": "增加 template 页面文件",
+      "method": "POST",
+      "path": "/api/skill/theme-liquid/add-template-file",
+      "params": {
+        "theme_id": { "type": "int", "required": true },
+        "source_file_name": { "type": "string", "required": true },
+        "target_name": { "type": "string", "required": true }
+      },
+      "note": "先检查目标不存在；同名文件会被覆盖。source_file_name 不带 .json，target_name 不带页面类型前缀。详见 docs/theme/api/add-template-file.md。"
+    },
+    {
+      "id": "system-list",
+      "label": "系统模版列表",
+      "method": "GET",
+      "path": "/api/skill/theme/get-addons-theme-list",
+      "danger": false,
+      "note": "无参数。name/description多态(字符串或{name,lang_params})。系统默认模版无id/addons_id字段。",
+      "params_query": {},
+      "params": {},
+      "returns": "返回字段: code, message, data, id, addons_id, identity, name, img, description, name, lang_params"
+    },
+    {
+      "id": "shop-add-theme",
+      "label": "添加到店铺",
+      "method": "POST",
+      "path": "/api/skill/theme/shop-add-theme",
+      "danger": false,
+      "note": "theme_identity来自system-list。同一identity可多次添加。",
+      "params_query": {},
+      "params": {
+        "theme_identity": {
+          "type": "string",
+          "required": true,
+          "note": "系统模板的 `identity`。从 [系统模版-列表](docs/theme/api/system-list.md)   获取"
+        }
+      },
+      "returns": "返回字段: code, message, data"
+    },
+    {
+      "id": "shop-list",
+      "label": "店铺模版列表",
+      "method": "GET",
+      "path": "/api/skill/theme/get-shop-theme-list",
+      "danger": false,
+      "note": "无参数。is_default=1为当前生效。同一identity可出现多次。",
+      "params_query": {},
+      "params": {},
+      "returns": "返回字段: code, message, data, id, shop_id, identity, name, img, description, is_default, preview_url, created_at"
+    },
+    {
+      "id": "shop-delete",
+      "label": "删除店铺模版",
+      "method": "POST",
+      "path": "/api/skill/theme/shop-delete-theme",
+      "danger": true,
+      "note": "不可逆。is_default=1不可删除。",
+      "params_query": {},
+      "params": {
+        "theme_id": {
+          "type": "int",
+          "required": true,
+          "note": "要删除的店铺模板 ID。从 [店铺模版-列表](docs/theme/api/shop-list.md)  返回值中的 `id` 获取"
+        }
+      },
+      "returns": "返回字段: code, message, data"
+    },
+    {
+      "id": "shop-publish",
+      "label": "发布模版",
+      "method": "POST",
+      "path": "/api/skill/theme/publish-theme",
+      "danger": false,
+      "note": "发布后is_default→1。原生效模版自动失效。一店一发布。",
+      "params_query": {},
+      "params": {
+        "theme_id": {
+          "type": "int",
+          "required": true,
+          "note": "要发布的店铺模板 ID。从 [店铺模版-列表](docs/theme/api/shop-list.md) 返回值中的 `id` 获取"
+        }
+      },
+      "returns": "返回字段: code, message, data"
+    },
+    {
+      "id": "shop-copy",
+      "label": "复制模版",
+      "method": "POST",
+      "path": "/api/skill/theme/copy-theme",
+      "danger": false,
+      "note": "继承全部配置。新模版独立。需发布才能生效。",
+      "params_query": {},
+      "params": {
+        "theme_id": {
+          "type": "int",
+          "required": true,
+          "note": "被复制的店铺模板 ID。从 [店铺模版-列表](docs/theme/api/shop-list.md) 返回值中的 `id` 获取"
+        }
+      },
+      "returns": "返回字段: code, message, data"
+    },
+    {
+      "id": "shop-rename",
+      "label": "重命名模版",
+      "method": "POST",
+      "path": "/api/skill/theme/rename-theme",
+      "danger": false,
+      "note": "",
+      "params_query": {},
+      "params": {
+        "theme_id": {
+          "type": "int",
+          "required": true,
+          "note": "要重命名的店铺模板 ID。从 [店铺模版-列表](docs/theme/api/shop-list.md)  返回值中的 `id` 获取"
+        },
+        "new_name": {
+          "type": "string",
+          "required": true,
+          "note": "新的模板名称"
+        }
+      },
+      "returns": "返回字段: code, message, data"
+    },
+    {
+      "id": "center-list",
+      "label": "模版中心列表",
+      "method": "GET",
+      "path": "/api/skill/theme/get-theme-center-list",
+      "danger": false,
+      "note": "分页(pageNum/pageSize)。shop_id固定为0。已装修成品模版。",
+      "params_query": {
+        "pageNum": {
+          "type": "int",
+          "required": false,
+          "note": "页码，默认 `1`；页码，默认 `1"
+        },
+        "pageSize": {
+          "type": "int",
+          "required": false,
+          "note": "每页数量，默认 `20`；每页数量，默认 `20"
+        }
+      },
+      "params": {},
+      "returns": "返回字段: code, message, data, list, total, pageSize, totalPage, id, shop_id, identity, name, img"
+    },
+    {
+      "id": "center-add-shop",
+      "label": "模版中心导入到店铺",
+      "method": "POST",
+      "path": "/api/skill/theme/center-add-theme-to-shop",
+      "danger": false,
+      "note": "导入后直接返回 shop_theme_id(新店铺模版ID),无需再查shop-list。需发布才能生效。",
+      "returns": "{ shop_theme_id }；返回字段: code, message, data",
+      "params_query": {},
+      "params": {
+        "theme_id": {
+          "type": "int",
+          "required": true,
+          "note": "模板中心模板 ID。从 [模版中心-列表](docs/theme/api/center-list.md) 返回值 `list` 中的 `id` 获取"
+        }
+      }
+    },
+    {
+      "id": "market-list",
+      "label": "装修市场样式列表",
+      "method": "GET",
+      "path": "/api/skill/theme-liquid/get-market-list",
+      "danger": false,
+      "note": "需theme_identity参数。仅Liquid模版支持。",
+      "params_query": {
+        "theme_identity": {
+          "type": "string",
+          "required": true,
+          "note": "系统模板标识。从 [店铺模版-列表](theme/api/shop-list.md)  获取；系统模板标识。从 [店铺模版-列表](../theme/shop-list.md)  获取；系统模板标识。从 [店铺模版-列表](docs/theme/api/shop-list.md)  获取"
+        }
+      },
+      "params": {},
+      "returns": "返回字段: code, message, data, sample_data, identity, name, image, demo, text, lang_params"
+    },
+    {
+      "id": "market-add-theme",
+      "label": "应用装修市场样式",
+      "method": "POST",
+      "path": "/api/skill/theme-liquid/use-market-theme-diy",
+      "danger": true,
+      "note": "⚠️覆盖当前布局和组件配置。直接生效无需发布。仅Liquid模版。",
+      "params_query": {},
+      "params": {
+        "theme_id": {
+          "type": "int",
+          "required": true,
+          "note": "店铺模板 ID。从 [店铺模版-列表](docs/theme/api/shop-list.md) 获取"
+        },
+        "theme_identity": {
+          "type": "string",
+          "required": true,
+          "note": "系统模板标识。从 [店铺模版-列表](theme/api/shop-list.md) 获取；系统模板标识。从 [店铺模版-列表](../theme/shop-list.md) 获取；系统模板标识。从 [店铺模版-列表](docs/theme/api/shop-list.md) 获取"
+        },
+        "sample_data_identity": {
+          "type": "string",
+          "required": true,
+          "note": "预设样式的 `identity`。从 [装修市场-列表](docs/theme/api/market-list.md) 返回值 `sample_data` 中的 `identity` 获取"
+        }
+      },
+      "returns": "返回字段: code, message, data"
+    },
+    {
+      "id": "file-tree",
+      "label": "获取文件树",
+      "method": "GET",
+      "path": "/api/skill/theme-liquid/get-file-tree",
+      "danger": false,
+      "note": "返回data.tree下三个树(实测/官方更新)：final_tree(全部)、develop_tree(仅二次开发，templates不纳入，无开发时空对象{})、checkout_tree(结账支付相关，勿改动)。7目录:assets/config/layout/locales/sections/snippets/templates。",
+      "params_query": {
+        "theme_id": {
+          "type": "int",
+          "required": true,
+          "note": "店铺模板 ID。从 [店铺模版-列表](docs/theme/api/shop-list.md) 获取"
+        }
+      },
+      "params": {},
+      "returns": "{ tree: { final_tree, develop_tree, checkout_tree } }；返回字段: code, message, data"
+    },
+    {
+      "id": "file-content-get",
+      "label": "读取文件内容",
+      "method": "POST",
+      "path": "/api/skill/theme-liquid/get-file-content",
+      "danger": false,
+      "note": "dir_name+file_name来自file-tree。返回file_content{id,is_system,content}；is_system=true=系统自带文件，false=用户自己添加的文件(官方最新定义)。",
+      "params_query": {},
+      "params": {
+        "theme_id": {
+          "type": "int",
+          "required": true,
+          "note": "店铺模板 ID。从 [店铺模版-列表](docs/theme/api/shop-list.md)  获取"
+        },
+        "dir_name": {
+          "type": "string",
+          "required": true,
+          "note": "文件夹名称。从 [模版装修-模板文件树](docs/theme/api/file-tree.md) 返回的文件夹名获取，可选值：`assets`、`config`、`layout`、`locales`、`sections`、`snippets`、`templates"
+        },
+        "file_name": {
+          "type": "string",
+          "required": true,
+          "note": "文件名称。从文件树中对应文件夹下的文件名获取"
+        }
+      },
+      "returns": "返回字段: code, message, data, id, is_system, content"
+    },
+    {
+      "id": "file-content-save",
+      "label": "保存文件内容",
+      "method": "POST",
+      "path": "/api/skill/theme-liquid/save-file-content",
+      "danger": false,
+      "note": "全量覆盖。建议先读后改。dir_name 有效值：assets/config/layout/locales/sections/snippets/templates；各目录后缀约束：assets=.js/.css, config=.json, layout=.liquid, locales=.json, sections=.liquid/.json, snippets=.liquid, templates=.json。保存后进入 develop_tree。",
+      "params_query": {},
+      "params": {
+        "theme_id": {
+          "type": "int",
+          "required": true,
+          "note": "店铺模板 ID。从 [店铺模版-列表](docs/theme/api/shop-list.md)  获取"
+        },
+        "dir_name": {
+          "type": "string",
+          "required": true,
+          "note": "文件夹名称。有效值：`assets`、`config`、`layout`、`locales`、`sections`、`snippets`、`templates`，不可为其他值"
+        },
+        "file_name": {
+          "type": "string",
+          "required": true,
+          "note": "文件名称。需符合所在文件夹的文件后缀要求，见下方表格"
+        },
+        "file_content": {
+          "type": "string",
+          "required": true,
+          "note": "修改后的文件内容"
+        }
+      },
+      "returns": "返回字段: code, message, data, theme_id, dir_name, file_name, content"
+    },
+    {
+      "id": "file-delete",
+      "label": "删除文件",
+      "method": "POST",
+      "path": "/api/skill/theme-liquid/delete-file",
+      "danger": true,
+      "note": "⚠️不可逆。仅develop_tree文件。系统文件→恢复默认，新建文件→彻底删除。",
+      "params_query": {},
+      "params": {
+        "theme_id": {
+          "type": "int",
+          "required": true,
+          "note": "店铺模板 ID。从 [店铺模版-列表](docs/theme/api/shop-list.md)  获取"
+        },
+        "dir_name": {
+          "type": "string",
+          "required": true,
+          "note": "文件夹名称。有效值：`assets`、`config`、`layout`、`locales`、`sections`、`snippets`、`templates"
+        },
+        "file_name": {
+          "type": "string",
+          "required": true,
+          "note": "要删除的文件名称。从 [模版装修-模板文件树](docs/theme/api/file-tree.md) 获取"
+        }
+      },
+      "returns": "返回字段: code, message, data"
+    },
+    {
+      "id": "fonts",
+      "label": "所有字体",
+      "method": "GET",
+      "path": "/api/skill/theme-liquid/get-all-fonts",
+      "danger": false,
+      "note": "无参数。id以d-开头为系统默认。family可直接用于CSS font-family。",
+      "params_query": {},
+      "params": {},
+      "returns": "返回字段: code, message, data, fonts, id, name, family, items, weight, style, url"
+    },
+    {
+      "id": "get-diy-navigation-add-sections",
+      "label": "获取可添加 section 列表",
+      "method": "POST",
+      "path": "/api/skill/theme-liquid/get-diy-navigation-add-sections",
+      "params": {
+        "theme_id": {
+          "type": "int",
+          "required": true,
+          "note": "主题 ID"
+        },
+        "sections_type": {
+          "type": "string",
+          "required": true,
+          "note": "要获取的 section 分组名称。可选值：`header-group`（头部）、`content_for_layout`（内容区）、`footer-group`（底部）"
+        },
+        "page_type": {
+          "type": "string",
+          "required": true,
+          "note": "页面类型，如 `home`、`product` 等"
+        }
+      },
+      "returns": "返回字段: code, message, data, section_arr, groups, category, sections, text, lang_params, type, name, card_type"
+    },
+    {
+      "id": "get-liquid-html",
+      "label": "装修卡片值渲染 HTML",
+      "method": "POST",
+      "path": "/api/skill/theme-liquid/get-liquid-html",
+      "params": {
+        "page_type": {
+          "type": "string",
+          "required": true,
+          "note": "页面类型。`page` 代表自定义页面，`product` 代表商品页面。目前只支持这2个值"
+        },
+        "diy_config": {
+          "type": "object",
+          "required": true,
+          "note": "装修卡片的 JSON 结构数据。结构见下方说明"
+        },
+        "sections": {
+          "type": "Object",
+          "required": true,
+          "note": "页面上所有 section 的配置。key 为 `{section_type}-{随机ID}`（如 `affiliate-banner-card-mfE8PfAbOM`），value 为该 section 的完整配置"
+        },
+        "order": {
+          "type": "Array",
+          "required": true,
+          "note": "section 的渲染顺序数组，元素为 `sections` 的 key"
+        },
+        "type": {
+          "type": "string",
+          "required": true,
+          "note": "block 类型标识，如 `slider_item`、`item`、`image；section 类型标识，如 `affiliate-banner-card`、`collapsible-tabs"
+        },
+        "name": {
+          "type": "Object",
+          "required": true,
+          "note": "block 显示名称（多语言对象）；section 显示名称（多语言对象），`{ text, lang_params }"
+        },
+        "settings": {
+          "type": "Object",
+          "required": true,
+          "note": "block 的配置项，结构因 section 和 block 类型而异；section 的配置项，结构因 `type` 而异。必含 `cardID`、`visibility"
+        },
+        "blocks": {
+          "type": "Object",
+          "required": true,
+          "note": "section 的子块配置。key 为 `{block_type}_{序号}`，value 为该 block 的完整配置"
+        },
+        "block_order": {
+          "type": "Array",
+          "required": true,
+          "note": "block 的渲染顺序数组"
+        },
+        "text": {
+          "type": "string",
+          "required": false,
+          "note": "默认语言文本"
+        },
+        "lang_params": {
+          "type": "Array",
+          "required": false,
+          "note": "其他语言翻译。有数据时为对象 `{ \"en\": \"...\", \"tw\": \"...\" }`，无数据时为空数组 `[]"
+        }
+      },
+      "returns": "返回字段: code, message"
+    },
+    {
+      "id": "get-page-type-select",
+      "label": "获取可装修页面类型",
+      "method": "GET",
+      "path": "/api/skill/theme-liquid/get-page-type-select",
+      "params_query": {
+        "theme_identity": {
+          "type": "string",
+          "required": true,
+          "note": "主题标识，如 `new_default_theme"
+        },
+        "theme_id": {
+          "type": "int",
+          "required": true,
+          "note": "主题 ID"
+        }
+      },
+      "returns": "返回字段: code, message, data, code, text, url, childs"
+    },
+    {
+      "id": "get-page-content-diy-navigation-add-sections",
+      "label": "页面内容可添加卡片列表",
+      "method": "GET",
+      "path": "/api/skill/theme-liquid/get-page-content-diy-navigation-add-sections",
+      "params": {},
+      "params_query": {},
+      "returns": "返回字段: code, message, data, tab_title, sections, text, cn, tw, en, code, static, dynamic"
+    }
+  ]
+}

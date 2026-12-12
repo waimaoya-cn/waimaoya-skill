@@ -1,0 +1,472 @@
+{
+  "sections": {
+    "elements-pricing-card-1J2RWg6nwe": {
+      "type": "elements-pricing-card",
+      "blocks": {
+        "pricing_item_1": {
+          "name": {
+            "text": "定价方案",
+            "lang_params": {
+              "en": "Pricing plan",
+              "tw": "定價方案"
+            }
+          },
+          "type": "pricing_item",
+          "settings": {
+            "image": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            },
+            "plan_title": {
+              "text": "Basic Plan",
+              "lang_params": []
+            },
+            "plan_description": {
+              "text": "What you will get in this plan",
+              "lang_params": []
+            },
+            "price": {
+              "text": "$29.00",
+              "lang_params": []
+            },
+            "duration": {
+              "text": "Monthly",
+              "lang_params": []
+            },
+            "description": {
+              "text": "This plan includes online consultation options for all users",
+              "lang_params": []
+            },
+            "features": {
+              "text": "${<p class=\"true\">Prepare Documentation</p>},\n${<p class=\"true\">Brand Consistency</p>},\n${<p class=\"false\">International Business</p>},\n${<p class=\"false\">Quality Control System</p>},\n${<p class=\"false\">Professional Support</p>}\n",
+              "lang_params": []
+            },
+            "button_text": {
+              "text": "Get Start Now",
+              "lang_params": []
+            },
+            "button_url": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "highlight_enabled": false,
+            "highlight_bg_color": "#F9F5F5",
+            "text_size": "medium",
+            "color_scheme": "default"
+          }
+        },
+        "pricing_item_2": {
+          "name": {
+            "text": "定价方案",
+            "lang_params": {
+              "en": "Pricing plan",
+              "tw": "定價方案"
+            }
+          },
+          "type": "pricing_item",
+          "settings": {
+            "image": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            },
+            "plan_title": {
+              "text": "Commercial",
+              "lang_params": []
+            },
+            "plan_description": {
+              "text": "What you will get in this plan",
+              "lang_params": []
+            },
+            "price": {
+              "text": "$59.00",
+              "lang_params": []
+            },
+            "duration": {
+              "text": "Monthly",
+              "lang_params": []
+            },
+            "description": {
+              "text": "This plan includes online consultation options for all users",
+              "lang_params": []
+            },
+            "features": {
+              "text": "${<p class=\"true\">Prepare Documentation</p>},\n${<p class=\"true\">Brand Consistency</p>},\n${<p class=\"true\">International Business</p>},\n${<p class=\"false\">Quality Control System</p>},\n${<p class=\"false\">Professional Support</p>}\n",
+              "lang_params": []
+            },
+            "button_text": {
+              "text": "Get Start Now",
+              "lang_params": []
+            },
+            "button_url": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "highlight_enabled": true,
+            "highlight_bg_color": "#F9F5F5",
+            "text_size": "medium",
+            "color_scheme": "default"
+          }
+        },
+        "pricing_item_3": {
+          "name": {
+            "text": "定价方案",
+            "lang_params": {
+              "en": "Pricing plan",
+              "tw": "定價方案"
+            }
+          },
+          "type": "pricing_item",
+          "settings": {
+            "image": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            },
+            "plan_title": {
+              "text": "Enterprise",
+              "lang_params": []
+            },
+            "plan_description": {
+              "text": "What you will get in this plan",
+              "lang_params": []
+            },
+            "price": {
+              "text": "$89.00",
+              "lang_params": []
+            },
+            "duration": {
+              "text": "Monthly",
+              "lang_params": []
+            },
+            "description": {
+              "text": "This plan includes online consultation options for all users",
+              "lang_params": []
+            },
+            "features": {
+              "text": "${<p class=\"true\">Prepare Documentation</p>},\n${<p class=\"true\">Brand Consistency</p>},\n${<p class=\"true\">International Business</p>},\n${<p class=\"true\">Quality Control System</p>},\n${<p class=\"false\">Professional Support</p>}\n",
+              "lang_params": []
+            },
+            "button_text": {
+              "text": "Get Start Now",
+              "lang_params": []
+            },
+            "button_url": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "highlight_enabled": false,
+            "highlight_bg_color": "#F9F5F5",
+            "text_size": "medium",
+            "color_scheme": "default"
+          }
+        }
+      },
+      "block_order": [
+        "pricing_item_1",
+        "pricing_item_2",
+        "pricing_item_3"
+      ],
+      "settings": {
+        "cardID": "elements-pricing-card-1J2RWg6nwe",
+        "visibility": true,
+        "container": "container-fluid",
+        "color_scheme": null,
+        "heading": {
+          "text": "Pricing Style 01",
+          "lang_params": []
+        },
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "description": {
+          "text": "",
+          "lang_params": []
+        },
+        "header_alignment": "center",
+        "popular_badge": {
+          "text": "Most Popular ",
+          "lang_params": []
+        },
+        "desktop_columns": 3,
+        "card_gap": 30,
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": "ul li .true::before {\n    content: \"✓\";\n    color: rgb(var(--color-button));\n    font-size: 20px;\n    margin: 0;\n    font-family: \"remixicon\";\n    font-weight: 400;\n    display: inline-block;\n    position: absolute;\n    inset-inline-end: 0;\n}\nul li .false{\ncolor:#606060;\n}\nul li .false::before {\n    content: \"✕\";\n    color:#606060;\n    font-size: 16px;\n    margin: 0;\n    font-family: \"remixicon\";\n    font-weight: 400;\n    display: inline-block;\n    position: absolute;\n    inset-inline-end: 0;\n}",
+        "layout": "layout-1"
+      },
+      "name": {
+        "text": "定价卡片",
+        "lang_params": {
+          "en": "Pricing Card",
+          "tw": "定價卡片"
+        }
+      }
+    },
+    "elements-pricing-card-0hStkVtEJ6": {
+      "type": "elements-pricing-card",
+      "blocks": {
+        "pricing_item_1": {
+          "name": {
+            "text": "定价方案",
+            "lang_params": {
+              "en": "Pricing plan",
+              "tw": "定價方案"
+            }
+          },
+          "type": "pricing_item",
+          "settings": {
+            "image": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            },
+            "plan_title": {
+              "text": "Basic Plan",
+              "lang_params": []
+            },
+            "plan_description": {
+              "text": "What you will get in this plan",
+              "lang_params": []
+            },
+            "price": {
+              "text": "$29.00",
+              "lang_params": []
+            },
+            "duration": {
+              "text": "Monthly",
+              "lang_params": []
+            },
+            "description": {
+              "text": "This plan includes online consultation options for all users",
+              "lang_params": []
+            },
+            "features": {
+              "text": "${<p class=\"true\">Prepare Documentation</p>},\n${<p class=\"true\">Brand Consistency</p>},\n${<p class=\"false\">International Business</p>},\n${<p class=\"false\">Quality Control System</p>},\n${<p class=\"false\">Professional Support</p>}\n",
+              "lang_params": []
+            },
+            "button_text": {
+              "text": "Get Start Now",
+              "lang_params": []
+            },
+            "button_url": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "highlight_enabled": false,
+            "highlight_bg_color": "#F9F5F5",
+            "text_size": "medium",
+            "color_scheme": "default"
+          }
+        },
+        "pricing_item_2": {
+          "name": {
+            "text": "定价方案",
+            "lang_params": {
+              "en": "Pricing plan",
+              "tw": "定價方案"
+            }
+          },
+          "type": "pricing_item",
+          "settings": {
+            "image": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            },
+            "plan_title": {
+              "text": "Commercial",
+              "lang_params": []
+            },
+            "plan_description": {
+              "text": "What you will get in this plan",
+              "lang_params": []
+            },
+            "price": {
+              "text": "$59.00",
+              "lang_params": []
+            },
+            "duration": {
+              "text": "Monthly",
+              "lang_params": []
+            },
+            "description": {
+              "text": "This plan includes online consultation options for all users",
+              "lang_params": []
+            },
+            "features": {
+              "text": "${<p class=\"true\">Prepare Documentation</p>},\n${<p class=\"true\">Brand Consistency</p>},\n${<p class=\"true\">International Business</p>},\n${<p class=\"false\">Quality Control System</p>},\n${<p class=\"false\">Professional Support</p>}\n",
+              "lang_params": []
+            },
+            "button_text": {
+              "text": "Get Start Now",
+              "lang_params": []
+            },
+            "button_url": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "highlight_enabled": true,
+            "highlight_bg_color": "rgba(255, 206, 18, 1)",
+            "text_size": "medium",
+            "color_scheme": "default"
+          }
+        },
+        "pricing_item_3": {
+          "name": {
+            "text": "定价方案",
+            "lang_params": {
+              "en": "Pricing plan",
+              "tw": "定價方案"
+            }
+          },
+          "type": "pricing_item",
+          "settings": {
+            "image": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            },
+            "plan_title": {
+              "text": "Enterprise",
+              "lang_params": []
+            },
+            "plan_description": {
+              "text": "What you will get in this plan",
+              "lang_params": []
+            },
+            "price": {
+              "text": "$89.00",
+              "lang_params": []
+            },
+            "duration": {
+              "text": "Monthly",
+              "lang_params": []
+            },
+            "description": {
+              "text": "This plan includes online consultation options for all users",
+              "lang_params": []
+            },
+            "features": {
+              "text": "${<p class=\"true\">Prepare Documentation</p>},\n${<p class=\"true\">Brand Consistency</p>},\n${<p class=\"true\">International Business</p>},\n${<p class=\"true\">Quality Control System</p>},\n${<p class=\"false\">Professional Support</p>}\n",
+              "lang_params": []
+            },
+            "button_text": {
+              "text": "Get Start Now",
+              "lang_params": []
+            },
+            "button_url": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "highlight_enabled": false,
+            "highlight_bg_color": "#F9F5F5",
+            "text_size": "medium",
+            "color_scheme": "default"
+          }
+        }
+      },
+      "block_order": [
+        "pricing_item_1",
+        "pricing_item_2",
+        "pricing_item_3"
+      ],
+      "settings": {
+        "cardID": "elements-pricing-card-0hStkVtEJ6",
+        "visibility": true,
+        "container": "container-fluid",
+        "color_scheme": "footer",
+        "heading": {
+          "text": "Pricing Style 02",
+          "lang_params": []
+        },
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "description": {
+          "text": "",
+          "lang_params": []
+        },
+        "header_alignment": "center",
+        "popular_badge": {
+          "text": "Most Popular",
+          "lang_params": []
+        },
+        "desktop_columns": 3,
+        "card_gap": 30,
+        "padding_top": 65,
+        "padding_bottom": 65,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": "ul li .true::before {\n    content: \"✓\";\n    color: #5A797B;\n    font-size: 20px;\n    margin: 0;\n    font-family: \"remixicon\";\n    font-weight: 400;\n    display: inline-block;\n    position: absolute;\n    inset-inline-end: 0;\n}\nul li .false{\ncolor:#606060;\n}\nul li .false::before {\n    content: \"✕\";\n    color:#606060;\n    font-size: 16px;\n    margin: 0;\n    font-family: \"remixicon\";\n    font-weight: 400;\n    display: inline-block;\n    position: absolute;\n    inset-inline-end: 0;\n}",
+        "layout": "layout-2",
+        "desktop_columns_layout_2": 1,
+        "desktop_left_width": 45
+      },
+      "name": {
+        "text": "定价卡片",
+        "lang_params": {
+          "en": "Pricing Card",
+          "tw": "定價卡片"
+        }
+      }
+    }
+  },
+  "order": [
+    "elements-pricing-card-1J2RWg6nwe",
+    "elements-pricing-card-0hStkVtEJ6"
+  ]
+}

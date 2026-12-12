@@ -1,0 +1,220 @@
+{
+  "sections": {
+    "accordion-reviews-qXI9y8jDFZ": {
+      "type": "accordion-reviews",
+      "blocks": {
+        "accordion_1": {
+          "name": {
+            "text": "折叠Tab",
+            "lang_params": {
+              "en": "Collapsible tab",
+              "tw": "摺疊Tab"
+            }
+          },
+          "type": "accordion",
+          "settings": {
+            "title": {
+              "text": "Why is sand important for industry?",
+              "lang_params": []
+            },
+            "content": {
+              "text": "<p>Randomised words which don't look even slightly believable. If you are going to use a passage of Lorem Ipsum, you need to be sure there isn't anything.</p>",
+              "lang_params": []
+            }
+          }
+        },
+        "accordion_2": {
+          "name": {
+            "text": "折叠Tab",
+            "lang_params": {
+              "en": "Collapsible tab",
+              "tw": "摺疊Tab"
+            }
+          },
+          "type": "accordion",
+          "settings": {
+            "title": {
+              "text": "Why is sand important for industry?",
+              "lang_params": []
+            },
+            "content": {
+              "text": "<p>Randomised words which don't look even slightly believable. If you are going to use a passage of Lorem Ipsum, you need to be sure there isn't anything.</p>",
+              "lang_params": []
+            }
+          }
+        },
+        "accordion_3": {
+          "name": {
+            "text": "折叠Tab",
+            "lang_params": {
+              "en": "Collapsible tab",
+              "tw": "摺疊Tab"
+            }
+          },
+          "type": "accordion",
+          "settings": {
+            "title": {
+              "text": "Why is sand important for industry?",
+              "lang_params": []
+            },
+            "content": {
+              "text": "<p>Randomised words which don't look even slightly believable. If you are going to use a passage of Lorem Ipsum, you need to be sure there isn't anything.</p>",
+              "lang_params": []
+            }
+          }
+        },
+        "accordion_4": {
+          "name": {
+            "text": "折叠Tab",
+            "lang_params": {
+              "en": "Collapsible tab",
+              "tw": "摺疊Tab"
+            }
+          },
+          "type": "accordion",
+          "settings": {
+            "title": {
+              "text": "Why is sand important for industry?",
+              "lang_params": []
+            },
+            "content": {
+              "text": "<p>Randomised words which don't look even slightly believable. If you are going to use a passage of Lorem Ipsum, you need to be sure there isn't anything.</p>",
+              "lang_params": []
+            }
+          }
+        },
+        "review_5": {
+          "name": {
+            "text": "客户评价",
+            "lang_params": {
+              "en": "Customer review",
+              "tw": "客戶評價"
+            }
+          },
+          "type": "review",
+          "settings": {
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/multipage/user/user-thumb-01.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 300,
+              "height": 300,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "title": {
+              "text": "Best Company",
+              "lang_params": []
+            },
+            "description": {
+              "text": "<p>Podcasting operational change management inside of workflows to establish a framework. Taking seamless key performance indicators.</p>",
+              "lang_params": []
+            },
+            "company": {
+              "text": "Tom Hanks",
+              "lang_params": []
+            },
+            "position": {
+              "text": "Customer",
+              "lang_params": []
+            }
+          }
+        },
+        "review_6": {
+          "name": {
+            "text": "客户评价",
+            "lang_params": {
+              "en": "Customer review",
+              "tw": "客戶評價"
+            }
+          },
+          "type": "review",
+          "settings": {
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/multipage/user/user-thumb-02.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 300,
+              "height": 300,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "title": {
+              "text": "Best Company",
+              "lang_params": []
+            },
+            "description": {
+              "text": "<p>Podcasting operational change management inside of workflows to establish a framework. Taking seamless key performance indicators.</p>",
+              "lang_params": []
+            },
+            "company": {
+              "text": "Tom Hanks",
+              "lang_params": []
+            },
+            "position": {
+              "text": "Customer",
+              "lang_params": []
+            }
+          }
+        }
+      },
+      "block_order": [
+        "accordion_1",
+        "accordion_2",
+        "accordion_3",
+        "accordion_4",
+        "review_5",
+        "review_6"
+      ],
+      "settings": {
+        "cardID": "accordion-reviews-qXI9y8jDFZ",
+        "visibility": true,
+        "container": "container-fluid",
+        "color_scheme": "footer",
+        "tab_subheading": {
+          "text": "<span style=\"color:rgb(var(--color-button));\">FAQ'S </span>",
+          "lang_params": []
+        },
+        "tab_heading": {
+          "text": "General Questions",
+          "lang_params": []
+        },
+        "tab_description": {
+          "text": "Find answers to common questions about our products and services.",
+          "lang_params": []
+        },
+        "review_subheading": {
+          "text": "<span style=\"color:rgb(var(--color-button));\">REVIEWS </span>",
+          "lang_params": []
+        },
+        "review_heading": {
+          "text": "Customer Feedback",
+          "lang_params": []
+        },
+        "review_description": {
+          "text": "See what our clients say about working with us.",
+          "lang_params": []
+        },
+        "padding_top": 80,
+        "padding_bottom": 80,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ".f-accordion-reviews__tab{\nborder:none;\n}"
+      },
+      "name": {
+        "text": "折叠Tab客户评价",
+        "lang_params": {
+          "en": "Accordion & Reviews",
+          "tw": "摺疊Tab客戶評價"
+        }
+      }
+    }
+  },
+  "order": [
+    "accordion-reviews-qXI9y8jDFZ"
+  ]
+}

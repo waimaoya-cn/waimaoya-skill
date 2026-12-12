@@ -1,0 +1,1522 @@
+[
+  {
+    "theme": "abode",
+    "sections_count": 12,
+    "section_types": [
+      "slider",
+      "icon-box",
+      "image-with-text-tab",
+      "info-card-list",
+      "brand-list",
+      "hover-image-slider",
+      "image-overlay-content-1",
+      "accordion-reviews",
+      "services-style",
+      "contact-form-2",
+      "custom-content"
+    ],
+    "section_sequence": [
+      "slider",
+      "icon-box",
+      "image-with-text-tab",
+      "info-card-list",
+      "icon-box",
+      "brand-list",
+      "hover-image-slider",
+      "image-overlay-content-1",
+      "accordion-reviews",
+      "services-style",
+      "contact-form-2",
+      "custom-content"
+    ],
+    "used_colors": [
+      "default",
+      "footer",
+      "scheme-hxTsltNzq7yz",
+      "scheme-kPxFk27qtn6l"
+    ],
+    "has_custom_css": true,
+    "has_heading_css": true,
+    "has_announcement": false,
+    "has_locales": false,
+    "has_sections": true,
+    "total_blocks": 50
+  },
+  {
+    "theme": "agriculture_industry",
+    "sections_count": 13,
+    "section_types": [
+      "popup-video",
+      "image-with-text-tab",
+      "custom-content",
+      "collection-tabs",
+      "feature-showcase",
+      "hover-image-slider",
+      "contact-form-2",
+      "testimonials",
+      "services-style"
+    ],
+    "section_sequence": [
+      "popup-video",
+      "image-with-text-tab",
+      "custom-content",
+      "custom-content",
+      "collection-tabs",
+      "custom-content",
+      "feature-showcase",
+      "custom-content",
+      "hover-image-slider",
+      "contact-form-2",
+      "testimonials",
+      "services-style",
+      "custom-content"
+    ],
+    "used_colors": [
+      "default",
+      "scheme-hxTsltNzq7yz",
+      "badge-new",
+      "footer",
+      "scheme-kPxFk27qtn6l"
+    ],
+    "has_custom_css": true,
+    "has_heading_css": true,
+    "has_announcement": false,
+    "has_locales": false,
+    "has_sections": true,
+    "total_blocks": 35
+  },
+  {
+    "theme": "architecture",
+    "sections_count": 13,
+    "section_types": [
+      "slider-video",
+      "custom-content",
+      "icon-box",
+      "image-with-text-tab",
+      "collection-tabs",
+      "hover-image-slider",
+      "about-counter",
+      "accordion-reviews",
+      "services-style",
+      "brand-list"
+    ],
+    "section_sequence": [
+      "slider-video",
+      "custom-content",
+      "icon-box",
+      "image-with-text-tab",
+      "custom-content",
+      "collection-tabs",
+      "image-with-text-tab",
+      "hover-image-slider",
+      "about-counter",
+      "accordion-reviews",
+      "services-style",
+      "brand-list",
+      "custom-content"
+    ],
+    "used_colors": [
+      "badge-hot",
+      "footer",
+      "default",
+      "scheme-kPxFk27qtn6l"
+    ],
+    "has_custom_css": true,
+    "has_heading_css": true,
+    "has_announcement": false,
+    "has_locales": false,
+    "has_sections": true,
+    "total_blocks": 45
+  },
+  {
+    "theme": "automation",
+    "sections_count": 17,
+    "section_types": [
+      "text-image-swiper",
+      "icon-box",
+      "image-with-text-tab",
+      "custom-content",
+      "side-collage-tabs",
+      "scrolling-promotion",
+      "video",
+      "work-process-grid",
+      "image-with-text-1",
+      "about-counter",
+      "testimonials",
+      "brand-grid-list",
+      "team-members"
+    ],
+    "section_sequence": [
+      "text-image-swiper",
+      "icon-box",
+      "image-with-text-tab",
+      "custom-content",
+      "side-collage-tabs",
+      "scrolling-promotion",
+      "video",
+      "work-process-grid",
+      "custom-content",
+      "image-with-text-1",
+      "about-counter",
+      "custom-content",
+      "testimonials",
+      "brand-grid-list",
+      "team-members",
+      "custom-content",
+      "custom-content"
+    ],
+    "used_colors": [
+      "badge-hot",
+      "dark",
+      "default",
+      "footer"
+    ],
+    "has_custom_css": true,
+    "has_heading_css": true,
+    "has_announcement": true,
+    "has_locales": false,
+    "has_sections": true,
+    "total_blocks": 64
+  },
+  {
+    "theme": "baby",
+    "sections_count": 10,
+    "section_types": [
+      "custom-code",
+      "slider",
+      "collection-list",
+      "featured-collection",
+      "image-with-text",
+      "testimonials",
+      "brand-list",
+      "image-with-text-2",
+      "gallery"
+    ],
+    "section_sequence": [
+      "custom-code",
+      "slider",
+      "collection-list",
+      "featured-collection",
+      "image-with-text",
+      "collection-list",
+      "testimonials",
+      "brand-list",
+      "image-with-text-2",
+      "gallery"
+    ],
+    "used_colors": [
+      "default",
+      "scheme-78caf6e9-261c-41f3-a1ff-cd0690880a65",
+      "scheme-1a4ce738-10ba-4f6a-8027-947402453f7c"
+    ],
+    "has_custom_css": true,
+    "has_heading_css": true,
+    "has_announcement": false,
+    "has_locales": false,
+    "has_sections": true,
+    "total_blocks": 31
+  },
+  {
+    "theme": "bags",
+    "sections_count": 7,
+    "section_types": [
+      "slider",
+      "featured-collection",
+      "collection-list",
+      "featured-product-slider",
+      "image-with-text",
+      "gallery"
+    ],
+    "section_sequence": [
+      "slider",
+      "featured-collection",
+      "collection-list",
+      "featured-collection",
+      "featured-product-slider",
+      "image-with-text",
+      "gallery"
+    ],
+    "used_colors": [
+      "default",
+      "scheme-f87788c3-097a-4a2d-802c-e56f06ae2eb4"
+    ],
+    "has_custom_css": false,
+    "has_heading_css": false,
+    "has_announcement": false,
+    "has_locales": false,
+    "has_sections": true,
+    "total_blocks": 15
+  },
+  {
+    "theme": "bike",
+    "sections_count": 8,
+    "section_types": [
+      "custom-code",
+      "image-with-text-2",
+      "icon-box",
+      "product-tabs",
+      "testimonials",
+      "image-with-text",
+      "newsletter"
+    ],
+    "section_sequence": [
+      "custom-code",
+      "image-with-text-2",
+      "icon-box",
+      "product-tabs",
+      "testimonials",
+      "image-with-text",
+      "icon-box",
+      "newsletter"
+    ],
+    "used_colors": [
+      "default",
+      "scheme-hDFnO9bPUW5z",
+      "scheme-6mko1udVLwuf"
+    ],
+    "has_custom_css": true,
+    "has_heading_css": true,
+    "has_announcement": false,
+    "has_locales": false,
+    "has_sections": true,
+    "total_blocks": 16
+  },
+  {
+    "theme": "book",
+    "sections_count": 10,
+    "section_types": [
+      "custom-code",
+      "slider",
+      "icon-box",
+      "custom-content",
+      "featured-collection",
+      "image-with-text",
+      "collection-list"
+    ],
+    "section_sequence": [
+      "custom-code",
+      "slider",
+      "icon-box",
+      "custom-content",
+      "featured-collection",
+      "image-with-text",
+      "featured-collection",
+      "custom-content",
+      "collection-list",
+      "custom-content"
+    ],
+    "used_colors": [
+      "default"
+    ],
+    "has_custom_css": true,
+    "has_heading_css": true,
+    "has_announcement": false,
+    "has_locales": false,
+    "has_sections": true,
+    "total_blocks": 15
+  },
+  {
+    "theme": "boutique",
+    "sections_count": 15,
+    "section_types": [
+      "slider",
+      "promotion-countdown-timer",
+      "rich-text",
+      "lookbook",
+      "featured-collection",
+      "favorite-product-slider",
+      "collection-image-showcase",
+      "image-with-text",
+      "brand-list",
+      "testimonials",
+      "collection-list",
+      "newsletter",
+      "icon-box"
+    ],
+    "section_sequence": [
+      "slider",
+      "promotion-countdown-timer",
+      "rich-text",
+      "lookbook",
+      "featured-collection",
+      "favorite-product-slider",
+      "collection-image-showcase",
+      "featured-collection",
+      "image-with-text",
+      "brand-list",
+      "lookbook",
+      "testimonials",
+      "collection-list",
+      "newsletter",
+      "icon-box"
+    ],
+    "used_colors": [
+      "badge-sale",
+      "default",
+      "dark"
+    ],
+    "has_custom_css": true,
+    "has_heading_css": true,
+    "has_announcement": false,
+    "has_locales": false,
+    "has_sections": true,
+    "total_blocks": 32
+  },
+  {
+    "theme": "build_forge",
+    "sections_count": 15,
+    "section_types": [
+      "slider",
+      "icon-box",
+      "image-with-text-tab",
+      "custom-content",
+      "hover-image-slider",
+      "image-overlay-content-1",
+      "collection-tabs",
+      "team-members",
+      "testimonials",
+      "brand-list",
+      "contact-form-2"
+    ],
+    "section_sequence": [
+      "slider",
+      "icon-box",
+      "image-with-text-tab",
+      "custom-content",
+      "icon-box",
+      "hover-image-slider",
+      "image-overlay-content-1",
+      "collection-tabs",
+      "team-members",
+      "custom-content",
+      "testimonials",
+      "brand-list",
+      "custom-content",
+      "contact-form-2",
+      "custom-content"
+    ],
+    "used_colors": [
+      "scheme-kPxFk27qtn6l",
+      "footer",
+      "default",
+      "dark",
+      "scheme-hxTsltNzq7yz"
+    ],
+    "has_custom_css": true,
+    "has_heading_css": true,
+    "has_announcement": false,
+    "has_locales": false,
+    "has_sections": true,
+    "total_blocks": 57
+  },
+  {
+    "theme": "ceramic",
+    "sections_count": 7,
+    "section_types": [
+      "custom-code",
+      "slider",
+      "featured-collection",
+      "collection-list",
+      "press",
+      "lookbook",
+      "image-with-text-2"
+    ],
+    "section_sequence": [
+      "custom-code",
+      "slider",
+      "featured-collection",
+      "collection-list",
+      "press",
+      "lookbook",
+      "image-with-text-2"
+    ],
+    "used_colors": [
+      "default",
+      "footer"
+    ],
+    "has_custom_css": true,
+    "has_heading_css": true,
+    "has_announcement": false,
+    "has_locales": false,
+    "has_sections": true,
+    "total_blocks": 16
+  },
+  {
+    "theme": "christmas",
+    "sections_count": 9,
+    "section_types": [
+      "custom-code",
+      "image-with-text-2",
+      "countdown-timer",
+      "collection-list",
+      "featured-collection",
+      "icon-box",
+      "testimonials",
+      "newsletter"
+    ],
+    "section_sequence": [
+      "custom-code",
+      "image-with-text-2",
+      "countdown-timer",
+      "collection-list",
+      "featured-collection",
+      "icon-box",
+      "icon-box",
+      "testimonials",
+      "newsletter"
+    ],
+    "used_colors": [
+      "default",
+      "badge-sale",
+      "scheme-8cad6700-7303-4e83-aa07-fb65e1366c48",
+      "dark",
+      "badge-hot"
+    ],
+    "has_custom_css": true,
+    "has_heading_css": false,
+    "has_announcement": true,
+    "has_locales": false,
+    "has_sections": true,
+    "total_blocks": 16
+  },
+  {
+    "theme": "coffee",
+    "sections_count": 4,
+    "section_types": [
+      "custom-content",
+      "featured-collection",
+      "collection-list"
+    ],
+    "section_sequence": [
+      "custom-content",
+      "featured-collection",
+      "collection-list",
+      "custom-content"
+    ],
+    "used_colors": [
+      "default"
+    ],
+    "has_custom_css": false,
+    "has_heading_css": false,
+    "has_announcement": false,
+    "has_locales": false,
+    "has_sections": true,
+    "total_blocks": 4
+  },
+  {
+    "theme": "construction",
+    "sections_count": 14,
+    "section_types": [
+      "image-with-text-2",
+      "icon-box",
+      "image-with-text-tab",
+      "services-style",
+      "gallery-lightbox",
+      "image-overlay-content-1",
+      "collection-tabs",
+      "team-members",
+      "custom-content",
+      "testimonials",
+      "brand-list",
+      "contact-form-2"
+    ],
+    "section_sequence": [
+      "image-with-text-2",
+      "icon-box",
+      "image-with-text-tab",
+      "services-style",
+      "gallery-lightbox",
+      "image-overlay-content-1",
+      "collection-tabs",
+      "team-members",
+      "custom-content",
+      "testimonials",
+      "brand-list",
+      "custom-content",
+      "contact-form-2",
+      "custom-content"
+    ],
+    "used_colors": [
+      "dark",
+      "footer",
+      "badge-hot",
+      "scheme-hxTsltNzq7yz"
+    ],
+    "has_custom_css": true,
+    "has_heading_css": true,
+    "has_announcement": false,
+    "has_locales": false,
+    "has_sections": true,
+    "total_blocks": 56
+  },
+  {
+    "theme": "electronic",
+    "sections_count": 9,
+    "section_types": [
+      "custom-code",
+      "slider",
+      "custom-content",
+      "collection-list",
+      "featured-collection",
+      "image-with-text",
+      "icon-box"
+    ],
+    "section_sequence": [
+      "custom-code",
+      "slider",
+      "custom-content",
+      "collection-list",
+      "featured-collection",
+      "custom-content",
+      "featured-collection",
+      "image-with-text",
+      "icon-box"
+    ],
+    "used_colors": [
+      "default",
+      "scheme-7967ade5-7ccd-4c6e-9584-c2e68cc33773"
+    ],
+    "has_custom_css": true,
+    "has_heading_css": true,
+    "has_announcement": false,
+    "has_locales": false,
+    "has_sections": true,
+    "total_blocks": 15
+  },
+  {
+    "theme": "engineering",
+    "sections_count": 11,
+    "section_types": [
+      "image-with-text-2",
+      "scrolling-promotion",
+      "services-style",
+      "image-with-text-tab",
+      "popup-video",
+      "about-counter",
+      "collection-list",
+      "contact-form-2",
+      "accordion-reviews",
+      "service-swiper",
+      "brand-grid-list"
+    ],
+    "section_sequence": [
+      "image-with-text-2",
+      "scrolling-promotion",
+      "services-style",
+      "image-with-text-tab",
+      "popup-video",
+      "about-counter",
+      "collection-list",
+      "contact-form-2",
+      "accordion-reviews",
+      "service-swiper",
+      "brand-grid-list"
+    ],
+    "used_colors": [
+      "scheme-kPxFk27qtn6l",
+      "default",
+      "footer",
+      "scheme-amY5f6gHiPVH"
+    ],
+    "has_custom_css": true,
+    "has_heading_css": false,
+    "has_announcement": true,
+    "has_locales": false,
+    "has_sections": true,
+    "total_blocks": 50
+  },
+  {
+    "theme": "factory",
+    "sections_count": 12,
+    "section_types": [
+      "slider",
+      "custom-content",
+      "image-with-text-tab",
+      "services-style",
+      "popup-video",
+      "about-counter",
+      "collection-list",
+      "contact-form-2",
+      "accordion-reviews",
+      "brand-list"
+    ],
+    "section_sequence": [
+      "slider",
+      "custom-content",
+      "image-with-text-tab",
+      "services-style",
+      "popup-video",
+      "about-counter",
+      "collection-list",
+      "contact-form-2",
+      "accordion-reviews",
+      "services-style",
+      "brand-list",
+      "custom-content"
+    ],
+    "used_colors": [
+      "default",
+      "footer",
+      "badge-hot",
+      "scheme-hxTsltNzq7yz"
+    ],
+    "has_custom_css": true,
+    "has_heading_css": true,
+    "has_announcement": false,
+    "has_locales": false,
+    "has_sections": true,
+    "total_blocks": 45
+  },
+  {
+    "theme": "grove",
+    "sections_count": 8,
+    "section_types": [
+      "slider",
+      "product-tabs",
+      "banner-with-slider",
+      "collection-list",
+      "lookbook",
+      "brand-list",
+      "testimonials",
+      "gallery"
+    ],
+    "section_sequence": [
+      "slider",
+      "product-tabs",
+      "banner-with-slider",
+      "collection-list",
+      "lookbook",
+      "brand-list",
+      "testimonials",
+      "gallery"
+    ],
+    "used_colors": [
+      "default",
+      "footer"
+    ],
+    "has_custom_css": true,
+    "has_heading_css": true,
+    "has_announcement": false,
+    "has_locales": false,
+    "has_sections": true,
+    "total_blocks": 29
+  },
+  {
+    "theme": "gym",
+    "sections_count": 9,
+    "section_types": [
+      "custom-code",
+      "slider",
+      "brand-list",
+      "featured-collection",
+      "image-with-text",
+      "image-with-text-2",
+      "icon-box"
+    ],
+    "section_sequence": [
+      "custom-code",
+      "slider",
+      "brand-list",
+      "featured-collection",
+      "image-with-text",
+      "featured-collection",
+      "image-with-text",
+      "image-with-text-2",
+      "icon-box"
+    ],
+    "used_colors": [
+      "default"
+    ],
+    "has_custom_css": true,
+    "has_heading_css": true,
+    "has_announcement": false,
+    "has_locales": false,
+    "has_sections": true,
+    "total_blocks": 7
+  },
+  {
+    "theme": "halloween",
+    "sections_count": 8,
+    "section_types": [
+      "custom-code",
+      "custom-content",
+      "image-with-text",
+      "scrolling-promotion",
+      "featured-collection",
+      "newsletter"
+    ],
+    "section_sequence": [
+      "custom-code",
+      "custom-content",
+      "custom-content",
+      "image-with-text",
+      "scrolling-promotion",
+      "featured-collection",
+      "custom-content",
+      "newsletter"
+    ],
+    "used_colors": [
+      "dark",
+      "default",
+      "badge-hot",
+      "scheme-hsvAAFT6rnl8"
+    ],
+    "has_custom_css": true,
+    "has_heading_css": true,
+    "has_announcement": true,
+    "has_locales": false,
+    "has_sections": true,
+    "total_blocks": 14
+  },
+  {
+    "theme": "industry",
+    "sections_count": 15,
+    "section_types": [
+      "slider-video",
+      "icon-box",
+      "custom-content",
+      "about-counter",
+      "side-collage-tabs",
+      "services-style",
+      "collection-list",
+      "team-members",
+      "testimonials",
+      "brand-list",
+      "contact-form-2"
+    ],
+    "section_sequence": [
+      "slider-video",
+      "icon-box",
+      "custom-content",
+      "about-counter",
+      "custom-content",
+      "side-collage-tabs",
+      "services-style",
+      "collection-list",
+      "custom-content",
+      "team-members",
+      "custom-content",
+      "testimonials",
+      "brand-list",
+      "custom-content",
+      "contact-form-2"
+    ],
+    "used_colors": [
+      "footer",
+      "default",
+      "scheme-kPxFk27qtn6l"
+    ],
+    "has_custom_css": true,
+    "has_heading_css": true,
+    "has_announcement": false,
+    "has_locales": false,
+    "has_sections": true,
+    "total_blocks": 58
+  },
+  {
+    "theme": "jewelry",
+    "sections_count": 9,
+    "section_types": [
+      "custom-code",
+      "slider",
+      "image-with-text",
+      "featured-collection",
+      "image-with-text-2",
+      "favorite-product-slider",
+      "gallery",
+      "icon-box"
+    ],
+    "section_sequence": [
+      "custom-code",
+      "slider",
+      "image-with-text",
+      "featured-collection",
+      "image-with-text-2",
+      "featured-collection",
+      "favorite-product-slider",
+      "gallery",
+      "icon-box"
+    ],
+    "used_colors": [
+      "default"
+    ],
+    "has_custom_css": true,
+    "has_heading_css": true,
+    "has_announcement": false,
+    "has_locales": false,
+    "has_sections": true,
+    "total_blocks": 10
+  },
+  {
+    "theme": "keyboard",
+    "sections_count": 8,
+    "section_types": [
+      "custom-code",
+      "rich-text",
+      "slider",
+      "icon-box",
+      "image-with-text",
+      "video",
+      "testimonials",
+      "newsletter"
+    ],
+    "section_sequence": [
+      "custom-code",
+      "rich-text",
+      "slider",
+      "icon-box",
+      "image-with-text",
+      "video",
+      "testimonials",
+      "newsletter"
+    ],
+    "used_colors": [
+      "dark",
+      "badge-hot"
+    ],
+    "has_custom_css": true,
+    "has_heading_css": true,
+    "has_announcement": false,
+    "has_locales": false,
+    "has_sections": true,
+    "total_blocks": 11
+  },
+  {
+    "theme": "laboratory",
+    "sections_count": 16,
+    "section_types": [
+      "slider-video",
+      "icon-box",
+      "image-with-text-tab",
+      "services-style",
+      "scrolling-promotion",
+      "popup-video",
+      "work-process-grid",
+      "custom-content",
+      "image-with-text-1",
+      "about-counter",
+      "testimonials",
+      "brand-grid-list",
+      "team-members"
+    ],
+    "section_sequence": [
+      "slider-video",
+      "icon-box",
+      "image-with-text-tab",
+      "services-style",
+      "scrolling-promotion",
+      "popup-video",
+      "work-process-grid",
+      "custom-content",
+      "image-with-text-1",
+      "about-counter",
+      "custom-content",
+      "testimonials",
+      "brand-grid-list",
+      "team-members",
+      "custom-content",
+      "custom-content"
+    ],
+    "used_colors": [
+      "dark",
+      "footer",
+      "default"
+    ],
+    "has_custom_css": true,
+    "has_heading_css": true,
+    "has_announcement": true,
+    "has_locales": false,
+    "has_sections": true,
+    "total_blocks": 57
+  },
+  {
+    "theme": "main",
+    "sections_count": 12,
+    "section_types": [
+      "slider",
+      "collection-list",
+      "product-tabs",
+      "lookbook",
+      "scrolling-promotion",
+      "collection-tabs",
+      "brand-list",
+      "image-comparison",
+      "testimonials",
+      "gallery",
+      "icon-box"
+    ],
+    "section_sequence": [
+      "slider",
+      "collection-list",
+      "product-tabs",
+      "lookbook",
+      "scrolling-promotion",
+      "collection-tabs",
+      "brand-list",
+      "image-comparison",
+      "collection-list",
+      "testimonials",
+      "gallery",
+      "icon-box"
+    ],
+    "used_colors": [
+      "default",
+      "footer"
+    ],
+    "has_custom_css": true,
+    "has_heading_css": true,
+    "has_announcement": true,
+    "has_locales": false,
+    "has_sections": true,
+    "total_blocks": 51
+  },
+  {
+    "theme": "manufacturing",
+    "sections_count": 13,
+    "section_types": [
+      "slider-video",
+      "custom-content",
+      "side-collage-tabs",
+      "work-process-grid",
+      "image-overlay-content-1",
+      "portfolio-grid",
+      "contact-form-2",
+      "testimonials",
+      "team-members",
+      "about-counter",
+      "services-style",
+      "brand-list"
+    ],
+    "section_sequence": [
+      "slider-video",
+      "custom-content",
+      "side-collage-tabs",
+      "work-process-grid",
+      "image-overlay-content-1",
+      "portfolio-grid",
+      "contact-form-2",
+      "testimonials",
+      "team-members",
+      "about-counter",
+      "services-style",
+      "brand-list",
+      "custom-content"
+    ],
+    "used_colors": [
+      "dark",
+      "footer",
+      "default",
+      "badge-sale"
+    ],
+    "has_custom_css": true,
+    "has_heading_css": true,
+    "has_announcement": false,
+    "has_locales": false,
+    "has_sections": true,
+    "total_blocks": 46
+  },
+  {
+    "theme": "metallurgy",
+    "sections_count": 10,
+    "section_types": [
+      "slider-video",
+      "icon-box",
+      "image-with-text-tab",
+      "numbered-services",
+      "custom-content",
+      "portfolio-grid",
+      "brand-list"
+    ],
+    "section_sequence": [
+      "slider-video",
+      "icon-box",
+      "image-with-text-tab",
+      "numbered-services",
+      "icon-box",
+      "custom-content",
+      "portfolio-grid",
+      "custom-content",
+      "brand-list",
+      "custom-content"
+    ],
+    "used_colors": [
+      "default",
+      "badge-hot",
+      "footer",
+      "dark"
+    ],
+    "has_custom_css": true,
+    "has_heading_css": true,
+    "has_announcement": false,
+    "has_locales": false,
+    "has_sections": true,
+    "total_blocks": 37
+  },
+  {
+    "theme": "oil_gas",
+    "sections_count": 12,
+    "section_types": [
+      "slider-video",
+      "icon-box",
+      "image-overlay-content-1",
+      "services-style",
+      "popup-video",
+      "custom-content",
+      "brand-list",
+      "about-counter",
+      "testimonials"
+    ],
+    "section_sequence": [
+      "slider-video",
+      "icon-box",
+      "image-overlay-content-1",
+      "services-style",
+      "popup-video",
+      "custom-content",
+      "brand-list",
+      "custom-content",
+      "about-counter",
+      "testimonials",
+      "services-style",
+      "custom-content"
+    ],
+    "used_colors": [
+      "default",
+      "footer",
+      "scheme-hxTsltNzq7yz"
+    ],
+    "has_custom_css": true,
+    "has_heading_css": true,
+    "has_announcement": false,
+    "has_locales": false,
+    "has_sections": true,
+    "total_blocks": 41
+  },
+  {
+    "theme": "parade",
+    "sections_count": 9,
+    "section_types": [
+      "slider",
+      "product-tabs",
+      "lookbook",
+      "scrolling-promotion",
+      "collection-tabs",
+      "collection-list",
+      "testimonials",
+      "newsletter"
+    ],
+    "section_sequence": [
+      "slider",
+      "product-tabs",
+      "lookbook",
+      "lookbook",
+      "scrolling-promotion",
+      "collection-tabs",
+      "collection-list",
+      "testimonials",
+      "newsletter"
+    ],
+    "used_colors": [
+      "default",
+      "scheme-6mko1udVLwuf",
+      "scheme-hDFnO9bPUW5z"
+    ],
+    "has_custom_css": true,
+    "has_heading_css": true,
+    "has_announcement": true,
+    "has_locales": false,
+    "has_sections": true,
+    "total_blocks": 29
+  },
+  {
+    "theme": "pet",
+    "sections_count": 8,
+    "section_types": [
+      "custom-code",
+      "slider",
+      "image-with-text",
+      "icon-box",
+      "featured-collection",
+      "collection-list",
+      "testimonials",
+      "gallery"
+    ],
+    "section_sequence": [
+      "custom-code",
+      "slider",
+      "image-with-text",
+      "icon-box",
+      "featured-collection",
+      "collection-list",
+      "testimonials",
+      "gallery"
+    ],
+    "used_colors": [
+      "default",
+      "scheme-4d14063e-d950-42f2-9695-f69e587ddd7b"
+    ],
+    "has_custom_css": true,
+    "has_heading_css": true,
+    "has_announcement": false,
+    "has_locales": false,
+    "has_sections": true,
+    "total_blocks": 19
+  },
+  {
+    "theme": "pod",
+    "sections_count": 10,
+    "section_types": [
+      "custom-code",
+      "image-with-text-2",
+      "featured-collection",
+      "image-with-text",
+      "collection-list",
+      "gallery",
+      "icon-box"
+    ],
+    "section_sequence": [
+      "custom-code",
+      "image-with-text-2",
+      "featured-collection",
+      "image-with-text",
+      "collection-list",
+      "featured-collection",
+      "gallery",
+      "featured-collection",
+      "icon-box",
+      "gallery"
+    ],
+    "used_colors": [
+      "default"
+    ],
+    "has_custom_css": true,
+    "has_heading_css": true,
+    "has_announcement": false,
+    "has_locales": false,
+    "has_sections": true,
+    "total_blocks": 18
+  },
+  {
+    "theme": "renewable_energy",
+    "sections_count": 13,
+    "section_types": [
+      "rich-text",
+      "popup-video",
+      "brand-list",
+      "image-with-text-tab",
+      "services-style",
+      "custom-content",
+      "about-counter",
+      "elements-pricing-card",
+      "contact-form-2",
+      "multiple-image-with-text"
+    ],
+    "section_sequence": [
+      "rich-text",
+      "popup-video",
+      "brand-list",
+      "image-with-text-tab",
+      "services-style",
+      "custom-content",
+      "popup-video",
+      "about-counter",
+      "elements-pricing-card",
+      "contact-form-2",
+      "multiple-image-with-text",
+      "services-style",
+      "custom-content"
+    ],
+    "used_colors": [
+      "default",
+      "badge-hot",
+      "badge-new",
+      "dark",
+      "footer",
+      "scheme-kPxFk27qtn6l"
+    ],
+    "has_custom_css": true,
+    "has_heading_css": true,
+    "has_announcement": false,
+    "has_locales": false,
+    "has_sections": true,
+    "total_blocks": 37
+  },
+  {
+    "theme": "robotic",
+    "sections_count": 12,
+    "section_types": [
+      "slider-video",
+      "image-with-text-tab",
+      "services-style",
+      "scrolling-promotion",
+      "video-feature-list",
+      "about-counter",
+      "team-members",
+      "contact-form-2",
+      "brand-list",
+      "custom-content"
+    ],
+    "section_sequence": [
+      "slider-video",
+      "image-with-text-tab",
+      "services-style",
+      "scrolling-promotion",
+      "video-feature-list",
+      "services-style",
+      "about-counter",
+      "team-members",
+      "contact-form-2",
+      "services-style",
+      "brand-list",
+      "custom-content"
+    ],
+    "used_colors": [
+      "footer",
+      "badge-sale",
+      "dark",
+      "default",
+      "scheme-kPxFk27qtn6l"
+    ],
+    "has_custom_css": true,
+    "has_heading_css": true,
+    "has_announcement": true,
+    "has_locales": false,
+    "has_sections": true,
+    "total_blocks": 40
+  },
+  {
+    "theme": "sapphire",
+    "sections_count": 8,
+    "section_types": [
+      "banner-with-slider",
+      "collection-list",
+      "countdown-timer",
+      "product-tabs",
+      "image-with-text",
+      "lookbook",
+      "promotion-banner",
+      "icon-box"
+    ],
+    "section_sequence": [
+      "banner-with-slider",
+      "collection-list",
+      "countdown-timer",
+      "product-tabs",
+      "image-with-text",
+      "lookbook",
+      "promotion-banner",
+      "icon-box"
+    ],
+    "used_colors": [
+      "dark",
+      "default",
+      "scheme-6mko1udVLwuf"
+    ],
+    "has_custom_css": true,
+    "has_heading_css": true,
+    "has_announcement": false,
+    "has_locales": false,
+    "has_sections": true,
+    "total_blocks": 19
+  },
+  {
+    "theme": "smartlight",
+    "sections_count": 8,
+    "section_types": [
+      "custom-code",
+      "custom-content",
+      "collection-list",
+      "icon-box",
+      "product-tabs",
+      "blog-posts"
+    ],
+    "section_sequence": [
+      "custom-code",
+      "custom-content",
+      "collection-list",
+      "icon-box",
+      "product-tabs",
+      "custom-content",
+      "icon-box",
+      "blog-posts"
+    ],
+    "used_colors": [
+      "default"
+    ],
+    "has_custom_css": true,
+    "has_heading_css": true,
+    "has_announcement": false,
+    "has_locales": false,
+    "has_sections": true,
+    "total_blocks": 15
+  },
+  {
+    "theme": "sneaker",
+    "sections_count": 8,
+    "section_types": [
+      "custom-code",
+      "slider",
+      "featured-collection",
+      "lookbook",
+      "collection-tabs",
+      "brand-list",
+      "newsletter"
+    ],
+    "section_sequence": [
+      "custom-code",
+      "slider",
+      "featured-collection",
+      "lookbook",
+      "featured-collection",
+      "collection-tabs",
+      "brand-list",
+      "newsletter"
+    ],
+    "used_colors": [
+      "default"
+    ],
+    "has_custom_css": true,
+    "has_heading_css": true,
+    "has_announcement": true,
+    "has_locales": false,
+    "has_sections": true,
+    "total_blocks": 15
+  },
+  {
+    "theme": "speaker",
+    "sections_count": 9,
+    "section_types": [
+      "custom-code",
+      "slider",
+      "icon-box",
+      "image-with-text",
+      "featured-collection",
+      "image-with-text-2"
+    ],
+    "section_sequence": [
+      "custom-code",
+      "slider",
+      "icon-box",
+      "image-with-text",
+      "image-with-text",
+      "featured-collection",
+      "image-with-text-2",
+      "featured-collection",
+      "image-with-text-2"
+    ],
+    "used_colors": [
+      "default"
+    ],
+    "has_custom_css": true,
+    "has_heading_css": true,
+    "has_announcement": false,
+    "has_locales": false,
+    "has_sections": true,
+    "total_blocks": 6
+  },
+  {
+    "theme": "surfboard",
+    "sections_count": 7,
+    "section_types": [
+      "slider",
+      "rich-text",
+      "featured-collection",
+      "image-with-text",
+      "collection-list",
+      "image-with-text-2"
+    ],
+    "section_sequence": [
+      "slider",
+      "rich-text",
+      "featured-collection",
+      "image-with-text",
+      "collection-list",
+      "featured-collection",
+      "image-with-text-2"
+    ],
+    "used_colors": [
+      "footer",
+      "default",
+      "scheme-6ee3b9ef-0167-4c14-aeac-e0a2f63d957f"
+    ],
+    "has_custom_css": false,
+    "has_heading_css": false,
+    "has_announcement": false,
+    "has_locales": false,
+    "has_sections": true,
+    "total_blocks": 12
+  },
+  {
+    "theme": "textile_industry",
+    "sections_count": 12,
+    "section_types": [
+      "slider-video",
+      "image-with-text-tab",
+      "services-style",
+      "contact-form-2",
+      "icon-box",
+      "portfolio-grid",
+      "custom-content",
+      "team-members",
+      "testimonials",
+      "image-overlay-content-1"
+    ],
+    "section_sequence": [
+      "slider-video",
+      "image-with-text-tab",
+      "services-style",
+      "contact-form-2",
+      "icon-box",
+      "portfolio-grid",
+      "custom-content",
+      "team-members",
+      "testimonials",
+      "custom-content",
+      "image-overlay-content-1",
+      "custom-content"
+    ],
+    "used_colors": [
+      "badge-hot",
+      "footer",
+      "default"
+    ],
+    "has_custom_css": true,
+    "has_heading_css": true,
+    "has_announcement": false,
+    "has_locales": false,
+    "has_sections": true,
+    "total_blocks": 50
+  },
+  {
+    "theme": "watch",
+    "sections_count": 7,
+    "section_types": [
+      "slider",
+      "collection-list",
+      "featured-collection",
+      "image-with-text",
+      "image-with-text-2",
+      "blog-posts",
+      "newsletter"
+    ],
+    "section_sequence": [
+      "slider",
+      "collection-list",
+      "featured-collection",
+      "image-with-text",
+      "image-with-text-2",
+      "blog-posts",
+      "newsletter"
+    ],
+    "used_colors": [
+      "default",
+      "dark"
+    ],
+    "has_custom_css": false,
+    "has_heading_css": false,
+    "has_announcement": false,
+    "has_locales": false,
+    "has_sections": true,
+    "total_blocks": 6
+  }
+]

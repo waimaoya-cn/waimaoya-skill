@@ -1,0 +1,1595 @@
+{
+  "name": {
+    "text": "页脚",
+    "lang_params": {
+      "en": "Footer",
+      "tw": "頁腳"
+    }
+  },
+  "settings": [
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": {
+        "text": "配色方案",
+        "lang_params": {
+          "en": "Color scheme",
+          "tw": "配色方案"
+        }
+      },
+      "default": "footer"
+    },
+    {
+      "type": "select",
+      "id": "design",
+      "label": {
+        "text": "布局",
+        "lang_params": {
+          "en": "Layout",
+          "tw": "佈局"
+        }
+      },
+      "options": [
+        {
+          "value": "footer-1",
+          "label": {
+            "text": "布局1",
+            "lang_params": {
+              "en": "Layout 1",
+              "tw": "佈局1"
+            }
+          }
+        },
+        {
+          "value": "footer-2",
+          "label": {
+            "text": "布局2",
+            "lang_params": {
+              "en": "Layout 2",
+              "tw": "佈局2"
+            }
+          }
+        },
+        {
+          "value": "footer-3",
+          "label": {
+            "text": "布局3",
+            "lang_params": {
+              "en": "Layout 3",
+              "tw": "佈局3"
+            }
+          }
+        }
+      ],
+      "default": "footer-1"
+    },
+    {
+      "type": "select",
+      "id": "container",
+      "label": {
+        "text": "容器类型",
+        "lang_params": {
+          "en": "Container type",
+          "tw": "容器類型"
+        }
+      },
+      "default": "container-fluid",
+      "options": [
+        {
+          "value": "container-fluid",
+          "label": {
+            "text": "默认",
+            "lang_params": {
+              "en": "Default",
+              "tw": "默認"
+            }
+          }
+        },
+        {
+          "value": "container-full",
+          "label": {
+            "text": "全宽",
+            "lang_params": {
+              "en": "Full width",
+              "tw": "全寬"
+            }
+          }
+        },
+        {
+          "value": "container",
+          "label": {
+            "text": "使用容器框",
+            "lang_params": {
+              "en": "Use container box",
+              "tw": "使用容器框"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "checkbox",
+      "id": "bordered",
+      "label": {
+        "text": "区块边框",
+        "lang_params": {
+          "en": "Block bordered",
+          "tw": "區塊邊框"
+        }
+      },
+      "default": false
+    },
+    {
+      "type": "text",
+      "id": "copyright",
+      "label": {
+        "text": "版权文本",
+        "lang_params": {
+          "en": "Copyright text",
+          "tw": "版權文本"
+        }
+      },
+      "default": "&copy; minimog 2021"
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "附加功能",
+        "lang_params": {
+          "en": "Addons",
+          "tw": "附加功能"
+        }
+      }
+    },
+    {
+      "type": "checkbox",
+      "id": "show_currency_selector",
+      "label": {
+        "text": "显示货币选择器",
+        "lang_params": {
+          "en": "Show currency selector",
+          "tw": "顯示貨幣選擇器"
+        }
+      },
+      "default": false
+    },
+    {
+      "type": "checkbox",
+      "id": "show_language_selector",
+      "label": {
+        "text": "显示语言选择器",
+        "lang_params": {
+          "en": "Show language selector",
+          "tw": "顯示語言選擇器"
+        }
+      },
+      "default": false
+    },
+    {
+      "type": "checkbox",
+      "id": "show_social_links",
+      "label": {
+        "text": "显示社交图标",
+        "lang_params": {
+          "en": "Show social icons",
+          "tw": "顯示社交圖標"
+        }
+      },
+      "default": false
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "支付方式",
+        "lang_params": {
+          "en": "Payment methods",
+          "tw": "支付方式"
+        }
+      }
+    },
+    {
+      "type": "checkbox",
+      "id": "show_payment_icons",
+      "label": {
+        "text": "显示支付图标",
+        "lang_params": {
+          "en": "Show payment icons",
+          "tw": "顯示支付圖標"
+        }
+      },
+      "default": true
+    },
+    {
+      "type": "image_picker",
+      "id": "image_custom_payment",
+      "label": {
+        "text": "通过图片设置支付图标",
+        "lang_params": {
+          "en": "Payment icons by image",
+          "tw": "通過圖片設置支付圖標"
+        }
+      },
+      "recommended_image_size": {
+        "width": 40,
+        "height": 25
+      },
+      "info": {
+        "text": "留空以使用支付方式图标,建议使用 40 x 25 像素",
+        "lang_params": {
+          "en": "Leave blank to use icons by Payment methods,40 x 25 recommended",
+          "tw": "留空以使用支付方式圖標,建議 40 x 25 像素"
+        }
+      }
+    },
+    {
+      "type": "number",
+      "id": "payment_icons_width",
+      "label": {
+        "text": "图片宽度(px)",
+        "lang_params": {
+          "en": "Image width (px)",
+          "tw": "圖片寬度(px)"
+        }
+      },
+      "default": 300
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "页脚底部",
+        "lang_params": {
+          "en": "Footer bottom",
+          "tw": "頁腳底部"
+        }
+      }
+    },
+    {
+      "type": "color_scheme",
+      "id": "footer_bottom_color_scheme",
+      "label": {
+        "text": "配色方案",
+        "lang_params": {
+          "en": "Color scheme",
+          "tw": "配色方案"
+        }
+      },
+      "default": "footer"
+    },
+    {
+      "type": "link_list",
+      "id": "footer_bottom_menu",
+      "label": {
+        "text": "菜单",
+        "lang_params": {
+          "en": "Menu",
+          "tw": "菜單"
+        }
+      }
+    },
+    {
+      "type": "checkbox",
+      "id": "show_menu_item_divider",
+      "label": {
+        "text": "显示菜单项分隔符",
+        "lang_params": {
+          "en": "Show menu item divider",
+          "tw": "顯示菜單項分隔符"
+        }
+      }
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "自定义css代码",
+        "lang_params": {
+          "en": "Custom css code",
+          "tw": "自訂css程式碼"
+        }
+      }
+    },
+    {
+      "type": "text",
+      "id": "custom_css",
+      "input_type": "textarea",
+      "rows": 4,
+      "label": {
+        "text": "CSS仅限此卡片使用",
+        "lang_params": {
+          "en": "CSS is only used for this card",
+          "tw": "css僅此卡片使用"
+        }
+      },
+      "default": "",
+      "info": {
+        "text": "您可以在这里填写自定义css，譬如： h2 { font-size:20px }。若要将自定义样式添加到您的整个在线商店，请到全局配置里面添加css",
+        "lang_params": {
+          "en": "You can fill in custom CSS here, for example: h2 { font-size:20px }. To add custom styles to your entire online store, please add CSS in the global configuration",
+          "tw": "您可以在這裡填寫自訂css，譬如： h2 { font-size:20px }。若要將自訂樣式新增至您的整個線上商店，請到全域配置裡面新增css"
+        }
+      }
+    },
+    {
+      "type": "language",
+      "id": "wap_language"
+    },
+    {
+      "type": "currency",
+      "id": "wap_currency"
+    }
+  ],
+  "max_blocks": 5,
+  "blocks": [
+    {
+      "type": "menu",
+      "name": {
+        "text": "菜单",
+        "lang_params": {
+          "en": "Menu",
+          "tw": "菜單"
+        }
+      },
+      "limit": 4,
+      "settings": [
+        {
+          "type": "link_list",
+          "id": "menu",
+          "label": {
+            "text": "页脚菜单",
+            "lang_params": {
+              "en": "Footer menu",
+              "tw": "頁腳菜單"
+            }
+          },
+          "default": "main-menu"
+        },
+        {
+          "type": "language_input",
+          "id": "title",
+          "label": {
+            "text": "标题",
+            "lang_params": {
+              "en": "Heading",
+              "tw": "標題"
+            }
+          },
+          "default": {
+            "text": "Service",
+            "lang_params": {}
+          },
+          "info": {
+            "text": "留空以使用菜单标题",
+            "lang_params": {
+              "en": "Leave blank to use menu title",
+              "tw": "留空以使用菜單標題"
+            }
+          }
+        },
+        {
+          "type": "select",
+          "id": "width",
+          "label": {
+            "text": "容器宽度",
+            "lang_params": {
+              "en": "Container width",
+              "tw": "容器寬度"
+            }
+          },
+          "default": "25%",
+          "options": [
+            {
+              "value": "16%",
+              "label": {
+                "text": "16%",
+                "lang_params": {
+                  "en": "16%",
+                  "tw": "16%"
+                }
+              }
+            },
+            {
+              "value": "25%",
+              "label": {
+                "text": "25%",
+                "lang_params": {
+                  "en": "25%",
+                  "tw": "25%"
+                }
+              }
+            },
+            {
+              "value": "33%",
+              "label": {
+                "text": "33%",
+                "lang_params": {
+                  "en": "33%",
+                  "tw": "33%"
+                }
+              }
+            },
+            {
+              "value": "50%",
+              "label": {
+                "text": "50%",
+                "lang_params": {
+                  "en": "50%",
+                  "tw": "50%"
+                }
+              }
+            },
+            {
+              "value": "66%",
+              "label": {
+                "text": "66%",
+                "lang_params": {
+                  "en": "66%",
+                  "tw": "66%"
+                }
+              }
+            },
+            {
+              "value": "75%",
+              "label": {
+                "text": "75%",
+                "lang_params": {
+                  "en": "75%",
+                  "tw": "75%"
+                }
+              }
+            },
+            {
+              "value": "83%",
+              "label": {
+                "text": "83%",
+                "lang_params": {
+                  "en": "83%",
+                  "tw": "83%"
+                }
+              }
+            },
+            {
+              "value": "100%",
+              "label": {
+                "text": "100%",
+                "lang_params": {
+                  "en": "100%",
+                  "tw": "100%"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "content": {
+            "text": "移动端设置",
+            "lang_params": {
+              "en": "Mobile settings",
+              "tw": "移動端設置"
+            }
+          }
+        },
+        {
+          "type": "checkbox",
+          "id": "order_first",
+          "label": {
+            "text": "优先排序",
+            "lang_params": {
+              "en": "Order first",
+              "tw": "優先排序"
+            }
+          },
+          "default": false
+        },
+        {
+          "type": "checkbox",
+          "id": "open_default",
+          "label": {
+            "text": "默认展开",
+            "lang_params": {
+              "en": "Open by default",
+              "tw": "默認展開"
+            }
+          },
+          "default": false
+        }
+      ]
+    },
+    {
+      "type": "our_store",
+      "name": {
+        "text": "关于",
+        "lang_params": {
+          "en": "About",
+          "tw": "關於"
+        }
+      },
+      "limit": 1,
+      "settings": [
+        {
+          "type": "language_input",
+          "id": "title",
+          "label": {
+            "text": "标题",
+            "lang_params": {
+              "en": "Title",
+              "tw": "標題"
+            }
+          },
+          "default": {
+            "text": "Our store",
+            "lang_params": {}
+          }
+        },
+        {
+          "type": "language_input",
+          "input_type": "textarea",
+          "rows": 4,
+          "id": "description",
+          "label": {
+            "text": "描述",
+            "lang_params": {
+              "en": "Description",
+              "tw": "描述"
+            }
+          },
+          "default": {
+            "text": "<p>Find a location nearest you.</p>",
+            "lang_params": {}
+          }
+        },
+        {
+          "type": "header",
+          "content": {
+            "text": "联系信息",
+            "lang_params": {
+              "en": "Contact information",
+              "tw": "聯繫信息"
+            }
+          },
+          "info": {
+            "text": "前往\"主题设置 > 商店联系\"更新这些信息",
+            "lang_params": {
+              "en": "Go to \"Theme settings > Store contact\" to update these information.",
+              "tw": "前往\"主題設置 > 商店聯繫\"更新這些信息"
+            }
+          }
+        },
+        {
+          "type": "checkbox",
+          "id": "show_email",
+          "label": {
+            "text": "显示邮箱",
+            "lang_params": {
+              "en": "Show email",
+              "tw": "顯示郵箱"
+            }
+          },
+          "default": false
+        },
+        {
+          "type": "checkbox",
+          "id": "show_phone",
+          "label": {
+            "text": "显示电话号码",
+            "lang_params": {
+              "en": "Show phone number",
+              "tw": "顯示電話號碼"
+            }
+          },
+          "default": false
+        },
+        {
+          "type": "checkbox",
+          "id": "show_socials_link",
+          "label": {
+            "text": "显示社交图标",
+            "lang_params": {
+              "en": "Show social icons",
+              "tw": "顯示社交圖標"
+            }
+          },
+          "default": false
+        },
+        {
+          "type": "select",
+          "id": "width",
+          "label": {
+            "text": "容器宽度",
+            "lang_params": {
+              "en": "Container width",
+              "tw": "容器寬度"
+            }
+          },
+          "default": "25%",
+          "options": [
+            {
+              "value": "16%",
+              "label": {
+                "text": "16%",
+                "lang_params": {
+                  "en": "16%",
+                  "tw": "16%"
+                }
+              }
+            },
+            {
+              "value": "25%",
+              "label": {
+                "text": "25%",
+                "lang_params": {
+                  "en": "25%",
+                  "tw": "25%"
+                }
+              }
+            },
+            {
+              "value": "33%",
+              "label": {
+                "text": "33%",
+                "lang_params": {
+                  "en": "33%",
+                  "tw": "33%"
+                }
+              }
+            },
+            {
+              "value": "50%",
+              "label": {
+                "text": "50%",
+                "lang_params": {
+                  "en": "50%",
+                  "tw": "50%"
+                }
+              }
+            },
+            {
+              "value": "66%",
+              "label": {
+                "text": "66%",
+                "lang_params": {
+                  "en": "66%",
+                  "tw": "66%"
+                }
+              }
+            },
+            {
+              "value": "75%",
+              "label": {
+                "text": "75%",
+                "lang_params": {
+                  "en": "75%",
+                  "tw": "75%"
+                }
+              }
+            },
+            {
+              "value": "83%",
+              "label": {
+                "text": "83%",
+                "lang_params": {
+                  "en": "83%",
+                  "tw": "83%"
+                }
+              }
+            },
+            {
+              "value": "100%",
+              "label": {
+                "text": "100%",
+                "lang_params": {
+                  "en": "100%",
+                  "tw": "100%"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "content": {
+            "text": "移动端设置",
+            "lang_params": {
+              "en": "Mobile settings",
+              "tw": "移動端設置"
+            }
+          }
+        },
+        {
+          "type": "checkbox",
+          "id": "order_first",
+          "label": {
+            "text": "优先排序",
+            "lang_params": {
+              "en": "Order first",
+              "tw": "優先排序"
+            }
+          },
+          "default": false
+        },
+        {
+          "type": "checkbox",
+          "id": "open_default",
+          "label": {
+            "text": "默认展开",
+            "lang_params": {
+              "en": "Open by default",
+              "tw": "默認展開"
+            }
+          },
+          "default": false
+        }
+      ]
+    },
+    {
+      "type": "newsletter",
+      "name": {
+        "text": "新闻通讯",
+        "lang_params": {
+          "en": "Newsletter",
+          "tw": "新聞通訊"
+        }
+      },
+      "limit": 1,
+      "settings": [
+        {
+          "type": "language_input",
+          "id": "title",
+          "label": {
+            "text": "标题",
+            "lang_params": {
+              "en": "Title",
+              "tw": "標題"
+            }
+          },
+          "default": {
+            "text": "Subscribe",
+            "lang_params": {}
+          }
+        },
+        {
+          "type": "language_input",
+          "input_type": "textarea",
+          "rows": 4,
+          "id": "description",
+          "label": {
+            "text": "描述",
+            "lang_params": {
+              "en": "Description",
+              "tw": "描述"
+            }
+          },
+          "default": {
+            "text": "Enter your email below to be the first to know about new collections and product launches.",
+            "lang_params": {}
+          }
+        },
+        {
+          "type": "language_input",
+          "id": "email_placeholder",
+          "label": {
+            "text": "邮箱占位符",
+            "lang_params": {
+              "en": "Email placeholder",
+              "tw": "郵箱占位符"
+            }
+          },
+          "default": {
+            "text": "Enter your email",
+            "lang_params": {}
+          }
+        },
+        {
+          "type": "checkbox",
+          "id": "show_icon_input",
+          "label": {
+            "text": "显示输入图标",
+            "lang_params": {
+              "en": "Show icon input",
+              "tw": "顯示輸入圖標"
+            }
+          },
+          "default": true
+        },
+        {
+          "type": "language_input",
+          "id": "button_label",
+          "label": {
+            "text": "按钮标签",
+            "lang_params": {
+              "en": "Button label",
+              "tw": "按鈕標籤"
+            }
+          },
+          "info": {
+            "text": "留空以使用图标",
+            "lang_params": {
+              "en": "Leave it blank to use icon",
+              "tw": "留空以使用圖標"
+            }
+          }
+        },
+        {
+          "type": "select",
+          "id": "button_position",
+          "label": {
+            "text": "按钮位置",
+            "lang_params": {
+              "en": "Button position",
+              "tw": "按鈕位置"
+            }
+          },
+          "options": [
+            {
+              "value": "inline",
+              "label": {
+                "text": "与输入字段同行",
+                "lang_params": {
+                  "en": "Same line input field",
+                  "tw": "與輸入字段同行"
+                }
+              }
+            },
+            {
+              "value": "below",
+              "label": {
+                "text": "输入字段下方",
+                "lang_params": {
+                  "en": "Under input field",
+                  "tw": "輸入字段下方"
+                }
+              }
+            }
+          ],
+          "default": "inline",
+          "info": {
+            "text": "仅适用于边框表单样式",
+            "lang_params": {
+              "en": "Only work with bordered form style",
+              "tw": "僅適用於邊框表單樣式"
+            }
+          }
+        },
+        {
+          "type": "select",
+          "id": "button_style",
+          "label": {
+            "text": "按钮样式",
+            "lang_params": {
+              "en": "Button style",
+              "tw": "按鈕樣式"
+            }
+          },
+          "options": [
+            {
+              "value": "f-button--primary",
+              "label": {
+                "text": "主要按钮",
+                "lang_params": {
+                  "en": "Primary button",
+                  "tw": "主要按鈕"
+                }
+              }
+            },
+            {
+              "value": "f-button--secondary",
+              "label": {
+                "text": "次要按钮",
+                "lang_params": {
+                  "en": "Secondary button",
+                  "tw": "次要按鈕"
+                }
+              }
+            },
+            {
+              "value": "f-button--blank",
+              "label": {
+                "text": "简单按钮",
+                "lang_params": {
+                  "en": "Plain button",
+                  "tw": "簡單按鈕"
+                }
+              }
+            }
+          ],
+          "default": "f-button--blank"
+        },
+        {
+          "type": "select",
+          "id": "form_style",
+          "label": {
+            "text": "表单样式",
+            "lang_params": {
+              "en": "Form style",
+              "tw": "表單樣式"
+            }
+          },
+          "default": "bordered",
+          "options": [
+            {
+              "value": "bordered",
+              "label": {
+                "text": "边框",
+                "lang_params": {
+                  "en": "Bordered",
+                  "tw": "邊框"
+                }
+              }
+            },
+            {
+              "value": "minimal",
+              "label": {
+                "text": "简约",
+                "lang_params": {
+                  "en": "Minimal",
+                  "tw": "簡約"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "checkbox",
+          "id": "show_social",
+          "label": {
+            "text": "显示社交链接",
+            "lang_params": {
+              "en": "Show social link",
+              "tw": "顯示社交鏈接"
+            }
+          },
+          "default": false
+        },
+        {
+          "type": "checkbox",
+          "id": "show_agree_checkbox",
+          "label": {
+            "text": "显示\"条款与条件\"复选框",
+            "lang_params": {
+              "en": "Show \"Terms & conditions\" checkbox",
+              "tw": "顯示\"條款與條件\"複選框"
+            }
+          },
+          "default": false
+        },
+        {
+          "type": "select",
+          "id": "width",
+          "label": {
+            "text": "容器宽度",
+            "lang_params": {
+              "en": "Container width",
+              "tw": "容器寬度"
+            }
+          },
+          "default": "25%",
+          "options": [
+            {
+              "value": "16%",
+              "label": {
+                "text": "16%",
+                "lang_params": {
+                  "en": "16%",
+                  "tw": "16%"
+                }
+              }
+            },
+            {
+              "value": "25%",
+              "label": {
+                "text": "25%",
+                "lang_params": {
+                  "en": "25%",
+                  "tw": "25%"
+                }
+              }
+            },
+            {
+              "value": "33%",
+              "label": {
+                "text": "33%",
+                "lang_params": {
+                  "en": "33%",
+                  "tw": "33%"
+                }
+              }
+            },
+            {
+              "value": "50%",
+              "label": {
+                "text": "50%",
+                "lang_params": {
+                  "en": "50%",
+                  "tw": "50%"
+                }
+              }
+            },
+            {
+              "value": "66%",
+              "label": {
+                "text": "66%",
+                "lang_params": {
+                  "en": "66%",
+                  "tw": "66%"
+                }
+              }
+            },
+            {
+              "value": "75%",
+              "label": {
+                "text": "75%",
+                "lang_params": {
+                  "en": "75%",
+                  "tw": "75%"
+                }
+              }
+            },
+            {
+              "value": "83%",
+              "label": {
+                "text": "83%",
+                "lang_params": {
+                  "en": "83%",
+                  "tw": "83%"
+                }
+              }
+            },
+            {
+              "value": "100%",
+              "label": {
+                "text": "100%",
+                "lang_params": {
+                  "en": "100%",
+                  "tw": "100%"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "content": {
+            "text": "移动端设置",
+            "lang_params": {
+              "en": "Mobile settings",
+              "tw": "移動端設置"
+            }
+          }
+        },
+        {
+          "type": "checkbox",
+          "id": "order_first",
+          "label": {
+            "text": "优先排序",
+            "lang_params": {
+              "en": "Order first",
+              "tw": "優先排序"
+            }
+          },
+          "default": true
+        },
+        {
+          "type": "checkbox",
+          "id": "open_default",
+          "label": {
+            "text": "默认展开",
+            "lang_params": {
+              "en": "Open by default",
+              "tw": "默認展開"
+            }
+          },
+          "default": true
+        }
+      ]
+    },
+    {
+      "type": "custom_text",
+      "name": {
+        "text": "自定义内容",
+        "lang_params": {
+          "en": "Custom content",
+          "tw": "自定義內容"
+        }
+      },
+      "limit": 5,
+      "settings": [
+        {
+          "type": "language_input",
+          "id": "title",
+          "label": {
+            "text": "标题",
+            "lang_params": {
+              "en": "Title",
+              "tw": "標題"
+            }
+          },
+          "default": {
+            "text": "Custom text",
+            "lang_params": {}
+          }
+        },
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": {
+            "text": "图片",
+            "lang_params": {
+              "en": "Image",
+              "tw": "圖片"
+            }
+          },
+          "recommended_image_size": {
+            "width": 200,
+            "height": 100
+          },
+          "info": {
+            "text": "建议使用 200 x 100 像素",
+            "lang_params": {
+              "en": "200 x 100 recommended",
+              "tw": "建議 200 x 100 像素"
+            }
+          }
+        },
+        {
+          "type": "text",
+          "id": "image_max",
+          "label": {
+            "text": "图片最大宽度(px)",
+            "lang_params": {
+              "en": "Image max-width (px)",
+              "tw": "圖片最大寬度(px)"
+            }
+          },
+          "default": "200px"
+        },
+        {
+          "type": "language_input",
+          "input_type": "textarea",
+          "rows": 4,
+          "id": "description",
+          "label": {
+            "text": "内容",
+            "lang_params": {
+              "en": "Content",
+              "tw": "內容"
+            }
+          },
+          "default": {
+            "text": "<p>Enter your email below to be the first to know about new collections and product launches.</p>",
+            "lang_params": {}
+          }
+        },
+        {
+          "type": "select",
+          "id": "width",
+          "label": {
+            "text": "容器宽度",
+            "lang_params": {
+              "en": "Container width",
+              "tw": "容器寬度"
+            }
+          },
+          "default": "25%",
+          "options": [
+            {
+              "value": "16%",
+              "label": {
+                "text": "16%",
+                "lang_params": {
+                  "en": "16%",
+                  "tw": "16%"
+                }
+              }
+            },
+            {
+              "value": "25%",
+              "label": {
+                "text": "25%",
+                "lang_params": {
+                  "en": "25%",
+                  "tw": "25%"
+                }
+              }
+            },
+            {
+              "value": "33%",
+              "label": {
+                "text": "33%",
+                "lang_params": {
+                  "en": "33%",
+                  "tw": "33%"
+                }
+              }
+            },
+            {
+              "value": "50%",
+              "label": {
+                "text": "50%",
+                "lang_params": {
+                  "en": "50%",
+                  "tw": "50%"
+                }
+              }
+            },
+            {
+              "value": "66%",
+              "label": {
+                "text": "66%",
+                "lang_params": {
+                  "en": "66%",
+                  "tw": "66%"
+                }
+              }
+            },
+            {
+              "value": "75%",
+              "label": {
+                "text": "75%",
+                "lang_params": {
+                  "en": "75%",
+                  "tw": "75%"
+                }
+              }
+            },
+            {
+              "value": "83%",
+              "label": {
+                "text": "83%",
+                "lang_params": {
+                  "en": "83%",
+                  "tw": "83%"
+                }
+              }
+            },
+            {
+              "value": "100%",
+              "label": {
+                "text": "100%",
+                "lang_params": {
+                  "en": "100%",
+                  "tw": "100%"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "content": {
+            "text": "移动端设置",
+            "lang_params": {
+              "en": "Mobile settings",
+              "tw": "移動端設置"
+            }
+          }
+        },
+        {
+          "type": "checkbox",
+          "id": "order_first",
+          "label": {
+            "text": "优先排序",
+            "lang_params": {
+              "en": "Order first",
+              "tw": "優先排序"
+            }
+          },
+          "default": false
+        },
+        {
+          "type": "checkbox",
+          "id": "open_default",
+          "label": {
+            "text": "默认展开",
+            "lang_params": {
+              "en": "Open by default",
+              "tw": "默認展開"
+            }
+          },
+          "default": false
+        }
+      ]
+    },
+    {
+      "type": "custom_html",
+      "name": {
+        "text": "自定义HTML",
+        "lang_params": {
+          "en": "Custom HTML",
+          "tw": "自定義HTML"
+        }
+      },
+      "limit": 5,
+      "settings": [
+        {
+          "type": "language_input",
+          "id": "title",
+          "label": {
+            "text": "标题",
+            "lang_params": {
+              "en": "Title",
+              "tw": "標題"
+            }
+          },
+          "default": {
+            "text": "Custom text",
+            "lang_params": {}
+          }
+        },
+        {
+          "type": "language_input",
+          "input_type": "textarea",
+          "rows": 4,
+          "id": "html",
+          "label": {
+            "text": "HTML",
+            "lang_params": {
+              "en": "HTML",
+              "tw": "HTML"
+            }
+          },
+          "info": {
+            "text": "支持Liquid代码",
+            "lang_params": {
+              "en": "Liquid code supported",
+              "tw": "支持Liquid代碼"
+            }
+          }
+        },
+        {
+          "type": "select",
+          "id": "width",
+          "label": {
+            "text": "容器宽度",
+            "lang_params": {
+              "en": "Container width",
+              "tw": "容器寬度"
+            }
+          },
+          "default": "25%",
+          "options": [
+            {
+              "value": "16%",
+              "label": {
+                "text": "16%",
+                "lang_params": {
+                  "en": "16%",
+                  "tw": "16%"
+                }
+              }
+            },
+            {
+              "value": "25%",
+              "label": {
+                "text": "25%",
+                "lang_params": {
+                  "en": "25%",
+                  "tw": "25%"
+                }
+              }
+            },
+            {
+              "value": "33%",
+              "label": {
+                "text": "33%",
+                "lang_params": {
+                  "en": "33%",
+                  "tw": "33%"
+                }
+              }
+            },
+            {
+              "value": "50%",
+              "label": {
+                "text": "50%",
+                "lang_params": {
+                  "en": "50%",
+                  "tw": "50%"
+                }
+              }
+            },
+            {
+              "value": "66%",
+              "label": {
+                "text": "66%",
+                "lang_params": {
+                  "en": "66%",
+                  "tw": "66%"
+                }
+              }
+            },
+            {
+              "value": "75%",
+              "label": {
+                "text": "75%",
+                "lang_params": {
+                  "en": "75%",
+                  "tw": "75%"
+                }
+              }
+            },
+            {
+              "value": "83%",
+              "label": {
+                "text": "83%",
+                "lang_params": {
+                  "en": "83%",
+                  "tw": "83%"
+                }
+              }
+            },
+            {
+              "value": "100%",
+              "label": {
+                "text": "100%",
+                "lang_params": {
+                  "en": "100%",
+                  "tw": "100%"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "content": {
+            "text": "移动端设置",
+            "lang_params": {
+              "en": "Mobile settings",
+              "tw": "移動端設置"
+            }
+          }
+        },
+        {
+          "type": "checkbox",
+          "id": "order_first",
+          "label": {
+            "text": "优先排序",
+            "lang_params": {
+              "en": "Order first",
+              "tw": "優先排序"
+            }
+          },
+          "default": false
+        },
+        {
+          "type": "checkbox",
+          "id": "open_default",
+          "label": {
+            "text": "默认展开",
+            "lang_params": {
+              "en": "Open by default",
+              "tw": "默認展開"
+            }
+          },
+          "default": false
+        }
+      ]
+    },
+    {
+      "type": "spacing",
+      "name": {
+        "text": "间距",
+        "lang_params": {
+          "en": "Spacing",
+          "tw": "間距"
+        }
+      },
+      "limit": 5,
+      "settings": [
+        {
+          "type": "paragraph",
+          "content": {
+            "text": "使用此块在列之间创建间距",
+            "lang_params": {
+              "en": "Use this block to make a spacing between columns",
+              "tw": "使用此塊在列之間創建間距"
+            }
+          }
+        },
+        {
+          "type": "select",
+          "id": "width",
+          "label": {
+            "text": "容器宽度",
+            "lang_params": {
+              "en": "Container width",
+              "tw": "容器寬度"
+            }
+          },
+          "default": "25%",
+          "options": [
+            {
+              "value": "16%",
+              "label": {
+                "text": "16%",
+                "lang_params": {
+                  "en": "16%",
+                  "tw": "16%"
+                }
+              }
+            },
+            {
+              "value": "20%",
+              "label": {
+                "text": "20%",
+                "lang_params": {
+                  "en": "20%",
+                  "tw": "20%"
+                }
+              }
+            },
+            {
+              "value": "25%",
+              "label": {
+                "text": "25%",
+                "lang_params": {
+                  "en": "25%",
+                  "tw": "25%"
+                }
+              }
+            },
+            {
+              "value": "33%",
+              "label": {
+                "text": "33%",
+                "lang_params": {
+                  "en": "33%",
+                  "tw": "33%"
+                }
+              }
+            },
+            {
+              "value": "50%",
+              "label": {
+                "text": "50%",
+                "lang_params": {
+                  "en": "50%",
+                  "tw": "50%"
+                }
+              }
+            },
+            {
+              "value": "66%",
+              "label": {
+                "text": "66%",
+                "lang_params": {
+                  "en": "66%",
+                  "tw": "66%"
+                }
+              }
+            },
+            {
+              "value": "75%",
+              "label": {
+                "text": "75%",
+                "lang_params": {
+                  "en": "75%",
+                  "tw": "75%"
+                }
+              }
+            },
+            {
+              "value": "83%",
+              "label": {
+                "text": "83%",
+                "lang_params": {
+                  "en": "83%",
+                  "tw": "83%"
+                }
+              }
+            },
+            {
+              "value": "100%",
+              "label": {
+                "text": "100%",
+                "lang_params": {
+                  "en": "100%",
+                  "tw": "100%"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

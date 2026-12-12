@@ -1,0 +1,42 @@
+{
+  "module": "tiktok",
+  "label": "tiktok插件",
+  "apis": [
+    {
+      "id": "get",
+      "label": "tiktok-获取配置",
+      "method": "GET",
+      "path": "/api/skill/addons-tiktok/get",
+      "params": {},
+      "note": "获取tiktok像素配置（状态/像素ID/开发者模式）。未配置默认status=2、dev_mode=2、pix_id空。",
+      "returns": "{ status, pix_id, dev_mode }；返回字段: code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "set",
+      "label": "tiktok-保存配置",
+      "method": "POST",
+      "path": "/api/skill/addons-tiktok/set",
+      "params": {
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "tiktok 开启状态：1开启，2关闭；1开启 2关闭"
+        },
+        "pix_id": {
+          "type": "string",
+          "required": true,
+          "note": "像素（Pixel ID）；TikTok Pixel ID"
+        },
+        "dev_mode": {
+          "type": "int",
+          "required": true,
+          "note": "开发者模式：1开启，2关闭；开发者模式 1开启 2关闭"
+        }
+      },
+      "note": "保存tiktok像素配置。⚠️ 部分字段语义（实测）：status未提交（含空body）强制置2覆盖；pix_id/dev_mode未提交或空串保留原值；类型不校验。建议完整提交。",
+      "returns": "[object Object]；返回字段: code, data, message",
+      "params_query": {}
+    }
+  ]
+}

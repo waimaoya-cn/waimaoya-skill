@@ -1,0 +1,28 @@
+{
+  "defaults": {
+    "bodyHtml": "minimal",
+    "sku": true,
+    "autoMeta": true,
+    "autoBodyHtml": true,
+    "collectionMatch": true,
+    "importConcurrency": 5,
+    "imgConcurrency": 5,
+    "randomPrecision": 2
+  },
+  "rules": [
+    {
+      "field": "price",
+      "type": "random",
+      "min": 44,
+      "max": 99,
+      "precision": 2,
+      "note": "用户指令：价格 44-99 之间随机"
+    },
+    {
+      "field": "compare_at_price",
+      "type": "formula",
+      "expr": "price * 1.5",
+      "note": "用户指令：划线价一律为价格的 1.5 倍"
+    }
+  ]
+}

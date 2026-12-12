@@ -1,0 +1,275 @@
+{
+  "sections": {
+    "breadcrumb-2rTYD5dL1x": {
+      "type": "breadcrumb",
+      "blocks": [],
+      "block_order": [],
+      "settings": {
+        "cardID": "breadcrumb-2rTYD5dL1x",
+        "visibility": true,
+        "container": "container",
+        "text_alignment": "center",
+        "hide_current": false,
+        "hide_on_mb": false,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "面包屑导航",
+        "lang_params": {
+          "en": "Breadcrumb",
+          "tw": "麵包屑導航"
+        }
+      }
+    },
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "title": {
+          "type": "title",
+          "settings": []
+        },
+        "price": {
+          "type": "price",
+          "settings": {
+            "show_saving": false,
+            "sale_badge_type": "percentage"
+          }
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "size_title": "Size"
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_quantity_selector": true,
+            "show_atc_button": true,
+            "show_dynamic_checkout": true,
+            "show_gift_card_recipient": true
+          }
+        },
+        "addons": {
+          "type": "addons",
+          "settings": {
+            "show_atcp": true,
+            "show_ask_a_question": true,
+            "show_social": true,
+            "show_size": true
+          }
+        },
+        "shipping_VBJFtx": {
+          "type": "shipping",
+          "settings": {
+            "show_delivery_times": true,
+            "deliver_text": {
+              "text": "Estimated Delivery:",
+              "lang_params": {
+                "cn": "配送"
+              }
+            },
+            "deliver_days": "7",
+            "date_format": "%b %d",
+            "show_shipping_text": true,
+            "shipping_text": {
+              "text": "<p><strong>Free Shipping & Returns: </strong>On all orders over $75</p>",
+              "lang_params": {}
+            }
+          }
+        },
+        "product_list_attr_ZjwvaB": {
+          "name": {
+            "text": "商品列表描述",
+            "lang_params": {
+              "en": "商品列表描述",
+              "tw": "Product list description"
+            }
+          },
+          "type": "product_list_attr",
+          "settings": []
+        },
+        "rating_vYTTHy": {
+          "name": {
+            "text": "产品评分",
+            "lang_params": {
+              "en": "Product rating",
+              "tw": "產品評分"
+            }
+          },
+          "type": "rating",
+          "settings": []
+        }
+      },
+      "block_order": [
+        "title",
+        "rating_vYTTHy",
+        "price",
+        "product_list_attr_ZjwvaB",
+        "variant_picker",
+        "buy_buttons",
+        "addons",
+        "shipping_VBJFtx"
+      ],
+      "settings": {
+        "container": "container",
+        "layout": "layout-4",
+        "left_layout_width": "7/12",
+        "show_atwl": true,
+        "enable_history_state": true,
+        "enable_variant_group_images": false,
+        "disable_selected_variant_default": false,
+        "show_featured_media": true,
+        "show_zoom_button": true,
+        "enable_video_autoplay": true,
+        "show_nav_media_mobile": false,
+        "show_pagination_mobile": true,
+        "use_sticky_atc": true,
+        "use_sticky_atc_on_mobile": true,
+        "enable_dynamic_checkout": false,
+        "sticky_atc_wishtlist": false,
+        "sticky_atc_compare": false,
+        "cardID": "main",
+        "visibility": true,
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "产品信息",
+        "lang_params": {
+          "en": "Product information",
+          "tw": "產品信息"
+        }
+      }
+    },
+    "product-details-tabs": {
+      "type": "main-product-details-tabs",
+      "blocks": {
+        "description": {
+          "type": "description",
+          "settings": {
+            "header": {
+              "text": "Product description",
+              "lang_params": { }
+            }
+          }
+        },
+        "reviews_duLTTx": {
+          "name": {
+            "text": "商品评价",
+            "lang_params": {
+              "en": "Product reviews",
+              "tw": "商品評價"
+            }
+          },
+          "type": "reviews",
+          "settings": {
+            "header": {
+              "text": "Product reviews",
+              "lang_params": { }
+            }
+          }
+        },
+        "tab_EGlfdc": {
+          "name": {
+            "text": "自定义内容",
+            "lang_params": {
+              "en": "Custom content",
+              "tw": "自訂內容"
+            }
+          },
+          "type": "tab",
+          "settings": {
+            "header": {
+              "text": "Shipping & Return",
+              "lang_params": { }
+            },
+            "content": {
+              "text": "Shipping cost is based on weight. Just add products to your cart and use the Shipping Calculator to see the shipping price.We want you to be 100% satisfied with your purchase. Items can be returned or exchanged within 30 days of delivery.",
+              "lang_params": { }
+            },
+            "content_page": {
+              "section_item_type": "custom_page",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            }
+          }
+        }
+      },
+      "block_order": [
+        "description",
+        "reviews_duLTTx",
+        "tab_EGlfdc"
+      ],
+      "custom_css": [
+        ".m-tabs__header {justify-content: flex-start;}"
+      ],
+      "settings": {
+        "container": "container",
+        "color_scheme": "default",
+        "default_open": true,
+        "padding_top": 10,
+        "padding_bottom": 70,
+        "custom_class": "",
+        "animations": "fade-in",
+        "cardID": "product-details-tabs",
+        "visibility": true,
+        "tag_position": "flex-start",
+        "custom_css": ""
+      },
+      "name": {
+        "text": "商品信息标签",
+        "lang_params": {
+          "en": "Product information tabs",
+          "tw": "商品資訊分頁"
+        }
+      }
+    },
+    "product-recommendations-XMZxWja1B0": {
+      "type": "product-recommendations",
+      "blocks": [],
+      "block_order": [],
+      "settings": {
+        "cardID": "product-recommendations-XMZxWja1B0",
+        "visibility": true,
+        "container": "container-fluid",
+        "heading": {
+          "text": "You Might Also Like",
+          "lang_params": { }
+        },
+        "heading_size": "h3",
+        "text_align": "center",
+        "limit": 8,
+        "columns": 5,
+        "column_gap": 30,
+        "enable_slider": true,
+        "show_pagination": null,
+        "show_navigation": true,
+        "use_scroll_mobile": true,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": "",
+        "pcard_image_ratio": "1/1",
+        "padding_top": 50,
+        "padding_bottom": 100
+      },
+      "name": {
+        "text": "商品推荐",
+        "lang_params": {
+          "en": "Product recommendations",
+          "tw": "商品推薦"
+        }
+      }
+    }
+  },
+  "order": [
+    "breadcrumb-2rTYD5dL1x",
+    "main",
+    "product-details-tabs",
+    "product-recommendations-XMZxWja1B0"
+  ]
+}

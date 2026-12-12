@@ -1,0 +1,513 @@
+{
+  "name": {
+    "text": "悬停图文轮播",
+    "lang_params": {
+      "en": "Hover Image Slider",
+      "tw": "懸停圖文輪播"
+    }
+  },
+  "disabled_on": {
+    "groups": [
+      "header",
+      "footer"
+    ]
+  },
+  "max_blocks": 20,
+  "settings": [
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": {
+        "text": "配色方案",
+        "lang_params": {
+          "en": "Color Scheme",
+          "tw": "配色方案"
+        }
+      }
+    },
+    {
+      "type": "select",
+      "id": "container",
+      "label": {
+        "text": "容器类型",
+        "lang_params": {
+          "en": "Container type",
+          "tw": "容器類型"
+        }
+      },
+      "default": "container-fluid",
+      "options": [
+        {
+          "value": "container-fluid",
+          "label": {
+            "text": "默认",
+            "lang_params": {
+              "en": "Default",
+              "tw": "默認"
+            }
+          }
+        },
+        {
+          "value": "container-full",
+          "label": {
+            "text": "全宽",
+            "lang_params": {
+              "en": "Full width",
+              "tw": "全寬"
+            }
+          }
+        },
+        {
+          "value": "container",
+          "label": {
+            "text": "使用容器盒",
+            "lang_params": {
+              "en": "Use container box",
+              "tw": "使用容器盒"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "标题设置",
+        "lang_params": {
+          "en": "Heading",
+          "tw": "標題設置"
+        }
+      }
+    },
+    {
+      "type": "language_input",
+      "id": "subheading",
+      "label": {
+        "text": "小标题",
+        "lang_params": {
+          "en": "Subtitle",
+          "tw": "小標題"
+        }
+      },
+      "default": {
+        "text": "RECENT WORK",
+        "lang_params": {}
+      }
+    },
+    {
+      "type": "language_input",
+      "id": "heading",
+      "label": {
+        "text": "主标题",
+        "lang_params": {
+          "en": "Heading",
+          "tw": "主標題"
+        }
+      },
+      "default": {
+        "text": "Explore Large-Scale Projects",
+        "lang_params": {}
+      }
+    },
+    {
+      "type": "url",
+      "id": "heading_link",
+      "label": {
+        "text": "主标题跳转链接",
+        "lang_params": {
+          "en": "Heading link",
+          "tw": "主標題跳轉鏈接"
+        }
+      },
+      "info": {
+        "text": "填写后点击主标题可跳转",
+        "lang_params": {
+          "en": "The heading becomes clickable when filled",
+          "tw": "填寫後點擊主標題可跳轉"
+        }
+      }
+    },
+    {
+      "type": "select",
+      "id": "text_size",
+      "label": {
+        "text": "模块文字大小",
+        "lang_params": {
+          "en": "Module text size",
+          "tw": "模組文字大小"
+        }
+      },
+      "default": "medium",
+      "options": [
+        {
+          "value": "small",
+          "label": {
+            "text": "小",
+            "lang_params": {
+              "en": "Small",
+              "tw": "小"
+            }
+          }
+        },
+        {
+          "value": "medium",
+          "label": {
+            "text": "中",
+            "lang_params": {
+              "en": "Medium",
+              "tw": "中"
+            }
+          }
+        },
+        {
+          "value": "large",
+          "label": {
+            "text": "大",
+            "lang_params": {
+              "en": "Large",
+              "tw": "大"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "轮播设置",
+        "lang_params": {
+          "en": "Carousel",
+          "tw": "輪播設置"
+        }
+      }
+    },
+    {
+      "type": "range",
+      "id": "item_per_row",
+      "label": {
+        "text": "PC 每行显示个数",
+        "lang_params": {
+          "en": "Slides per row (desktop)",
+          "tw": "PC 每行顯示個數"
+        }
+      },
+      "min": 3,
+      "max": 6,
+      "step": 1,
+      "default": 3
+    },
+    {
+      "type": "checkbox",
+      "id": "autoplay",
+      "label": {
+        "text": "自动轮播",
+        "lang_params": {
+          "en": "Autoplay",
+          "tw": "自動輪播"
+        }
+      },
+      "default": true
+    },
+    {
+      "type": "range",
+      "id": "autoplay_speed",
+      "label": {
+        "text": "自动轮播间隔",
+        "lang_params": {
+          "en": "Autoplay speed",
+          "tw": "自動輪播間隔"
+        }
+      },
+      "min": 1,
+      "max": 10,
+      "step": 1,
+      "default": 3,
+      "unit": "s"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_arrows",
+      "label": {
+        "text": "显示切换箭头",
+        "lang_params": {
+          "en": "Show arrows",
+          "tw": "顯示切換箭頭"
+        }
+      },
+      "default": true
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "区块内边距",
+        "lang_params": {
+          "en": "Section Padding",
+          "tw": "區塊內邊距"
+        }
+      }
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": {
+        "text": "上边距",
+        "lang_params": {
+          "en": "Padding Top",
+          "tw": "上邊距"
+        }
+      },
+      "default": 80,
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": {
+        "text": "下边距",
+        "lang_params": {
+          "en": "Padding Bottom",
+          "tw": "下邊距"
+        }
+      },
+      "default": 80,
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px"
+    },
+    {
+      "type": "select",
+      "id": "animations",
+      "label": {
+        "text": "动画",
+        "lang_params": {
+          "en": "Animation",
+          "tw": "動畫"
+        }
+      },
+      "default": "inherit",
+      "options": [
+        {
+          "value": "inherit",
+          "label": {
+            "text": "继承全局设置"
+          }
+        },
+        {
+          "value": "fade-in",
+          "label": {
+            "text": "淡入"
+          }
+        },
+        {
+          "value": "fade-in-up",
+          "label": {
+            "text": "向上淡入"
+          }
+        },
+        {
+          "value": "fade-in-left",
+          "label": {
+            "text": "向左淡入"
+          }
+        },
+        {
+          "value": "fade-in-right",
+          "label": {
+            "text": "向右淡入"
+          }
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "custom_class",
+      "label": {
+        "text": "自定义Class"
+      }
+    },
+    {
+      "type": "text",
+      "id": "custom_css",
+      "input_type": "textarea",
+      "rows": 6,
+      "label": {
+        "text": "自定义CSS"
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "type": "slide",
+      "name": {
+        "text": "轮播项",
+        "lang_params": {
+          "en": "Slide",
+          "tw": "輪播項"
+        }
+      },
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": {
+            "text": "图片",
+            "lang_params": {
+              "en": "Image",
+              "tw": "圖片"
+            }
+          },
+          "recommended_image_size": {
+            "width": 770,
+            "height": 610
+          },
+          "info": {
+            "text": "建议使用 770 x 610 像素，未添加图片时不显示",
+            "lang_params": {
+              "en": "770 x 610 recommended. Hidden when empty.",
+              "tw": "建議 770 x 610 像素，未添加圖片時不顯示"
+            }
+          }
+        },
+        {
+          "type": "select",
+          "id": "text_size",
+          "label": {
+            "text": "文字大小",
+            "lang_params": {
+              "en": "Text size",
+              "tw": "文字大小"
+            }
+          },
+          "default": "medium",
+          "options": [
+            {
+              "value": "small",
+              "label": {
+                "text": "小",
+                "lang_params": {
+                  "en": "Small",
+                  "tw": "小"
+                }
+              }
+            },
+            {
+              "value": "medium",
+              "label": {
+                "text": "中",
+                "lang_params": {
+                  "en": "Medium",
+                  "tw": "中"
+                }
+              }
+            },
+            {
+              "value": "large",
+              "label": {
+                "text": "大",
+                "lang_params": {
+                  "en": "Large",
+                  "tw": "大"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "language_input",
+          "id": "title",
+          "label": {
+            "text": "标题",
+            "lang_params": {
+              "en": "Title",
+              "tw": "標題"
+            }
+          },
+          "default": {
+            "text": "Food Factory",
+            "lang_params": {}
+          }
+        },
+        {
+          "type": "language_input",
+          "id": "content",
+          "input_type": "textarea",
+          "rows": 2,
+          "label": {
+            "text": "内容",
+            "lang_params": {
+              "en": "Content",
+              "tw": "內容"
+            }
+          },
+          "default": {
+            "text": "Construction",
+            "lang_params": {}
+          }
+        },
+        {
+          "type": "language_input",
+          "id": "button_label",
+          "label": {
+            "text": "查看更多文字",
+            "lang_params": {
+              "en": "Read More Label",
+              "tw": "查看更多文字"
+            }
+          },
+          "default": {
+            "text": "Read Details",
+            "lang_params": {}
+          }
+        },
+        {
+          "type": "url",
+          "id": "button_link",
+          "label": {
+            "text": "查看更多链接",
+            "lang_params": {
+              "en": "Read More Link",
+              "tw": "查看更多鏈接"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": {
+        "text": "悬停图文轮播",
+        "lang_params": {
+          "en": "Hover Image Slider",
+          "tw": "懸停圖文輪播"
+        }
+      },
+      "card_type": "static",
+      "category": {
+        "text": "图片",
+        "lang_params": {
+          "en": "Image",
+          "tw": "圖片"
+        }
+      },
+      "blocks": [
+        {
+          "type": "slide"
+        },
+        {
+          "type": "slide"
+        },
+        {
+          "type": "slide"
+        },
+        {
+          "type": "slide"
+        }
+      ]
+    }
+  ]
+}

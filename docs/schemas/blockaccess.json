@@ -1,0 +1,37 @@
+{
+  "module": "blockaccess",
+  "label": "屏蔽国家访问",
+  "apis": [
+    {
+      "id": "get",
+      "label": "屏蔽国家访问-获取配置",
+      "method": "GET",
+      "path": "/api/skill/addons-blockaccess/get",
+      "params": {},
+      "note": "获取屏蔽国家配置（开启状态/国家代码数组）。未设置时block_country_codes返回空串或数组。需CF环境。",
+      "returns": "{ status, block_country_codes }；返回字段: code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "set",
+      "label": "屏蔽国家访问-保存配置",
+      "method": "POST",
+      "path": "/api/skill/addons-blockaccess/set",
+      "params": {
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "开启状态：1开启，2关闭；1开启 2关闭"
+        },
+        "block_country_codes": {
+          "type": "Array",
+          "required": true,
+          "note": "屏蔽的国家代码数组，如 `[\"JP\"]`；屏蔽的国家代码数组，如 `[\"JP\"]；屏蔽的国家ISO代码数组，如[\"JP\"]"
+        }
+      },
+      "note": "保存屏蔽国家配置。按字段更新（实测）：未传字段保留原值；空数组/空串/status=0无法清空（保留原值）；类型不校验。⚠️ 必须商城套CF才可用。",
+      "returns": "[object Object]；返回字段: code, data, message",
+      "params_query": {}
+    }
+  ]
+}

@@ -1,0 +1,216 @@
+{
+  "module": "menu",
+  "label": "菜单管理",
+  "apis": [
+    {
+      "id": "list",
+      "label": "菜单树列表",
+      "method": "GET",
+      "path": "/api/skill/menu/list",
+      "params": {},
+      "note": "无参数。返回所有菜单树+一级子项。s_id=1头部/2尾部(系统默认不可删)。下级菜单需通过info获取。",
+      "params_query": {},
+      "returns": "返回字段: code, message, data, id, s_id, shop_id, name, can_delete, remote_id, created_at, updated_at, item"
+    },
+    {
+      "id": "info",
+      "label": "菜单树详情",
+      "method": "GET",
+      "path": "/api/skill/menu/info",
+      "params": {},
+      "note": "返回完整多级结构(menu+menu_tree_items含child递归)。更新前必须调用此接口获取当前数据。",
+      "params_query": {
+        "menu_id": {
+          "type": "int",
+          "required": true,
+          "note": "菜单树 ID"
+        }
+      },
+      "returns": "返回字段: code, message, data, menu, menu_tree_items, id, s_id, shop_id, name, can_delete, remote_id, created_at"
+    },
+    {
+      "id": "create",
+      "label": "创建菜单树",
+      "method": "POST",
+      "path": "/api/skill/menu/create",
+      "params": {
+        "menu_name": {
+          "type": "string",
+          "required": true,
+          "note": "菜单树名称"
+        },
+        "translate_type": {
+          "type": "int",
+          "required": false,
+          "note": "多语言翻译类型（需开启多语言插件）。`1` = 强制翻译（覆盖已有翻译），`2` = 仅翻译空值，`3` = 不翻译（默认）"
+        },
+        "menu_items": {
+          "type": "array[object]",
+          "required": false,
+          "note": "菜单子项数组，支持多级嵌套。每级通过 `child` 字段包含下级子项。不传或传空数组时将创建不包含子项的菜单树"
+        },
+        "id": {
+          "type": "int",
+          "required": false,
+          "note": "创建/新增时留空 `\"\"`，系统自动生成"
+        },
+        "name": {
+          "type": "string",
+          "required": true,
+          "note": "菜单子项名称"
+        },
+        "url_type": {
+          "type": "int",
+          "required": false,
+          "note": "链接类型 code。值从 [菜单-Url选择器](docs/menu/url-select.md) 获取，对应返回值中的 `code` 字段。缺省为 `0`（无链接）"
+        },
+        "url_value": {
+          "type": "string",
+          "required": false,
+          "note": "链接值。对应 [菜单-Url选择器](menu/url-select.md) 返回值中的 `url` 字段。不同 `url_type` 对应的 `url` 格式见下表。缺省为空；链接值。对应 [菜单-Url选择器](../menu/url-select.md) 返回值中的 `url` 字段。不同 `url_type` 对应的 `url` 格式见下表。缺省为空；链接值。对应 [菜单-Url选择器](docs/menu/url-select.md) 返回值中的 `url` 字段。不同 `url_type` 对应的 `url` 格式见下表。缺省为空"
+        },
+        "object_id": {
+          "type": "int",
+          "required": false,
+          "note": "链接类型对应的实体 ID（如商品 ID、页面 ID 等）。固定链接类型或无实体时留空，缺省为 `0"
+        },
+        "object_title": {
+          "type": "string",
+          "required": false,
+          "note": "对应实体的显示标题"
+        },
+        "open_new": {
+          "type": "int",
+          "required": false,
+          "note": "是否新窗口打开。`1` = 是，`2` = 否。缺省为 `2"
+        },
+        "is_hidden": {
+          "type": "int",
+          "required": false,
+          "note": "是否隐藏。`1` = 是，`2` = 否。缺省为 `2"
+        },
+        "child": {
+          "type": "array[object]",
+          "required": false,
+          "note": "下级子菜单数组，结构同 `menu_items`，支持无限级嵌套。无子项传空数组 `[]"
+        }
+      },
+      "note": "创建时子项id留空，系统自动分配。成功后返回全部菜单树列表。",
+      "danger": true,
+      "params_query": {},
+      "returns": "返回字段: code, message, data"
+    },
+    {
+      "id": "update",
+      "label": "更新菜单树",
+      "method": "POST",
+      "path": "/api/skill/menu/update",
+      "params": {
+        "menu_id": {
+          "type": "int",
+          "required": true,
+          "note": "要更新的菜单树 ID"
+        },
+        "menu_name": {
+          "type": "string",
+          "required": true,
+          "note": "菜单树名称"
+        },
+        "translate_type": {
+          "type": "int",
+          "required": false,
+          "note": "多语言翻译类型（需开启多语言插件）。`1` = 强制翻译（覆盖已有翻译），`2` = 仅翻译空值，`3` = 不翻译（默认）"
+        },
+        "menu_items": {
+          "type": "array[object]",
+          "required": true,
+          "note": "完整的菜单子项数组。系统会用传入的 `menu_items` 替换原有的所有子项（即传入什么，最终就是什么）。不传或传空数组将清空该菜单树的所有子项",
+          "items": {
+            "id": {
+              "type": "int",
+              "required": false,
+              "note": "菜单子项 ID。已有子项传入数据库 `id`（整数），新增子项留空 `\"\"`。系统根据是否传入有效 `id` 判断是更新还是新增"
+            },
+            "name": {
+              "type": "string",
+              "required": true,
+              "note": "菜单子项名称"
+            },
+            "url_type": {
+              "type": "int",
+              "required": false,
+              "note": "链接类型 code。值从 [菜单-Url选择器](docs/menu/url-select.md) 获取，对应返回值中的 `code` 字段。新增未选类型时可留空，缺省为 `0`（无链接）"
+            },
+            "url_value": {
+              "type": "string",
+              "required": false,
+              "note": "链接值。对应 [菜单-Url选择器](menu/url-select.md) 返回值中的 `url` 字段。新增未选链接时可留空 `\"\"`。不同 `url_type` 对应的 `url` 格式见下表；链接值。对应 [菜单-Url选择器](../menu/url-select.md) 返回值中的 `url` 字段。新增未选链接时可留空 `\"\"`。不同 `url_type` 对应的 `url` 格式见下表；链接值。对应 [菜单-Url选择器](docs/menu/url-select.md) 返回值中的 `url` 字段。新增未选链接时可留空 `\"\"`。不同 `url_type` 对应的 `url` 格式见下表"
+            },
+            "object_id": {
+              "type": "int",
+              "required": false,
+              "note": "链接类型对应的实体 ID（如商品 ID、页面 ID 等）。固定链接类型或无实体时留空 `\"\"`，缺省为 `0"
+            },
+            "object_title": {
+              "type": "string",
+              "required": false,
+              "note": "对应实体的显示标题，无内容留空 `\"\"`；对应实体的显示标题，无内容留空 `\"\""
+            },
+            "open_new": {
+              "type": "int",
+              "required": false,
+              "note": "是否新窗口打开。`1` = 是，`2` = 否。缺省为 `2"
+            },
+            "is_hidden": {
+              "type": "int",
+              "required": false,
+              "note": "是否隐藏。`1` = 是，`2` = 否。缺省为 `2"
+            },
+            "child": {
+              "type": "array[object]",
+              "required": false,
+              "note": "下级子菜单数组，结构同 `menu_items`，支持无限级嵌套。无子项传空数组 `[]"
+            }
+          }
+        }
+      },
+      "note": "⚠️ 全量替换！必须先info获取menu_tree_items→修改→完整提交。",
+      "danger": true,
+      "params_query": {},
+      "returns": "返回字段: code, message, data"
+    },
+    {
+      "id": "delete",
+      "label": "删除菜单树",
+      "method": "POST",
+      "path": "/api/skill/menu/delete",
+      "params": {
+        "menu_id": {
+          "type": "int",
+          "required": true,
+          "note": "要删除的菜单树 ID"
+        }
+      },
+      "note": "⚠️ 不可恢复。can_delete=2的系统默认菜单树(s_id=1/2)不可删除。",
+      "danger": true,
+      "params_query": {},
+      "returns": "返回字段: code, message, data"
+    },
+    {
+      "id": "url-select",
+      "label": "URL选择器",
+      "method": "GET",
+      "path": "/api/skill/menu/get-item-types",
+      "params": {},
+      "note": "返回12种链接类型枚举(code/text/url)。code即菜单子项的url_type。类型2-6需选实体，1/7-12为固定链接。",
+      "params_query": {
+        "theme_identity": {
+          "type": "string",
+          "required": false,
+          "note": "当前模版的唯一标识 key。可通过 [获取店铺基本信息](docs/shop-info/init.md) 获取。不传时按默认模版返回链接类型，建议传入以确保与实际模版匹配"
+        }
+      },
+      "returns": "返回字段: code, message, data, code, text, url"
+    }
+  ]
+}

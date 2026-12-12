@@ -1,0 +1,461 @@
+{
+  "name": {
+    "text": "商品信息标签",
+    "lang_params": {
+      "en": "Product information tabs",
+      "tw": "商品資訊分頁"
+    }
+  },
+  "settings": [
+    {
+      "type": "header",
+      "content": {
+        "text": "常规",
+        "lang_params": {
+          "en": "General",
+          "tw": "一般"
+        }
+      }
+    },
+    {
+      "type": "select",
+      "id": "container",
+      "label": {
+        "text": "容器类型",
+        "lang_params": {
+          "en": "Container type",
+          "tw": "容器類型"
+        }
+      },
+      "options": [
+        {
+          "value": "container",
+          "label": {
+            "text": "使用容器盒",
+            "lang_params": {
+              "en": "Use container box",
+              "tw": "使用容器盒"
+            }
+          }
+        },
+        {
+          "value": "container-fluid",
+          "label": {
+            "text": "默认",
+            "lang_params": {
+              "en": "Default",
+              "tw": "預設"
+            }
+          }
+        },
+        {
+          "value": "container-narrow",
+          "label": {
+            "text": "窄幅",
+            "lang_params": {
+              "en": "Narrow width",
+              "tw": "窄版"
+            }
+          }
+        },
+        {
+          "value": "w-full",
+          "label": {
+            "text": "全宽",
+            "lang_params": {
+              "en": "Full width",
+              "tw": "全寬"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "select",
+      "id": "tag_position",
+      "label": {
+        "text": "标签显示位置",
+        "lang_params": {
+          "en": "Tag display position",
+          "tw": "標籤顯示位置"
+        }
+      },
+      "default": "flex-start",
+      "options": [
+        {
+          "value": "flex-start",
+          "label": {
+            "text": "左对齐",
+            "lang_params": {
+              "en": "Left",
+              "tw": "左對齊"
+            }
+          }
+        },
+        {
+          "value": "center",
+          "label": {
+            "text": "居中",
+            "lang_params": {
+              "en": "Center",
+              "tw": "置中"
+            }
+          }
+        },
+        {
+          "value": "flex-end",
+          "label": {
+            "text": "右对齐",
+            "lang_params": {
+              "en": "Right",
+              "tw": "右對齊"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": {
+        "text": "配色方案",
+        "lang_params": {
+          "en": "Color scheme",
+          "tw": "配色方案"
+        }
+      }
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "区块内边距",
+        "lang_params": {
+          "en": "Section Padding",
+          "tw": "區塊內邊距"
+        }
+      }
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": {
+        "text": "上边距",
+        "lang_params": {
+          "en": "Padding Top",
+          "tw": "上邊距"
+        }
+      },
+      "default": 50,
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": {
+        "text": "下边距",
+        "lang_params": {
+          "en": "Padding Bottom",
+          "tw": "下邊距"
+        }
+      },
+      "default": 50,
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "unit": "px"
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "动画",
+        "lang_params": {
+          "en": "Animations",
+          "tw": "動畫"
+        }
+      }
+    },
+    {
+      "type": "select",
+      "id": "animations",
+      "label": {
+        "text": "进入视图时动画效果",
+        "lang_params": {
+          "en": "Visible in the view animation",
+          "tw": "進入視圖時動畫效果"
+        }
+      },
+      "default": "inherit",
+      "options": [
+        {
+          "value": "inherit",
+          "label": {
+            "text": "继承全局配置",
+            "lang_params": {
+              "en": "Inherit global setting",
+              "tw": "繼承全域配置"
+            }
+          }
+        },
+        {
+          "value": "fade-in",
+          "label": {
+            "text": "淡入",
+            "lang_params": {
+              "en": "Fade in",
+              "tw": "淡入"
+            }
+          }
+        },
+        {
+          "value": "fade-in-up",
+          "label": {
+            "text": "向上淡入",
+            "lang_params": {
+              "en": "Fade in up",
+              "tw": "向上淡入"
+            }
+          }
+        },
+        {
+          "value": "fade-in-left",
+          "label": {
+            "text": "左侧淡入",
+            "lang_params": {
+              "en": "Fade in left",
+              "tw": "左側淡入"
+            }
+          }
+        },
+        {
+          "value": "fade-in-right",
+          "label": {
+            "text": "右侧淡入",
+            "lang_params": {
+              "en": "Fade in right",
+              "tw": "右側淡入"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "自定义属性",
+        "lang_params": {
+          "en": "Custom Attributes",
+          "tw": "自訂屬性"
+        }
+      }
+    },
+    {
+      "type": "text",
+      "id": "custom_class",
+      "label": {
+        "text": "自定义classes",
+        "lang_params": {
+          "en": "Custom classes",
+          "tw": "自訂classes"
+        }
+      }
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "自定义css代码",
+        "lang_params": {
+          "en": "Custom css code",
+          "tw": "自訂css程式碼"
+        }
+      }
+    },
+    {
+      "type": "text",
+      "id": "custom_css",
+      "input_type": "textarea",
+      "rows": 4,
+      "label": {
+        "text": "CSS仅限此卡片使用",
+        "lang_params": {
+          "en": "CSS is only used for this card",
+          "tw": "css僅此卡片使用"
+        }
+      },
+      "default": "",
+      "info": {
+        "text": "您可以在这里填写自定义css，譬如： h2 { font-size:20px }。若要将自定义样式添加到您的整个在线商店，请到全局配置里面添加css",
+        "lang_params": {
+          "en": "You can fill in custom CSS here, for example: h2 { font-size:20px }. To add custom styles to your entire online store, please add CSS in the global configuration",
+          "tw": "您可以在這裡填寫自訂css，譬如： h2 { font-size:20px }。若要將自訂樣式新增至您的整個線上商店，請到全域配置裡面新增css"
+        }
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "type": "description",
+      "name": {
+        "text": "商品描述",
+        "lang_params": {
+          "en": "Product description",
+          "tw": "商品說明"
+        }
+      },
+      "limit": 1,
+      "settings": [
+        {
+          "type": "paragraph",
+          "content": {
+            "text": "该标签页将显示商品描述",
+            "lang_params": {
+              "en": "This tab will show the product's description",
+              "tw": "本分頁將顯示商品說明"
+            }
+          }
+        },
+        {
+          "type": "language_input",
+          "id": "header",
+          "label": {
+            "text": "标签标题",
+            "lang_params": {
+              "en": "Tab header",
+              "tw": "分頁標題"
+            }
+          },
+          "default": {
+            "text": "Product description",
+            "lang_params": {}
+          }
+        }
+      ]
+    },
+    {
+      "type": "tab",
+      "name": {
+        "text": "自定义内容",
+        "lang_params": {
+          "en": "Custom content",
+          "tw": "自訂內容"
+        }
+      },
+      "settings": [
+        {
+          "type": "language_input",
+          "id": "header",
+          "label": {
+            "text": "标签标题",
+            "lang_params": {
+              "en": "Tab heading",
+              "tw": "分頁標題"
+            }
+          },
+          "default": {
+            "text": "Shipping & Return",
+            "lang_params": {}
+          }
+        },
+        {
+          "type": "language_input",
+          "id": "content",
+          "input_type": "textarea",
+          "rows": 4,
+          "label": {
+            "text": "标签内容",
+            "lang_params": {
+              "en": "Tab content",
+              "tw": "分頁內容"
+            }
+          },
+          "default": {
+            "text": "Shipping cost is based on weight. Just add products to your cart and use the Shipping Calculator to see the shipping price.We want you to be 100% satisfied with your purchase. Items can be returned or exchanged within 30 days of delivery.",
+            "lang_params": {}
+          }
+        },
+        {
+          "type": "section_item_type:custom_page",
+          "id": "content_page",
+          "label": {
+            "text": "引用页面内容",
+            "lang_params": {
+              "en": "Tab content from page",
+              "tw": "來自頁面的分頁內容"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "download_page_desc",
+      "name": {
+        "text": "说明文件下载",
+        "lang_params": {
+          "en": "File download",
+          "tw": "說明文件下載"
+        }
+      },
+      "limit": 1,
+      "settings": [
+        {
+          "type": "paragraph",
+          "content": {
+            "text": "需要在应用菜单 -> 说明文件下载配置关联的商品后生效，[插件配置](/addons/proddlfile/list)",
+            "lang_params": {
+              "en": "It will take effect after downloading the associated product from the Application menu -> Instruction File. [Plugin Configuration](/addons/proddlfile/list)",
+              "tw": "需要在應用選單->說明文件下載配寘關聯的商品後生效，[挿件配寘]（/addons/proddlfile/list）"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "product_faq_tabs",
+      "name": {
+        "text": "商品常见问答",
+        "lang_params": {
+          "en": "Frequently Asked Questions",
+          "tw": "商品常見問答"
+        }
+      },
+      "limit": 1,
+      "settings": [
+        {
+          "type": "paragraph",
+          "content": {
+            "text": "需要在应用菜单 -> 商品常见问答配置关联的商品后生效，[插件配置](/addons/prodfaq/setting)",
+            "lang_params": {
+              "en": "It will take effect after configuring the associated product in the App menu -> Product FAQ. [Plugin Configuration](/addons/prodfaq/setting)",
+              "tw": "需要在應用選單->商品常見問答配寘關聯的商品後生效，[挿件配寘]（/addons/prodfaq/setting）"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "product_attr",
+      "name": {
+        "text": "商品附加属性",
+        "lang_params": {
+          "en": "Additional attributes of product",
+          "tw": "商品附加属性"
+        }
+      },
+      "limit": 1,
+      "settings": [
+        {
+          "type": "paragraph",
+          "content": {
+            "text": "需要在应用菜单 -> 商品附加属性配置属性 -> 在商品编辑页关联对应的附加属性后生效，[插件配置](/addons/prodattr/config)",
+            "lang_params": {
+              "en": "It will take effect after you associate the corresponding additional attributes in the Application menu -> Product Additional Properties -> Product Edit Page. [Plugin Configuration](/addons/prodattr/config)",
+              "tw": "需要在應用選單->商品附加内容配寘内容->在商品編輯頁關聯對應的附加内容後生效，[挿件配寘]（/addons/prodattr/config）"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

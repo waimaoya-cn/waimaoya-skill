@@ -1,0 +1,1107 @@
+{
+  "sections": {
+    "custom-code-dikJrhxuKS": {
+      "type": "custom-code",
+      "blocks": [],
+      "block_order": [],
+      "settings": {
+        "cardID": "custom-code-dikJrhxuKS",
+        "visibility": true,
+        "custom_css": ".sf-custom--image-with-text {\nbackground-color: #000000;\n}\n.f-section {\n  position: relative;\n  z-index: 0;\n  pointer-events: none;\n}\n.f-section * {\n  pointer-events: auto;\n}\n\n.f-footer .f-footer--block .f-footer--block-title {\n  text-transform: uppercase;\n  font-weight: 600;\n}\n.sf-button__big-size .f-button:not(.f-button--link) {\n  border-radius: 8px;\n}\n.sf-button__big-size .f-button.f-button--white {\n  border: 1px solid currentColor;\n  position: relative;\n  box-shadow: none !important;\n}\n.sf-button__big-size .f-button.f-button--white:after {\n  content: \"\";\n  position: absolute;\n  top: 0;\n  left: 0;\n  background-color: inherit;\n  border: 1px solid currentColor;\n  border-radius: inherit;\n  width: 100%;\n  height: 100%;\n  z-index: -1;\n  transform: translate(5px, 5px);\n  transition: all var(--m-duration-default, .25s);\n}\n\n.sf-button__big-size .f-button.f-button--white:hover:after {\n  transform: translate(0);\n}\n\n.sf-custom--countdown .f-countdown-timer__separator {\n  color: var(--color-body-text);\n}\n.sf-custom--countdown {\n  --color-heading-text: #000;\n  --color-body-text: #000;\n  --color-secondary: #000;\n\n  background-image: url(\"https://cdn.shopify.com/s/files/1/0595/7291/2305/files/countdown-bg.jpg?v=1665803547\");\n  background-size: cover;\n  background-repeat: no-repeat;\n  background-position: center;\n  position: relative;\n  z-index: 0;\n}\n.sf-custom--countdown .f-section-py {\n  padding-top: 20px;\n  padding-bottom: 60px;\n}\n.sf-custom--image-card {\n  position: relative;\n}\n\n.sf-custom--image-card .f-image-card {\n  border-radius: 8px;\n  overflow: hidden;\n}\n\n.sf-custom--image-card .f-custom-content__wrapper {\n  position: relative;\n}\n\n.sf-custom--image-card .sf-custom__block--image-left,\n.sf-custom--image-card .sf-custom__block--image-right {\n  display: none;\n  position: absolute;\n}\n\n.sf-newsletter--home {\n  --color-border: #000;\n  --input-rounded: 8px;\n\n  background-image: url(\"https://cdn.shopify.com/s/files/1/0595/7291/2305/files/newsletter_bg.jpg?v=1665821280\");\n  background-position: center;\n  background-size: cover;\n  background-repeat: no-repeat;\n}\n.sf-newsletter--home .f-newsletter-section__header {\n  margin-bottom: 30px;\n}\n.sf-newsletter--home .f-newsletter-form--bordered .f-newsletter-form__wrapper {\n  background: #fff;\n  border-radius: 8px;\n  color: #000;\n  position: relative;\n  z-index: 0;\n}\n.sf-newsletter--home .f-newsletter-section__heading {\n  font-family: \"F-Body-Font\";\n  font-weight: 300;\n  font-size: 36px;\n  color: #000;\n}\n.sf-newsletter--home .f-newsletter-form__input,\n.sf-newsletter--home .f-newsletter-form__button {\n  z-index: 3;\n  background-color: #fff;\n  position: relative;\n  border-color: #000;\n}\n.sf-newsletter--home .f-newsletter-form__input {\n  color: #000;\n}\n.sf-newsletter--home .f-newsletter-form--bordered .f-newsletter-form__wrapper:before {\n  content: \"\";\n  position: absolute;\n  top: 0;\n  left: 0;\n  background-color: inherit;\n  border: 1px solid var(--color-border);\n  border-radius: inherit;\n  width: 100%;\n  height: 100%;\n  z-index: -1;\n  transform: translate(5px, 5px);\n  transition: all var(--m-duration-default, .25s);\n}\n.sf-newsletter--home .f-newsletter-form--bordered .f-newsletter-form__wrapper:hover:before,\n.sf-newsletter--home .f-newsletter-form--bordered .f-newsletter-form__wrapper:hover .f-newsletter-form__input,\n.sf-newsletter--home .f-newsletter-form--bordered .f-newsletter-form__wrapper:hover .f-newsletter-form__button {\n  border-color: var(--color-primary) !important;\n}\n.sf-newsletter--home .f-newsletter-form--bordered .f-newsletter-form__wrapper:hover:before {\n  transform: translate(0);\n}\n\n.sf-custom--image-with-text .f-custom-content__block-inner {\n  --color-heading-text: #000;\n  --color-sub-text: #000;\n  --color-btn-bg: #fff;\n  color: #000;\n  border-radius: 8px;\n  padding: 35px;\n  background-color: #fff;\n}\n\n.sf-custom--image-with-text .f-richtext__title {\n  font-size: 28px !important;\n}\n\n.sf-featured-collection--01 {\n  padding-top: var(--spacing-sections-mobile);\n  padding-bottom: 0;\n}\n.sf-featured-collection--01 .f-product-card {\n  background-color: #fff;\n  border-radius: 8px;\n  height: 100%;\n}\n.sf-featured-collection--01 .f-product-card__background-expand {\n  display: none;\n}\n.sf-featured-collection--01 .f-product-card__link {\n  border-radius: 8px;\n  overflow: hidden;\n  position: relative;\n}\n.sf-featured-collection--01 .f-product-card__media {\n  padding: 20px 20px 0 20px;\n}\n.sf-featured-collection--01 .f-product-card__content {\n  padding: 0 20px 20px 20px !important;\n}\n\n.sf-custom--image-with-text {\n  padding-top: var(--spacing-sections-mobile);\n  padding-bottom: var(--spacing-sections-mobile);\n}\n@media (min-width: 768px) {\n  .sf-featured-collection--01 {\n    padding-top: var(--spacing-sections-tablet);\n  }\n\n  .sf-custom--image-with-text {\n    padding-top: var(--spacing-sections-tablet);\n    padding-bottom: var(--spacing-sections-tablet);\n  }\n  .sf-custom--countdown .f-countdown-timer__box {\n    min-width: 50px;\n  }\n  .sf-newsletter--home .f-section-py {\n    padding-top: 100px;\n    padding-bottom: 100px;\n  }\n}\n@media (min-width: 1024px) {\n  .sf-newsletter--home .f-newsletter-section__heading {\n    font-size: 56px;\n  }\n\n  .sf-featured-collection--01 {\n    padding-top: var(--spacing-sections-desktop);\n  }\n\n  .sf-custom--image-with-text {\n    padding-top: var(--spacing-sections-desktop);\n    padding-bottom: var(--spacing-sections-desktop);\n  } \n}\n@media (min-width: 1280px) {\n  .sf-button__big-size .f-button:not(.f-button--link) {\n    font-size: 22px;\n    line-height: 42px;\n    border-radius: 15px;\n    padding-left: 2rem;\n    padding-right: 2rem;\n  }\n  .sf-featured-collection--01 .f-product-card {\n    border-radius: 20px;\n  }\n  .sf-custom--image-card .f-image-card {\n    border-radius: 20px;\n  }\n  .sf-newsletter--home .f-newsletter-section__heading {\n    font-size: 100px;\n  }\n  .sf-custom--countdown .f-countdown-timer__digit {\n    font-size: 64px;\n  }\n  .sf-custom--countdown .f-countdown-timer__separator {\n    font-size: 32px;\n  }\n  .sf-newsletter--home .f-newsletter-form__input {\n    font-size: 26px;\n    height: 64px;\n  }\n  .sf-newsletter--home .f-newsletter-form__button svg {\n    width: 24px;\n    height: 24px;\n  }\n}\n@media (min-width: 1536px) {\n  .sf-button__big-size .f-button:not(.f-button--link) {\n    font-size: 34px;\n    line-height: 65px;\n    padding-left: 3rem;\n    padding-right: 3rem;\n  }\n  .sf-custom--countdown .f-countdown-timer__digit {\n    font-size: 100px;\n  }\n  .sf-custom--countdown .f-countdown-timer__separator {\n    font-size: 60px;\n  }\n  .sf-custom--countdown .f-countdown-timer__text {\n    font-weight: 600;\n    font-size: 18px;\n  }\n  .sf-custom--countdown .f-image {\n    margin-left: -126px;\n  }\n  .sf-custom--countdown .f-section-py {\n    padding-bottom: 80px;\n  }\n  .sf-custom--countdown .f-countdown__heading {\n    font-size: calc(((var(--font-h2-desktop))/ (var(--font-base-size))) * 1rem);\n  }\n\n  .sf-custom--image-card .sf-custom__block--image-left {\n    display: block;\n    padding: 0;\n    width: 210px;\n    top: 25%;\n    left: -100px;\n  }\n  .sf-custom--image-card .sf-custom__block--image-right {\n    display: block;\n    padding: 0;\n    width: 200px;\n    right: -64px;\n    bottom: -64px;\n  }\n\n  .sf-newsletter--home {\n    --input-rounded: 15px;\n  }\n  .sf-newsletter--home .f-newsletter-form--bordered .f-newsletter-form__wrapper  {\n    border-radius: 15px;\n  }\n  .sf-newsletter--home .f-section-py {\n    padding-top: 180px;\n    padding-bottom: 200px;\n  }\n  .sf-newsletter--home .f-newsletter-section__heading {\n    font-size: 160px;\n  }\n  .sf-newsletter--home .f-newsletter-form__input {\n    font-size: 34px;\n    height: 90px;\n  }\n  .sf-newsletter--home .f-newsletter-form__button svg {\n    width: 36px;\n    height: 36px;\n  }\n  .sf-custom--image-with-text .f-custom-content__block-inner {\n    border-radius: 30px;\n  }\n\n  .sf-custom--image-with-text {\npadding-top: calc(var(--spacing-sections-desktop) + 4rem);\n    background-image: url(https://cdn.shopify.com/s/files/1/0595/7291/2305/files/Star.png?v=1665976250);\n    background-repeat: no-repeat;\n    background-size: auto;\n    background-position: calc(100% + 8rem) 0;\n        margin-top: -4rem;\n  }\n\n  .sf-featured-collection--01 {\n    background-image: url(https://cdn.shopify.com/s/files/1/0595/7291/2305/files/Star.png?v=1665976250);\n    background-repeat: no-repeat;\n    background-size: auto;\n    background-position: -9.3rem 5rem;\n  }\n}\n@media (max-width: 1279px) {\n  .sf-custom--countdown .f-custom-content__block {\n    width: 100%;\n  }\n}"
+      },
+      "name": {
+        "text": "自定义CSS代码",
+        "lang_params": {
+          "en": "Custom css code",
+          "tw": "自定義CSS代碼"
+        }
+      }
+    },
+    "custom-content-npj6Fsgi8U": {
+      "type": "custom-content",
+      "blocks": {
+        "image_bulaeV": {
+          "name": {
+            "text": "图片",
+            "lang_params": {
+              "en": "Image",
+              "tw": "圖片"
+            }
+          },
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "https://next.minimog.co/cdn/shop/files/countdown-image.png?v=1665803359",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 1143,
+              "height": 801,
+              "ratio": "1.43",
+              "type": ""
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "width": "66%",
+            "alignment": "center",
+            "animations": "inherit"
+          }
+        },
+        "countdown_Wbz0C3": {
+          "name": {
+            "text": "倒计时器",
+            "lang_params": {
+              "en": "Countdown timer",
+              "tw": "倒計時器"
+            }
+          },
+          "type": "countdown",
+          "settings": {
+            "width": "33%",
+            "alignment": "center",
+            "align": "center",
+            "text_alignment": "center",
+            "time": "2027-12-26 23:00:00",
+            "heading": {
+              "text": "HALLOWEEN SALE",
+              "lang_params": []
+            },
+            "heading_size": "h3",
+            "subheading": {
+              "text": "",
+              "lang_params": []
+            },
+            "text": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_label": {
+              "text": "SHOP NOW!",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--white",
+            "button_size": " ",
+            "animations": "inherit"
+          }
+        }
+      },
+      "block_order": [
+        "image_bulaeV",
+        "countdown_Wbz0C3"
+      ],
+      "settings": {
+        "cardID": "custom-content-npj6Fsgi8U",
+        "visibility": true,
+        "heading": {
+          "text": "",
+          "lang_params": []
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "description": {
+          "text": "",
+          "lang_params": []
+        },
+        "header_alignment": "center",
+        "container": "container-fluid",
+        "color_scheme": "dark",
+        "content_color_scheme": "dark",
+        "background_image": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "background_image_mobile": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "enable_parallax": false,
+        "parallax_direction": "vertical",
+        "gap": 30,
+        "gap_mobile": 16,
+        "use_scroll_mobile": false,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "custom_class": "sf-custom--countdown sf-button__big-size",
+        "custom_css": ""
+      },
+      "name": {
+        "text": "自定义版块",
+        "lang_params": {
+          "en": "Custom content",
+          "tw": "自定義板塊"
+        }
+      }
+    },
+    "custom-content-rzo6xaAqit": {
+      "type": "custom-content",
+      "blocks": {
+        "image_card_IMO1y1": {
+          "name": {
+            "text": "图片卡",
+            "lang_params": {
+              "en": "Image card",
+              "tw": "圖片卡"
+            }
+          },
+          "type": "image_card",
+          "settings": {
+            "width": "33%",
+            "color_scheme": "dark",
+            "content_position": "bottom_center",
+            "content_alignment": "center",
+            "text_size": "medium",
+            "text_color": "black",
+            "image": {
+              "src": "https://next.minimog.co/cdn/shop/files/collection-01_2e30776e-89c5-4cdf-a268-442ce9cb438a.jpg?v=1665809540&width=2000",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 1014,
+              "height": 1014,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "mobile_image": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "title": {
+              "text": "",
+              "lang_params": []
+            },
+            "subtitle": {
+              "text": "",
+              "lang_params": []
+            },
+            "description": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_label": {
+              "text": "HOODIES",
+              "lang_params": []
+            },
+            "button_style": "f-button--white",
+            "button_size": " ",
+            "button_fixed": false,
+            "use_content_above": true,
+            "animations": "inherit"
+          }
+        },
+        "image_card_upkzVE": {
+          "name": {
+            "text": "图片卡",
+            "lang_params": {
+              "en": "Image card",
+              "tw": "圖片卡"
+            }
+          },
+          "type": "image_card",
+          "settings": {
+            "width": "33%",
+            "color_scheme": "dark",
+            "content_position": "bottom_center",
+            "content_alignment": "center",
+            "text_size": "medium",
+            "text_color": "black",
+            "image": {
+              "src": "https://next.minimog.co/cdn/shop/files/collection-02.jpg?v=1665809455&width=2000",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 1014,
+              "height": 1014,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "mobile_image": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "title": {
+              "text": "",
+              "lang_params": []
+            },
+            "subtitle": {
+              "text": "",
+              "lang_params": []
+            },
+            "description": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_label": {
+              "text": "SNEAKERS",
+              "lang_params": []
+            },
+            "button_style": "f-button--white",
+            "button_size": " ",
+            "button_fixed": false,
+            "use_content_above": true,
+            "animations": "inherit"
+          }
+        },
+        "image_card_JLP83y": {
+          "name": {
+            "text": "图片卡",
+            "lang_params": {
+              "en": "Image card",
+              "tw": "圖片卡"
+            }
+          },
+          "type": "image_card",
+          "settings": {
+            "width": "33%",
+            "color_scheme": "dark",
+            "content_position": "bottom_center",
+            "content_alignment": "center",
+            "text_size": "medium",
+            "text_color": "black",
+            "image": {
+              "src": "https://next.minimog.co/cdn/shop/files/collection-03.jpg?v=1665809455&width=2000",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 1014,
+              "height": 1014,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "mobile_image": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "title": {
+              "text": "",
+              "lang_params": []
+            },
+            "subtitle": {
+              "text": "",
+              "lang_params": []
+            },
+            "description": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_label": {
+              "text": "JACKETS",
+              "lang_params": []
+            },
+            "button_style": "f-button--white",
+            "button_size": " ",
+            "button_fixed": false,
+            "use_content_above": true,
+            "animations": "inherit"
+          }
+        },
+        "image_PIoSSD": {
+          "name": {
+            "text": "图片",
+            "lang_params": {
+              "en": "Image",
+              "tw": "圖片"
+            }
+          },
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "https://next.minimog.co/cdn/shop/files/sale-tag.png?v=1665810130",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 229,
+              "height": 151,
+              "ratio": "1.52",
+              "type": ""
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "width": "50%",
+            "alignment": "center",
+            "animations": "inherit",
+            "block_custom_class": "absolute sf-custom__block--image-left"
+          }
+        },
+        "image_C98OG8": {
+          "name": {
+            "text": "图片",
+            "lang_params": {
+              "en": "Image",
+              "tw": "圖片"
+            }
+          },
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "https://next.minimog.co/cdn/shop/files/candy.png?v=1665810130",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 213,
+              "height": 158,
+              "ratio": "1.35",
+              "type": ""
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "width": "50%",
+            "alignment": "center",
+            "animations": "inherit",
+            "block_custom_class": "absolute sf-custom__block--image-right"
+          }
+        }
+      },
+      "block_order": [
+        "image_card_IMO1y1",
+        "image_card_upkzVE",
+        "image_card_JLP83y",
+        "image_PIoSSD",
+        "image_C98OG8"
+      ],
+      "settings": {
+        "cardID": "custom-content-rzo6xaAqit",
+        "visibility": true,
+        "heading": {
+          "text": "SCARY GOOD COLLECTION",
+          "lang_params": []
+        },
+        "heading_size": "h2",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "description": {
+          "text": "",
+          "lang_params": []
+        },
+        "header_alignment": "center",
+        "container": "container-fluid",
+        "color_scheme": "default",
+        "content_color_scheme": "default",
+        "background_image": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "background_image_mobile": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "enable_parallax": false,
+        "parallax_direction": "vertical",
+        "gap": 30,
+        "gap_mobile": 16,
+        "use_scroll_mobile": false,
+        "padding_top": 100,
+        "padding_bottom": 0,
+        "custom_class": "sf-custom--image-card sf-button__big-size",
+        "custom_css": ""
+      },
+      "name": {
+        "text": "自定义版块",
+        "lang_params": {
+          "en": "Custom content",
+          "tw": "自定義板塊"
+        }
+      }
+    },
+    "image-with-text-oLE6Z6XBjx": {
+      "type": "image-with-text",
+      "blocks": [],
+      "block_order": [],
+      "settings": {
+        "cardID": "image-with-text-oLE6Z6XBjx",
+        "visibility": true,
+        "heading": {
+          "text": "",
+          "lang_params": []
+        },
+        "heading_size": "h2",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "container": "container-fluid",
+        "color_scheme": "default",
+        "item_gap": 100,
+        "item_gap_mobile": 30,
+        "layout": "right",
+        "image_column_size": "8",
+        "image_overlap": null,
+        "show_image_reverse": null,
+        "hover_effect": false,
+        "image_animation": "none",
+        "image": {
+          "src": "https://next.minimog.co/cdn/shop/files/image-with-text.png?v=1665816255&width=1066",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": 1066,
+          "height": 954,
+          "ratio": "1.12",
+          "type": ""
+        },
+        "link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "image_2": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "link_2": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "second_image_offset_top": 10,
+        "title": {
+          "text": "VARSITY ROUND NECK SWEATSHIRT",
+          "lang_params": {}
+        },
+        "sub_title": {
+          "text": "",
+          "lang_params": []
+        },
+        "text": {
+          "text": "Varsity bomber jacket made of lightweight fabric. Featuring contrast sleeves, ribbed detail, front pockets and a snap-button fastening.",
+          "lang_params": {}
+        },
+        "text_size": "medium",
+        "content_alignment": "left",
+        "button_label": {
+          "text": "Shop Now!",
+          "lang_params": { }
+        },
+        "button_link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "button_style": "f-button--white",
+        "button_size": " ",
+        "padding_top": 100,
+        "padding_bottom": 100,
+        "animations": "inherit",
+        "custom_class": "sf-button__big-size",
+        "custom_css": ""
+      },
+      "name": {
+        "text": "图文模块",
+        "lang_params": {
+          "en": "Image with text",
+          "tw": "圖文模塊"
+        }
+      }
+    },
+    "scrolling-promotion-qU6J0orlRz": {
+      "type": "scrolling-promotion",
+      "blocks": {
+        "image_1": {
+          "name": {
+            "text": "图片",
+            "lang_params": {
+              "en": "Image",
+              "tw": "圖片"
+            }
+          },
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "https://next.minimog.co/cdn/shop/files/eye_ec054cbe-83ec-41fc-952e-975629613493.png?v=1666184459&width=360",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 360,
+              "height": 189,
+              "ratio": "1.90",
+              "type": ""
+            },
+            "image_height": 98,
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            }
+          }
+        },
+        "image_2": {
+          "name": {
+            "text": "图片",
+            "lang_params": {
+              "en": "Image",
+              "tw": "圖片"
+            }
+          },
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "https://next.minimog.co/cdn/shop/files/eye_ec054cbe-83ec-41fc-952e-975629613493.png?v=1666184459&width=360",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 360,
+              "height": 189,
+              "ratio": "1.90",
+              "type": ""
+            },
+            "image_height": 98,
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            }
+          }
+        },
+        "image_3": {
+          "name": {
+            "text": "图片",
+            "lang_params": {
+              "en": "Image",
+              "tw": "圖片"
+            }
+          },
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "https://next.minimog.co/cdn/shop/files/eye_ec054cbe-83ec-41fc-952e-975629613493.png?v=1666184459&width=360",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 360,
+              "height": 189,
+              "ratio": "1.90",
+              "type": ""
+            },
+            "image_height": 98,
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            }
+          }
+        },
+        "image_4": {
+          "name": {
+            "text": "图片",
+            "lang_params": {
+              "en": "Image",
+              "tw": "圖片"
+            }
+          },
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "https://next.minimog.co/cdn/shop/files/eye_ec054cbe-83ec-41fc-952e-975629613493.png?v=1666184459&width=360",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 360,
+              "height": 189,
+              "ratio": "1.90",
+              "type": ""
+            },
+            "image_height": 98,
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            }
+          }
+        },
+        "image_GS5QXv": {
+          "name": {
+            "text": "图片",
+            "lang_params": {
+              "en": "Image",
+              "tw": "圖片"
+            }
+          },
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "https://next.minimog.co/cdn/shop/files/eye_ec054cbe-83ec-41fc-952e-975629613493.png?v=1666184459&width=360",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 360,
+              "height": 189,
+              "ratio": "1.90",
+              "type": ""
+            },
+            "image_height": 98,
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            }
+          }
+        }
+      },
+      "block_order": [
+        "image_1",
+        "image_2",
+        "image_3",
+        "image_4",
+        "image_GS5QXv"
+      ],
+      "settings": {
+        "cardID": "scrolling-promotion-qU6J0orlRz",
+        "visibility": true,
+        "container": "w-full",
+        "direction": "left",
+        "speed": 30,
+        "item_gap": 20,
+        "item_gap_mobile": 10,
+        "color_scheme": "badge-hot",
+        "padding_top": 12,
+        "padding_bottom": 12,
+        "custom_class": "f-scrolling-promotion--eye",
+        "custom_css": ""
+      },
+      "name": {
+        "text": "滚动促销",
+        "lang_params": {
+          "en": "Scrolling promotion",
+          "tw": "滾動促銷"
+        }
+      }
+    },
+    "featured-collection-pCsfUd6VKb": {
+      "type": "featured-collection",
+      "blocks": [],
+      "block_order": [],
+      "settings": {
+        "cardID": "featured-collection-pCsfUd6VKb",
+        "visibility": true,
+        "heading": {
+          "text": "SPOOKY DEAL!",
+          "lang_params": { }
+        },
+        "heading_size": "h2",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "description": {
+          "text": "",
+          "lang_params": []
+        },
+        "header_alignment": "center",
+        "color_scheme": "scheme-hsvAAFT6rnl8",
+        "container": "container-fluid",
+        "collection": {
+          "section_item_type": "product_collection_products",
+          "section_item_param": {
+            "id": ""
+          },
+          "section_item_data": ""
+        },
+        "show_countdown": false,
+        "countdown_end_date": null,
+        "product_to_show": 8,
+        "items_per_row": 4,
+        "item_gap": 30,
+        "pcard_layout": " ",
+        "pcard_image_ratio": " ",
+        "hide_title": false,
+        "enable_slider": false,
+        "show_pagination": false,
+        "show_navigation": false,
+        "show_button_on_header": null,
+        "show_button_on_bottom": true,
+        "button_text": {
+          "text": "Shop Now!",
+          "lang_params": { }
+        },
+        "button_style": "f-button--white",
+        "button_size": " ",
+        "mobile_disable_slider": false,
+        "use_scroll_mobile": true,
+        "item_gap_mobile": 16,
+        "padding_top": 100,
+        "padding_bottom": 100,
+        "animations": "inherit",
+        "custom_class": "sf-button__big-size sf-featured-collection--01 section__flush-top section__flush-bottom",
+        "custom_css": ".f-section__heading{\ncolor:#FFFFFF\n}"
+      },
+      "name": {
+        "text": "精选商品系列",
+        "lang_params": {
+          "en": "Featured collection",
+          "tw": "精選商品系列"
+        }
+      }
+    },
+    "custom-content-GuqBcY5p8q": {
+      "type": "custom-content",
+      "blocks": {
+        "image_with_text_K8UOhS": {
+          "name": {
+            "text": "图文组合",
+            "lang_params": {
+              "en": "Image with text",
+              "tw": "圖文組合"
+            }
+          },
+          "type": "image_with_text",
+          "settings": {
+            "width": "50%",
+            "image": {
+              "src": "https://next.minimog.co/cdn/shop/files/image-box-01.jpg?v=1665828066&width=360",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 360,
+              "height": 368,
+              "ratio": "0.98",
+              "type": ""
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "layout": "left",
+            "image_column_size": "6",
+            "hover_effect": false,
+            "title": {
+              "text": "OVERSIZE \nKNIT SWEATER",
+              "lang_params": []
+            },
+            "sub_title": {
+              "text": "",
+              "lang_params": []
+            },
+            "text": {
+              "text": "Varsity bomber jacket made of lightweight fabric. Featuring contrast sleeves, ribbed detail.",
+              "lang_params": []
+            },
+            "text_size": "small",
+            "content_alignment": "left",
+            "button_label": {
+              "text": "Shop now",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " ",
+            "animations": "inherit"
+          }
+        },
+        "image_with_text_tgKcP0": {
+          "name": {
+            "text": "图文组合",
+            "lang_params": {
+              "en": "Image with text",
+              "tw": "圖文組合"
+            }
+          },
+          "type": "image_with_text",
+          "settings": {
+            "width": "50%",
+            "image": {
+              "src": "https://next.minimog.co/cdn/shop/files/image-box-02.jpg?v=1665828066&width=360",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 360,
+              "height": 368,
+              "ratio": "0.98",
+              "type": ""
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "layout": "left",
+            "image_column_size": "6",
+            "hover_effect": false,
+            "title": {
+              "text": "HIGH HEEL SANDALS",
+              "lang_params": []
+            },
+            "sub_title": {
+              "text": "",
+              "lang_params": []
+            },
+            "text": {
+              "text": "Varsity bomber jacket made of lightweight fabric. Featuring contrast sleeves, ribbed detail.",
+              "lang_params": []
+            },
+            "text_size": "small",
+            "content_alignment": "left",
+            "button_label": {
+              "text": "Shop now",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " ",
+            "animations": "inherit"
+          }
+        }
+      },
+      "block_order": [
+        "image_with_text_K8UOhS",
+        "image_with_text_tgKcP0"
+      ],
+      "settings": {
+        "cardID": "custom-content-GuqBcY5p8q",
+        "visibility": true,
+        "heading": {
+          "text": "",
+          "lang_params": []
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "description": {
+          "text": "",
+          "lang_params": []
+        },
+        "header_alignment": "center",
+        "container": "container-fluid",
+        "color_scheme": "default",
+        "content_color_scheme": "scheme-i8jNM5wF0Lkw",
+        "background_image": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "background_image_mobile": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "enable_parallax": false,
+        "parallax_direction": "vertical",
+        "gap": 30,
+        "gap_mobile": 16,
+        "use_scroll_mobile": false,
+        "padding_top": 100,
+        "padding_bottom": 100,
+        "custom_class": "sf-custom--image-with-text section__flush-top section__flush-bottom",
+        "custom_css": ""
+      },
+      "name": {
+        "text": "自定义版块",
+        "lang_params": {
+          "en": "Custom content",
+          "tw": "自定義板塊"
+        }
+      }
+    },
+    "newsletter-AHfkaMNcyH": {
+      "type": "newsletter",
+      "blocks": [],
+      "block_order": [],
+      "settings": {
+        "cardID": "newsletter-AHfkaMNcyH",
+        "visibility": true,
+        "container": "w-full",
+        "color_scheme": "default",
+        "form_layout": "vertical",
+        "form_design": "1",
+        "heading": {
+          "text": "JOIN NEWSLETTER",
+          "lang_params": []
+        },
+        "description": {
+          "text": "",
+          "lang_params": []
+        },
+        "text_size": "h2",
+        "email_placeholder": {
+          "text": "Enter your email",
+          "lang_params": []
+        },
+        "submit_button": {
+          "text": "",
+          "lang_params": []
+        },
+        "text_color": "black",
+        "show_icon": false,
+        "icon_img": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "icon_img_width": "30",
+        "show_agreement": false,
+        "padding_top": 100,
+        "padding_bottom": 100,
+        "animations": "inherit",
+        "custom_class": "sf-newsletter--home",
+        "custom_css": ".f-newsletter-form__input-wrapper{\n border-radius: 15px;\n}\n.sf-newsletter--home .f-newsletter-form__input {\n        border-radius: 15px;\n    color: #000;\n    border: 1px solid #000;\n}\n.sf-newsletter--home .f-newsletter-form__button {\n        border-radius: 15px;\n    border-width: 0 !important;\n    height: auto !important;\n    top: 1px !important;\n    bottom: 1px !important;\n    right: 1px !important;\n}"
+      },
+      "name": {
+        "text": "邮件订阅",
+        "lang_params": {
+          "en": "Newsletter",
+          "tw": "郵件訂閱"
+        }
+      }
+    }
+  },
+  "order": [
+    "custom-code-dikJrhxuKS",
+    "custom-content-npj6Fsgi8U",
+    "custom-content-rzo6xaAqit",
+    "image-with-text-oLE6Z6XBjx",
+    "scrolling-promotion-qU6J0orlRz",
+    "featured-collection-pCsfUd6VKb",
+    "custom-content-GuqBcY5p8q",
+    "newsletter-AHfkaMNcyH"
+  ]
+}

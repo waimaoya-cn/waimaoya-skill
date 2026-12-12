@@ -1,0 +1,52 @@
+{
+  "module": "cartlimit",
+  "label": "商品加购限制",
+  "apis": [
+    {
+      "id": "get",
+      "label": "商品加购限制-获取配置",
+      "method": "GET",
+      "path": "/api/skill/addons-cartlimit/get",
+      "params": {},
+      "note": "获取配置(status + Buy Now/购物车最低起购金额)。shop_base_currency_code为金额单位。先get再set。",
+      "returns": "{ status, shop_base_currency_code, buy_now_min_amount_status, buy_now_min_amount, cart_min_amount_status, cart_min_amount }；返回字段: code, message",
+      "params_query": {}
+    },
+    {
+      "id": "set",
+      "label": "商品加购限制-保存配置",
+      "method": "POST",
+      "path": "/api/skill/addons-cartlimit/set",
+      "params": {
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "商品加购限制插件开启状态，1开启，2关闭；1=开启 2=关闭"
+        },
+        "buy_now_min_amount_status": {
+          "type": "int",
+          "required": true,
+          "note": "商品详情页通过 Buy Now 按钮生成订单，最低起购金额的开启状态，1开启，2关闭；1=开启 2=关闭；Buy Now按钮金额限制"
+        },
+        "buy_now_min_amount": {
+          "type": "number",
+          "required": false,
+          "note": "商品详情页通过 Buy Now 按钮生成订单，最低起购金额（buy_now_min_amount_status 为 1 的时候必填，以店铺基础货币为单位）；status=1时必填；店铺基础货币"
+        },
+        "cart_min_amount_status": {
+          "type": "int",
+          "required": true,
+          "note": "购物车商品生成订单，最低起购金额的开启状态，1开启，2关闭；1=开启 2=关闭；购物车金额限制"
+        },
+        "cart_min_amount": {
+          "type": "number",
+          "required": false,
+          "note": "购物车商品生成订单，最低起购金额（cart_min_amount_status 为 1 的时候必填，以店铺基础货币为单位）；status=1时必填；店铺基础货币"
+        }
+      },
+      "note": "保存配置。按字段更新，未提交字段保持原值（实测确认）。⚠限制的是金额(最低起购金额)非个数。Buy Now限制对Add to Cart无效。",
+      "returns": "[object Object]；返回字段: code, data, message",
+      "params_query": {}
+    }
+  ]
+}

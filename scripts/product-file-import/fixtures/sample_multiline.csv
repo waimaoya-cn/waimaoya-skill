@@ -1,0 +1,7 @@
+Handle,Title,Body (HTML),Variant Price,Note,Image Src
+p1,Multi Line Product,"<div class=""box"">
+  <p>Line one</p>
+  <p>Line two with ""quote"" inside</p>
+</div>",19.99,say "hi" today,https://example.com/a.jpg
+p1,Multi Line Product,"desc two lines
+second line",20.99,,https://example.com/b.jpg

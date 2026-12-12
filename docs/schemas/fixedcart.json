@@ -1,0 +1,117 @@
+{
+  "module": "fixedcart",
+  "label": "购物车悬浮栏",
+  "apis": [
+    {
+      "id": "get",
+      "label": "购物车悬浮栏-获取配置",
+      "method": "GET",
+      "path": "/api/skill/addons-fixedcart/get",
+      "params": {},
+      "note": "获取配置(status/client_type设备端/button_text/click_type/color_type/color_info/pc_type/h5_type/diy_view端视图)。先get再set。",
+      "returns": "{ status, client_type, button_text, click_type, color_type, color_info, pc_type, h5_type, diy_view }；返回字段: code, message, name, language, background, button_background, button_text, price, original_price, border_color, attribute_color, other_text",
+      "params_query": {}
+    },
+    {
+      "id": "set",
+      "label": "购物车悬浮栏-保存配置",
+      "method": "POST",
+      "path": "/api/skill/addons-fixedcart/set",
+      "params": {
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "插件状态，1开启，2关闭；1=开启 2=关闭"
+        },
+        "client_type": {
+          "type": "int",
+          "required": true,
+          "note": "选择显示购物车悬浮栏的设备端：1.pc端和手机端，2.pc端，3.移动端；1=PC+手机 2=PC 3=移动端"
+        },
+        "button_text": {
+          "type": "object",
+          "required": true,
+          "note": "按钮文字颜色；悬浮购物车的按钮文字，支持多语言。多语言参看 [店铺支持的多语言列表](docs/shop-info/languages.md)，含 `name`（默认文字）和 `language`（多语言翻译对象）；按钮文字 {name, language}多语言"
+        },
+        "click_type": {
+          "type": "int",
+          "required": true,
+          "note": "悬浮购物车的按钮操作：1加入购物车，2直接购买；1=加入购物车 2=直接购买"
+        },
+        "color_type": {
+          "type": "int",
+          "required": true,
+          "note": "颜色类型：1代表默认，2代表自定义颜色；1=默认 2=自定义颜色"
+        },
+        "color_info": {
+          "type": "object",
+          "required": false,
+          "note": "自定义颜色（color_type 值为 2 时必填，值为 2 的时候有效），详细参看下面的说明；color_type=2时必填；含background/button_background/button_text/price/original_price/border_color/attribute_color/other_text"
+        },
+        "pc_type": {
+          "type": "int",
+          "required": true,
+          "note": "PC端样式，值：1、2、3，只能从里面选择一个值；PC端样式 1/2/3"
+        },
+        "h5_type": {
+          "type": "int",
+          "required": true,
+          "note": "移动端样式，值：1、2、3，只能从里面选择一个值；移动端样式 1/2/3"
+        },
+        "diy_view": {
+          "type": "Object",
+          "required": false,
+          "note": "该字段暂无用处，传递空即可"
+        },
+        "name": {
+          "type": "string",
+          "required": true,
+          "note": "默认文字"
+        },
+        "language": {
+          "type": "Object",
+          "required": false,
+          "note": "多语言翻译对象（如 cn / en / ja / de / fr 等），店铺支持的多语言列表可通过 [店铺支持的多语言列表](docs/shop-info/languages.md) 获取"
+        },
+        "background": {
+          "type": "string",
+          "required": true,
+          "note": "模块背景色"
+        },
+        "button_background": {
+          "type": "string",
+          "required": true,
+          "note": "按钮背景色"
+        },
+        "price": {
+          "type": "string",
+          "required": true,
+          "note": "售价文字颜色"
+        },
+        "original_price": {
+          "type": "string",
+          "required": true,
+          "note": "原价文字颜色"
+        },
+        "border_color": {
+          "type": "string",
+          "required": true,
+          "note": "边框颜色"
+        },
+        "attribute_color": {
+          "type": "string",
+          "required": true,
+          "note": "规格变体名颜色"
+        },
+        "other_text": {
+          "type": "string",
+          "required": true,
+          "note": "其他文字颜色"
+        }
+      },
+      "note": "保存配置。⚠缺省即重置：未提交字段会被重置（实测确认），必须完整提交所有字段。color_info为color_type=2时条件必填。",
+      "returns": "[object Object]；返回字段: code, data, message",
+      "params_query": {}
+    }
+  ]
+}

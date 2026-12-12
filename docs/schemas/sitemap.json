@@ -1,0 +1,27 @@
+{
+  "module": "sitemap",
+  "label": "sitemap",
+  "apis": [
+    {
+      "id": "get-info",
+      "label": "sitemap-获取详情",
+      "method": "GET",
+      "path": "/api/skill/addons-sitemap/get-sitemap-info",
+      "params": {},
+      "note": "获取sitemap生成状态(is_exist/sitemap_file)。未生成时调用generate。",
+      "returns": "{ is_exist, sitemap_file }；返回字段: code, message, data",
+      "params_query": {}
+    },
+    {
+      "id": "generate",
+      "label": "sitemap-生成",
+      "method": "GET",
+      "path": "/api/skill/addons-sitemap/generate",
+      "mutates": true,
+      "params": {},
+      "note": "⚠GET方法。仅创建后台Task，异步生成有延迟。用get-info确认is_exist。",
+      "returns": "[object Object]；返回字段: code, message, data",
+      "params_query": {}
+    }
+  ]
+}

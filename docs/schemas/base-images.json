@@ -1,0 +1,92 @@
+{
+  "module": "base-images",
+  "label": "图片管理（基础）",
+  "entry": "docs/base-image.md",
+  "apis": [
+    {
+      "id": "list",
+      "label": "图片列表",
+      "method": "GET",
+      "path": "/api/skill/base-image/get-image-list",
+      "params_query": {
+        "pageNum": {
+          "type": "int",
+          "required": false,
+          "note": "第几页，不填写则默认第 1 页"
+        },
+        "pageSize": {
+          "type": "int",
+          "required": false,
+          "note": "每页的数据个数，不填写则使用系统默认值"
+        },
+        "group_type": {
+          "type": "string",
+          "required": false,
+          "note": "图片分组，用于筛选指定类型的图片。可选值见下方枚举"
+        },
+        "begin_at": {
+          "type": "string",
+          "required": false,
+          "note": "图片创建时间-区间过滤-开始时间，格式如 `2025-05-01"
+        },
+        "end_at": {
+          "type": "string",
+          "required": false,
+          "note": "图片创建时间-区间过滤-结束时间，格式如 `2026-05-29"
+        }
+      },
+      "returns": "[object Object]；返回字段: code, message, data, upload_img_max_size, upload_img_allow_types, list, total, pageSize, totalPage, id, name, path",
+      "params": {}
+    },
+    {
+      "id": "upload",
+      "label": "上传图片",
+      "method": "POST",
+      "path": "/api/skill/base-image/upload",
+      "params": {
+        "image_base64encode": {
+          "type": "string",
+          "required": true,
+          "note": "图片的 Base64 编码字符串。**注意**：不要带 `data:image/png;base64,` 前缀，只传纯 base64 字符串部分。支持的图片格式：`jpg`、`gif`、`png`、`webp`、`avif"
+        },
+        "image_name": {
+          "type": "string",
+          "required": true,
+          "note": "图片名称，如 `test.jpg`、`6666.png`。支持的图片格式：`jpg`、`gif`、`png`、`webp`、`avif"
+        },
+        "group_type": {
+          "type": "string",
+          "required": false,
+          "note": "图片业务类型，可选值见下方枚举。不传或传入无效值时按 `product` 处理"
+        }
+      },
+      "returns": "[object Object]；返回字段: code, message, data, name, path, width, height, ratio, group_type, ext, size, md5",
+      "notes": [
+        "image_base64encode只传纯base64，不带data URI前缀",
+        "image_name必须包含正确扩展名",
+        "group_type须从枚举值中选择",
+        "支持格式: jpg/gif/png/webp/avif",
+        "服务端会重命名文件，返回的name可能与传入不同"
+      ],
+      "note": "返回无图片ID；如需删除图片，先调 list 获取 id 再调 delete。",
+      "params_query": {}
+    },
+    {
+      "id": "delete",
+      "label": "删除图片",
+      "method": "POST",
+      "path": "/api/skill/base-image/delete-images",
+      "params": {
+        "image_ids": {
+          "type": "Array[int]",
+          "required": true,
+          "note": "要删除的图片 ID 数组，支持批量删除"
+        }
+      },
+      "note": "批量删除，删除不可恢复。不存在的图片ID可能返回 code:100403003。",
+      "danger": true,
+      "returns": "[object Object]；返回字段: code, message, data",
+      "params_query": {}
+    }
+  ]
+}

@@ -1,0 +1,341 @@
+{
+  "module": "blog-collection",
+  "label": "博客专辑",
+  "apis": [
+    {
+      "id": "list",
+      "label": "专辑列表",
+      "method": "POST",
+      "path": "/api/skill/blog-collection/list",
+      "param_style": "query",
+      "params": {
+        "pageNum": {
+          "type": "int",
+          "required": false,
+          "note": "第几页，不填写则默认第 1 页"
+        },
+        "pageSize": {
+          "type": "int",
+          "required": false,
+          "note": "每页的数据个数，不填写则使用系统默认值"
+        },
+        "title": {
+          "type": "string",
+          "required": false,
+          "note": "通过专辑标题进行模糊搜索"
+        },
+        "created_at_begin": {
+          "type": "string",
+          "required": false,
+          "note": "创建时间过滤区间下限，格式：`2016-01-01 00:00:00"
+        },
+        "created_at_end": {
+          "type": "string",
+          "required": false,
+          "note": "创建时间过滤区间上限，格式：`2016-01-01 00:00:00"
+        }
+      },
+      "params_query": {
+        "pageNum": {
+          "type": "int",
+          "required": false
+        },
+        "pageSize": {
+          "type": "int",
+          "required": false
+        },
+        "title": {
+          "type": "string",
+          "required": false
+        },
+        "created_at_begin": {
+          "type": "string",
+          "required": false
+        },
+        "created_at_end": {
+          "type": "string",
+          "required": false
+        }
+      },
+      "returns": "返回字段: code, message, data, total, pageSize, totalPage, list, id, shop_id, handle, title, body_html"
+    },
+    {
+      "id": "info",
+      "label": "专辑详情",
+      "method": "POST",
+      "path": "/api/skill/blog-collection/info",
+      "param_style": "query",
+      "params": {},
+      "params_query": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "专辑 ID"
+        }
+      },
+      "returns": "返回字段: code, message"
+    },
+    {
+      "id": "create",
+      "label": "创建专辑",
+      "method": "POST",
+      "path": "/api/skill/blog-collection/create",
+      "param_style": "json",
+      "params": {
+        "title": {
+          "type": "string",
+          "required": true,
+          "note": "专辑标题"
+        },
+        "body_html": {
+          "type": "string",
+          "required": false,
+          "note": "专辑描述（HTML）"
+        },
+        "handle": {
+          "type": "string",
+          "required": false,
+          "note": "专辑 URL handle。不传时系统根据标题自动生成；如果与已有 handle 冲突，会自动追加随机后缀"
+        },
+        "meta_title": {
+          "type": "string",
+          "required": false,
+          "note": "SEO 标题。非独立编辑模式下从 `title` 取值即可"
+        },
+        "meta_keywords": {
+          "type": "string",
+          "required": false,
+          "note": "SEO 关键字"
+        },
+        "meta_description": {
+          "type": "string",
+          "required": false,
+          "note": "SEO 描述。非独立编辑模式下从 `body_html` 取值即可"
+        },
+        "meta_is_edit": {
+          "type": "int",
+          "required": false,
+          "note": "SEO 是否独立编辑。`1` 非独立编辑，`2` 独立编辑。后端根据 `meta_title` 与 `meta_description` 是否均填写自动设置（均填写为 `2`，否则为 `1`），传入值不生效"
+        },
+        "translate_type": {
+          "type": "int",
+          "required": false,
+          "note": "翻译方式。`1` 强制翻译，`2` 只翻译多语言为空的部分，`3` 不翻译（默认）"
+        },
+        "template_type": {
+          "type": "string",
+          "required": false,
+          "note": "Mirox 模板布局样式（通过 `get-template-types` 接口获取，`page_type=blog_collection`）"
+        }
+      },
+      "returns": "[object Object]；返回字段: code, message",
+      "params_query": {}
+    },
+    {
+      "id": "update",
+      "label": "更新专辑",
+      "method": "POST",
+      "path": "/api/skill/blog-collection/update",
+      "param_style": "json",
+      "params": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "专辑 ID"
+        },
+        "title": {
+          "type": "string",
+          "required": true,
+          "note": "专辑标题"
+        },
+        "body_html": {
+          "type": "string",
+          "required": false,
+          "note": "专辑描述（HTML）"
+        },
+        "handle": {
+          "type": "string",
+          "required": false,
+          "note": "专辑 URL handle。不传时系统根据标题自动生成；如果与已有 handle 冲突，会自动追加随机后缀"
+        },
+        "meta_title": {
+          "type": "string",
+          "required": false,
+          "note": "SEO 标题。非独立编辑模式下从 `title` 取值即可"
+        },
+        "meta_keywords": {
+          "type": "string",
+          "required": false,
+          "note": "SEO 关键字"
+        },
+        "meta_description": {
+          "type": "string",
+          "required": false,
+          "note": "SEO 描述。非独立编辑模式下从 `body_html` 取值即可"
+        },
+        "meta_is_edit": {
+          "type": "int",
+          "required": false,
+          "note": "SEO 是否独立编辑。`1` 非独立编辑，`2` 独立编辑。后端根据 `meta_title` 与 `meta_description` 是否均填写自动设置（均填写为 `2`，否则为 `1`），传入值不生效"
+        },
+        "translate_type": {
+          "type": "int",
+          "required": false,
+          "note": "翻译方式。`1` 强制翻译，`2` 只翻译多语言为空的部分，`3` 不翻译（默认）"
+        },
+        "template_type": {
+          "type": "string",
+          "required": false,
+          "note": "Mirox 模板布局样式（通过 `get-template-types` 接口获取，`page_type=blog_collection`）"
+        }
+      },
+      "note": "其他字段同create",
+      "params_query": {},
+      "returns": "返回字段: code, message"
+    },
+    {
+      "id": "get_articles",
+      "label": "专辑文章列表",
+      "method": "POST",
+      "path": "/api/skill/blog-collection/get-collect-article-list",
+      "param_style": "query",
+      "params": {
+        "collection_id": {
+          "type": "int",
+          "required": true,
+          "note": "博客专辑 ID"
+        },
+        "pageNum": {
+          "type": "int",
+          "required": false,
+          "note": "第几页，不填写则默认第 1 页"
+        },
+        "pageSize": {
+          "type": "int",
+          "required": false,
+          "note": "每页的数据个数，不填写则使用系统默认值"
+        }
+      },
+      "params_query": {
+        "collection_id": {
+          "type": "int",
+          "required": true
+        },
+        "pageNum": {
+          "type": "int",
+          "required": false
+        },
+        "pageSize": {
+          "type": "int",
+          "required": false
+        }
+      },
+      "returns": "返回字段: code, message, data, total, pageSize, totalPage, list, id, shop_id, article_id, position, article"
+    },
+    {
+      "id": "update_articles",
+      "label": "批量增删专辑文章",
+      "method": "POST",
+      "path": "/api/skill/blog-collection/update-collect-article",
+      "param_style": "json",
+      "params": {
+        "collection_id": {
+          "type": "int",
+          "required": true,
+          "note": "博客专辑 ID"
+        },
+        "add_article_ids": {
+          "type": "array[int]",
+          "required": false,
+          "note": "要添加的文章 ID 数组"
+        },
+        "del_article_ids": {
+          "type": "array[int]",
+          "required": false,
+          "note": "要移除的文章 ID 数组"
+        }
+      },
+      "params_query": {},
+      "returns": "返回字段: code, message, data"
+    },
+    {
+      "id": "unbind_article",
+      "label": "解绑单个文章",
+      "method": "POST",
+      "path": "/api/skill/blog-collection/unbind-collect-article",
+      "param_style": "json",
+      "params": {
+        "collection_id": {
+          "type": "int",
+          "required": true,
+          "note": "博客专辑 ID"
+        },
+        "article_id": {
+          "type": "int",
+          "required": true,
+          "note": "要移除的文章 ID"
+        }
+      },
+      "params_query": {},
+      "returns": "返回字段: code, message, data"
+    },
+    {
+      "id": "set_top",
+      "label": "置顶文章",
+      "method": "POST",
+      "path": "/api/skill/blog-collection/set-article-top",
+      "param_style": "json",
+      "params": {
+        "collection_id": {
+          "type": "int",
+          "required": true,
+          "note": "博客专辑 ID"
+        },
+        "article_id": {
+          "type": "int",
+          "required": true,
+          "note": "要置顶的文章 ID"
+        }
+      },
+      "params_query": {},
+      "returns": "返回字段: code, message, data"
+    },
+    {
+      "id": "unset_top",
+      "label": "取消置顶",
+      "method": "POST",
+      "path": "/api/skill/blog-collection/unset-article-top",
+      "param_style": "json",
+      "params": {
+        "collection_id": {
+          "type": "int",
+          "required": true,
+          "note": "博客专辑 ID"
+        },
+        "article_id": {
+          "type": "int",
+          "required": true,
+          "note": "要取消置顶的文章 ID"
+        }
+      },
+      "params_query": {},
+      "returns": "返回字段: code, message, data"
+    },
+    {
+      "id": "delete",
+      "label": "删除专辑",
+      "method": "POST",
+      "path": "/api/skill/blog-collection/delete",
+      "param_style": "json",
+      "params": {
+        "ids": {
+          "type": "array[int]",
+          "required": true,
+          "note": "要删除的博客专辑 ID 数组"
+        }
+      },
+      "params_query": {},
+      "returns": "返回字段: code, message, data"
+    }
+  ]
+}

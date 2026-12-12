@@ -1,0 +1,246 @@
+{
+  "name": {
+    "text": "搜索",
+    "lang_params": {
+      "en": "Search",
+      "tw": "搜索"
+    }
+  },
+  "settings": [
+    {
+      "type": "header",
+      "content": {
+        "text": "常规设置",
+        "lang_params": {
+          "en": "General",
+          "tw": "常規設置"
+        }
+      }
+    },
+    {
+      "type": "select",
+      "id": "container",
+      "label": {
+        "text": "容器类型",
+        "lang_params": {
+          "en": "Container type",
+          "tw": "容器類型"
+        }
+      },
+      "default": "container-fluid",
+      "options": [
+        {
+          "value": "container-fluid",
+          "label": {
+            "text": "默认",
+            "lang_params": {
+              "en": "Default",
+              "tw": "默認"
+            }
+          }
+        },
+        {
+          "value": "container-full",
+          "label": {
+            "text": "全宽",
+            "lang_params": {
+              "en": "Full width",
+              "tw": "全寬"
+            }
+          }
+        },
+        {
+          "value": "container",
+          "label": {
+            "text": "使用容器盒",
+            "lang_params": {
+              "en": "Use container box",
+              "tw": "使用容器盒"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "排序与筛选",
+        "lang_params": {
+          "en": "SORTING AND FILTERING",
+          "tw": "排序與篩選"
+        }
+      }
+    },
+    {
+      "type": "checkbox",
+      "id": "show_sorting",
+      "label": {
+        "text": "启用排序",
+        "lang_params": {
+          "en": "Enable sorting",
+          "tw": "啟用排序"
+        }
+      },
+      "default": true
+    },
+    {
+      "type": "checkbox",
+      "id": "show_filter",
+      "label": {
+        "text": "启用筛选",
+        "lang_params": {
+          "en": "Enable filtering",
+          "tw": "啟用篩選"
+        }
+      },
+      "default": true
+    },
+    {
+      "visible_if": "{show_filter} === {true}",
+      "type": "header",
+      "content": {
+        "text": "要使用筛选功能，需要开启「搜索引擎」功能。",
+        "lang_params": {
+          "en": "To use the filtering function, you need to enable the \"Search Engine\" function.",
+          "tw": "要使用篩選功能，需要開啟「搜尋引擎」功能"
+        }
+      }
+    },
+    {
+      "visible_if": "{show_filter} === {true}",
+      "type": "paragraph",
+      "content": {
+        "text": "[点击配置](/addons/searchengines/config)",
+        "lang_params": {
+          "en": " [Click to configure](/addons/cookie/setting)",
+          "tw": "[點擊配置](/addons/cookie/setting)"
+        }
+      }
+    },
+    {
+      "visible_if": "{show_filter} === {true}",
+      "type": "language_input",
+      "id": "sidebar_title",
+      "label": {
+        "text": "筛选器标题",
+        "lang_params": {
+          "en": "Filters title",
+          "tw": "篩選器標題"
+        }
+      },
+      "default": {
+        "text": "Filters",
+        "lang_params": {}
+      },
+      "info": {
+        "text": "留空则隐藏",
+        "lang_params": {
+          "en": "Leave blank to hide",
+          "tw": "留空則隱藏"
+        }
+      }
+    },
+    {
+      "visible_if": "{show_filter} === {true}",
+      "type": "text",
+      "id": "collapsed_groups",
+      "label": {
+        "text": "默认折叠的筛选组",
+        "lang_params": {
+          "en": "Collapsed filter groups",
+          "tw": "默認折疊的篩選組"
+        }
+      },
+      "default": "Brand, Vendor, Size",
+      "info": {
+        "text": "默认折叠的筛选组。用逗号分隔。",
+        "lang_params": {
+          "en": "Filters groups that collapsed by default. Separate by comma.",
+          "tw": "默認折疊的篩選組。用逗號分隔。"
+        }
+      }
+    },
+    {
+      "visible_if": "{show_filter} === {true}",
+      "type": "checkbox",
+      "id": "limit_height_widget",
+      "label": {
+        "text": "限制筛选小部件高度",
+        "lang_params": {
+          "en": "Limit filter widget's height",
+          "tw": "限制篩選小部件高度"
+        }
+      },
+      "default": false
+    },
+    {
+      "visible_if": "{show_filter} === {true}",
+      "type": "range",
+      "id": "limit_height",
+      "label": {
+        "text": "最大高度",
+        "lang_params": {
+          "en": "Max height",
+          "tw": "最大高度"
+        }
+      },
+      "default": 300,
+      "step": 10,
+      "min": 200,
+      "max": 600,
+      "unit": "px"
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "自定义属性",
+        "lang_params": {
+          "en": "Custom Attributes",
+          "tw": "自訂屬性"
+        }
+      }
+    },
+    {
+      "type": "text",
+      "id": "custom_class",
+      "label": {
+        "text": "自定义classes",
+        "lang_params": {
+          "en": "Custom classes",
+          "tw": "自訂classes"
+        }
+      }
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "自定义css代码",
+        "lang_params": {
+          "en": "Custom css code",
+          "tw": "自訂css程式碼"
+        }
+      }
+    },
+    {
+      "type": "text",
+      "id": "custom_css",
+      "input_type": "textarea",
+      "rows": 4,
+      "label": {
+        "text": "CSS仅限此卡片使用",
+        "lang_params": {
+          "en": "CSS is only used for this card",
+          "tw": "css僅此卡片使用"
+        }
+      },
+      "default": "",
+      "info": {
+        "text": "您可以在这里填写自定义css，譬如： h2 { font-size:20px }。若要将自定义样式添加到您的整个在线商店，请到全局配置里面添加css",
+        "lang_params": {
+          "en": "You can fill in custom CSS here, for example: h2 { font-size:20px }. To add custom styles to your entire online store, please add CSS in the global configuration",
+          "tw": "您可以在這裡填寫自訂css，譬如： h2 { font-size:20px }。若要將自訂樣式新增至您的整個線上商店，請到全域配置裡面新增css"
+        }
+      }
+    }
+  ]
+}

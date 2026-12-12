@@ -1,0 +1,1278 @@
+{
+  "sections": {
+    "custom-code-sadGMWXMDi": {
+      "type": "custom-code",
+      "blocks": [],
+      "block_order": [],
+      "settings": {
+        "cardID": "custom-code-sadGMWXMDi",
+        "visibility": true,
+        "custom_css": ".f-hero--custom .f-hero__subtitle {\nfont-size: 18px;\nletter-spacing: 2px;\nfont-weight: 700;\ntext-transform: uppercase;\ncolor: #C02C30 !important;\n}\n"
+      },
+      "name": {
+        "text": "自定义CSS代码",
+        "lang_params": {
+          "en": "Custom css code",
+          "tw": "自定義CSS代碼"
+        }
+      }
+    },
+    "image-with-text-2-UCmJOyNUBc": {
+      "type": "image-with-text-2",
+      "blocks": [],
+      "block_order": [],
+      "settings": {
+        "cardID": "image-with-text-2-UCmJOyNUBc",
+        "visibility": true,
+        "color_scheme": "default",
+        "container": "w-full",
+        "hero_size": "adapt",
+        "show_overlay": false,
+        "image": {
+          "src": "https://cdn.shopify.com/s/files/1/0595/7291/2305/files/hero-1.jpg?v=1636168079&width=2000",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": 2000,
+          "height": 833,
+          "ratio": "2.40",
+          "type": ""
+        },
+        "image_link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "parallax": false,
+        "parallax_direction": "vertical",
+        "content_in_container": false,
+        "content_position": "center middle",
+        "text_alignment": "center",
+        "text_size": "large",
+        "text_color": "black",
+        "title": {
+          "text": "Special offer<br>\nfor X-mas holiday",
+          "lang_params": []
+        },
+        "subtitle": {
+          "text": "Sale up to 50%",
+          "lang_params": []
+        },
+        "text": {
+          "text": "Here is your chance to upgrade your wardrobe with avariation of styles and fits that are both",
+          "lang_params": []
+        },
+        "button_label": {
+          "text": "Shop Now",
+          "lang_params": []
+        },
+        "button_link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "button_style": "f-button--primary",
+        "button_size": " ",
+        "text_alignment_mobile": "center",
+        "mb_image": {
+          "src": "https://cdn.shopify.com/s/files/1/0595/7291/2305/files/hero-mb_1.jpg?v=1636354161&width=1000",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": 1000,
+          "height": 800,
+          "ratio": "1.25",
+          "type": ""
+        },
+        "use_content_above": false,
+        "animations": "inherit",
+        "enable_bg_zoom_effect": true,
+        "custom_class": "f-hero--custom",
+        "custom_css": ""
+      },
+      "name": {
+        "text": "图文叠加",
+        "lang_params": {
+          "en": "Image with text overlay",
+          "tw": "圖文疊加"
+        }
+      }
+    },
+    "countdown-timer-M6XP6Mecmh": {
+      "type": "countdown-timer",
+      "blocks": [],
+      "block_order": [],
+      "settings": {
+        "cardID": "countdown-timer-M6XP6Mecmh",
+        "visibility": true,
+        "container": "container-fluid",
+        "color_scheme": "badge-sale",
+        "align": "center",
+        "background_image": {
+          "src": "https://cdn.shopify.com/s/files/1/0595/7291/2305/files/count-down-timer.jpg?v=1636169421&width=2000",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": 2000,
+          "height": 375,
+          "ratio": "5.33",
+          "type": ""
+        },
+        "background_in_container": false,
+        "enable_parallax": false,
+        "parallax_direction": "vertical",
+        "mb_image": {
+          "src": ""
+        },
+        "use_image_as_background": false,
+        "heading": {
+          "text": "           Hurry up! Sale end in           ",
+          "lang_params": []
+        },
+        "description": {
+          "text": "",
+          "lang_params": []
+        },
+        "time": "2026-11-06 00:00:00",
+        "heading_size": "h3",
+        "button_label": {
+          "text": "",
+          "lang_params": []
+        },
+        "button_link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "button_style": "f-button--white",
+        "button_size": " ",
+        "padding_top": 62,
+        "padding_bottom": 62,
+        "animations": "inherit",
+        "custom_class": "sf__custom-countdown-1",
+        "custom_css": ""
+      },
+      "name": {
+        "text": "倒计时器",
+        "lang_params": {
+          "en": "Countdown timer",
+          "tw": "倒計時器"
+        }
+      }
+    },
+    "collection-list-xkwqmawMau": {
+      "type": "collection-list",
+      "blocks": {
+        "collection_block_1": {
+          "name": {
+            "text": "专辑",
+            "lang_params": {
+              "en": "Collection",
+              "tw": "專輯"
+            }
+          },
+          "type": "collection_block",
+          "settings": {
+            "collection": {
+              "section_item_type": "product_collection",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            },
+            "title": {
+              "text": "Kitchen & Bar",
+              "lang_params": []
+            },
+            "item_image": {
+              "src": "https://cdn.shopify.com/s/files/1/0595/7291/2305/files/collection-1.jpg?v=1636170816&width=360",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 360,
+              "height": 360,
+              "ratio": "1.00",
+              "type": ""
+            }
+          }
+        },
+        "collection_block_2": {
+          "name": {
+            "text": "专辑",
+            "lang_params": {
+              "en": "Collection",
+              "tw": "專輯"
+            }
+          },
+          "type": "collection_block",
+          "settings": {
+            "collection": {
+              "section_item_type": "product_collection",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            },
+            "title": {
+              "text": "Home Decor",
+              "lang_params": []
+            },
+            "item_image": {
+              "src": "https://cdn.shopify.com/s/files/1/0595/7291/2305/files/collection-2.jpg?v=1636170835&width=360",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 360,
+              "height": 360,
+              "ratio": "1.00",
+              "type": ""
+            }
+          }
+        },
+        "collection_block_3": {
+          "name": {
+            "text": "专辑",
+            "lang_params": {
+              "en": "Collection",
+              "tw": "專輯"
+            }
+          },
+          "type": "collection_block",
+          "settings": {
+            "collection": {
+              "section_item_type": "product_collection",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            },
+            "title": {
+              "text": "Accessories",
+              "lang_params": []
+            },
+            "item_image": {
+              "src": "https://cdn.shopify.com/s/files/1/0595/7291/2305/files/collection-3.jpg?v=1636170854&width=360",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 360,
+              "height": 360,
+              "ratio": "1.00",
+              "type": ""
+            }
+          }
+        },
+        "collection_block_4": {
+          "name": {
+            "text": "专辑",
+            "lang_params": {
+              "en": "Collection",
+              "tw": "專輯"
+            }
+          },
+          "type": "collection_block",
+          "settings": {
+            "collection": {
+              "section_item_type": "product_collection",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            },
+            "title": {
+              "text": "Jewelry",
+              "lang_params": []
+            },
+            "item_image": {
+              "src": "https://cdn.shopify.com/s/files/1/0595/7291/2305/files/collection-4.jpg?v=1636170869&width=360",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 360,
+              "height": 360,
+              "ratio": "1.00",
+              "type": ""
+            }
+          }
+        },
+        "collection_block_onHfmR": {
+          "name": {
+            "text": "专辑",
+            "lang_params": {
+              "en": "Collection",
+              "tw": "專輯"
+            }
+          },
+          "type": "collection_block",
+          "settings": {
+            "collection": {
+              "section_item_type": "product_collection",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            },
+            "title": {
+              "text": "Gift & Fun",
+              "lang_params": []
+            },
+            "item_image": {
+              "src": "https://cdn.shopify.com/s/files/1/0595/7291/2305/files/collection-5.jpg?v=1636170883&width=360",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 360,
+              "height": 360,
+              "ratio": "1.00",
+              "type": ""
+            }
+          }
+        }
+      },
+      "block_order": [
+        "collection_block_1",
+        "collection_block_2",
+        "collection_block_3",
+        "collection_block_4",
+        "collection_block_onHfmR"
+      ],
+      "settings": {
+        "cardID": "collection-list-xkwqmawMau",
+        "visibility": true,
+        "heading": {
+          "text": "Sale Categories",
+          "lang_params": {}
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "description": {
+          "text": "Here is your chance to upgrade your wardrobe with a",
+          "lang_params": []
+        },
+        "button_label": {
+          "text": "",
+          "lang_params": []
+        },
+        "button_link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "button_style": "f-button--primary",
+        "header_alignment": "center",
+        "color_scheme": "default",
+        "container": "container",
+        "layout": "grid",
+        "expanded": true,
+        "card_style": "standard",
+        "text_alignment": "center",
+        "hover_effect": "scaling-up",
+        "article_image_aspect_ratio": "1/1",
+        "image_cropping": true,
+        "image_rounded": true,
+        "items_per_row": 5,
+        "item_gap": 50,
+        "enable_slider": false,
+        "show_pagination": false,
+        "show_navigation": false,
+        "autorotate": false,
+        "autorotate_speed": 5,
+        "mobile_disable_slider": false,
+        "use_scroll_mobile": true,
+        "mobile_gap": 10,
+        "hidden_slide_control_mobile": false,
+        "padding_top": 100,
+        "padding_bottom": 0,
+        "animations": "inherit",
+        "custom_class": "sf__custom-collection-list",
+        "custom_css": ""
+      },
+      "name": {
+        "text": "专辑列表",
+        "lang_params": {
+          "en": "Collection list",
+          "tw": "專輯列表"
+        }
+      }
+    },
+    "featured-collection-jMWRRWfGw1": {
+      "type": "featured-collection",
+      "blocks": [],
+      "block_order": [],
+      "settings": {
+        "cardID": "featured-collection-jMWRRWfGw1",
+        "visibility": true,
+        "heading": {
+          "text": "Sale Products",
+          "lang_params": []
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "description": {
+          "text": "Here is your chance to upgrade your wardrobe with a",
+          "lang_params": []
+        },
+        "header_alignment": "center",
+        "color_scheme": "default",
+        "container": "container-fluid",
+        "collection": {
+          "section_item_type": "product_collection_products",
+          "section_item_param": {
+            "id": 77,
+            "title": "Christmas",
+            "handle": "christmas"
+          },
+          "section_item_data": ""
+        },
+        "show_countdown": false,
+        "countdown_end_date": null,
+        "product_to_show": 8,
+        "items_per_row": 4,
+        "item_gap": 30,
+        "pcard_layout": " ",
+        "pcard_image_ratio": " ",
+        "hide_title": false,
+        "enable_slider": false,
+        "show_pagination": false,
+        "show_navigation": false,
+        "show_button_on_header": null,
+        "show_button_on_bottom": null,
+        "button_text": {
+          "text": "Shop more",
+          "lang_params": []
+        },
+        "button_style": "f-button--primary",
+        "button_size": " ",
+        "mobile_disable_slider": false,
+        "use_scroll_mobile": true,
+        "item_gap_mobile": 16,
+        "padding_top": 100,
+        "padding_bottom": 100,
+        "animations": "inherit",
+        "custom_class": "sf__index-featured-collection",
+        "custom_css": ""
+      },
+      "name": {
+        "text": "精选商品系列",
+        "lang_params": {
+          "en": "Featured collection",
+          "tw": "精選商品系列"
+        }
+      }
+    },
+    "icon-box-chn9qIL6fu": {
+      "type": "icon-box",
+      "blocks": {
+        "iconbox_1": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": "default",
+            "image": {
+              "src": "https://cdn.shopify.com/s/files/1/0595/7291/2305/files/icon-box-1.jpg?v=1636172912&width=165",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 360,
+              "height": 340,
+              "ratio": "1.06",
+              "type": ""
+            },
+            "image_by_url": null,
+            "title": {
+              "text": "Free Ship Worldwide",
+              "lang_params": []
+            },
+            "description": {
+              "text": "Get complimentary ground shipping on every order.Don’t love it? Send it back, on us.",
+              "lang_params": []
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        },
+        "iconbox_2": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": "default",
+            "image": {
+              "src": "https://cdn.shopify.com/s/files/1/0595/7291/2305/files/icon-box-2.jpg?v=1636172927&width=165",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 360,
+              "height": 360,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "image_by_url": null,
+            "title": {
+              "text": "100% Moneyback Guaranty",
+              "lang_params": []
+            },
+            "description": {
+              "text": "Get complimentary ground shipping on every order.Don’t love it? Send it back, on us.",
+              "lang_params": []
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        },
+        "iconbox_3": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": "default",
+            "image": {
+              "src": "https://cdn.shopify.com/s/files/1/0595/7291/2305/files/icon-box-3.jpg?v=1636172938&width=165",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 360,
+              "height": 360,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "image_by_url": null,
+            "title": {
+              "text": "Member Special Reward",
+              "lang_params": []
+            },
+            "description": {
+              "text": "Get complimentary ground shipping on every order.Don’t love it? Send it back, on us.",
+              "lang_params": []
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        }
+      },
+      "block_order": [
+        "iconbox_1",
+        "iconbox_2",
+        "iconbox_3"
+      ],
+      "settings": {
+        "cardID": "icon-box-chn9qIL6fu",
+        "visibility": true,
+        "container": "container",
+        "color_scheme": "scheme-8cad6700-7303-4e83-aa07-fb65e1366c48",
+        "heading": {
+          "text": "Why Mystore?",
+          "lang_params": []
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "description": {
+          "text": "Here is your chance to upgrade your wardrobe with a",
+          "lang_params": []
+        },
+        "header_alignment": "center",
+        "item_per_row": 3,
+        "item_gap": 30,
+        "item_gap_mobile": 10,
+        "pcard_image_ratio": " ",
+        "card_style": "vertical",
+        "image_max_width": "90px",
+        "content_alignment": "center",
+        "hover_effect": "scaling-up",
+        "enable_slider": false,
+        "show_pagination": false,
+        "show_navigation": false,
+        "use_scroll_mobile": true,
+        "use_grid_column_mb": false,
+        "padding_top": 100,
+        "padding_bottom": 100,
+        "animations": "inherit",
+        "custom_class": "f-custom-promotion",
+        "custom_css": ""
+      },
+      "name": {
+        "text": "特色促销",
+        "lang_params": {
+          "en": "Featured promotion",
+          "tw": "特色促銷"
+        }
+      }
+    },
+    "icon-box-khkkZLvHJ7": {
+      "type": "icon-box",
+      "blocks": {
+        "iconbox_1": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": "default",
+            "image": {
+              "src": "https://cdn.shopify.com/s/files/1/0595/7291/2305/files/icon-bo-1.jpg?v=1636182172&width=720",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 720,
+              "height": 417,
+              "ratio": "1.73",
+              "type": ""
+            },
+            "image_by_url": null,
+            "title": {
+              "text": "The New - Season Shoes Edit",
+              "lang_params": []
+            },
+            "description": {
+              "text": "From comfortable flats to statement heels, there’s a shoe style for every occasion this season.",
+              "lang_params": []
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "Shop Now",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        },
+        "iconbox_2": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": "default",
+            "image": {
+              "src": "https://cdn.shopify.com/s/files/1/0595/7291/2305/files/icon-box.jpg?v=1636182194&width=720",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 720,
+              "height": 417,
+              "ratio": "1.73",
+              "type": ""
+            },
+            "image_by_url": null,
+            "title": {
+              "text": "Christmas Sale 2021",
+              "lang_params": []
+            },
+            "description": {
+              "text": "From comfortable flats to statement heels, there’s a shoe style for every occasion this season.",
+              "lang_params": []
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "Shop Now",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        }
+      },
+      "block_order": [
+        "iconbox_1",
+        "iconbox_2"
+      ],
+      "settings": {
+        "cardID": "icon-box-khkkZLvHJ7",
+        "visibility": true,
+        "container": "container",
+        "color_scheme": "default",
+        "heading": {
+          "text": "",
+          "lang_params": []
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "description": {
+          "text": "",
+          "lang_params": []
+        },
+        "header_alignment": "center",
+        "item_per_row": 2,
+        "item_gap": 30,
+        "item_gap_mobile": 16,
+        "pcard_image_ratio": "original",
+        "card_style": "vertical",
+        "image_max_width": "",
+        "content_alignment": "start",
+        "hover_effect": "scaling-up",
+        "enable_slider": false,
+        "show_pagination": false,
+        "show_navigation": false,
+        "use_scroll_mobile": false,
+        "use_grid_column_mb": false,
+        "padding_top": 100,
+        "padding_bottom": 50,
+        "animations": "inherit",
+        "custom_class": "sf__index-icon-box-1",
+        "custom_css": ""
+      },
+      "name": {
+        "text": "特色促销",
+        "lang_params": {
+          "en": "Featured promotion",
+          "tw": "特色促銷"
+        }
+      }
+    },
+    "testimonials-6pXHxbxy44": {
+      "type": "testimonials",
+      "blocks": {
+        "testimonial_1": {
+          "name": {
+            "text": "客户评价",
+            "lang_params": {
+              "en": "Testimonial",
+              "tw": "客戶評價"
+            }
+          },
+          "type": "testimonial",
+          "settings": {
+            "title": {
+              "text": "Love it so much",
+              "lang_params": []
+            },
+            "description": {
+              "text": "<p>\"Short dress in a printed viscose weave with a round neckline, opening with a button at the back of the Seams with small frill trims at the waist and on the sleeves and skirt. Unlined.\"</p>",
+              "lang_params": []
+            },
+            "footer": {
+              "text": "<p>Dean D. US</p>",
+              "lang_params": []
+            },
+            "image": {
+              "src": "https://cdn.shopify.com/s/files/1/0595/7291/2305/files/testimonial1.jpg?v=1636184200&width=165",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 336,
+              "height": 336,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "image_text": {
+              "text": "",
+              "lang_params": []
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "product": {
+              "section_item_type": "product",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            }
+          }
+        },
+        "testimonial_2": {
+          "name": {
+            "text": "客户评价",
+            "lang_params": {
+              "en": "Testimonial",
+              "tw": "客戶評價"
+            }
+          },
+          "type": "testimonial",
+          "settings": {
+            "title": {
+              "text": "Love it so much",
+              "lang_params": []
+            },
+            "description": {
+              "text": "<p>\"Short dress in a printed viscose weave with a round neckline, opening with a button at the back of the Seams with small frill trims at the waist and on the sleeves and skirt. Unlined.\"</p>",
+              "lang_params": []
+            },
+            "footer": {
+              "text": "<p>Dean D. US</p>",
+              "lang_params": []
+            },
+            "image": {
+              "src": "https://cdn.shopify.com/s/files/1/0595/7291/2305/files/testimonial2.jpg?v=1636184243&width=165",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 336,
+              "height": 336,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "image_text": {
+              "text": "",
+              "lang_params": []
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "product": {
+              "section_item_type": "product",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            }
+          }
+        },
+        "testimonial_3": {
+          "name": {
+            "text": "客户评价",
+            "lang_params": {
+              "en": "Testimonial",
+              "tw": "客戶評價"
+            }
+          },
+          "type": "testimonial",
+          "settings": {
+            "title": {
+              "text": "Love it so much",
+              "lang_params": []
+            },
+            "description": {
+              "text": "<p>\"Short dress in a printed viscose weave with a round neckline, opening with a button at the back of the Seams with small frill trims at the waist and on the sleeves and skirt. Unlined.\"</p>",
+              "lang_params": []
+            },
+            "footer": {
+              "text": "<p>Dean D. US</p>",
+              "lang_params": []
+            },
+            "image": {
+              "src": "https://cdn.shopify.com/s/files/1/0595/7291/2305/files/testimonial1.jpg?v=1636184200&width=165",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 336,
+              "height": 336,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "image_text": {
+              "text": "",
+              "lang_params": []
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "product": {
+              "section_item_type": "product",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            }
+          }
+        },
+        "testimonial_4": {
+          "name": {
+            "text": "客户评价",
+            "lang_params": {
+              "en": "Testimonial",
+              "tw": "客戶評價"
+            }
+          },
+          "type": "testimonial",
+          "settings": {
+            "title": {
+              "text": "Love it so much",
+              "lang_params": []
+            },
+            "description": {
+              "text": "<p>\"Short dress in a printed viscose weave with a round neckline, opening with a button at the back of the Seams with small frill trims at the waist and on the sleeves and skirt. Unlined.\"</p>",
+              "lang_params": []
+            },
+            "footer": {
+              "text": "<p>Dean D. US</p>",
+              "lang_params": []
+            },
+            "image": {
+              "src": "https://cdn.shopify.com/s/files/1/0595/7291/2305/files/testimonial2.jpg?v=1636184243&width=165",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 336,
+              "height": 336,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "image_text": {
+              "text": "",
+              "lang_params": []
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "product": {
+              "section_item_type": "product",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            }
+          }
+        },
+        "testimonial_5": {
+          "name": {
+            "text": "客户评价",
+            "lang_params": {
+              "en": "Testimonial",
+              "tw": "客戶評價"
+            }
+          },
+          "type": "testimonial",
+          "settings": {
+            "title": {
+              "text": "Love it so much",
+              "lang_params": []
+            },
+            "description": {
+              "text": "<p>\"Short dress in a printed viscose weave with a round neckline, opening with a button at the back of the Seams with small frill trims at the waist and on the sleeves and skirt. Unlined.\"</p>",
+              "lang_params": []
+            },
+            "footer": {
+              "text": "<p>Dean D. US</p>",
+              "lang_params": []
+            },
+            "image": {
+              "src": "https://cdn.shopify.com/s/files/1/0595/7291/2305/files/testimonial1.jpg?v=1636184200&width=165",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 336,
+              "height": 336,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "image_text": {
+              "text": "",
+              "lang_params": []
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "product": {
+              "section_item_type": "product",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            }
+          }
+        },
+        "testimonial_6": {
+          "name": {
+            "text": "客户评价",
+            "lang_params": {
+              "en": "Testimonial",
+              "tw": "客戶評價"
+            }
+          },
+          "type": "testimonial",
+          "settings": {
+            "title": {
+              "text": "Love it so much",
+              "lang_params": []
+            },
+            "description": {
+              "text": "<p>\"Short dress in a printed viscose weave with a round neckline, opening with a button at the back of the Seams with small frill trims at the waist and on the sleeves and skirt. Unlined.\"</p>",
+              "lang_params": []
+            },
+            "footer": {
+              "text": "<p>Dean D. US</p>",
+              "lang_params": []
+            },
+            "image": {
+              "src": "https://cdn.shopify.com/s/files/1/0595/7291/2305/files/testimonial2.jpg?v=1636184243&width=165",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 336,
+              "height": 336,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "image_text": {
+              "text": "",
+              "lang_params": []
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "product": {
+              "section_item_type": "product",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            }
+          }
+        }
+      },
+      "block_order": [
+        "testimonial_1",
+        "testimonial_2",
+        "testimonial_3",
+        "testimonial_4",
+        "testimonial_5",
+        "testimonial_6"
+      ],
+      "settings": {
+        "cardID": "testimonials-6pXHxbxy44",
+        "visibility": true,
+        "heading": {
+          "text": "What People Are Saying",
+          "lang_params": []
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "description": {
+          "text": "",
+          "lang_params": []
+        },
+        "header_alignment": "center",
+        "container": "container",
+        "color_scheme": "dark",
+        "design": "testimonials-3",
+        "show_stars": true,
+        "autorotate": false,
+        "show_navigation": true,
+        "show_pagination": true,
+        "star_color": "#000",
+        "item_color_scheme": "default",
+        "padding_top": 100,
+        "padding_bottom": 100,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "客户评价",
+        "lang_params": {
+          "en": "Testimonials",
+          "tw": "客戶評價"
+        }
+      }
+    },
+    "newsletter-rPUVtEpTT7": {
+      "type": "newsletter",
+      "blocks": [],
+      "block_order": [],
+      "settings": {
+        "cardID": "newsletter-rPUVtEpTT7",
+        "visibility": true,
+        "container": "w-full",
+        "color_scheme": "badge-hot",
+        "form_layout": "vertical",
+        "form_design": "1",
+        "heading": {
+          "text": "Subscription email box",
+          "lang_params": []
+        },
+        "description": {
+          "text": "",
+          "lang_params": []
+        },
+        "text_size": "h2",
+        "email_placeholder": {
+          "text": "Enter your email",
+          "lang_params": []
+        },
+        "submit_button": {
+          "text": "",
+          "lang_params": []
+        },
+        "text_color": "white",
+        "show_icon": false,
+        "icon_img": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "icon_img_width": "30",
+        "show_agreement": true,
+        "padding_top": 80,
+        "padding_bottom": 80,
+        "animations": "inherit",
+        "custom_class": "f-custom-newsletters",
+        "custom_css": ""
+      },
+      "name": {
+        "text": "邮件订阅",
+        "lang_params": {
+          "en": "Newsletter",
+          "tw": "郵件訂閱"
+        }
+      }
+    }
+  },
+  "order": [
+    "custom-code-sadGMWXMDi",
+    "image-with-text-2-UCmJOyNUBc",
+    "countdown-timer-M6XP6Mecmh",
+    "collection-list-xkwqmawMau",
+    "featured-collection-jMWRRWfGw1",
+    "icon-box-chn9qIL6fu",
+    "icon-box-khkkZLvHJ7",
+    "testimonials-6pXHxbxy44",
+    "newsletter-rPUVtEpTT7"
+  ]
+}

@@ -1,0 +1,388 @@
+{
+  "name": {
+    "text": "博客文章",
+    "lang_params": {
+      "en": "Blog post",
+      "tw": "部落格文章"
+    }
+  },
+  "settings": [
+    {
+      "type": "header",
+      "content": {
+        "text": "通用设置",
+        "lang_params": {
+          "en": "General",
+          "tw": "通用設置"
+        }
+      }
+    },
+    {
+      "type": "select",
+      "id": "container",
+      "label": {
+        "text": "容器类型",
+        "lang_params": {
+          "en": "Container type",
+          "tw": "容器類型"
+        }
+      },
+      "default": "container-fluid",
+      "options": [
+        {
+          "value": "container-fluid",
+          "label": {
+            "text": "默认",
+            "lang_params": {
+              "en": "Default",
+              "tw": "默認"
+            }
+          }
+        },
+        {
+          "value": "w-full",
+          "label": {
+            "text": "全宽度",
+            "lang_params": {
+              "en": "Full width",
+              "tw": "全寬度"
+            }
+          }
+        },
+        {
+          "value": "container",
+          "label": {
+            "text": "使用容器框",
+            "lang_params": {
+              "en": "Use container box",
+              "tw": "使用容器框"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "侧边栏设置",
+        "lang_params": {
+          "en": "Sidebar settings",
+          "tw": "側邊欄設置"
+        }
+      }
+    },
+    {
+      "type": "checkbox",
+      "id": "sidebar_show",
+      "label": {
+        "text": "显示侧边栏",
+        "lang_params": {
+          "en": "Show sidebar",
+          "tw": "顯示側邊欄"
+        }
+      },
+      "default": true
+    },
+    {
+      "type": "select",
+      "id": "sidebar_position",
+      "label": {
+        "text": "位置",
+        "lang_params": {
+          "en": "Position",
+          "tw": "位置"
+        }
+      },
+      "default": "right_column",
+      "options": [
+        {
+          "value": "left_column",
+          "label": {
+            "text": "左侧栏",
+            "lang_params": {
+              "en": "Left column",
+              "tw": "左側欄"
+            }
+          }
+        },
+        {
+          "value": "right_column",
+          "label": {
+            "text": "右侧栏",
+            "lang_params": {
+              "en": "Right column",
+              "tw": "右側欄"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "文章设置",
+        "lang_params": {
+          "en": "Article settings",
+          "tw": "文章設置"
+        }
+      }
+    },
+    {
+      "type": "select",
+      "id": "design",
+      "label": {
+        "text": "设计",
+        "lang_params": {
+          "en": "Design",
+          "tw": "設計"
+        }
+      },
+      "options": [
+        {
+          "label": {
+            "text": "布局1",
+            "lang_params": {
+              "en": "Layout 1",
+              "tw": "佈局1"
+            }
+          },
+          "value": "layout1"
+        },
+        {
+          "label": {
+            "text": "布局2",
+            "lang_params": {
+              "en": "Layout 2",
+              "tw": "佈局2"
+            }
+          },
+          "value": "layout2"
+        }
+      ],
+      "default": "layout1"
+    },
+    {
+      "type": "checkbox",
+      "id": "blog_show_breadcrumb",
+      "label": {
+        "text": "显示面包屑导航",
+        "lang_params": {
+          "en": "Show breadcrumb",
+          "tw": "顯示麵包屑導航"
+        }
+      },
+      "default": false,
+      "info": {
+        "text": "博客文章需加入博客专辑才能正常显示面包屑",
+        "lang_params": {
+          "en": "Blog posts need to be included in the blog album to display breadcrumbs properly",
+          "tw": "部落格文章需加入部落格專輯才能正常顯示麵包屑"
+        }
+      }
+    },
+    {
+      "type": "checkbox",
+      "id": "blog_show_author",
+      "label": {
+        "text": "显示作者",
+        "lang_params": {
+          "en": "Show author",
+          "tw": "顯示作者"
+        }
+      },
+      "default": true
+    },
+    {
+      "type": "checkbox",
+      "id": "blog_show_date",
+      "label": {
+        "text": "显示日期",
+        "lang_params": {
+          "en": "Show date",
+          "tw": "顯示日期"
+        }
+      },
+      "default": true
+    },
+    {
+      "type": "checkbox",
+      "id": "blog_show_social",
+      "label": {
+        "text": "显示社交分享",
+        "lang_params": {
+          "en": "Show social",
+          "tw": "顯示社交分享"
+        }
+      },
+      "default": true
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "动画",
+        "lang_params": {
+          "en": "Animations",
+          "tw": "動畫"
+        }
+      }
+    },
+    {
+      "type": "select",
+      "id": "animations",
+      "label": {
+        "text": "进入视图时动画效果",
+        "lang_params": {
+          "en": "Visible in the view animation",
+          "tw": "進入視圖時動畫效果"
+        }
+      },
+      "default": "inherit",
+      "options": [
+        {
+          "value": "inherit",
+          "label": {
+            "text": "继承全局配置",
+            "lang_params": {
+              "en": "Inherit global setting",
+              "tw": "繼承全域配置"
+            }
+          }
+        },
+        {
+          "value": "fade-in",
+          "label": {
+            "text": "淡入",
+            "lang_params": {
+              "en": "Fade in",
+              "tw": "淡入"
+            }
+          }
+        },
+        {
+          "value": "fade-in-up",
+          "label": {
+            "text": "向上淡入",
+            "lang_params": {
+              "en": "Fade in up",
+              "tw": "向上淡入"
+            }
+          }
+        },
+        {
+          "value": "fade-in-left",
+          "label": {
+            "text": "左侧淡入",
+            "lang_params": {
+              "en": "Fade in left",
+              "tw": "左側淡入"
+            }
+          }
+        },
+        {
+          "value": "fade-in-right",
+          "label": {
+            "text": "右侧淡入",
+            "lang_params": {
+              "en": "Fade in right",
+              "tw": "右側淡入"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "自定义属性",
+        "lang_params": {
+          "en": "Custom Attributes",
+          "tw": "自訂屬性"
+        }
+      }
+    },
+    {
+      "type": "text",
+      "id": "custom_class",
+      "label": {
+        "text": "自定义classes",
+        "lang_params": {
+          "en": "Custom classes",
+          "tw": "自訂classes"
+        }
+      }
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "自定义css代码",
+        "lang_params": {
+          "en": "Custom css code",
+          "tw": "自訂css程式碼"
+        }
+      }
+    },
+    {
+      "type": "text",
+      "id": "custom_css",
+      "input_type": "textarea",
+      "rows": 4,
+      "label": {
+        "text": "CSS仅限此卡片使用",
+        "lang_params": {
+          "en": "CSS is only used for this card",
+          "tw": "css僅此卡片使用"
+        }
+      },
+      "default": "",
+      "info": {
+        "text": "您可以在这里填写自定义css，譬如： h2 { font-size:20px }。若要将自定义样式添加到您的整个在线商店，请到全局配置里面添加css",
+        "lang_params": {
+          "en": "You can fill in custom CSS here, for example: h2 { font-size:20px }. To add custom styles to your entire online store, please add CSS in the global configuration",
+          "tw": "您可以在這裡填寫自訂css，譬如： h2 { font-size:20px }。若要將自訂樣式新增至您的整個線上商店，請到全域配置裡面新增css"
+        }
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "type": "categories",
+      "name": {
+        "text": "菜单分类",
+        "lang_params": {
+          "en": "Widget categories",
+          "tw": "菜单類別"
+        }
+      },
+      "limit": 1,
+      "settings": [
+        {
+          "type": "language_input",
+          "id": "title",
+          "label": {
+            "text": "标题",
+            "lang_params": {
+              "en": "Title",
+              "tw": "標題"
+            }
+          },
+          "default": {
+            "text": "Categories",
+            "lang_params": {}
+          }
+        },
+        {
+          "type": "link_list",
+          "id": "main_menu",
+          "label": {
+            "text": "主菜单",
+            "lang_params": {
+              "tw": "主菜單",
+              "en": "Main menu"
+            }
+          },
+          "default": ""
+        }
+      ]
+    }
+  ]
+}

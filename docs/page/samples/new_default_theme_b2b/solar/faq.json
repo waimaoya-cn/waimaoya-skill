@@ -1,0 +1,606 @@
+{
+  "sections": {
+    "custom-content-X7MN269ZgN": {
+      "type": "custom-content",
+      "blocks": {
+        "collapsible_tab_4QiFOE": {
+          "name": {
+            "text": "可折叠标签",
+            "lang_params": {
+              "en": "Collapsible tab",
+              "tw": "可折疊標籤"
+            }
+          },
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": {
+              "text": "What types of solar systems do you install?",
+              "lang_params": []
+            },
+            "content": {
+              "text": "We install residential, commercial, and custom-designed solar systems tailored to your specific energy needs.\n",
+              "lang_params": []
+            },
+            "default_open": false,
+            "width": "50%",
+            "align_text": "left",
+            "text_size": "medium",
+            "text_color": "inherit"
+          }
+        },
+        "collapsible_tab_6THbiP": {
+          "name": {
+            "text": "可折叠标签",
+            "lang_params": {
+              "en": "Collapsible tab",
+              "tw": "可折疊標籤"
+            }
+          },
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": {
+              "text": "Are your solar systems eligible for government rebates or incentives?",
+              "lang_params": []
+            },
+            "content": {
+              "text": "Yes, we can help you identify and apply for local or national solar incentives and rebates.\n",
+              "lang_params": []
+            },
+            "default_open": false,
+            "width": "50%",
+            "align_text": "left",
+            "text_size": "medium",
+            "text_color": "inherit"
+          }
+        },
+        "collapsible_tab_q7seIk": {
+          "name": {
+            "text": "可折叠标签",
+            "lang_params": {
+              "en": "Collapsible tab",
+              "tw": "可折疊標籤"
+            }
+          },
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": {
+              "text": "How long does a solar panel installation take?",
+              "lang_params": []
+            },
+            "content": {
+              "text": "Most residential installations take 1–3 days, while commercial systems may take longer depending on size and complexity.\n",
+              "lang_params": []
+            },
+            "default_open": false,
+            "width": "50%",
+            "align_text": "left",
+            "text_size": "medium",
+            "text_color": "inherit"
+          }
+        },
+        "collapsible_tab_BggbSH": {
+          "name": {
+            "text": "可折叠标签",
+            "lang_params": {
+              "en": "Collapsible tab",
+              "tw": "可折疊標籤"
+            }
+          },
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": {
+              "text": "What’s included in a custom system design?",
+              "lang_params": []
+            },
+            "content": {
+              "text": "Custom designs include an energy usage assessment, site analysis, and tailored system layout to match your goals.\n",
+              "lang_params": []
+            },
+            "default_open": false,
+            "width": "50%",
+            "align_text": "left",
+            "text_size": "medium",
+            "text_color": "inherit"
+          }
+        },
+        "collapsible_tab_AxKj4y": {
+          "name": {
+            "text": "可折叠标签",
+            "lang_params": {
+              "en": "Collapsible tab",
+              "tw": "可折疊標籤"
+            }
+          },
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": {
+              "text": "What maintenance is required for solar panels?",
+              "lang_params": []
+            },
+            "content": {
+              "text": "Routine inspections, occasional cleaning, and monitoring help maintain peak efficiency, all of which we can handle.\n",
+              "lang_params": []
+            },
+            "default_open": false,
+            "width": "50%",
+            "align_text": "left",
+            "text_size": "medium",
+            "text_color": "inherit"
+          }
+        },
+        "collapsible_tab_F1UY74": {
+          "name": {
+            "text": "可折叠标签",
+            "lang_params": {
+              "en": "Collapsible tab",
+              "tw": "可折疊標籤"
+            }
+          },
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": {
+              "text": "What is the lifespan of a solar panel system?",
+              "lang_params": []
+            },
+            "content": {
+              "text": "Our systems typically last 25–30 years with proper care and periodic maintenance.\n",
+              "lang_params": []
+            },
+            "default_open": false,
+            "width": "50%",
+            "align_text": "left",
+            "text_size": "medium",
+            "text_color": "inherit"
+          }
+        },
+        "collapsible_tab_9QykVf": {
+          "name": {
+            "text": "可折叠标签",
+            "lang_params": {
+              "en": "Collapsible tab",
+              "tw": "可折疊標籤"
+            }
+          },
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": {
+              "text": "Do you offer solar panel upgrades for existing systems?",
+              "lang_params": []
+            },
+            "content": {
+              "text": "Yes, we provide panel upgrades to increase energy output and improve overall system performance.",
+              "lang_params": []
+            },
+            "default_open": false,
+            "width": "50%",
+            "align_text": "left",
+            "text_size": "medium",
+            "text_color": "inherit"
+          }
+        },
+        "collapsible_tab_g2nNpO": {
+          "name": {
+            "text": "可折叠标签",
+            "lang_params": {
+              "en": "Collapsible tab",
+              "tw": "可折疊標籤"
+            }
+          },
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": {
+              "text": "Is solar energy really worth the investment?",
+              "lang_params": []
+            },
+            "content": {
+              "text": "Yes, solar significantly reduces energy bills, increases property value, and offers long-term environmental benefits.\n",
+              "lang_params": []
+            },
+            "default_open": false,
+            "width": "50%",
+            "align_text": "left",
+            "text_size": "medium",
+            "text_color": "inherit"
+          }
+        },
+        "collapsible_tab_thXB29": {
+          "name": {
+            "text": "可折叠标签",
+            "lang_params": {
+              "en": "Collapsible tab",
+              "tw": "可折疊標籤"
+            }
+          },
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": {
+              "text": "How does solar battery storage work?",
+              "lang_params": []
+            },
+            "content": {
+              "text": "It stores excess solar energy during the day, so you can use it at night or during power outages.",
+              "lang_params": []
+            },
+            "default_open": false,
+            "width": "50%",
+            "align_text": "left",
+            "text_size": "medium",
+            "text_color": "inherit"
+          }
+        },
+        "collapsible_tab_iMIJGn": {
+          "name": {
+            "text": "可折叠标签",
+            "lang_params": {
+              "en": "Collapsible tab",
+              "tw": "可折疊標籤"
+            }
+          },
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": {
+              "text": "Do you offer warranties on your products and services?",
+              "lang_params": []
+            },
+            "content": {
+              "text": "Yes, we offer comprehensive warranties on solar panels, inverters, and installation workmanship.",
+              "lang_params": []
+            },
+            "default_open": false,
+            "width": "50%",
+            "align_text": "left",
+            "text_size": "medium",
+            "text_color": "inherit"
+          }
+        },
+        "collapsible_tab_JOYpls": {
+          "name": {
+            "text": "可折叠标签",
+            "lang_params": {
+              "en": "Collapsible tab",
+              "tw": "可折疊標籤"
+            }
+          },
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": {
+              "text": "Can I monitor my solar system remotely?",
+              "lang_params": []
+            },
+            "content": {
+              "text": "Absolutely. Our system monitoring solutions allow you to track energy generation and usage in real time.",
+              "lang_params": []
+            },
+            "default_open": false,
+            "width": "50%",
+            "align_text": "left",
+            "text_size": "medium",
+            "text_color": "inherit"
+          }
+        },
+        "collapsible_tab_zZGKs2": {
+          "name": {
+            "text": "可折叠标签",
+            "lang_params": {
+              "en": "Collapsible tab",
+              "tw": "可折疊標籤"
+            }
+          },
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": {
+              "text": "How can I get started with Solaria?",
+              "lang_params": []
+            },
+            "content": {
+              "text": "Just contact us through our website or call us directly. We'll schedule a consultation and guide you through the next steps.",
+              "lang_params": []
+            },
+            "default_open": false,
+            "width": "50%",
+            "align_text": "left",
+            "text_size": "medium",
+            "text_color": "inherit"
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_tab_4QiFOE",
+        "collapsible_tab_6THbiP",
+        "collapsible_tab_q7seIk",
+        "collapsible_tab_BggbSH",
+        "collapsible_tab_AxKj4y",
+        "collapsible_tab_F1UY74",
+        "collapsible_tab_9QykVf",
+        "collapsible_tab_g2nNpO",
+        "collapsible_tab_thXB29",
+        "collapsible_tab_iMIJGn",
+        "collapsible_tab_JOYpls",
+        "collapsible_tab_zZGKs2"
+      ],
+      "settings": {
+        "cardID": "custom-content-X7MN269ZgN",
+        "visibility": true,
+        "heading": {
+          "text": "",
+          "lang_params": []
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "description": {
+          "text": "",
+          "lang_params": []
+        },
+        "header_alignment": "center",
+        "container": "container-fluid",
+        "color_scheme": null,
+        "content_color_scheme": null,
+        "background_image": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "background_image_mobile": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "enable_parallax": false,
+        "parallax_direction": "vertical",
+        "gap": 30,
+        "gap_mobile": 16,
+        "use_scroll_mobile": false,
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "custom_class": null,
+        "custom_css": ".f-custom-content__wrapper{\nrow-gap: 0;\n}"
+      },
+      "name": {
+        "text": "自定义版块",
+        "lang_params": {
+          "en": "Custom content",
+          "tw": "自定義板塊"
+        }
+      }
+    },
+    "icon-box-6vBeqChdRC": {
+      "type": "icon-box",
+      "blocks": {
+        "iconbox_1": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": null,
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/icon-box3/Telephone.png",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 200,
+              "height": 200,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "image_by_url": null,
+            "title": {
+              "text": " Need Our Services?",
+              "lang_params": []
+            },
+            "description": {
+              "text": "Call: +1 800 987 654",
+              "lang_params": []
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        },
+        "iconbox_2": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": null,
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/icon-box3/Time.png",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 200,
+              "height": 200,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "image_by_url": null,
+            "title": {
+              "text": "Work Hours",
+              "lang_params": []
+            },
+            "description": {
+              "text": "Mon to Sat 08:00 - 17:00",
+              "lang_params": []
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        },
+        "iconbox_3": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": "scheme-hxTsltNzq7yz",
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/decoration/icon-box3/Email.png",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 200,
+              "height": 200,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "image_by_url": null,
+            "title": {
+              "text": "Email Us",
+              "lang_params": []
+            },
+            "description": {
+              "text": "customer@example.com",
+              "lang_params": []
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        }
+      },
+      "block_order": [
+        "iconbox_1",
+        "iconbox_2",
+        "iconbox_3"
+      ],
+      "settings": {
+        "cardID": "icon-box-6vBeqChdRC",
+        "visibility": true,
+        "container": "container-fluid",
+        "color_scheme": "scheme-hxTsltNzq7yz",
+        "heading": {
+          "text": "",
+          "lang_params": []
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "description": {
+          "text": "",
+          "lang_params": []
+        },
+        "header_alignment": "center",
+        "button_label": {
+          "text": "",
+          "lang_params": []
+        },
+        "button_link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "button_style": "f-button--primary",
+        "button_size": "f-button--small",
+        "item_per_row": 3,
+        "item_gap": 30,
+        "item_gap_mobile": 10,
+        "pcard_image_ratio": "1/1",
+        "card_style": "horizontal",
+        "image_max_width": "60",
+        "content_alignment": "start",
+        "hover_effect": "scaling-up",
+        "enable_slider": false,
+        "show_pagination": false,
+        "show_navigation": false,
+        "use_scroll_mobile": false,
+        "use_grid_column_mb": false,
+        "padding_top": 100,
+        "padding_bottom": 100,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ".f-section-py{\nmargin-top:0;\nmargin-bottom:0;\n}"
+      },
+      "name": {
+        "text": "特色卡片",
+        "lang_params": {
+          "en": "Featured  card",
+          "tw": "特色卡片"
+        }
+      }
+    }
+  },
+  "order": [
+    "custom-content-X7MN269ZgN",
+    "icon-box-6vBeqChdRC"
+  ]
+}

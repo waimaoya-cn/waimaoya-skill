@@ -1,0 +1,410 @@
+{
+  "module": "sizechart",
+  "label": "尺码表",
+  "apis": [
+    {
+      "id": "get",
+      "label": "尺码表-获取配置",
+      "method": "GET",
+      "path": "/api/skill/addons-sizechart/get",
+      "params": {},
+      "note": "获取插件配置(status/position)。先get再set。",
+      "returns": "{ status, position }；返回字段: code, message",
+      "params_query": {}
+    },
+    {
+      "id": "set",
+      "label": "尺码表-保存配置",
+      "method": "POST",
+      "path": "/api/skill/addons-sizechart/set",
+      "params": {
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "尺码表插件开启状态，`1` 开启，`2` 关闭；1=开启 2=关闭"
+        },
+        "position": {
+          "type": "int",
+          "required": true,
+          "note": "展示方式，`1` 规格款式上方，`2` 规格款式下方；1=规格款式上方 2=规格款式下方"
+        }
+      },
+      "note": "保存插件配置。⚠缺省即重置：status/position未提交字段会被重置（实测确认），必须完整提交。",
+      "returns": "[object Object]；返回字段: code, message, data",
+      "params_query": {}
+    },
+    {
+      "id": "unit-info",
+      "label": "尺码表-单位详细",
+      "method": "GET",
+      "path": "/api/skill/addons-sizechart/get-sizechart",
+      "params": {},
+      "note": "单位类型(length/weight/volume)及各单位列表。创建尺码表时选units_type/units_default/units_conversion。",
+      "returns": "{ types, details }；返回字段: code, message",
+      "params_query": {}
+    },
+    {
+      "id": "unit-ratio",
+      "label": "尺码表-单位转换比率",
+      "method": "GET",
+      "path": "/api/skill/addons-sizechart/get-units",
+      "params": {},
+      "note": "各单位间转换比率(如m→cm=100, m→in=39.3700787)。",
+      "returns": "转换比率映射；返回字段: code, message, data",
+      "params_query": {}
+    },
+    {
+      "id": "list",
+      "label": "尺码表-列表",
+      "method": "GET",
+      "path": "/api/skill/addons-sizechart/list",
+      "params": {},
+      "note": "分页列表。",
+      "returns": "{ list:[], total, pageSize, totalPage }；返回字段: code, message",
+      "params_query": {
+        "pageNum": {
+          "type": "int",
+          "required": false,
+          "note": "页码，从 1 开始，默认 1"
+        },
+        "pageSize": {
+          "type": "int",
+          "required": false,
+          "note": "每页数量，默认 10"
+        }
+      }
+    },
+    {
+      "id": "info",
+      "label": "尺码表-详细",
+      "method": "GET",
+      "path": "/api/skill/addons-sizechart/info",
+      "params": {},
+      "note": "详情含size_info复杂JSON。更新前先info。",
+      "returns": "尺码表对象；返回字段: code, message, l_id, type, image, value, header, footer, tables, units_conversion_status, units_type, units_default",
+      "params_query": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "尺码表 id，从 [尺码表-列表](sizechart/list.md) 获取；尺码表 id，从 [尺码表-列表](../sizechart/list.md) 获取；尺码表 id，从 [尺码表-列表](docs/sizechart/list.md) 获取"
+        }
+      }
+    },
+    {
+      "id": "create",
+      "label": "尺码表-创建",
+      "method": "POST",
+      "path": "/api/skill/addons-sizechart/create",
+      "params": {
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "状态：`1` 开启，`2` 关闭"
+        },
+        "name": {
+          "type": "string",
+          "required": true,
+          "note": "尺码表名称"
+        },
+        "priority": {
+          "type": "int",
+          "required": true,
+          "note": "权重，值越高越优先被商品匹配（商品存在于多个不同的尺码表，则优先匹配 priority 的值高的）；权重，越高越优先匹配商品"
+        },
+        "icon_name": {
+          "type": "object",
+          "required": true,
+          "note": "图标名称 && icon 类型，支持多语言。详细说明见下方「icon_name 字段说明」；{name, language, iconType}"
+        },
+        "icon_type": {
+          "type": "int",
+          "required": true,
+          "note": "尺码表图标类型：`1` 常见图标，`2` 自定义图标；1=常见图标 2=自定义图标"
+        },
+        "icon_image": {
+          "type": "string",
+          "required": false,
+          "note": "图标路径，`icon_type` 的值为 2 的时候必填且有效。如果不是 http 开头，那么可以通过 api：[得到网站基础URL](docs/shop-info/site_base_url.md) 的返回值：`api_base_url`，拼接得到图片的完整 url；icon_type=2时必填"
+        },
+        "product_type": {
+          "type": "int",
+          "required": true,
+          "note": "商品关联类型：`1` 全部商品，`2` 指定商品专辑，`3` 指定商品；1=全部商品 2=指定专辑 3=指定商品"
+        },
+        "collection_ids": {
+          "type": "Array[int]",
+          "required": false,
+          "note": "商品专辑 id 数组，`product_type` 值为 2 时必填且有效，商品专辑 id 数组通过 api：[商品专辑-列表](docs/collections/list.md)；product_type=2时必填"
+        },
+        "product_ids": {
+          "type": "Array[int]",
+          "required": false,
+          "note": "商品 id 数组，`product_type` 值为 3 时必填且有效，通过 api：[商品-列表](docs/products/api/product-list.md)；product_type=3时必填"
+        },
+        "size_info": {
+          "type": "Array[Object]",
+          "required": true,
+          "note": "尺码表显示的详细内容，是一个 json 结构，该结构比较复杂。详细说明见下方「size_info 字段说明」；块数组(image/table/text)；结构见docs/sizechart/create.md"
+        },
+        "l_id": {
+          "type": "string",
+          "required": false,
+          "note": "id 排序字段，`1` 代表在最上面显示内容"
+        },
+        "type": {
+          "type": "string",
+          "required": false,
+          "note": "尺码表显示内容部分的类型，目前支持 3 种类型：`image` 是图片，`table` 是表格形式，`text` 是多行文本"
+        },
+        "image": {
+          "type": "string",
+          "required": false,
+          "note": "显示的图片，当 `type` 为 `image` 的时候，该字段有效，显示图片 url 路径。如果不是 http 开头，那么可以通过 api：[得到网站基础URL](docs/shop-info/site_base_url.md) 的返回值：`api_base_url`，拼接得到图片的完整 url"
+        },
+        "value": {
+          "type": "Object",
+          "required": false,
+          "note": "文本内容，当 `type` 为 `text` 的时候，该字段有效，显示的文本内容（含 `text` 默认文本与 `languages` 多语言）"
+        },
+        "header": {
+          "type": "Object",
+          "required": false,
+          "note": "头部部分，当 `type` 为 `table` 的时候，该字段有效，显示的表格的页眉部分的文字显示（注意不是表格内容本身，而是在表格的上面显示的一段文字内容），支持多语言"
+        },
+        "footer": {
+          "type": "Object",
+          "required": false,
+          "note": "尾部部分，当 `type` 为 `table` 的时候，该字段有效，显示的表格的页尾部分的文字显示（注意不是表格内容本身，而是在表格的下面显示的一段文字内容），支持多语言"
+        },
+        "tables": {
+          "type": "Object",
+          "required": false,
+          "note": "表格内容部分，当 `type` 为 `table` 的时候，该字段有效，详细说明见下方「tables 字段说明」"
+        },
+        "units_conversion_status": {
+          "type": "int",
+          "required": false,
+          "note": "单位转化开启状态：`1` 开启，`2` 关闭"
+        },
+        "units_type": {
+          "type": "string",
+          "required": false,
+          "note": "单位类型，通过 api：[尺码表-单位-详细](docs/sizechart/unit-info.md)，得到单位下拉条数据，然后进行选择，譬如：`length"
+        },
+        "units_default": {
+          "type": "string",
+          "required": false,
+          "note": "默认单位，选择单位类型：`units_type` 后，通过 api：[尺码表-单位-详细](docs/sizechart/unit-info.md)，返回值 `types`，得到单位下拉条数据，得到该单位类型下的单位，然后通过返回值 `details`，得到详细的单位类型"
+        },
+        "units_conversion": {
+          "type": "string",
+          "required": false,
+          "note": "切换单位，也就是将默认单位转换成切换单位，譬如：尺码表的长度，将 cm 切换成 m。选择单位类型：`units_type` 后，通过 api：[尺码表-单位-详细](docs/sizechart/unit-info.md)，返回值 `types`，得到单位下拉条数据，得到该单位类型下的单位，然后通过返回值 `details`，得到详细的单位类型"
+        },
+        "key": {
+          "type": "string",
+          "required": false,
+          "note": "单元格显示的文字（默认单位）"
+        },
+        "languages": {
+          "type": "Object",
+          "required": false,
+          "note": "`key` 字段对应的多语言数据；key` 字段对应的多语言数据"
+        },
+        "key2": {
+          "type": "string",
+          "required": false,
+          "note": "单元格显示的文字（转换单位），用户对尺码表，点击切换单位，则显示 `key2` 的值，譬如：默认单位是 m，切换是 cm，那么，`key` 里面是 m 单位的值，`key2` 是 cm 单位的值"
+        },
+        "languages2": {
+          "type": "Object",
+          "required": false,
+          "note": "`key2` 字段对应的多语言数据；key2` 字段对应的多语言数据"
+        }
+      },
+      "note": "创建尺码表。size_info复杂结构会校验，按create.md构造。单位选择先调unit-info。",
+      "returns": "创建的尺码表对象(含id)；返回字段: code, message, data",
+      "params_query": {}
+    },
+    {
+      "id": "update",
+      "label": "尺码表-更新",
+      "method": "POST",
+      "path": "/api/skill/addons-sizechart/update",
+      "params": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "尺码表 id，从 [尺码表-列表](sizechart/list.md) 获取；尺码表 id，从 [尺码表-列表](../sizechart/list.md) 获取；尺码表 id，从 [尺码表-列表](docs/sizechart/list.md) 获取"
+        },
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "状态：`1` 开启，`2` 关闭"
+        },
+        "name": {
+          "type": "string",
+          "required": true,
+          "note": "尺码表名称"
+        },
+        "priority": {
+          "type": "int",
+          "required": true,
+          "note": "权重，值越高越优先被商品匹配（商品存在于多个不同的尺码表，则优先匹配 priority 的值高的）"
+        },
+        "icon_name": {
+          "type": "Object",
+          "required": true,
+          "note": "图标名称 && icon 类型，支持多语言。详细说明见下方「icon_name 字段说明」"
+        },
+        "icon_type": {
+          "type": "int",
+          "required": true,
+          "note": "尺码表图标类型：`1` 常见图标，`2` 自定义图标"
+        },
+        "icon_image": {
+          "type": "string",
+          "required": false,
+          "note": "图标路径，`icon_type` 的值为 2 的时候必填且有效。如果不是 http 开头，那么可以通过 api：[得到网站基础URL](docs/shop-info/site_base_url.md) 的返回值：`api_base_url`，拼接得到图片的完整 url"
+        },
+        "product_type": {
+          "type": "int",
+          "required": true,
+          "note": "商品关联类型：`1` 全部商品，`2` 指定商品专辑，`3` 指定商品"
+        },
+        "collection_ids": {
+          "type": "Array",
+          "required": false,
+          "note": "商品专辑 id 数组，`product_type` 值为 2 时必填且有效，商品专辑 id 数组通过 api：[商品专辑-列表](docs/collections/list.md)"
+        },
+        "product_ids": {
+          "type": "Array",
+          "required": false,
+          "note": "商品 id 数组，`product_type` 值为 3 时必填且有效，通过 api：[商品-列表](docs/products/api/product-list.md)"
+        },
+        "size_info": {
+          "type": "Array",
+          "required": true,
+          "note": "尺码表显示的详细内容，是一个 json 结构，该结构比较复杂。详细说明见下方「size_info 字段说明」"
+        },
+        "l_id": {
+          "type": "string",
+          "required": false,
+          "note": "id 排序字段，`1` 代表在最上面显示内容"
+        },
+        "type": {
+          "type": "string",
+          "required": false,
+          "note": "尺码表显示内容部分的类型，目前支持 3 种类型：`image` 是图片，`table` 是表格形式，`text` 是多行文本"
+        },
+        "image": {
+          "type": "string",
+          "required": false,
+          "note": "显示的图片，当 `type` 为 `image` 的时候，该字段有效，显示图片 url 路径。如果不是 http 开头，那么可以通过 api：[得到网站基础URL](docs/shop-info/site_base_url.md) 的返回值：`api_base_url`，拼接得到图片的完整 url"
+        },
+        "value": {
+          "type": "Object",
+          "required": false,
+          "note": "文本内容，当 `type` 为 `text` 的时候，该字段有效，显示的文本内容（含 `text` 默认文本与 `languages` 多语言）"
+        },
+        "header": {
+          "type": "Object",
+          "required": false,
+          "note": "头部部分，当 `type` 为 `table` 的时候，该字段有效，显示的表格的页眉部分的文字显示（注意不是表格内容本身，而是在表格的上面显示的一段文字内容），支持多语言"
+        },
+        "footer": {
+          "type": "Object",
+          "required": false,
+          "note": "尾部部分，当 `type` 为 `table` 的时候，该字段有效，显示的表格的页尾部分的文字显示（注意不是表格内容本身，而是在表格的下面显示的一段文字内容），支持多语言"
+        },
+        "tables": {
+          "type": "Object",
+          "required": false,
+          "note": "表格内容部分，当 `type` 为 `table` 的时候，该字段有效，详细说明见下方「tables 字段说明」"
+        },
+        "units_conversion_status": {
+          "type": "int",
+          "required": false,
+          "note": "单位转化开启状态：`1` 开启，`2` 关闭"
+        },
+        "units_type": {
+          "type": "string",
+          "required": false,
+          "note": "单位类型，通过 api：[尺码表-单位-详细](docs/sizechart/unit-info.md)，得到单位下拉条数据，然后进行选择，譬如：`length"
+        },
+        "units_default": {
+          "type": "string",
+          "required": false,
+          "note": "默认单位，选择单位类型：`units_type` 后，通过 api：[尺码表-单位-详细](docs/sizechart/unit-info.md)，返回值 `types`，得到单位下拉条数据，得到该单位类型下的单位，然后通过返回值 `details`，得到详细的单位类型"
+        },
+        "units_conversion": {
+          "type": "string",
+          "required": false,
+          "note": "切换单位，也就是将默认单位转换成切换单位，譬如：尺码表的长度，将 cm 切换成 m。选择单位类型：`units_type` 后，通过 api：[尺码表-单位-详细](docs/sizechart/unit-info.md)，返回值 `types`，得到单位下拉条数据，得到该单位类型下的单位，然后通过返回值 `details`，得到详细的单位类型"
+        },
+        "key": {
+          "type": "string",
+          "required": false,
+          "note": "单元格显示的文字（默认单位）"
+        },
+        "languages": {
+          "type": "Object",
+          "required": false,
+          "note": "`key` 字段对应的多语言数据；key` 字段对应的多语言数据"
+        },
+        "key2": {
+          "type": "string",
+          "required": false,
+          "note": "单元格显示的文字（转换单位），用户对尺码表，点击切换单位，则显示 `key2` 的值，譬如：默认单位是 m，切换是 cm，那么，`key` 里面是 m 单位的值，`key2` 是 cm 单位的值"
+        },
+        "languages2": {
+          "type": "Object",
+          "required": false,
+          "note": "`key2` 字段对应的多语言数据；key2` 字段对应的多语言数据"
+        }
+      },
+      "note": "更新尺码表。参数同create+id。先info拿完整数据再改。",
+      "returns": "更新后的尺码表对象；返回字段: code, message, data",
+      "params_query": {}
+    },
+    {
+      "id": "change-status",
+      "label": "尺码表-更改状态",
+      "method": "POST",
+      "path": "/api/skill/addons-sizechart/change-status",
+      "params": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "尺码表数据 id，从 [尺码表-列表](docs/sizechart/list.md) 获取"
+        },
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "尺码表状态，`1` 开启，`2` 关闭"
+        }
+      },
+      "note": "开启/关闭单个尺码表。",
+      "returns": "[object Object]；返回字段: code, message, data",
+      "params_query": {}
+    },
+    {
+      "id": "delete",
+      "label": "尺码表-删除",
+      "method": "POST",
+      "path": "/api/skill/addons-sizechart/delete",
+      "params": {
+        "ids": {
+          "type": "Array[int]",
+          "required": true,
+          "note": "尺码表 id 数组，如 `[23]`；尺码表 id 数组，如 `[23]"
+        }
+      },
+      "note": "批量删除。不可逆。",
+      "returns": "[object Object]；返回字段: code, message, data",
+      "danger": true,
+      "warning": "删除不可恢复",
+      "params_query": {}
+    }
+  ]
+}

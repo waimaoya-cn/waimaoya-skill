@@ -1,0 +1,582 @@
+{
+  "module": "coupon",
+  "label": "优惠券",
+  "apis": [
+    {
+      "id": "list",
+      "label": "优惠券列表",
+      "method": "GET",
+      "path": "/api/skill/coupon/list",
+      "params": {},
+      "note": "分页查询。activity_status为动态计算字段。",
+      "returns": "[object Object]；返回字段: code, message, id, shop_id, status, title, code, usage_count, value_type, value, usage_count_per_customer, usage_limit",
+      "params_query": {
+        "title": {
+          "type": "string",
+          "required": false,
+          "note": "优惠券标题，LIKE 模糊搜索"
+        },
+        "code": {
+          "type": "string",
+          "required": false,
+          "note": "优惠券码，LIKE 模糊搜索"
+        },
+        "activity_status": {
+          "type": "int",
+          "required": false,
+          "note": "活动状态。`1` = 未开始，`2` = 进行中，`3` = 已结束"
+        },
+        "created_at_begin": {
+          "type": "string",
+          "required": false,
+          "note": "创建时间区间 - 开始时间"
+        },
+        "created_at_end": {
+          "type": "string",
+          "required": false,
+          "note": "创建时间区间 - 结束时间"
+        },
+        "pageNum": {
+          "type": "int",
+          "required": false,
+          "note": "页码，默认 `1`；页码，默认 `1"
+        },
+        "pageSize": {
+          "type": "int",
+          "required": false,
+          "note": "每页条数，默认 `20`；每页条数，默认 `20"
+        }
+      }
+    },
+    {
+      "id": "active-list",
+      "label": "进行中优惠券列表",
+      "method": "GET",
+      "path": "/api/skill/coupon/get-all-active-list",
+      "params": {},
+      "note": "无参数。仅返回进行中(activity_status=2)优惠券的id/code/title，用于下拉框。",
+      "returns": "数组[{id, code, title}]；返回字段: code, message, data, id, code, title",
+      "params_query": {}
+    },
+    {
+      "id": "info",
+      "label": "优惠券详情",
+      "method": "GET",
+      "path": "/api/skill/coupon/info",
+      "params": {},
+      "note": "获取完整详情。更新前先调此接口。",
+      "returns": "完整优惠券对象；返回字段: code, message, data, id, shop_id, status, title, code, is_campaign, usage_count, value_type, value",
+      "params_query": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "优惠券 ID"
+        }
+      }
+    },
+    {
+      "id": "create",
+      "label": "创建优惠券",
+      "method": "POST",
+      "path": "/api/skill/coupon/create",
+      "params": {
+        "title": {
+          "type": "string",
+          "required": true,
+          "note": "优惠券标题"
+        },
+        "code": {
+          "type": "string",
+          "required": true,
+          "note": "优惠券码"
+        },
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "状态。`1` = 激活，`2` = 关闭"
+        },
+        "is_campaign": {
+          "type": "int",
+          "required": true,
+          "note": "是否与其他活动优惠叠加使用。`1` = 是，`2` = 否"
+        },
+        "starts_at": {
+          "type": "string",
+          "required": true,
+          "note": "生效时间，格式 `YYYY-MM-DD HH:mm:ss"
+        },
+        "ends_at": {
+          "type": "string",
+          "required": true,
+          "note": "结束时间，格式 `YYYY-MM-DD HH:mm:ss`。空字符串或 `0` 表示不限时"
+        },
+        "value_type": {
+          "type": "int",
+          "required": true,
+          "note": "折扣类型。`1` = 固定金额(`fixed_amount`)，`2` = 百分比(`percentage`)"
+        },
+        "value": {
+          "type": "number",
+          "required": true,
+          "note": "折扣值。`value_type=1` 时为固定金额，`value_type=2` 时为百分比数值"
+        },
+        "usage_limit": {
+          "type": "int",
+          "required": true,
+          "note": "优惠券可被使用的总次数。`0` 表示无限制"
+        },
+        "usage_count_per_customer": {
+          "type": "int",
+          "required": true,
+          "note": "每个顾客使用该优惠券的最大次数。`0` 表示无限制"
+        },
+        "product_selection_type": {
+          "type": "int",
+          "required": true,
+          "note": "适用商品选择类型。`1` = 全部商品，`2` = 指定商品，`3` = 指定商品专辑(collection)"
+        },
+        "entitled_product_ids": {
+          "type": "Array[Object]",
+          "required": false,
+          "note": "适用商品列表，`product_selection_type=2` 时有效。每项包含 `product_id` 和 `variant_ids`。`variant_ids` 有值代表该商品下的指定变体，为空数组则代表该商品的所有变体"
+        },
+        "entitled_collection_ids": {
+          "type": "Array",
+          "required": false,
+          "note": "适用商品专辑 ID 列表，`product_selection_type=3` 时有效"
+        },
+        "minimum_requirements_type": {
+          "type": "int",
+          "required": true,
+          "note": "最低要求类型。`1` = 无限制，`2` = 最低购买金额，`3` = 最低购买数量"
+        },
+        "prerequisite_subtotal": {
+          "type": "number",
+          "required": false,
+          "note": "最低购买金额，`minimum_requirements_type=2` 时有效。订单商品小计金额必须 ≥ 此值"
+        },
+        "prerequisite_quantity": {
+          "type": "int",
+          "required": false,
+          "note": "最低购买数量，`minimum_requirements_type=3` 时有效。订单商品总数量必须 ≥ 此值"
+        },
+        "product_sort": {
+          "type": "int",
+          "required": true,
+          "note": "商品排序。`1` = A-Z，`2` = Z-A，`3` = 价格从低到高，`4` = 价格从高到低，`5` = 按销量从高到低，`6` = 按实际销量从高到低"
+        },
+        "banner_image": {
+          "type": "string",
+          "required": false,
+          "note": "Banner 图片路径（相对路径）"
+        },
+        "banner_show_type": {
+          "type": "int",
+          "required": true,
+          "note": "Banner 展示类型。`1` = 铺满全屏，`2` = 两边留白"
+        },
+        "is_product_page_show": {
+          "type": "int",
+          "required": true,
+          "note": "是否在产品页面展示。`1` = 展示，`2` = 不展示"
+        },
+        "product_image_height_type": {
+          "type": "string",
+          "required": false,
+          "note": "产品图片高度。`auto` = 自适应，`big` = 大，`medium` = 中，`small` = 小"
+        },
+        "copywriting": {
+          "type": "object",
+          "required": true,
+          "note": "文案/UI 配色配置，必填；全部子字段必填，见「copywriting - 文案/UI配色」",
+          "fields": {
+            "color": {
+              "type": "string",
+              "required": true,
+              "note": "配色方案名，如 blue"
+            },
+            "timeType": {
+              "type": "int",
+              "required": true,
+              "note": "时间显示类型"
+            },
+            "backgroundLeft": {
+              "type": "string",
+              "required": true,
+              "note": "背景色左（rgba）"
+            },
+            "backgroundRight": {
+              "type": "string",
+              "required": true,
+              "note": "背景色右（rgba）"
+            },
+            "fontTip": {
+              "type": "string",
+              "required": true,
+              "note": "提示文字颜色（rgba）"
+            },
+            "timeBg": {
+              "type": "string",
+              "required": true,
+              "note": "时间背景色（rgba）"
+            },
+            "timeFont": {
+              "type": "string",
+              "required": true,
+              "note": "时间文字颜色（rgba）"
+            },
+            "couponBg": {
+              "type": "string",
+              "required": true,
+              "note": "优惠券背景色（rgba）"
+            },
+            "couponFont": {
+              "type": "string",
+              "required": true,
+              "note": "优惠券文字颜色（rgba）"
+            },
+            "couponBtLeft": {
+              "type": "string",
+              "required": true,
+              "note": "按钮左渐变色（rgba）"
+            },
+            "couponBtRight": {
+              "type": "string",
+              "required": true,
+              "note": "按钮右渐变色（rgba）"
+            },
+            "couponBtFont": {
+              "type": "string",
+              "required": true,
+              "note": "按钮文字颜色（rgba）"
+            },
+            "copyColor": {
+              "type": "string",
+              "required": true,
+              "note": "复制按钮颜色（rgba）"
+            }
+          }
+        }
+      },
+      "note": "参数多，建议--data文件提交。banner_image为相对路径需先上传。",
+      "returns": "创建的优惠券对象(含id)；返回字段: code, message, data",
+      "params_query": {}
+    },
+    {
+      "id": "update",
+      "label": "更新优惠券",
+      "method": "POST",
+      "path": "/api/skill/coupon/update",
+      "params": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "优惠券 ID"
+        },
+        "title": {
+          "type": "string",
+          "required": true,
+          "note": "优惠券标题"
+        },
+        "code": {
+          "type": "string",
+          "required": true,
+          "note": "优惠券码"
+        },
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "状态。`1` = 激活，`2` = 关闭"
+        },
+        "is_campaign": {
+          "type": "int",
+          "required": true,
+          "note": "是否与其他活动优惠叠加使用。`1` = 是，`2` = 否"
+        },
+        "starts_at": {
+          "type": "string",
+          "required": true,
+          "note": "生效时间，格式 `YYYY-MM-DD HH:mm:ss"
+        },
+        "ends_at": {
+          "type": "string",
+          "required": true,
+          "note": "结束时间，格式 `YYYY-MM-DD HH:mm:ss`。空字符串表示不限时"
+        },
+        "value_type": {
+          "type": "int",
+          "required": true,
+          "note": "折扣类型。`1` = 固定金额，`2` = 百分比"
+        },
+        "value": {
+          "type": "number",
+          "required": true,
+          "note": "折扣值。`value_type=1` 时为固定金额，`value_type=2` 时为百分比数值"
+        },
+        "usage_limit": {
+          "type": "int",
+          "required": true,
+          "note": "优惠券可被使用的总次数。`0` 表示无限制"
+        },
+        "usage_count_per_customer": {
+          "type": "int",
+          "required": true,
+          "note": "每个顾客使用该优惠券的最大次数。`0` 表示无限制"
+        },
+        "product_selection_type": {
+          "type": "int",
+          "required": true,
+          "note": "适用商品选择类型。`1` = 全部商品，`2` = 指定商品，`3` = 指定商品专辑"
+        },
+        "entitled_product_ids": {
+          "type": "Array[Object]",
+          "required": false,
+          "note": "适用商品列表，`product_selection_type=2` 时有效。每项包含 `product_id` 和 `variant_ids`。`variant_ids` 有值代表该商品下的指定变体，为空数组则代表该商品的所有变体"
+        },
+        "entitled_collection_ids": {
+          "type": "Array",
+          "required": false,
+          "note": "适用商品专辑 ID 列表，`product_selection_type=3` 时有效"
+        },
+        "minimum_requirements_type": {
+          "type": "int",
+          "required": true,
+          "note": "最低要求类型。`1` = 无限制，`2` = 最低购买金额，`3` = 最低购买数量"
+        },
+        "prerequisite_subtotal": {
+          "type": "number",
+          "required": false,
+          "note": "最低购买金额，`minimum_requirements_type=2` 时有效"
+        },
+        "prerequisite_quantity": {
+          "type": "int",
+          "required": false,
+          "note": "最低购买数量，类型为 int，`minimum_requirements_type=3` 时有效"
+        },
+        "product_sort": {
+          "type": "int",
+          "required": true,
+          "note": "商品排序。`1` = A-Z，`2` = Z-A，`3` = 价格从低到高，`4` = 价格从高到低，`5` = 按销量从高到低，`6` = 按实际销量从高到低"
+        },
+        "banner_image": {
+          "type": "string",
+          "required": false,
+          "note": "Banner 图片路径（完整图片url，或者相对路径）。相对路径的完整 URL 需通过 [得到网站基础URL](docs/shop-info/site_base_url.md) 获取 `attachment_url` 后拼接"
+        },
+        "banner_show_type": {
+          "type": "int",
+          "required": true,
+          "note": "Banner 展示类型。`1` = 铺满全屏，`2` = 两边留白"
+        },
+        "is_product_page_show": {
+          "type": "int",
+          "required": true,
+          "note": "是否在产品页面展示。`1` = 展示，`2` = 不展示"
+        },
+        "product_image_height_type": {
+          "type": "string",
+          "required": false,
+          "note": "产品图片高度。`auto` = 自适应，`big` = 大，`medium` = 中，`small` = 小"
+        },
+        "copywriting": {
+          "type": "object",
+          "required": true,
+          "note": "文案/UI 配色配置，必填；全部子字段必填，见「copywriting - 文案/UI配色」",
+          "fields": {
+            "color": {
+              "type": "string",
+              "required": true,
+              "note": "配色方案名，如 blue"
+            },
+            "timeType": {
+              "type": "int",
+              "required": true,
+              "note": "时间显示类型"
+            },
+            "backgroundLeft": {
+              "type": "string",
+              "required": true,
+              "note": "背景色左（rgba）"
+            },
+            "backgroundRight": {
+              "type": "string",
+              "required": true,
+              "note": "背景色右（rgba）"
+            },
+            "fontTip": {
+              "type": "string",
+              "required": true,
+              "note": "提示文字颜色（rgba）"
+            },
+            "timeBg": {
+              "type": "string",
+              "required": true,
+              "note": "时间背景色（rgba）"
+            },
+            "timeFont": {
+              "type": "string",
+              "required": true,
+              "note": "时间文字颜色（rgba）"
+            },
+            "couponBg": {
+              "type": "string",
+              "required": true,
+              "note": "优惠券背景色（rgba）"
+            },
+            "couponFont": {
+              "type": "string",
+              "required": true,
+              "note": "优惠券文字颜色（rgba）"
+            },
+            "couponBtLeft": {
+              "type": "string",
+              "required": true,
+              "note": "按钮左渐变色（rgba）"
+            },
+            "couponBtRight": {
+              "type": "string",
+              "required": true,
+              "note": "按钮右渐变色（rgba）"
+            },
+            "couponBtFont": {
+              "type": "string",
+              "required": true,
+              "note": "按钮文字颜色（rgba）"
+            },
+            "copyColor": {
+              "type": "string",
+              "required": true,
+              "note": "复制按钮颜色（rgba）"
+            }
+          }
+        }
+      },
+      "note": "全量更新。参数同create+id。必须先info获取当前数据。",
+      "returns": "更新后的优惠券对象；返回字段: code, message, data",
+      "warning": "全量更新，未传字段可能被清空",
+      "params_query": {}
+    },
+    {
+      "id": "delete",
+      "label": "删除优惠券",
+      "method": "POST",
+      "path": "/api/skill/coupon/delete",
+      "params": {
+        "ids": {
+          "type": "Array[int]",
+          "required": true,
+          "note": "要删除的优惠券 ID 数组，支持批量删除"
+        }
+      },
+      "note": "支持批量删除。",
+      "returns": "[object Object]；返回字段: code, message, data",
+      "danger": true,
+      "warning": "不可逆",
+      "params_query": {}
+    },
+    {
+      "id": "disable",
+      "label": "提前结束优惠券",
+      "method": "POST",
+      "path": "/api/skill/coupon/disable",
+      "params": {
+        "ids": {
+          "type": "Array[int]",
+          "required": true,
+          "note": "要提前结束的优惠券 ID 数组，支持批量操作"
+        }
+      },
+      "note": "批量提前结束。ends_at→当前时间，activity_status→3。可通过update恢复。",
+      "returns": "[object Object]；返回字段: code, message, data",
+      "params_query": {}
+    },
+    {
+      "id": "generate",
+      "label": "生成优惠券码",
+      "method": "GET",
+      "path": "/api/skill/coupon/generate-coupon-code",
+      "params": {},
+      "note": "无参数。每次生成唯一随机8位大写码。创建时使用。",
+      "returns": "[object Object]；返回字段: code, message",
+      "params_query": {}
+    },
+    {
+      "id": "statistics-info",
+      "label": "单个优惠券统计",
+      "method": "GET",
+      "path": "/api/skill/coupon/get-coupon-statistics",
+      "params": {},
+      "note": "返回单个券的统计指标+使用该券的订单列表。tem_use_count=占用(未支付), used_count=已使用(已支付)。",
+      "returns": "[object Object]；返回字段: code, message, tem_use_count, used_count, base_discount_amount, base_order_amount, order_product_count, average_unit_amount, average_product_count, order_number, customer_email, payment_status",
+      "params_query": {
+        "coupon_id": {
+          "type": "int",
+          "required": true,
+          "note": "优惠券 ID"
+        },
+        "pageNum": {
+          "type": "int",
+          "required": false,
+          "note": "页码，默认 `1`；页码，默认 `1"
+        },
+        "pageSize": {
+          "type": "int",
+          "required": false,
+          "note": "每页条数，默认 `20`；每页条数，默认 `20"
+        }
+      }
+    },
+    {
+      "id": "statistics-list",
+      "label": "所有优惠券统计列表",
+      "method": "GET",
+      "path": "/api/skill/coupon/get-all-coupon-statistics",
+      "params": {},
+      "note": "按券维度返回统计列表，每条含统计+嵌套coupon基本信息。时间作用召回+使用两个维度。",
+      "returns": "[object Object]；返回字段: code, message, id, shop_id, coupon_id, tem_use_count, used_count, base_discount_amount, base_order_amount, order_product_count, average_unit_amount, average_product_count",
+      "params_query": {
+        "created_at_begin": {
+          "type": "string",
+          "required": true,
+          "note": "统计时间区间 - 开始时间，格式 `YYYY-MM-DD`。用于筛选订单召回时间和优惠券使用时间"
+        },
+        "created_at_end": {
+          "type": "string",
+          "required": true,
+          "note": "统计时间区间 - 结束时间，格式 `YYYY-MM-DD`。用于筛选订单召回时间和优惠券使用时间"
+        },
+        "pageNum": {
+          "type": "int",
+          "required": false,
+          "note": "页码，默认 `1`；页码，默认 `1"
+        },
+        "pageSize": {
+          "type": "int",
+          "required": false,
+          "note": "每页条数，默认 `20`；每页条数，默认 `20"
+        }
+      }
+    },
+    {
+      "id": "statistics-all",
+      "label": "优惠券汇总统计",
+      "method": "GET",
+      "path": "/api/skill/coupon/get-all-statistics",
+      "params": {},
+      "note": "全局汇总指标（占比/客单价/连带率），不按券拆分。",
+      "returns": "[object Object]；返回字段: code, message",
+      "params_query": {
+        "created_at_begin": {
+          "type": "string",
+          "required": true,
+          "note": "统计时间区间 - 开始时间，格式 `YYYY-MM-DD`。用于筛选订单召回时间和优惠券使用时间"
+        },
+        "created_at_end": {
+          "type": "string",
+          "required": true,
+          "note": "统计时间区间 - 结束时间，格式 `YYYY-MM-DD`。用于筛选订单召回时间和优惠券使用时间"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,1488 @@
+{
+  "sections": {
+    "collection-tabs-CAzNGyzFK5": {
+      "type": "collection-tabs",
+      "blocks": {
+        "collection_1": {
+          "name": {
+            "text": "专辑",
+            "lang_params": {
+              "en": "Collection",
+              "tw": "專輯"
+            }
+          },
+          "type": "collection",
+          "settings": {
+            "collection": {
+              "section_item_type": "product_collection",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            },
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/comparison/image-1094.webp",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": 500,
+              "height": 333,
+              "ratio": "1.50",
+              "type": ""
+            },
+            "heading": {
+              "text": "Customize and curate your style",
+              "lang_params": {}
+            },
+            "heading_size": "h4",
+            "text": {
+              "text": "Create a look that's uniquely yours with a wide assortment of colors, materials, and metals to choose from. ",
+              "lang_params": {}
+            },
+            "icon": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            }
+          }
+        },
+        "collection_2": {
+          "name": {
+            "text": "专辑",
+            "lang_params": {
+              "en": "Collection",
+              "tw": "專輯"
+            }
+          },
+          "type": "collection",
+          "settings": {
+            "collection": {
+              "section_item_type": "product_collection",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            },
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/comparison/image-1095.webp",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": 500,
+              "height": 333,
+              "ratio": "1.50",
+              "type": ""
+            },
+            "heading": {
+              "text": "Wear anywhere, on or off wrist",
+              "lang_params": {}
+            },
+            "heading_size": "h4",
+            "text": {
+              "text": "The sensor is worn on the wrist. It can also be placed in specially designed bras, underwear, shorts or even swimsuits.",
+              "lang_params": {}
+            },
+            "icon": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            }
+          }
+        },
+        "collection_3": {
+          "name": {
+            "text": "专辑",
+            "lang_params": {
+              "en": "Collection",
+              "tw": "專輯"
+            }
+          },
+          "type": "collection",
+          "settings": {
+            "collection": {
+              "section_item_type": "product_collection",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            },
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/comparison/image-1096.webp",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": 500,
+              "height": 333,
+              "ratio": "1.50",
+              "type": ""
+            },
+            "heading": {
+              "text": "Adaptive to your activities",
+              "lang_params": {}
+            },
+            "heading_size": "h4",
+            "text": {
+              "text": "from workouts to sleep and everything in between.",
+              "lang_params": {}
+            },
+            "icon": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            }
+          }
+        }
+      },
+      "block_order": [
+        "collection_1",
+        "collection_2",
+        "collection_3"
+      ],
+      "settings": {
+        "cardID": "collection-tabs-CAzNGyzFK5",
+        "visibility": true,
+        "container": "container-fluid",
+        "color_scheme": null,
+        "header_alignment": "left",
+        "heading": {
+          "text": "Wear WHOOP your way",
+          "lang_params": {}
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": {}
+        },
+        "description": {
+          "text": "",
+          "lang_params": {}
+        },
+        "image_position": "right",
+        "image_ratio": "4/3",
+        "prefix_header": "ordinal_number",
+        "trigger_behavior": "hover",
+        "autoplay": false,
+        "autoplay_duration": 5,
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "专辑Tab",
+        "lang_params": {
+          "en": "Collection tabs",
+          "tw": "專輯Tab"
+        }
+      }
+    },
+    "image-with-text-SgzcoSM5T5": {
+      "type": "image-with-text",
+      "blocks": [],
+      "block_order": [],
+      "settings": {
+        "cardID": "image-with-text-SgzcoSM5T5",
+        "visibility": true,
+        "heading": {
+          "text": "",
+          "lang_params": {}
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": {}
+        },
+        "container": "container-fluid",
+        "color_scheme": null,
+        "item_gap": 100,
+        "item_gap_mobile": 30,
+        "layout": "left",
+        "image_column_size": "6",
+        "image_overlap": null,
+        "show_image_reverse": null,
+        "hover_effect": false,
+        "image_animation": "none",
+        "image": {
+          "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/comparison/Family_plans.webp",
+          "alt": {
+            "text": "",
+            "lang_params": {}
+          },
+          "width": 828,
+          "height": 551,
+          "ratio": "1.50",
+          "type": ""
+        },
+        "link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "image_2": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": {}
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "link_2": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "second_image_offset_top": 10,
+        "title": {
+          "text": "Save more on a Family Plan\n",
+          "lang_params": {}
+        },
+        "sub_title": {
+          "text": "",
+          "lang_params": {}
+        },
+        "text": {
+          "text": "Join with 2-6 others on one bill and save big.\n<br>\nStay motivated together — share goals, track progress, and compete as a team.",
+          "lang_params": {}
+        },
+        "text_size": "medium",
+        "content_alignment": "left",
+        "button_label": {
+          "text": "Shop Collection",
+          "lang_params": {}
+        },
+        "button_link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "button_style": "f-button--link",
+        "button_size": " ",
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "图文模块",
+        "lang_params": {
+          "en": "Image with text",
+          "tw": "圖文模塊"
+        }
+      }
+    },
+    "image-with-text-AIBiTrshKY": {
+      "type": "image-with-text",
+      "blocks": [],
+      "block_order": [],
+      "settings": {
+        "cardID": "image-with-text-AIBiTrshKY",
+        "visibility": true,
+        "heading": {
+          "text": "",
+          "lang_params": {}
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": {}
+        },
+        "container": "container-fluid",
+        "color_scheme": null,
+        "item_gap": 100,
+        "item_gap_mobile": 30,
+        "layout": "right",
+        "image_column_size": "6",
+        "image_overlap": null,
+        "show_image_reverse": null,
+        "hover_effect": false,
+        "image_animation": "none",
+        "image": {
+          "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/comparison/Peak_included_rectangle.webp",
+          "alt": {
+            "text": "",
+            "lang_params": {}
+          },
+          "width": 1000,
+          "height": 726,
+          "ratio": "1.38",
+          "type": ""
+        },
+        "link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "image_2": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": {}
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "link_2": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "second_image_offset_top": 10,
+        "title": {
+          "text": "Included with your purchase\n",
+          "lang_params": {}
+        },
+        "sub_title": {
+          "text": "",
+          "lang_params": {}
+        },
+        "text": {
+          "text": "Purchase now and get a gift!\nYou will receive a wristband and a wireless PowerPack charger with 5.0 batteries. All devices are covered by a lifetime warranty.",
+          "lang_params": {}
+        },
+        "text_size": "medium",
+        "content_alignment": "left",
+        "button_label": {
+          "text": "",
+          "lang_params": {}
+        },
+        "button_link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "button_style": "f-button--link",
+        "button_size": " ",
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "图文模块",
+        "lang_params": {
+          "en": "Image with text",
+          "tw": "圖文模塊"
+        }
+      }
+    },
+    "compare-highlight-6Fmr3Hpnts": {
+      "type": "compare-highlight",
+      "blocks": {
+        "item_1": {
+          "name": {
+            "text": "对比项",
+            "lang_params": {
+              "en": "Compare item",
+              "tw": "對比項"
+            }
+          },
+          "type": "item",
+          "settings": {
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/comparison/ce8949dfefa2ddbd107ec61e65826fb612796627-2500x2500.webp",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": 400,
+              "height": 400,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "title": {
+              "text": "Product name",
+              "lang_params": {}
+            },
+            "subtitle": {
+              "text": "",
+              "lang_params": {}
+            },
+            "text_size": "small",
+            "button_text": {
+              "text": "",
+              "lang_params": {}
+            },
+            "button_url": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "highlight_enabled": true,
+            "highlight_bg_color": "rgba(249, 248, 246, 1)",
+            "params_text": {
+              "text": "Calories:${400 cal},\nProtein:${35g},\nFiber:${From 6g},\nNet Carbs:${From 22g},\nPrep Time:${None},\nUse:${High-protein breakfast or lunch},\nSuited for:${High-protein diets}",
+              "lang_params": {}
+            },
+            "max_width": "200px",
+            "description": {
+              "text": "",
+              "lang_params": {}
+            }
+          }
+        },
+        "item_2": {
+          "name": {
+            "text": "对比项",
+            "lang_params": {
+              "en": "Compare item",
+              "tw": "對比項"
+            }
+          },
+          "type": "item",
+          "settings": {
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/comparison/1d3fe5cf02a4a51228c2bd3b09874f892a0388e2-768x768.webp",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": 300,
+              "height": 300,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "title": {
+              "text": "Product name",
+              "lang_params": {}
+            },
+            "subtitle": {
+              "text": "",
+              "lang_params": {}
+            },
+            "text_size": "small",
+            "button_text": {
+              "text": "",
+              "lang_params": {}
+            },
+            "button_url": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "highlight_enabled": false,
+            "highlight_bg_color": "#f0f0f0",
+            "params_text": {
+              "text": "Calories:${400 cal},\nProtein:${20g},\nFiber:${From 6g},\nNet Carbs:${From 32g},\nPrep Time:${None},\nUse:${Balanced breakfast or lunch},\nSuited for:${Balanced nutrition}",
+              "lang_params": {}
+            },
+            "max_width": "200px",
+            "description": {
+              "text": "",
+              "lang_params": {}
+            }
+          }
+        }
+      },
+      "block_order": [
+        "item_1",
+        "item_2"
+      ],
+      "settings": {
+        "cardID": "compare-highlight-6Fmr3Hpnts",
+        "visibility": true,
+        "container": "container-fluid",
+        "color_scheme": null,
+        "heading": {
+          "text": "See which one suits you better?",
+          "lang_params": {}
+        },
+        "subheading": {
+          "text": "",
+          "lang_params": {}
+        },
+        "description": {
+          "text": "",
+          "lang_params": {}
+        },
+        "header_alignment": "left",
+        "show_param_names": true,
+        "show_borders": true,
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": "",
+        "mobile_block_width": 50
+      },
+      "name": {
+        "text": "对比卡片",
+        "lang_params": {
+          "en": "Compare Card",
+          "tw": "對比卡片"
+        }
+      }
+    },
+    "compare-highlight-jH2ZhbOrek": {
+      "type": "compare-highlight",
+      "blocks": {
+        "item_1": {
+          "name": {
+            "text": "对比项",
+            "lang_params": {
+              "en": "Compare item",
+              "tw": "對比項"
+            }
+          },
+          "type": "item",
+          "settings": {
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/comparison/Life_-_white_small.webp",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": 600,
+              "height": 362,
+              "ratio": "1.66",
+              "type": ""
+            },
+            "max_width": "150px",
+            "title": {
+              "text": "LIFE",
+              "lang_params": {}
+            },
+            "subtitle": {
+              "text": "",
+              "lang_params": {}
+            },
+            "text_size": "medium",
+            "button_text": {
+              "text": "Start With ONE",
+              "lang_params": {}
+            },
+            "button_url": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "highlight_enabled": false,
+            "highlight_bg_color": "#f0f0f0",
+            "params_text": {
+              "text": "battery:${14+ day battery life},\npower:${Wireless PowerPack},\nsleep:${Recovery， Sleep， & Strain Scores},\nactivity:${Steps & Activity Monitoring},\nhaptic—alarm:${Haptic Alarm},\nInsights:${Irregular Heart\nRhythm Notifications \n<span style=\"color: #606266;\">not available in your region</span>},\nHeart Rate:${VO₂ Max and Heart Rate Zones},\nHealthspan:${Healthspan with WHOOP Age},\nStress Monitor:${Stress Monitor},\nHealth Monitor:${Health Monitor},\nECG:${Heart Screener with ECG},\nIrregular Heart:${Irregular Heart},",
+              "lang_params": {}
+            },
+            "description": {
+              "text": "Includes 5.0 Device, Basic Charger (wired)\n<br>\nCoreKnit Jet Black Band",
+              "lang_params": {}
+            }
+          }
+        },
+        "item_2": {
+          "name": {
+            "text": "对比项",
+            "lang_params": {
+              "en": "Compare item",
+              "tw": "對比項"
+            }
+          },
+          "type": "item",
+          "settings": {
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/comparison/One_-_white.webp",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": 600,
+              "height": 353,
+              "ratio": "1.70",
+              "type": ""
+            },
+            "max_width": "150px",
+            "title": {
+              "text": "ONE",
+              "lang_params": {}
+            },
+            "subtitle": {
+              "text": "",
+              "lang_params": {}
+            },
+            "text_size": "medium",
+            "button_text": {
+              "text": "Start With ONE",
+              "lang_params": {}
+            },
+            "button_url": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "highlight_enabled": false,
+            "highlight_bg_color": "#f0f0f0",
+            "params_text": {
+              "text": "battery:${14+ day battery life},\npower:${Wireless PowerPack},\nsleep:${Recovery， Sleep， & Strain Scores},\nactivity:${Steps & Activity Monitoring},\nhaptic—alarm:${Haptic Alarm},\nHeart Rate:${VO₂ Max and Heart Rate Zones},\nHealthspan:${Healthspan with WHOOP Age}",
+              "lang_params": {}
+            },
+            "description": {
+              "text": "Includes 5.0 Device, Basic Charger (wired)\n<br>\nCoreKnit Jet Black Band",
+              "lang_params": {}
+            }
+          }
+        },
+        "item_WDWrLJ": {
+          "name": {
+            "text": "对比项",
+            "lang_params": {
+              "en": "Compare item",
+              "tw": "對比項"
+            }
+          },
+          "type": "item",
+          "settings": {
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/comparison/Peak_white_comp.webp",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": 600,
+              "height": 362,
+              "ratio": "1.66",
+              "type": ""
+            },
+            "max_width": "150px",
+            "title": {
+              "text": "PEAK",
+              "lang_params": {}
+            },
+            "subtitle": {
+              "text": "",
+              "lang_params": {}
+            },
+            "text_size": "medium",
+            "button_text": {
+              "text": "Start With ONE",
+              "lang_params": {}
+            },
+            "button_url": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "highlight_enabled": true,
+            "highlight_bg_color": "rgba(244, 245, 249, 1)",
+            "params_text": {
+              "text": "battery:${14+ day battery life},\npower:${Wireless PowerPack},\nsleep:${Recovery， Sleep， & Strain Scores},\nactivity:${Steps & Activity Monitoring},\nhaptic—alarm:${Haptic Alarm},\nInsights:${Irregular Heart\nRhythm Notifications \n<span style=\"color: #606266;\">not available in your region</span>},\nHeart Rate:${VO₂ Max and Heart Rate Zones},\nHealthspan:${Healthspan with WHOOP Age},\nStress Monitor:${Stress Monitor}",
+              "lang_params": {}
+            },
+            "description": {
+              "text": "Includes 5.0 Device, Basic Charger (wired)\n<br>\nCoreKnit Jet Black Band",
+              "lang_params": {}
+            }
+          }
+        }
+      },
+      "block_order": [
+        "item_2",
+        "item_WDWrLJ",
+        "item_1"
+      ],
+      "settings": {
+        "cardID": "compare-highlight-jH2ZhbOrek",
+        "visibility": true,
+        "container": "container-fluid",
+        "color_scheme": null,
+        "heading": {
+          "text": "Compare the memberships",
+          "lang_params": {}
+        },
+        "subheading": {
+          "text": "",
+          "lang_params": {}
+        },
+        "description": {
+          "text": "",
+          "lang_params": {}
+        },
+        "header_alignment": "left",
+        "show_param_names": false,
+        "show_borders": true,
+        "mobile_block_width": 70,
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "对比卡片",
+        "lang_params": {
+          "en": "Compare Card",
+          "tw": "對比卡片"
+        }
+      }
+    },
+    "collapsible-tabs-1fv4D59tOW": {
+      "type": "collapsible-tabs",
+      "blocks": {
+        "item_1": {
+          "name": {
+            "text": "自定义内容",
+            "lang_params": {
+              "en": "Custom content",
+              "tw": "自訂內容"
+            }
+          },
+          "type": "item",
+          "settings": {
+            "header": {
+              "text": "What's included in my membership?",
+              "lang_params": {}
+            },
+            "text_size": "h5",
+            "content": {
+              "text": "All memberships come with a lifetime warranty, 24/7 support, and access to the  App. However, the specific inclusions vary slightly by membership type:\n<br>\nA  One membership includes a 5.0 Device, basic charger, and Jet Black CoreKnit band.<br>\nA Peak membership includes a 5.0 Device, wireless PowerPack, and Obsidian SuperKnit band.<br>\nA  Life membership includes a  MG Device, wireless PowerPack, and Obsidian with Titanium SuperKnit Luxe band.",
+              "lang_params": {}
+            },
+            "open": null
+          }
+        },
+        "item_2": {
+          "name": {
+            "text": "自定义内容",
+            "lang_params": {
+              "en": "Custom content",
+              "tw": "自訂內容"
+            }
+          },
+          "type": "item",
+          "settings": {
+            "header": {
+              "text": "Can I switch between One, Peak, and Life memberships?",
+              "lang_params": {}
+            },
+            "text_size": "h5",
+            "content": {
+              "text": "Yes! You can upgrade your membership at any time—whether that's from One to Peak, One to Life, or Peak to Life.<br>\nWhen you upgrade, you'll pay a prorated amount for your new membership and immediately unlock its benefits.\nWhen upgrading to Life, you will be sent a new MG device to unlock the features available on the Life memberships\n<br><br>\nYou can also schedule a downgrade at any time, but it will only take effect at the end of your current billing cycle. Downgrading means moving from Life to Peak, Life to One, or Peak to One. Once you schedule a downgrade, there's nothing else you need to do—you'll continue enjoying your current membership benefits until your renewal date, when your plan will automatically switch to the lower tier.",
+              "lang_params": {}
+            },
+            "open": null
+          }
+        },
+        "item_DzsafR": {
+          "name": {
+            "text": "自定义内容",
+            "lang_params": {
+              "en": "Custom content",
+              "tw": "自訂內容"
+            }
+          },
+          "type": "item",
+          "settings": {
+            "header": {
+              "text": "How should I decide between One, Peak, or Life?",
+              "lang_params": {}
+            },
+            "text_size": "h5",
+            "content": {
+              "text": "Choosing the right  membership depends on what you want to get out of your health and performance tracking. Each tier offers a unique set of insights and features designed to support different goals—whether you're focused on fitness, longevity, or advanced health monitoring.\n<br> One\n<br>\nIf your primary goal is to optimize your fitness and recovery, One delivers professional-grade insights at our most accessible price. It is ideal for those looking for foundational health and fitness tracking with expert coaching to improve training and recovery.",
+              "lang_params": {}
+            },
+            "open": null
+          }
+        },
+        "item_OjVMe7": {
+          "name": {
+            "text": "自定义内容",
+            "lang_params": {
+              "en": "Custom content",
+              "tw": "自訂內容"
+            }
+          },
+          "type": "item",
+          "settings": {
+            "header": {
+              "text": "Do I return my device if I change my membership?",
+              "lang_params": {}
+            },
+            "text_size": "h5",
+            "content": {
+              "text": "If you change your membership between One, Peak, or Life, you do not need to return your device.\n<br>\nIf you upgrade to Life after purchasing One or Peak, you will receive a new MG device as part of your membership, but you will not need to return your current device.\nYou are required to return your device if you cancel your order within the 30 day return window.",
+              "lang_params": {}
+            },
+            "open": null
+          }
+        },
+        "item_h2UI71": {
+          "name": {
+            "text": "自定义内容",
+            "lang_params": {
+              "en": "Custom content",
+              "tw": "自訂內容"
+            }
+          },
+          "type": "item",
+          "settings": {
+            "header": {
+              "text": "Why is a membership?",
+              "lang_params": {}
+            },
+            "text_size": "h5",
+            "content": {
+              "text": "The  membership provides a lower-cost way for customers to try the most advanced wearable technology without a high upfront cost.  also believes in continuing to deliver new features, analytics, and benefits, and a membership model allows us to continue investing in the best possible customer experience.",
+              "lang_params": {}
+            },
+            "open": null
+          }
+        },
+        "item_7Fbvx3": {
+          "name": {
+            "text": "自定义内容",
+            "lang_params": {
+              "en": "Custom content",
+              "tw": "自訂內容"
+            }
+          },
+          "type": "item",
+          "settings": {
+            "header": {
+              "text": "How does a lifetime warranty work?",
+              "lang_params": {}
+            },
+            "text_size": "h5",
+            "content": {
+              "text": "is designed to be worn 24/7 — and designed to last. We back our devices with a lifetime warranty — meaning any issues or problems, and our team will replace your device as long as you purchased directly through  and have an active membership.",
+              "lang_params": {}
+            },
+            "open": null
+          }
+        },
+        "item_iH1jSj": {
+          "name": {
+            "text": "自定义内容",
+            "lang_params": {
+              "en": "Custom content",
+              "tw": "自訂內容"
+            }
+          },
+          "type": "item",
+          "settings": {
+            "header": {
+              "text": "Will the same accessories be compatible with One, Peak, and Life?",
+              "lang_params": {}
+            },
+            "text_size": "h5",
+            "content": {
+              "text": "Yes, the same accessories will fit the devices that come with One, Peak, and Life, with the exception of accessories designed for 4.0 (the prior generation), which are not compatible.\n<br><br>\nHowever, only certain bands will enable ECG readings, a feature available exclusively with a Life membership. When shopping for accessories, once you select your membership, you will only see options that are fully compatible with your device—ensuring the best fit and unlocking all available features for your membership.",
+              "lang_params": {}
+            },
+            "open": null
+          }
+        },
+        "item_HPCyDI": {
+          "name": {
+            "text": "自定义内容",
+            "lang_params": {
+              "en": "Custom content",
+              "tw": "自訂內容"
+            }
+          },
+          "type": "item",
+          "settings": {
+            "header": {
+              "text": "Is my data private and protected?",
+              "lang_params": {}
+            },
+            "text_size": "h5",
+            "content": {
+              "text": "At, your health data—especially reproductive health—is always protected. We never sell your information, and any data used for research is aggregated or de-identified.",
+              "lang_params": {}
+            },
+            "open": null
+          }
+        }
+      },
+      "block_order": [
+        "item_1",
+        "item_2",
+        "item_DzsafR",
+        "item_OjVMe7",
+        "item_h2UI71",
+        "item_7Fbvx3",
+        "item_iH1jSj",
+        "item_HPCyDI"
+      ],
+      "settings": {
+        "cardID": "collapsible-tabs-1fv4D59tOW",
+        "visibility": true,
+        "container": "container-fluid",
+        "color_scheme": null,
+        "image": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": {}
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "image_position": null,
+        "column_gap": 100,
+        "heading": {
+          "text": "FAQs",
+          "lang_params": {}
+        },
+        "heading_size": "h2",
+        "subheading": {
+          "text": "",
+          "lang_params": {}
+        },
+        "description": {
+          "text": "",
+          "lang_params": {}
+        },
+        "title_position": "right",
+        "header_alignment": "left",
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "可折叠Tab",
+        "lang_params": {
+          "en": "Collapsible tabs",
+          "tw": "可折疊Tab"
+        }
+      }
+    },
+    "custom-content-N8cP1uhUzt": {
+      "type": "custom-content",
+      "blocks": {
+        "text_1": {
+          "name": {
+            "text": "文本",
+            "lang_params": {
+              "en": "Text",
+              "tw": "文字"
+            }
+          },
+          "type": "text",
+          "settings": {
+            "title": {
+              "text": "",
+              "lang_params": {}
+            },
+            "subheading": {
+              "text": "",
+              "lang_params": {}
+            },
+            "text": {
+              "text": "Disclaimers <br><br>\n\nHealthspan <br>\n\n\nThis feature is not available for users under the age of 18. This feature is for wellness purposes only and not for medical use.<br>\n<br>\n\n\nBlood Pressure Insights<br>\n\n\nBlood Pressure Insights is not a medical device and cannot diagnose or manage medical conditions. It does not provide medical advice. Always consult your doctor for health concerns and never delay or modify medical care based on its information. Blood Pressure Insights is not intended for use if you are pregnant or on blood pressure medication.\n<br><br>\n\n\nIrregular Heart Rhythm Notifications\n<br>\n\nThis feature is not intended for users with known atrial fibrillation or users under 22 years old. IHRN is a medically regulated feature and is not available in your region. Find out where else it's available here.\n<br><br>\n\n\nWomen's Hormonal Insights\n<br>\n\nMenstrual Cycle Insights is not a medical device or medical advice and should not be used for conception or contraception. All phases, including the ovulatory phase, are estimates.\n<br><br>\n\n\nECG\n<br>\n\nThis feature is not intended for users with known arrhythmias other than AFib or users under 22 years old. It is not recommended for users with a cardiac pacemaker, ICDs or other implanted electronic devices. ECG is a medically regulated feature and is not currently available in your region. Find out where it is available here.",
+              "lang_params": {}
+            },
+            "width": "100%",
+            "alignment": "center",
+            "align_text": "left",
+            "text_size": "small",
+            "text_color": "inherit",
+            "button_label": {
+              "text": "",
+              "lang_params": {}
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--primary",
+            "button_size": " ",
+            "animations": "inherit"
+          }
+        }
+      },
+      "block_order": [
+        "text_1"
+      ],
+      "settings": {
+        "cardID": "custom-content-N8cP1uhUzt",
+        "visibility": true,
+        "heading": {
+          "text": "Lifetime Warranty",
+          "lang_params": {}
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": {}
+        },
+        "description": {
+          "text": "Designed for durability and longevity. All products purchased from .com or received as a gift are eligible for lifetime warranty service. As long as you have a valid membership, we will provide you with worry-free protection and easy replacement.",
+          "lang_params": {}
+        },
+        "header_alignment": "center",
+        "container": "container-fluid",
+        "color_scheme": null,
+        "content_color_scheme": null,
+        "background_image": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": {}
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "background_image_mobile": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": {}
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "enable_parallax": false,
+        "parallax_direction": "vertical",
+        "gap": 30,
+        "gap_mobile": 16,
+        "use_scroll_mobile": false,
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "自定义版块",
+        "lang_params": {
+          "en": "Custom content",
+          "tw": "自定義板塊"
+        }
+      }
+    },
+    "icon-box-b0Vdk8C6oK": {
+      "type": "icon-box",
+      "blocks": {
+        "iconbox_1": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": null,
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/comparison/856500010038_B.webp",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": 2000,
+              "height": 2000,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "image_by_url": null,
+            "title": {
+              "text": "",
+              "lang_params": {}
+            },
+            "description": {
+              "text": "Modern Leather Case",
+              "lang_params": {}
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": {}
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        },
+        "iconbox_2": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": null,
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/comparison/856504011727_A.webp",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": 2000,
+              "height": 2000,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "image_by_url": null,
+            "title": {
+              "text": "",
+              "lang_params": {}
+            },
+            "description": {
+              "text": "Wrist Strap",
+              "lang_params": {}
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": {}
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        },
+        "iconbox_3": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": null,
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/comparison/856504014759_E_2.webp",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": 2600,
+              "height": 2600,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "image_by_url": null,
+            "title": {
+              "text": "",
+              "lang_params": {}
+            },
+            "description": {
+              "text": "65W Slim Adapter",
+              "lang_params": {}
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": {}
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        },
+        "iconbox_FeBaEH": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": null,
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/comparison/856504014780_H.webp",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": 2600,
+              "height": 2600,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "image_by_url": null,
+            "title": {
+              "text": "",
+              "lang_params": {}
+            },
+            "description": {
+              "text": "Universal Cable for Apple Watch",
+              "lang_params": {}
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": {}
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        },
+        "iconbox_M3uLvT": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": null,
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/comparison/856504014995_E_385e49a5-0327-4c05-8f55-a5a53c9f0225.webp",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": 2000,
+              "height": 2000,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "image_by_url": null,
+            "title": {
+              "text": "",
+              "lang_params": {}
+            },
+            "description": {
+              "text": "ChargeKey",
+              "lang_params": {}
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": {}
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        },
+        "iconbox_m95IaY": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": null,
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/comparison/856504015619_C_6404e66a-b64c-4a82-b41a-85a00e9c9446.webp",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": 2600,
+              "height": 2600,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "image_by_url": null,
+            "title": {
+              "text": "",
+              "lang_params": {}
+            },
+            "description": {
+              "text": "Stand One Max",
+              "lang_params": {}
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": {}
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        }
+      },
+      "block_order": [
+        "iconbox_1",
+        "iconbox_2",
+        "iconbox_3",
+        "iconbox_FeBaEH",
+        "iconbox_M3uLvT",
+        "iconbox_m95IaY"
+      ],
+      "settings": {
+        "cardID": "icon-box-b0Vdk8C6oK",
+        "visibility": true,
+        "container": "container-fluid",
+        "color_scheme": null,
+        "heading": {
+          "text": "Related accessories",
+          "lang_params": {}
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": {}
+        },
+        "description": {
+          "text": "",
+          "lang_params": {}
+        },
+        "header_alignment": "center",
+        "button_label": {
+          "text": "",
+          "lang_params": {}
+        },
+        "button_link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "button_style": "f-button--primary",
+        "button_size": "f-button--small",
+        "item_per_row": 6,
+        "item_gap": 30,
+        "item_gap_mobile": 10,
+        "pcard_image_ratio": "1/1",
+        "card_style": "vertical",
+        "image_max_width": "",
+        "content_alignment": "center",
+        "hover_effect": "scaling-up",
+        "enable_slider": false,
+        "show_pagination": false,
+        "show_navigation": false,
+        "use_scroll_mobile": false,
+        "use_grid_column_mb": true,
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "特色卡片",
+        "lang_params": {
+          "en": "Featured  card",
+          "tw": "特色卡片"
+        }
+      }
+    }
+  },
+  "order": [
+    "collection-tabs-CAzNGyzFK5",
+    "image-with-text-SgzcoSM5T5",
+    "image-with-text-AIBiTrshKY",
+    "compare-highlight-6Fmr3Hpnts",
+    "compare-highlight-jH2ZhbOrek",
+    "collapsible-tabs-1fv4D59tOW",
+    "custom-content-N8cP1uhUzt",
+    "icon-box-b0Vdk8C6oK"
+  ]
+}

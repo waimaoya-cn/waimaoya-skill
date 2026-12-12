@@ -1,0 +1,101 @@
+{
+  "name": {
+    "text": "购物车",
+    "lang_params": {
+      "en": "Cart Template",
+      "tw": "購物車"
+    }
+  },
+  "disabled_on": {
+    "groups": [
+      "header",
+      "footer"
+    ]
+  },
+  "settings": [
+    {
+      "type": "header",
+      "content": {
+        "text": "购物车扩展",
+        "lang_params": {
+          "en": "Cart addons",
+          "tw": "購物車擴充"
+        }
+      }
+    },
+    {
+      "type": "image_picker",
+      "id": "cart_drawer_trust_badge",
+      "label": {
+        "text": "附加图片",
+        "lang_params": {
+          "en": "Additional pictures",
+          "tw": "附加圖片"
+        }
+      },
+      "recommended_image_size": {
+        "width": 500,
+        "height": 235
+      },
+      "info": {
+        "text": "建议使用 500 x 235 像素",
+        "lang_params": {
+          "en": "500 x 235 recommended",
+          "tw": "建議 500 x 235 像素"
+        }
+      }
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "自定义属性",
+        "lang_params": {
+          "en": "Custom Attributes",
+          "tw": "自訂屬性"
+        }
+      }
+    },
+    {
+      "type": "text",
+      "id": "custom_class",
+      "label": {
+        "text": "自定义classes",
+        "lang_params": {
+          "en": "Custom classes",
+          "tw": "自訂classes"
+        }
+      }
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "自定义css代码",
+        "lang_params": {
+          "en": "Custom css code",
+          "tw": "自訂css程式碼"
+        }
+      }
+    },
+    {
+      "type": "text",
+      "id": "custom_css",
+      "input_type": "textarea",
+      "rows": 4,
+      "label": {
+        "text": "CSS仅限此卡片使用",
+        "lang_params": {
+          "en": "CSS is only used for this card",
+          "tw": "css僅此卡片使用"
+        }
+      },
+      "default": "",
+      "info": {
+        "text": "您可以在这里填写自定义css，譬如： h2 { font-size:20px }。若要将自定义样式添加到您的整个在线商店，请到全局配置里面添加css",
+        "lang_params": {
+          "en": "You can fill in custom CSS here, for example: h2 { font-size:20px }. To add custom styles to your entire online store, please add CSS in the global configuration",
+          "tw": "您可以在這裡填寫自訂css，譬如： h2 { font-size:20px }。若要將自訂樣式新增至您的整個線上商店，請到全域配置裡面新增css"
+        }
+      }
+    }
+  ]
+}

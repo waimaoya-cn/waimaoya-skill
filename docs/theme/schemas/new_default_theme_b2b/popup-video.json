@@ -1,0 +1,759 @@
+{
+  "name": {
+    "text": "弹窗视频",
+    "lang_params": {
+      "en": "Popup Video",
+      "tw": "彈窗視頻"
+    }
+  },
+  "class": "f-popup-video",
+  "disabled_on": {
+    "groups": [
+      "header",
+      "footer"
+    ]
+  },
+  "settings": [
+    {
+      "type": "header",
+      "content": {
+        "text": "通用设置",
+        "lang_params": {
+          "en": "General",
+          "tw": "通用設置"
+        }
+      }
+    },
+    {
+      "type": "select",
+      "id": "container",
+      "label": {
+        "text": "容器类型",
+        "lang_params": {
+          "en": "Container type",
+          "tw": "容器類型"
+        }
+      },
+      "default": "w-full",
+      "options": [
+        {
+          "value": "container-fluid",
+          "label": {
+            "text": "默认",
+            "lang_params": {
+              "en": "Default",
+              "tw": "默認"
+            }
+          }
+        },
+        {
+          "value": "w-full",
+          "label": {
+            "text": "全宽",
+            "lang_params": {
+              "en": "Full width",
+              "tw": "全寬"
+            }
+          }
+        },
+        {
+          "value": "container",
+          "label": {
+            "text": "使用容器框",
+            "lang_params": {
+              "en": "Use container box",
+              "tw": "使用容器框"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": {
+        "text": "配色方案",
+        "lang_params": {
+          "en": "Color scheme",
+          "tw": "配色方案"
+        }
+      }
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "视频设置",
+        "lang_params": {
+          "en": "Video settings",
+          "tw": "視頻設置"
+        }
+      }
+    },
+    {
+      "type": "text",
+      "id": "video_url",
+      "label": {
+        "text": "视频链接",
+        "lang_params": {
+          "en": "Video URL",
+          "tw": "視頻鏈接"
+        }
+      },
+      "default": "https://www.youtube.com/watch?v=ScMzIvxBSi4",
+      "info": {
+        "text": "支持 YouTube / Vimeo 或直链视频地址，本卡片仅支持一个视频",
+        "lang_params": {
+          "en": "Supports YouTube, Vimeo or direct video URL. This card supports one video only.",
+          "tw": "支持 YouTube / Vimeo 或直鏈視頻地址，本卡片僅支持一個視頻"
+        }
+      }
+    },
+    {
+      "type": "checkbox",
+      "id": "show_video_button",
+      "label": {
+        "text": "显示播放按钮",
+        "lang_params": {
+          "en": "Show play button",
+          "tw": "顯示播放按鈕"
+        }
+      },
+      "default": true
+    },
+    {
+      "type": "language_input",
+      "id": "play_rotate_text",
+      "label": {
+        "text": "播放按钮旋转文字",
+        "lang_params": {
+          "en": "Play button rotating text",
+          "tw": "播放按鈕旋轉文字"
+        }
+      },
+      "default": {
+        "text": "WATCH VIDEO",
+        "lang_params": {}
+      },
+      "info": {
+        "text": "填写后播放按钮外围显示该文字的 360° 旋转动画，留空则不显示",
+        "lang_params": {
+          "en": "When filled, the text rotates 360° around the play button. Leave empty to hide.",
+          "tw": "填寫後播放按鈕外圍顯示該文字的 360° 旋轉動畫，留空則不顯示"
+        }
+      }
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "封面设置",
+        "lang_params": {
+          "en": "Cover settings",
+          "tw": "封面設置"
+        }
+      }
+    },
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": {
+        "text": "封面图片",
+        "lang_params": {
+          "en": "Cover image",
+          "tw": "封面圖片"
+        }
+      },
+      "recommended_image_size": {
+        "width": 1920,
+        "height": 900
+      },
+      "info": {
+        "text": "建议使用 1920 x 900 像素",
+        "lang_params": {
+          "en": "1920 x 900px recommended",
+          "tw": "建議 1920 x 900 像素"
+        }
+      }
+    },
+    {
+      "type": "image_picker",
+      "id": "mobile_image",
+      "label": {
+        "text": "移动端封面图片",
+        "lang_params": {
+          "en": "Mobile cover image",
+          "tw": "移動端封面圖片"
+        }
+      },
+      "recommended_image_size": {
+        "width": 750,
+        "height": 600
+      },
+      "info": {
+        "text": "建议使用 750 x 600 像素，不配置时移动端自动使用 PC 封面图片",
+        "lang_params": {
+          "en": "750 x 600px recommended. Falls back to the desktop cover on mobile when empty.",
+          "tw": "建議 750 x 600 像素，不配置時移動端自動使用 PC 封面圖片"
+        }
+      }
+    },
+    {
+      "type": "text",
+      "id": "media_height",
+      "label": {
+        "text": "卡片高度",
+        "lang_params": {
+          "en": "Card height",
+          "tw": "卡片高度"
+        }
+      },
+      "default": "600",
+      "info": {
+        "text": "输入高度值，单位 px，例如 600",
+        "lang_params": {
+          "en": "Enter a height value in px, e.g. 600",
+          "tw": "輸入高度值，單位 px，例如 600"
+        }
+      }
+    },
+    {
+      "type": "checkbox",
+      "id": "cover_parallax",
+      "label": {
+        "text": "封面图滚动视差",
+        "lang_params": {
+          "en": "Cover image scroll parallax",
+          "tw": "封面圖滾動視差"
+        }
+      },
+      "default": true,
+      "info": {
+        "text": "滚动页面时封面图固定，产生视差效果（编辑模式单卡片预览中不显示）",
+        "lang_params": {
+          "en": "The cover stays fixed while scrolling (not visible in the single-section editor preview)",
+          "tw": "滾動頁面時封面圖固定產生視差（編輯模式單卡片預覽中不顯示）"
+        }
+      }
+    },
+    {
+      "type": "checkbox",
+      "id": "show_overlay",
+      "label": {
+        "text": "显示蒙层",
+        "lang_params": {
+          "en": "Show overlay",
+          "tw": "顯示蒙層"
+        }
+      },
+      "default": false,
+      "info": {
+        "text": "在封面图上叠加半透明深色蒙层，提升文字可读性",
+        "lang_params": {
+          "en": "Adds a semi-transparent dark overlay over the cover image for better text readability",
+          "tw": "在封面圖上疊加半透明深色蒙層，提升文字可讀性"
+        }
+      }
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "内容设置",
+        "lang_params": {
+          "en": "Content settings",
+          "tw": "內容設置"
+        }
+      }
+    },
+    {
+      "type": "language_input",
+      "id": "subheading",
+      "label": {
+        "text": "副标题",
+        "lang_params": {
+          "en": "Subheading",
+          "tw": "副標題"
+        }
+      },
+      "default": ""
+    },
+    {
+      "type": "language_input",
+      "id": "title",
+      "input_type": "textarea",
+      "rows": 3,
+      "label": {
+        "text": "标题",
+        "lang_params": {
+          "en": "Heading",
+          "tw": "標題"
+        }
+      },
+      "default": ""
+    },
+    {
+      "type": "language_input",
+      "id": "description",
+      "input_type": "textarea",
+      "rows": 4,
+      "label": {
+        "text": "描述",
+        "lang_params": {
+          "en": "Description",
+          "tw": "描述"
+        }
+      },
+      "default": ""
+    },
+    {
+      "type": "select",
+      "id": "text_size",
+      "label": {
+        "text": "文字大小",
+        "lang_params": {
+          "en": "Text size",
+          "tw": "文字大小"
+        }
+      },
+      "default": "medium",
+      "options": [
+        {
+          "value": "small",
+          "label": {
+            "text": "小",
+            "lang_params": {
+              "en": "Small",
+              "tw": "小"
+            }
+          }
+        },
+        {
+          "value": "medium",
+          "label": {
+            "text": "中",
+            "lang_params": {
+              "en": "Medium",
+              "tw": "中"
+            }
+          }
+        },
+        {
+          "value": "large",
+          "label": {
+            "text": "大",
+            "lang_params": {
+              "en": "Large",
+              "tw": "大"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "select",
+      "id": "text_alignment",
+      "label": {
+        "text": "文本对齐",
+        "lang_params": {
+          "en": "Text alignment",
+          "tw": "文本對齊"
+        }
+      },
+      "default": "center",
+      "options": [
+        {
+          "value": "left",
+          "label": {
+            "text": "左对齐",
+            "lang_params": {
+              "en": "Left",
+              "tw": "左對齊"
+            }
+          }
+        },
+        {
+          "value": "center",
+          "label": {
+            "text": "居中",
+            "lang_params": {
+              "en": "Center",
+              "tw": "居中"
+            }
+          }
+        },
+        {
+          "value": "right",
+          "label": {
+            "text": "右对齐",
+            "lang_params": {
+              "en": "Right",
+              "tw": "右對齊"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "select",
+      "id": "content_position",
+      "label": {
+        "text": "内容显示位置",
+        "lang_params": {
+          "en": "Content position",
+          "tw": "內容顯示位置"
+        }
+      },
+      "default": "center",
+      "options": [
+        {
+          "value": "left",
+          "label": {
+            "text": "左侧",
+            "lang_params": {
+              "en": "Left",
+              "tw": "左側"
+            }
+          }
+        },
+        {
+          "value": "center",
+          "label": {
+            "text": "居中",
+            "lang_params": {
+              "en": "Center",
+              "tw": "居中"
+            }
+          }
+        },
+        {
+          "value": "right",
+          "label": {
+            "text": "右侧",
+            "lang_params": {
+              "en": "Right",
+              "tw": "右側"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "select",
+      "id": "text_color",
+      "label": {
+        "text": "文字颜色",
+        "lang_params": {
+          "en": "Text color",
+          "tw": "文字顏色"
+        }
+      },
+      "default": "white",
+      "options": [
+        {
+          "value": "white",
+          "label": {
+            "text": "白色",
+            "lang_params": {
+              "en": "White",
+              "tw": "白色"
+            }
+          }
+        },
+        {
+          "value": "black",
+          "label": {
+            "text": "黑色",
+            "lang_params": {
+              "en": "Black",
+              "tw": "黑色"
+            }
+          }
+        },
+        {
+          "value": "inherit",
+          "label": {
+            "text": "继承主题",
+            "lang_params": {
+              "en": "Inherit",
+              "tw": "繼承主題"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "按钮设置",
+        "lang_params": {
+          "en": "Button settings",
+          "tw": "按鈕設置"
+        }
+      }
+    },
+    {
+      "type": "language_input",
+      "id": "button_text",
+      "label": {
+        "text": "按钮文字",
+        "lang_params": {
+          "en": "Button text",
+          "tw": "按鈕文字"
+        }
+      },
+      "default": ""
+    },
+    {
+      "type": "url",
+      "id": "button_link",
+      "label": {
+        "text": "按钮链接",
+        "lang_params": {
+          "en": "Button link",
+          "tw": "按鈕鏈接"
+        }
+      }
+    },
+    {
+      "type": "select",
+      "id": "button_style",
+      "label": {
+        "text": "按钮样式",
+        "lang_params": {
+          "en": "Button style",
+          "tw": "按鈕樣式"
+        }
+      },
+      "default": "f-button--primary",
+      "options": [
+        {
+          "value": "f-button--primary",
+          "label": {
+            "text": "主要按钮",
+            "lang_params": {
+              "en": "Primary button",
+              "tw": "主要按鈕"
+            }
+          }
+        },
+        {
+          "value": "f-button--secondary",
+          "label": {
+            "text": "次要按钮",
+            "lang_params": {
+              "en": "Secondary button",
+              "tw": "次要按鈕"
+            }
+          }
+        },
+        {
+          "value": "f-button--white",
+          "label": {
+            "text": "白色按钮",
+            "lang_params": {
+              "en": "White button",
+              "tw": "白色按鈕"
+            }
+          }
+        },
+        {
+          "value": "f-button--link",
+          "label": {
+            "text": "下划线按钮",
+            "lang_params": {
+              "en": "Underline button",
+              "tw": "底線按鈕"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "select",
+      "id": "button_size",
+      "label": {
+        "text": "按钮尺寸",
+        "lang_params": {
+          "en": "Button size",
+          "tw": "按鈕尺寸"
+        }
+      },
+      "default": " ",
+      "options": [
+        {
+          "value": "f-button--small",
+          "label": {
+            "text": "小号",
+            "lang_params": {
+              "en": "Small",
+              "tw": "小號"
+            }
+          }
+        },
+        {
+          "value": " ",
+          "label": {
+            "text": "中号",
+            "lang_params": {
+              "en": "Medium",
+              "tw": "中號"
+            }
+          }
+        },
+        {
+          "value": "f-button--large",
+          "label": {
+            "text": "大号",
+            "lang_params": {
+              "en": "Large",
+              "tw": "大號"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "动画效果",
+        "lang_params": {
+          "en": "Animations",
+          "tw": "動畫效果"
+        }
+      }
+    },
+    {
+      "type": "select",
+      "id": "animations",
+      "label": {
+        "text": "视图中可见动画",
+        "lang_params": {
+          "en": "Visible in the view animation",
+          "tw": "視圖中可見動畫"
+        }
+      },
+      "default": "inherit",
+      "options": [
+        {
+          "value": "inherit",
+          "label": {
+            "text": "继承全局设置",
+            "lang_params": {
+              "en": "Inherit global setting",
+              "tw": "繼承全局設置"
+            }
+          }
+        },
+        {
+          "value": "fade-in",
+          "label": {
+            "text": "淡入",
+            "lang_params": {
+              "en": "Fade in",
+              "tw": "淡入"
+            }
+          }
+        },
+        {
+          "value": "fade-in-up",
+          "label": {
+            "text": "向上淡入",
+            "lang_params": {
+              "en": "Fade in up",
+              "tw": "向上淡入"
+            }
+          }
+        },
+        {
+          "value": "fade-in-left",
+          "label": {
+            "text": "向左淡入",
+            "lang_params": {
+              "en": "Fade in left",
+              "tw": "向左淡入"
+            }
+          }
+        },
+        {
+          "value": "fade-in-right",
+          "label": {
+            "text": "向右淡入",
+            "lang_params": {
+              "en": "Fade in right",
+              "tw": "向右淡入"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "自定义属性",
+        "lang_params": {
+          "en": "Custom attributes",
+          "tw": "自訂屬性"
+        }
+      }
+    },
+    {
+      "type": "text",
+      "id": "custom_class",
+      "label": {
+        "text": "自定义classes",
+        "lang_params": {
+          "en": "Custom classes",
+          "tw": "自訂classes"
+        }
+      }
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "自定义css代码",
+        "lang_params": {
+          "en": "Custom CSS",
+          "tw": "自訂css"
+        }
+      }
+    },
+    {
+      "type": "text",
+      "id": "custom_css",
+      "input_type": "textarea",
+      "rows": 4,
+      "label": {
+        "text": "CSS仅限此卡片使用",
+        "lang_params": {
+          "en": "CSS only for this card",
+          "tw": "css僅此卡片使用"
+        }
+      },
+      "default": "",
+      "info": {
+        "text": "您可以在这里填写自定义css，仅作用于当前卡片",
+        "lang_params": {
+          "en": "Custom CSS applies to this card only",
+          "tw": "自訂css僅作用於當前卡片"
+        }
+      }
+    }
+  ],
+  "presets": [
+    {
+      "name": {
+        "text": "弹窗视频",
+        "lang_params": {
+          "en": "Popup Video",
+          "tw": "彈窗視頻"
+        }
+      },
+      "card_type": "static",
+      "category": {
+        "text": "视频",
+        "lang_params": {
+          "en": "Video",
+          "tw": "視頻"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,1158 @@
+{
+  "sections": {
+    "custom-code-A2GVZ8X0ID": {
+      "type": "custom-code",
+      "blocks": [],
+      "block_order": [],
+      "settings": {
+        "cardID": "custom-code-A2GVZ8X0ID",
+        "visibility": true,
+        "custom_css": ".f-press--home .f-press__title {\n  font-family: var(--font-stack-header);\n}\n\n@media (min-width: 1280px) {\n  .f-press--home .f-press__title {\n    font-size: 30px;\n  }\n}\n\n@media (max-width: 767px) {\n  .sf-home__collection-list .f-section__header,\n  .sf-home__collection-list .f-slider-controls {\n    text-align: center;\n  }\n}"
+      },
+      "name": {
+        "text": "自定义CSS代码",
+        "lang_params": {
+          "en": "Custom css code",
+          "tw": "自定義CSS代碼"
+        }
+      }
+    },
+    "slider-GaSMg0nxAV": {
+      "type": "slider",
+      "blocks": {
+        "slider_item_1": {
+          "name": {
+            "text": "图片幻灯片",
+            "lang_params": {
+              "en": "Image slide",
+              "tw": "圖片幻燈片"
+            }
+          },
+          "type": "slider_item",
+          "settings": {
+            "background": {
+              "src": "https://cdn.shopify.com/s/files/1/0147/0962/0800/files/ceramic_slide_01.jpg?v=1659925984&width=2000",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 1920,
+              "height": 700,
+              "ratio": "2.74",
+              "type": ""
+            },
+            "mb_background": {
+              "src": "https://cdn.shopify.com/s/files/1/0147/0962/0800/files/ceramic_slide_m_01.png?v=1659926300&width=1000",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 800,
+              "height": 800,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "content_in_container": false,
+            "content_position": "center middle",
+            "text_alignment": "center",
+            "text_size": "large",
+            "text_color": "white",
+            "subheading": {
+              "text": "",
+              "lang_params": []
+            },
+            "title": {
+              "text": "The Elegant Art of<br>\nTable Settings",
+              "lang_params": []
+            },
+            "description": {
+              "text": "",
+              "lang_params": []
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_text": {
+              "text": "Shop now",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--white",
+            "button_size": " ",
+            "second_button_text": {
+              "text": "",
+              "lang_params": []
+            },
+            "second_button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "second_button_style": "f-button--primary",
+            "second_button_size": " ",
+            "show_footer": false,
+            "footer_alignment": "end",
+            "footer_text": {
+              "text": "New Collection",
+              "lang_params": []
+            },
+            "footer_button": {
+              "text": "Shop Now",
+              "lang_params": []
+            },
+            "footer_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "enable_preload_image": null
+          }
+        },
+        "slider_item_2": {
+          "name": {
+            "text": "图片幻灯片",
+            "lang_params": {
+              "en": "Image slide",
+              "tw": "圖片幻燈片"
+            }
+          },
+          "type": "slider_item",
+          "settings": {
+            "background": {
+              "src": "https://cdn.shopify.com/s/files/1/0147/0962/0800/files/ceramic_slide_02.jpg?v=1659925984&width=2000",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 1920,
+              "height": 700,
+              "ratio": "2.74",
+              "type": ""
+            },
+            "mb_background": {
+              "src": "https://cdn.shopify.com/s/files/1/0147/0962/0800/files/ceramic_slide_m_02.jpg?v=1659926300&width=1000",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 800,
+              "height": 800,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "content_in_container": false,
+            "content_position": "center middle",
+            "text_alignment": "center",
+            "text_size": "large",
+            "text_color": "white",
+            "subheading": {
+              "text": "",
+              "lang_params": []
+            },
+            "title": {
+              "text": "French Design and <br>\nMise en Place",
+              "lang_params": []
+            },
+            "description": {
+              "text": "",
+              "lang_params": []
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_text": {
+              "text": "Shop now",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--white",
+            "button_size": " ",
+            "second_button_text": {
+              "text": "",
+              "lang_params": []
+            },
+            "second_button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "second_button_style": "f-button--primary",
+            "second_button_size": " ",
+            "show_footer": false,
+            "footer_alignment": "end",
+            "footer_text": {
+              "text": "New Collection",
+              "lang_params": []
+            },
+            "footer_button": {
+              "text": "Shop Now",
+              "lang_params": []
+            },
+            "footer_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "enable_preload_image": null
+          }
+        },
+        "slider_item_3": {
+          "name": {
+            "text": "图片幻灯片",
+            "lang_params": {
+              "en": "Image slide",
+              "tw": "圖片幻燈片"
+            }
+          },
+          "type": "slider_item",
+          "settings": {
+            "background": {
+              "src": "https://cdn.shopify.com/s/files/1/0147/0962/0800/files/ceramic_slide_03.jpg?v=1659925984&width=2000",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 1920,
+              "height": 700,
+              "ratio": "2.74",
+              "type": ""
+            },
+            "mb_background": {
+              "src": "https://cdn.shopify.com/s/files/1/0147/0962/0800/files/ceramic_slide_m_03.jpg?v=1659926300&width=1000",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 800,
+              "height": 800,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "content_in_container": false,
+            "content_position": "center middle",
+            "text_alignment": "center",
+            "text_size": "large",
+            "text_color": "white",
+            "subheading": {
+              "text": "",
+              "lang_params": []
+            },
+            "title": {
+              "text": "A Salute to your<br>\nCeramic Satisfaction",
+              "lang_params": []
+            },
+            "description": {
+              "text": "",
+              "lang_params": []
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_text": {
+              "text": "Shop now",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--white",
+            "button_size": " ",
+            "second_button_text": {
+              "text": "",
+              "lang_params": []
+            },
+            "second_button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "second_button_style": "f-button--primary",
+            "second_button_size": " ",
+            "show_footer": false,
+            "footer_alignment": "end",
+            "footer_text": {
+              "text": "New Collection",
+              "lang_params": []
+            },
+            "footer_button": {
+              "text": "Shop Now",
+              "lang_params": []
+            },
+            "footer_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "enable_preload_image": null
+          }
+        }
+      },
+      "block_order": [
+        "slider_item_1",
+        "slider_item_2",
+        "slider_item_3"
+      ],
+      "settings": {
+        "cardID": "slider-GaSMg0nxAV",
+        "visibility": true,
+        "container": "w-full",
+        "slideshow_height": "adapt",
+        "show_overlay": false,
+        "dots_position": "right",
+        "dots_color": "light",
+        "show_dots": true,
+        "show_arrows": false,
+        "autorotate": false,
+        "autorotate_speed": 5,
+        "use_content_above": true,
+        "animations": "inherit",
+        "custom_class": "sf-home__slideshow",
+        "custom_css": ""
+      },
+      "name": {
+        "text": "幻灯片",
+        "lang_params": {
+          "en": "Slideshow",
+          "tw": "幻燈片"
+        }
+      }
+    },
+    "featured-collection-mLHuh9xOaz": {
+      "type": "featured-collection",
+      "blocks": [],
+      "block_order": [],
+      "settings": {
+        "cardID": "featured-collection-mLHuh9xOaz",
+        "visibility": true,
+        "heading": {
+          "text": "Designed with integrity",
+          "lang_params": { }
+        },
+        "heading_size": "h2",
+        "subheading": {
+          "text": "our best sellers",
+          "lang_params": []
+        },
+        "description": {
+          "text": "",
+          "lang_params": []
+        },
+        "header_alignment": "center",
+        "color_scheme": "default",
+        "container": "container-fluid",
+        "collection": {
+          "section_item_type": "product_collection_products",
+          "section_item_param": {
+            "id": ""
+          },
+          "section_item_data": ""
+        },
+        "show_countdown": false,
+        "countdown_end_date": null,
+        "product_to_show": 10,
+        "items_per_row": 5,
+        "item_gap": 30,
+        "pcard_layout": " ",
+        "pcard_image_ratio": " ",
+        "hide_title": false,
+        "enable_slider": false,
+        "show_pagination": false,
+        "show_navigation": false,
+        "show_button_on_header": null,
+        "show_button_on_bottom": null,
+        "button_text": {
+          "text": "SHOP NOW",
+          "lang_params": []
+        },
+        "button_style": "f-button--primary",
+        "button_size": " ",
+        "mobile_disable_slider": false,
+        "use_scroll_mobile": true,
+        "item_gap_mobile": 16,
+        "padding_top": 100,
+        "padding_bottom": 100,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "精选商品系列",
+        "lang_params": {
+          "en": "Featured collection",
+          "tw": "精選商品系列"
+        }
+      }
+    },
+    "collection-list-qjEcv1iqKH": {
+      "type": "collection-list",
+      "blocks": {
+        "collection_block_zrdG6n": {
+          "name": {
+            "text": "专辑",
+            "lang_params": {
+              "en": "Collection",
+              "tw": "專輯"
+            }
+          },
+          "type": "collection_block",
+          "settings": {
+            "collection": {
+              "section_item_type": "product_collection",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            },
+            "title": {
+              "text": "Bowls",
+              "lang_params": []
+            },
+            "item_image": {
+              "src": "https://cdn.shopify.com/s/files/1/0147/0962/0800/files/ceramic_col_box_01.jpg?v=1659929072&width=360",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 360,
+              "height": 486,
+              "ratio": "0.74",
+              "type": ""
+            }
+          }
+        },
+        "collection_block_ccFKWo": {
+          "name": {
+            "text": "专辑",
+            "lang_params": {
+              "en": "Collection",
+              "tw": "專輯"
+            }
+          },
+          "type": "collection_block",
+          "settings": {
+            "collection": {
+              "section_item_type": "product_collection",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            },
+            "title": {
+              "text": "Plates",
+              "lang_params": []
+            },
+            "item_image": {
+              "src": "https://cdn.shopify.com/s/files/1/0147/0962/0800/files/ceramic_col_box_02.jpg?v=1659929072&width=360",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 360,
+              "height": 486,
+              "ratio": "0.74",
+              "type": ""
+            }
+          }
+        },
+        "collection_block_RyFx4l": {
+          "name": {
+            "text": "专辑",
+            "lang_params": {
+              "en": "Collection",
+              "tw": "專輯"
+            }
+          },
+          "type": "collection_block",
+          "settings": {
+            "collection": {
+              "section_item_type": "product_collection",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            },
+            "title": {
+              "text": "Decaration",
+              "lang_params": []
+            },
+            "item_image": {
+              "src": "https://cdn.shopify.com/s/files/1/0147/0962/0800/files/ceramic_col_box_03.jpg?v=1659929072&width=360",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 360,
+              "height": 486,
+              "ratio": "0.74",
+              "type": ""
+            }
+          }
+        },
+        "collection_block_YmJqxZ": {
+          "name": {
+            "text": "专辑",
+            "lang_params": {
+              "en": "Collection",
+              "tw": "專輯"
+            }
+          },
+          "type": "collection_block",
+          "settings": {
+            "collection": {
+              "section_item_type": "product_collection",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            },
+            "title": {
+              "text": "The mugs",
+              "lang_params": []
+            },
+            "item_image": {
+              "src": "https://cdn.shopify.com/s/files/1/0147/0962/0800/files/ceramic_col_box_04.jpg?v=1659929072&width=360",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 360,
+              "height": 486,
+              "ratio": "0.74",
+              "type": ""
+            }
+          }
+        }
+      },
+      "block_order": [
+        "collection_block_zrdG6n",
+        "collection_block_ccFKWo",
+        "collection_block_RyFx4l",
+        "collection_block_YmJqxZ"
+      ],
+      "settings": {
+        "cardID": "collection-list-qjEcv1iqKH",
+        "visibility": true,
+        "heading": {
+          "text": "Our most popular styles",
+          "lang_params": []
+        },
+        "heading_size": "h2",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "description": {
+          "text": "Luxe, lightweight, and made with the perfect blend of cashmere and cotton.",
+          "lang_params": []
+        },
+        "button_label": {
+          "text": "",
+          "lang_params": []
+        },
+        "button_link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "button_style": "f-button--primary",
+        "header_alignment": "left",
+        "color_scheme": "footer",
+        "container": "container-fluid",
+        "layout": "left-side",
+        "expanded": true,
+        "card_style": "standard",
+        "text_alignment": "left",
+        "hover_effect": "scaling-up",
+        "article_image_aspect_ratio": "3/4",
+        "image_cropping": true,
+        "image_rounded": false,
+        "items_per_row": 4,
+        "item_gap": 30,
+        "enable_slider": true,
+        "show_pagination": false,
+        "show_navigation": true,
+        "autorotate": false,
+        "autorotate_speed": 5,
+        "mobile_disable_slider": false,
+        "use_scroll_mobile": true,
+        "mobile_gap": 10,
+        "hidden_slide_control_mobile": false,
+        "padding_top": 100,
+        "padding_bottom": 100,
+        "animations": "inherit",
+        "custom_class": "sf-home__collection-list",
+        "custom_css": ""
+      },
+      "name": {
+        "text": "专辑列表",
+        "lang_params": {
+          "en": "Collection list",
+          "tw": "專輯列表"
+        }
+      }
+    },
+    "press-NSIHfDspEH": {
+      "type": "press",
+      "blocks": {
+        "news_1": {
+          "name": {
+            "text": "新闻媒体",
+            "lang_params": []
+          },
+          "type": "news",
+          "settings": {
+            "title": {
+              "text": "<p>Super class, cute, comfortable. You can wear them with just about anything.</p>",
+              "lang_params": []
+            },
+            "image": {
+              "src": "https://cdn.shopify.com/s/files/1/0147/0962/0800/files/2.webp?v=1659931992",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 180,
+              "height": 98,
+              "ratio": "1.84",
+              "type": ""
+            },
+            "image_width": "150px"
+          }
+        },
+        "news_2": {
+          "name": {
+            "text": "新闻媒体",
+            "lang_params": {
+              "en": "Newspaper",
+              "tw": "新聞媒體"
+            }
+          },
+          "type": "news",
+          "settings": {
+            "title": {
+              "text": "<p>Super class, cute, comfortable. You can wear them with just about anything.</p>",
+              "lang_params": []
+            },
+            "image": {
+              "src": "https://cdn.shopify.com/s/files/1/0147/0962/0800/files/3.webp?v=1659931991",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 180,
+              "height": 98,
+              "ratio": "1.84",
+              "type": ""
+            },
+            "image_width": "150px"
+          }
+        },
+        "news_3": {
+          "name": {
+            "text": "新闻媒体",
+            "lang_params": {
+              "en": "Newspaper",
+              "tw": "新聞媒體"
+            }
+          },
+          "type": "news",
+          "settings": {
+            "title": {
+              "text": "<p>Super class, cute, comfortable. You can wear them with just about anything.</p>",
+              "lang_params": []
+            },
+            "image": {
+              "src": "https://cdn.shopify.com/s/files/1/0147/0962/0800/files/1.webp?v=1659931991",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 180,
+              "height": 98,
+              "ratio": "1.84",
+              "type": ""
+            },
+            "image_width": "150px"
+          }
+        },
+        "news_4": {
+          "name": {
+            "text": "新闻媒体",
+            "lang_params": {
+              "en": "Newspaper",
+              "tw": "新聞媒體"
+            }
+          },
+          "type": "news",
+          "settings": {
+            "title": {
+              "text": "<p>Super class, cute, comfortable. You can wear them with just about anything.</p>",
+              "lang_params": []
+            },
+            "image": {
+              "src": "https://cdn.shopify.com/s/files/1/0147/0962/0800/files/5.webp?v=1659931991",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 180,
+              "height": 98,
+              "ratio": "1.84",
+              "type": ""
+            },
+            "image_width": "150px"
+          }
+        },
+        "news_5": {
+          "name": {
+            "text": "新闻媒体",
+            "lang_params": {
+              "en": "Newspaper",
+              "tw": "新聞媒體"
+            }
+          },
+          "type": "news",
+          "settings": {
+            "title": {
+              "text": "<p>Super class, cute, comfortable. You can wear them with just about anything.</p>",
+              "lang_params": []
+            },
+            "image": {
+              "src": "https://cdn.shopify.com/s/files/1/0147/0962/0800/files/6.webp?v=1659931991",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 180,
+              "height": 98,
+              "ratio": "1.84",
+              "type": ""
+            },
+            "image_width": "150px"
+          }
+        },
+        "news_6": {
+          "name": {
+            "text": "新闻媒体",
+            "lang_params": {
+              "en": "Newspaper",
+              "tw": "新聞媒體"
+            }
+          },
+          "type": "news",
+          "settings": {
+            "title": {
+              "text": "<p>Super class, cute, comfortable. You can wear them with just about anything.</p>",
+              "lang_params": []
+            },
+            "image": {
+              "src": "https://cdn.shopify.com/s/files/1/0147/0962/0800/files/4.webp?v=1659931991",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 180,
+              "height": 98,
+              "ratio": "1.84",
+              "type": ""
+            },
+            "image_width": "150px"
+          }
+        }
+      },
+      "block_order": [
+        "news_1",
+        "news_2",
+        "news_3",
+        "news_4",
+        "news_5",
+        "news_6"
+      ],
+      "settings": {
+        "cardID": "press-NSIHfDspEH",
+        "visibility": true,
+        "heading": {
+          "text": "",
+          "lang_params": []
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "description": {
+          "text": "",
+          "lang_params": []
+        },
+        "header_alignment": "center",
+        "container": "container-fluid",
+        "color_scheme": "default",
+        "show_divider": null,
+        "autoplay": null,
+        "padding_top": 58,
+        "padding_bottom": 66,
+        "animations": "inherit",
+        "custom_class": "f-press--home",
+        "custom_css": ""
+      },
+      "name": {
+        "text": "媒体报道",
+        "lang_params": {
+          "en": "Press",
+          "tw": "媒體報導"
+        }
+      }
+    },
+    "lookbook-fLiPWd1j3q": {
+      "type": "lookbook",
+      "blocks": {
+        "shop-this-look_y1KEFc": {
+          "name": {
+            "text": "选购同款",
+            "lang_params": {
+              "en": "Shop this look",
+              "tw": "選購同款"
+            }
+          },
+          "type": "shop-this-look",
+          "settings": {
+            "color_scheme": "default",
+            "image": {
+              "src": "https://cdn.shopify.com/s/files/1/0147/0962/0800/files/ceramic_cat_box_01.jpg?v=1659930055&width=2000",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 520,
+              "height": 520,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "title_text": {
+              "text": "",
+              "lang_params": []
+            },
+            "title_size": "m:text-base",
+            "text_alignment": "center",
+            "title_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "Shop this look",
+              "lang_params": []
+            },
+            "product_item_1": {
+              "section_item_type": "product",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            },
+            "product_item_2": {
+              "section_item_type": "product",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            },
+            "product_item_3": {
+              "section_item_type": "product",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            }
+          }
+        },
+        "shop-this-look_NoskHZ": {
+          "name": {
+            "text": "选购同款",
+            "lang_params": {
+              "en": "Shop this look",
+              "tw": "選購同款"
+            }
+          },
+          "type": "shop-this-look",
+          "settings": {
+            "color_scheme": null,
+            "image": {
+              "src": "https://cdn.shopify.com/s/files/1/0147/0962/0800/files/ceramic_cat_box_02.jpg?v=1659930056&width=2000",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 520,
+              "height": 520,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "title_text": {
+              "text": "",
+              "lang_params": []
+            },
+            "title_size": "m:text-base",
+            "text_alignment": "center",
+            "title_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "Shop this look",
+              "lang_params": []
+            },
+            "product_item_1": {
+              "section_item_type": "product",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            },
+            "product_item_2": {
+              "section_item_type": "product",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            },
+            "product_item_3": {
+              "section_item_type": "product",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            }
+          }
+        },
+        "shop-this-look_6ByNPp": {
+          "name": {
+            "text": "选购同款",
+            "lang_params": {
+              "en": "Shop this look",
+              "tw": "選購同款"
+            }
+          },
+          "type": "shop-this-look",
+          "settings": {
+            "color_scheme": null,
+            "image": {
+              "src": "https://cdn.shopify.com/s/files/1/0147/0962/0800/files/ceramic_cat_box_03.jpg?v=1659930055&width=2000",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 520,
+              "height": 520,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "title_text": {
+              "text": "",
+              "lang_params": []
+            },
+            "title_size": "m:text-base",
+            "text_alignment": "center",
+            "title_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "Shop this look",
+              "lang_params": []
+            },
+            "product_item_1": {
+              "section_item_type": "product",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            },
+            "product_item_2": {
+              "section_item_type": "product",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            },
+            "product_item_3": {
+              "section_item_type": "product",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            }
+          }
+        }
+      },
+      "block_order": [
+        "shop-this-look_y1KEFc",
+        "shop-this-look_NoskHZ",
+        "shop-this-look_6ByNPp"
+      ],
+      "settings": {
+        "cardID": "lookbook-fLiPWd1j3q",
+        "visibility": true,
+        "heading": {
+          "text": "",
+          "lang_params": []
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "description": {
+          "text": "",
+          "lang_params": []
+        },
+        "header_alignment": "center",
+        "container": "container-fluid",
+        "color_scheme": "default",
+        "image_aspect_ratio": "original",
+        "use_scroll_mobile": true,
+        "padding_top": 0,
+        "padding_bottom": 50,
+        "animations": "inherit",
+        "enable_bg_zoom_effect": true,
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "产品画册",
+        "lang_params": {
+          "en": "Lookbook",
+          "tw": "產品畫冊"
+        }
+      }
+    },
+    "image-with-text-2-p5xXcZZBaQ": {
+      "type": "image-with-text-2",
+      "blocks": [],
+      "block_order": [],
+      "settings": {
+        "cardID": "image-with-text-2-p5xXcZZBaQ",
+        "visibility": true,
+        "color_scheme": "default",
+        "container": "w-full",
+        "hero_size": "adapt",
+        "show_overlay": false,
+        "image": {
+          "src": "https://cdn.shopify.com/s/files/1/0147/0962/0800/files/ceramic_cta.jpg?v=1659928770&width=2000",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": 1919,
+          "height": 550,
+          "ratio": "3.49",
+          "type": ""
+        },
+        "image_link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "parallax": false,
+        "parallax_direction": "vertical",
+        "content_in_container": false,
+        "content_position": "center middle",
+        "text_alignment": "center",
+        "text_size": "large",
+        "text_color": "white",
+        "title": {
+          "text": "Serving platter for one",
+          "lang_params": []
+        },
+        "subtitle": {
+          "text": "",
+          "lang_params": []
+        },
+        "text": {
+          "text": "",
+          "lang_params": []
+        },
+        "button_label": {
+          "text": "SHOP NOW",
+          "lang_params": []
+        },
+        "button_link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "button_style": "f-button--white",
+        "button_size": " ",
+        "text_alignment_mobile": "center",
+        "mb_image": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "use_content_above": false,
+        "animations": "inherit",
+        "enable_bg_zoom_effect": true,
+        "custom_class": "sf-home__hero",
+        "custom_css": ""
+      },
+      "name": {
+        "text": "图文叠加",
+        "lang_params": {
+          "en": "Image with text overlay",
+          "tw": "圖文疊加"
+        }
+      }
+    }
+  },
+  "order": [
+    "custom-code-A2GVZ8X0ID",
+    "slider-GaSMg0nxAV",
+    "featured-collection-mLHuh9xOaz",
+    "collection-list-qjEcv1iqKH",
+    "press-NSIHfDspEH",
+    "lookbook-fLiPWd1j3q",
+    "image-with-text-2-p5xXcZZBaQ"
+  ]
+}

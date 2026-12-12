@@ -1,0 +1,263 @@
+{
+  "module": "page",
+  "label": "自定义页面",
+  "apis": [
+    {
+      "id": "list",
+      "label": "页面列表",
+      "method": "POST",
+      "path": "/api/skill/page/list",
+      "param_style": "query",
+      "params": {
+        "pageNum": {
+          "type": "int",
+          "required": false,
+          "note": "第几页，不填写则默认第 1 页"
+        },
+        "pageSize": {
+          "type": "int",
+          "required": false,
+          "note": "每页的数据个数，不填写则使用系统默认值"
+        },
+        "title": {
+          "type": "string",
+          "required": false,
+          "note": "通过页面标题进行模糊搜索"
+        },
+        "created_at_begin": {
+          "type": "string",
+          "required": false,
+          "note": "创建时间过滤区间下限，格式：`2016-01-01 00:00:00"
+        },
+        "created_at_end": {
+          "type": "string",
+          "required": false,
+          "note": "创建时间过滤区间上限，格式：`2016-01-01 00:00:00"
+        }
+      },
+      "params_query": {
+        "pageNum": {
+          "type": "int",
+          "required": false
+        },
+        "pageSize": {
+          "type": "int",
+          "required": false
+        },
+        "title": {
+          "type": "string",
+          "required": false
+        },
+        "created_at_begin": {
+          "type": "string",
+          "required": false
+        },
+        "created_at_end": {
+          "type": "string",
+          "required": false
+        }
+      },
+      "returns": "返回字段: code, message, data, total, pageSize, totalPage, list, id, shop_id, handle, is_title_show, title"
+    },
+    {
+      "id": "info",
+      "label": "页面详情",
+      "method": "POST",
+      "path": "/api/skill/page/info",
+      "param_style": "query",
+      "params": {},
+      "params_query": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "页面 ID"
+        }
+      },
+      "returns": "返回字段: code, message"
+    },
+    {
+      "id": "create",
+      "label": "创建页面",
+      "method": "POST",
+      "path": "/api/skill/page/create",
+      "param_style": "json",
+      "params": {
+        "title": {
+          "type": "string",
+          "required": true,
+          "note": "页面标题"
+        },
+        "meta_is_edit": {
+          "type": "int",
+          "required": false,
+          "note": "SEO 是否独立编辑。`1` 未独立编辑，`2` 独立编辑；提交值会被忽略，由系统根据 `meta_title`、`meta_description` 是否同时提交自动计算"
+        },
+        "body_html": {
+          "type": "string",
+          "required": false,
+          "note": "页面正文内容（HTML）"
+        },
+        "handle": {
+          "type": "string",
+          "required": false,
+          "note": "页面 URL handle，不传时系统按 `title` 自动生成；与已有 handle 冲突会自动追加随机后缀"
+        },
+        "is_title_show": {
+          "type": "int",
+          "required": false,
+          "note": "前台商城是否显示标题。`1` 显示标题，`2` 不显示标题"
+        },
+        "meta_title": {
+          "type": "string",
+          "required": false,
+          "note": "SEO 标题。非独立编辑模式下从 `title` 取值即可"
+        },
+        "meta_keywords": {
+          "type": "string",
+          "required": false,
+          "note": "SEO 关键字"
+        },
+        "meta_description": {
+          "type": "string",
+          "required": false,
+          "note": "SEO 描述。非独立编辑模式下从 `body_html` 取值即可"
+        },
+        "translate_type": {
+          "type": "int",
+          "required": false,
+          "note": "翻译方式。`1` 强制翻译，`2` 只翻译多语言为空的部分，`3` 不翻译"
+        },
+        "template_type": {
+          "type": "string",
+          "required": false,
+          "note": "Mirox 模板布局样式（通过 `get-template-types` 接口获取可选值）"
+        },
+        "theme_identity": {
+          "type": "string",
+          "required": false,
+          "note": "主题标识"
+        },
+        "description_json": {
+          "type": "array",
+          "required": false,
+          "note": "JSON 描述对象"
+        },
+        "description_json_status": {
+          "type": "int",
+          "required": false,
+          "note": "description_json 状态"
+        },
+        "diy_css": {
+          "type": "string",
+          "required": false,
+          "note": "自定义 CSS 样式"
+        }
+      },
+      "returns": "[object Object]；返回字段: code, message",
+      "params_query": {}
+    },
+    {
+      "id": "update",
+      "label": "更新页面",
+      "method": "POST",
+      "path": "/api/skill/page/update",
+      "param_style": "json",
+      "params": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "页面 ID"
+        },
+        "meta_is_edit": {
+          "type": "int",
+          "required": false,
+          "note": "SEO 是否独立编辑。`1` 未独立编辑，`2` 独立编辑；提交值会被忽略，由系统根据 `meta_title`、`meta_description` 是否同时提交自动计算"
+        },
+        "title": {
+          "type": "string",
+          "required": true,
+          "note": "页面标题"
+        },
+        "body_html": {
+          "type": "string",
+          "required": false,
+          "note": "页面正文内容（HTML）"
+        },
+        "handle": {
+          "type": "string",
+          "required": false,
+          "note": "页面 URL handle，不传时系统按 `title` 重新生成；与已有 handle 冲突会自动追加随机后缀"
+        },
+        "is_title_show": {
+          "type": "int",
+          "required": false,
+          "note": "前台商城是否显示标题。`1` 显示标题，`2` 不显示标题"
+        },
+        "meta_title": {
+          "type": "string",
+          "required": false,
+          "note": "SEO 标题。非独立编辑模式下从 `title` 取值即可"
+        },
+        "meta_keywords": {
+          "type": "string",
+          "required": false,
+          "note": "SEO 关键字"
+        },
+        "meta_description": {
+          "type": "string",
+          "required": false,
+          "note": "SEO 描述。非独立编辑模式下从 `body_html` 取值即可"
+        },
+        "translate_type": {
+          "type": "int",
+          "required": false,
+          "note": "翻译方式。`1` 强制翻译，`2` 只翻译多语言为空的部分，`3` 不翻译"
+        },
+        "template_type": {
+          "type": "string",
+          "required": false,
+          "note": "Mirox 模板布局样式（通过 `get-template-types` 接口获取可选值）"
+        },
+        "theme_identity": {
+          "type": "string",
+          "required": false,
+          "note": "主题标识"
+        },
+        "description_json": {
+          "type": "array",
+          "required": false,
+          "note": "JSON 描述对象"
+        },
+        "description_json_status": {
+          "type": "int",
+          "required": false,
+          "note": "description_json 状态"
+        },
+        "diy_css": {
+          "type": "string",
+          "required": false,
+          "note": "自定义 CSS 样式"
+        }
+      },
+      "note": "其他字段同create",
+      "params_query": {},
+      "returns": "返回字段: code, message"
+    },
+    {
+      "id": "delete",
+      "label": "删除页面",
+      "method": "POST",
+      "path": "/api/skill/page/delete",
+      "param_style": "json",
+      "params": {
+        "ids": {
+          "type": "array",
+          "required": true,
+          "note": "页面 ID 数组，支持批量删除"
+        }
+      },
+      "params_query": {},
+      "returns": "返回字段: code, message, data"
+    }
+  ]
+}

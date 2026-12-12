@@ -1,0 +1,97 @@
+{
+  "module": "gcookie",
+  "label": "Cookie意见征求",
+  "apis": [
+    {
+      "id": "get",
+      "label": "Cookie意见征求-获取配置",
+      "method": "GET",
+      "path": "/api/skill/addons-gcookie/get",
+      "params": {},
+      "note": "获取Cookie弹窗完整配置(14字段:基础/拒绝/文本/颜色)。先get再set。get与set字段名一致。",
+      "returns": "{ status, country_type, country_codes, is_show_refuse, refuse_logic_type, refuse_ad_storage, refuse_ad_user_data, refuse_ad_personalization, refuse_analytics_storage, text_template, text_anchor, text_page_handle, click_new_page, color_diy }；返回字段: code, message, data",
+      "params_query": {}
+    },
+    {
+      "id": "set",
+      "label": "Cookie意见征求-保存配置",
+      "method": "POST",
+      "path": "/api/skill/addons-gcookie/set",
+      "params": {
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "插件开关：`1` 开启，`2` 关闭"
+        },
+        "country_type": {
+          "type": "int",
+          "required": true,
+          "note": "国家选择类型：`1` 全部国家，`2` 勾选国家"
+        },
+        "country_codes": {
+          "type": "array",
+          "required": false,
+          "note": "国家简码列表，`country_type = 2` 时必填"
+        },
+        "is_show_refuse": {
+          "type": "int",
+          "required": true,
+          "note": "是否显示拒绝按钮：`1` 显示，`2` 不显示"
+        },
+        "refuse_logic_type": {
+          "type": "int",
+          "required": true,
+          "note": "拒绝按钮逻辑类型：`1` 全部拒绝，`2` 全部允许，`3` 部分拒绝。仅 `is_show_refuse = 1` 时生效"
+        },
+        "refuse_ad_storage": {
+          "type": "int",
+          "required": true,
+          "note": "部分拒绝子项 ad_storage：`1` granted，`2` denied。仅 `refuse_logic_type = 3` 时生效"
+        },
+        "refuse_ad_user_data": {
+          "type": "int",
+          "required": true,
+          "note": "部分拒绝子项 ad_user_data：`1` granted，`2` denied。仅 `refuse_logic_type = 3` 时生效"
+        },
+        "refuse_ad_personalization": {
+          "type": "int",
+          "required": true,
+          "note": "部分拒绝子项 ad_personalization：`1` granted，`2` denied。仅 `refuse_logic_type = 3` 时生效"
+        },
+        "refuse_analytics_storage": {
+          "type": "int",
+          "required": true,
+          "note": "部分拒绝子项 analytics_storage：`1` granted，`2` denied。仅 `refuse_logic_type = 3` 时生效"
+        },
+        "text_template": {
+          "type": "object",
+          "required": true,
+          "note": "文字介绍模板，`name` 为默认文本，`lang_params` 为各语言版本。使用 `{{anchor_text}}` 嵌入锚文本"
+        },
+        "text_anchor": {
+          "type": "object",
+          "required": true,
+          "note": "锚文本对象，`name` 为默认值，`lang_params` 为各语言版本"
+        },
+        "text_page_handle": {
+          "type": "string",
+          "required": true,
+          "note": "锚文本对应的页面 handle"
+        },
+        "click_new_page": {
+          "type": "int",
+          "required": true,
+          "note": "链接打开方式：`1` 新页面打开，`2` 当前页面"
+        },
+        "color_diy": {
+          "type": "object",
+          "required": true,
+          "note": "定制颜色对象"
+        }
+      },
+      "note": "按字段更新，未提交字段保持原值（实测确认）。多字段复杂对象，建议从GET返回数据修改后完整提交。",
+      "returns": "[object Object]；返回字段: code, message, data",
+      "params_query": {}
+    }
+  ]
+}

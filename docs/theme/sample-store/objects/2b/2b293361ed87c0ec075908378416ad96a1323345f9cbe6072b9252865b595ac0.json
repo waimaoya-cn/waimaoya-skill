@@ -1,0 +1,220 @@
+{
+  "name": {
+    "text": "页脚",
+    "lang_params": {
+      "tw": "Footer",
+      "en": "頁尾"
+    }
+  },
+  "type": "footer",
+  "order": [
+    "footer-8AEwQXdYo2"
+  ],
+  "sections": {
+    "footer-8AEwQXdYo2": {
+      "type": "footer",
+      "blocks": {
+        "menu_Zujf6E": {
+          "name": {
+            "text": "菜单",
+            "lang_params": {
+              "en": "Menu",
+              "tw": "菜單"
+            }
+          },
+          "type": "menu",
+          "settings": {
+            "menu": {
+              "section_item_type": "menu",
+              "section_item_param": {
+                "id": 2,
+                "editId": "",
+                "title": "Footer menu"
+              },
+              "section_item_data": ""
+            },
+            "title": {
+              "text": "Quick link",
+              "lang_params": []
+            },
+            "width": "25%",
+            "order_first": false,
+            "open_default": false
+          }
+        },
+        "menu_uNPeLb": {
+          "name": {
+            "text": "菜单",
+            "lang_params": {
+              "en": "Menu",
+              "tw": "菜單"
+            }
+          },
+          "type": "menu",
+          "settings": {
+            "menu": {
+              "section_item_type": "menu",
+              "section_item_param": {
+                "id": 2,
+                "editId": "",
+                "title": "Footer menu"
+              },
+              "section_item_data": ""
+            },
+            "title": {
+              "text": "Company",
+              "lang_params": []
+            },
+            "width": "25%",
+            "order_first": false,
+            "open_default": false
+          }
+        },
+        "custom_text_RowvkO": {
+          "name": {
+            "text": "自定义内容",
+            "lang_params": {
+              "en": "Custom content",
+              "tw": "自定義內容"
+            }
+          },
+          "type": "custom_text",
+          "settings": {
+            "title": {
+              "text": " Always in style, effortlessly comfortable and easy to pair with any outfit.",
+              "lang_params": []
+            },
+            "image": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            },
+            "image_max": "200px",
+            "description": {
+              "text": "",
+              "lang_params": []
+            },
+            "width": "25%",
+            "order_first": false,
+            "open_default": false
+          }
+        },
+        "spacing_4X1Q78": {
+          "name": {
+            "text": "间距",
+            "lang_params": {
+              "en": "Spacing",
+              "tw": "間距"
+            }
+          },
+          "type": "spacing",
+          "settings": {
+            "width": "16%"
+          }
+        },
+        "our_store_oKgTrP": {
+          "name": {
+            "text": "关于",
+            "lang_params": {
+              "en": "About",
+              "tw": "關於"
+            }
+          },
+          "type": "our_store",
+          "settings": {
+            "title": {
+              "text": "Our store",
+              "lang_params": []
+            },
+            "description": {
+              "text": "<p>Find a location nearest you.</p>",
+              "lang_params": []
+            },
+            "show_email": false,
+            "show_phone": false,
+            "show_socials_link": true,
+            "width": "33%",
+            "order_first": false,
+            "open_default": false
+          }
+        }
+      },
+      "block_order": [
+        "custom_text_RowvkO",
+        "spacing_4X1Q78",
+        "menu_Zujf6E",
+        "menu_uNPeLb",
+        "our_store_oKgTrP"
+      ],
+      "settings": {
+        "cardID": "footer-8AEwQXdYo2",
+        "visibility": true,
+        "color_scheme": "dark",
+        "design": "footer-1",
+        "container": "container-fluid",
+        "bordered": false,
+        "copyright": "&copy; Shop name 2025",
+        "show_country_selector": false,
+        "show_currency_selector": true,
+        "show_language_selector": true,
+        "show_social_links": false,
+        "enable_follow_on_shop": true,
+        "show_payment_icons": true,
+        "image_custom_payment": {
+          "image_src": "",
+          "image_alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "image_data": [],
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "payment_icons_width": 300,
+        "footer_bottom_color_scheme": "dark",
+        "footer_bottom_menu": {
+          "section_item_type": "menu",
+          "section_item_param": {
+            "id": "",
+            "editId": "",
+            "title": "",
+            "handle": ""
+          },
+          "section_item_data": ""
+        },
+        "show_menu_item_divider": true,
+        "custom_css": " .f-footer--block:nth-child(1) .f-footer--block-title {\n    font-size: 20px;\n    font-weight: 300;\n}\n.f-footer .f-footer--middle .social-media-links {    column-gap: 28px;row-gap: 20px;}\n.f-footer .f-footer--middle .social-media-links  a{color:inherit;background-color: transparent;width:auto;height:auto;}\n.f-footer .f-footer--middle .social-media-links  a:hover{color:inherit;box-shadow:none}",
+        "wap_language": {
+          "section_item_type": "language",
+          "section_item_param": "",
+          "section_item_data": ""
+        },
+        "wap_currency": {
+          "section_item_type": "currency",
+          "section_item_param": "",
+          "section_item_data": ""
+        }
+      },
+      "name": {
+        "text": "页脚",
+        "lang_params": {
+          "en": "Footer",
+          "tw": "頁腳"
+        }
+      }
+    }
+  }
+}

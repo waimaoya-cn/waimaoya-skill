@@ -1,0 +1,1812 @@
+{
+  "sections": {
+    "slider-GaSMg0nxAV": {
+      "type": "slider",
+      "blocks": {
+        "slider_item_1": {
+          "name": {
+            "text": "图片幻灯片",
+            "lang_params": {
+              "en": "Image slide",
+              "tw": "圖片幻燈片"
+            }
+          },
+          "type": "slider_item",
+          "settings": {
+            "background": {
+              "src": "https://cdn.shopify.com/s/files/1/2348/0105/files/slide1.webp?v=1709092833&width=2000",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 2000,
+              "height": 1049,
+              "ratio": "1.91",
+              "type": ""
+            },
+            "mb_background": {
+              "src": "https://cdn.shopify.com/s/files/1/2348/0105/files/slide1-m.webp?v=1709092832&width=1000",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 1000,
+              "height": 1760,
+              "ratio": "0.57",
+              "type": ""
+            },
+            "content_in_container": true,
+            "content_position": "left middle",
+            "text_alignment": "left",
+            "text_size": "large",
+            "text_color": "white",
+            "subheading": {
+              "text": "New Arrivals",
+              "lang_params": []
+            },
+            "title": {
+              "text": "Ultimate Winter<br/> Warmer",
+              "lang_params": []
+            },
+            "description": {
+              "text": "",
+              "lang_params": []
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_text": {
+              "text": "Shop now",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--secondary",
+            "button_size": " ",
+            "second_button_text": {
+              "text": "",
+              "lang_params": []
+            },
+            "second_button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "second_button_style": "f-button--white",
+            "second_button_size": " ",
+            "show_footer": true,
+            "footer_alignment": "start",
+            "footer_text": {
+              "text": "New Collection",
+              "lang_params": []
+            },
+            "footer_button": {
+              "text": "Shop Now",
+              "lang_params": []
+            },
+            "footer_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "enable_preload_image": null
+          }
+        },
+        "slider_item_2": {
+          "name": {
+            "text": "图片幻灯片",
+            "lang_params": {
+              "en": "Image slide",
+              "tw": "圖片幻燈片"
+            }
+          },
+          "type": "slider_item",
+          "settings": {
+            "background": {
+              "src": "https://cdn.shopify.com/s/files/1/2348/0105/files/slide2.webp?v=1709092833&width=2000",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 2000,
+              "height": 1049,
+              "ratio": "1.91",
+              "type": ""
+            },
+            "mb_background": {
+              "src": "https://cdn.shopify.com/s/files/1/2348/0105/files/slide2-m.webp?v=1709092833&width=1000",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 1000,
+              "height": 1760,
+              "ratio": "0.57",
+              "type": ""
+            },
+            "content_in_container": true,
+            "content_position": "left middle",
+            "text_alignment": "left",
+            "text_size": "large",
+            "text_color": "white",
+            "subheading": {
+              "text": "New Arrivals",
+              "lang_params": []
+            },
+            "title": {
+              "text": "Responsible<br/> Denim Lab",
+              "lang_params": []
+            },
+            "description": {
+              "text": "",
+              "lang_params": []
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_text": {
+              "text": "Shop now",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--secondary",
+            "button_size": " ",
+            "second_button_text": {
+              "text": "",
+              "lang_params": []
+            },
+            "second_button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "second_button_style": "f-button--primary",
+            "second_button_size": " ",
+            "show_footer": true,
+            "footer_alignment": "end",
+            "footer_text": {
+              "text": "New Collection",
+              "lang_params": []
+            },
+            "footer_button": {
+              "text": "Shop Now",
+              "lang_params": []
+            },
+            "footer_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "enable_preload_image": null
+          }
+        }
+      },
+      "block_order": [
+        "slider_item_1",
+        "slider_item_2"
+      ],
+      "settings": {
+        "cardID": "slider-GaSMg0nxAV",
+        "visibility": true,
+        "container": "w-full",
+        "slideshow_height": "adapt",
+        "show_overlay": false,
+        "dots_position": "right",
+        "dots_color": "light",
+        "show_dots": true,
+        "show_arrows": false,
+        "autorotate": false,
+        "autorotate_speed": 5,
+        "use_content_above": true,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": "@media (max-width: 767px) {\n    .f-slide__content {\n        text-align: center;\n    }\n\t.f-slide__wrapper {\n        justify-content:center;\n    }\n\t.f-slide__button {\n        justify-content: center;\n    }\n}"
+      },
+      "name": {
+        "text": "幻灯片",
+        "lang_params": {
+          "en": "Slideshow",
+          "tw": "幻燈片"
+        }
+      }
+    },
+    "product-tabs-j7cwTGOSOd": {
+      "type": "product-tabs",
+      "blocks": {
+        "tab_1": {
+          "name": {
+            "text": "标签页",
+            "lang_params": {
+              "en": "Tab",
+              "tw": "標籤頁"
+            }
+          },
+          "type": "tab",
+          "settings": {
+            "title": {
+              "text": "Best sellers",
+              "lang_params": []
+            },
+            "collection": {
+              "section_item_type": "product_collection_products",
+              "section_item_param": {"id": ""},
+              "section_item_data": ""
+            }
+          }
+        },
+        "tab_2": {
+          "name": {
+            "text": "标签页",
+            "lang_params": {
+              "en": "Tab",
+              "tw": "標籤頁"
+            }
+          },
+          "type": "tab",
+          "settings": {
+            "title": {
+              "text": "New arrivals",
+              "lang_params": []
+            },
+            "collection": {
+              "section_item_type": "product_collection_products",
+              "section_item_param": {"id": ""},
+              "section_item_data": ""
+            }
+          }
+        }
+      },
+      "block_order": [
+        "tab_1",
+        "tab_2"
+      ],
+      "settings": {
+        "cardID": "product-tabs-j7cwTGOSOd",
+        "visibility": true,
+        "heading": {
+          "text": "This Week's Highlights",
+          "lang_params": []
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "description": {
+          "text": "",
+          "lang_params": []
+        },
+        "header_alignment": "center",
+        "container": "container-fluid",
+        "color_scheme": "default",
+        "tab_header": "horizontal",
+        "limit": 10,
+        "show_button": true,
+        "button_label": {
+          "text": "Shop All Products",
+          "lang_params": []
+        },
+        "button_style": "f-button--secondary",
+        "button_size": " ",
+        "pcard_layout": " ",
+        "pcard_image_ratio": " ",
+        "items_per_row": 5,
+        "item_gap": 30,
+        "enable_slider": false,
+        "show_navigation": true,
+        "show_pagination": false,
+        "mobile_disable_slider": false,
+        "use_scroll_mobile": true,
+        "item_gap_mobile": 16,
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "产品Tab",
+        "lang_params": {
+          "en": "Product tabs",
+          "tw": "產品Tab"
+        }
+      }
+    },
+    "banner-with-slider-5YBeIF1exC": {
+      "type": "banner-with-slider",
+      "blocks": {
+        "item_slide_1": {
+          "name": "Item slide",
+          "type": "item_slide",
+          "settings": {
+            "item_image": {
+              "src": "https://cdn.shopify.com/s/files/1/2348/0105/files/banner-slider1.webp?v=1709093093&width=1066",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 533,
+              "height": 395,
+              "ratio": "1.35",
+              "type": ""
+            },
+            "color_scheme": null,
+            "content_text_color": "black",
+            "content_position": "left middle",
+            "text_alignment": "left",
+            "subheading": {
+              "text": "",
+              "lang_params": []
+            },
+            "heading": {
+              "text": "New <br> Collection",
+              "lang_params": []
+            },
+            "description": {
+              "text": "",
+              "lang_params": []
+            },
+            "text_size": "h2",
+            "button_text": {
+              "text": "Shop Now",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        },
+        "item_slide_2": {
+          "name": "Item slide",
+          "type": "item_slide",
+          "settings": {
+            "item_image": {
+              "src": "https://cdn.shopify.com/s/files/1/2348/0105/files/banner-slider3.webp?v=1709093094&width=1066",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 533,
+              "height": 395,
+              "ratio": "1.35",
+              "type": ""
+            },
+            "color_scheme": null,
+            "content_text_color": "black",
+            "content_position": "left middle",
+            "text_alignment": "left",
+            "subheading": {
+              "text": "Hot this week",
+              "lang_params": []
+            },
+            "heading": {
+              "text": "Chenille sweater with<br> raglan sleeves",
+              "lang_params": []
+            },
+            "description": {
+              "text": "",
+              "lang_params": []
+            },
+            "text_size": "h2",
+            "button_text": {
+              "text": "Shop Now",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        },
+        "item_slide_3": {
+          "name": "Item slide",
+          "type": "item_slide",
+          "settings": {
+            "item_image": {
+              "src": "https://cdn.shopify.com/s/files/1/2348/0105/files/banner-slider2.webp?v=1709093093&width=1066",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 533,
+              "height": 395,
+              "ratio": "1.35",
+              "type": ""
+            },
+            "color_scheme": null,
+            "content_text_color": "black",
+            "content_position": "left middle",
+            "text_alignment": "left",
+            "subheading": {
+              "text": "Hot this week",
+              "lang_params": []
+            },
+            "heading": {
+              "text": "Chenille sweater with<br> raglan sleeves",
+              "lang_params": []
+            },
+            "description": {
+              "text": "",
+              "lang_params": []
+            },
+            "text_size": "h2",
+            "button_text": {
+              "text": "Shop Now",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        }
+      },
+      "block_order": [
+        "item_slide_1",
+        "item_slide_2",
+        "item_slide_3"
+      ],
+      "settings": {
+        "cardID": "banner-with-slider-5YBeIF1exC",
+        "visibility": true,
+        "heading": {
+          "text": "",
+          "lang_params": []
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "header_alignment": "center",
+        "layout": "layout-1",
+        "container": "w-full",
+        "color_scheme": null,
+        "slide_autoplay": false,
+        "pagination_position": null,
+        "autorotate_speed": 5,
+        "columns_mobile": "2",
+        "use_scroll_mobile": true,
+        "banner_image_1": {
+          "src": "https://cdn.shopify.com/s/files/1/2348/0105/files/banner-card1.webp?v=1709093093&width=533",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": 360,
+          "height": 533,
+          "ratio": "0.68",
+          "type": ""
+        },
+        "banner_image_mobile_1": {
+          "src": "https://cdn.shopify.com/s/files/1/2348/0105/files/image_card_mobile1.webp?v=1709344205&width=720",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": 720,
+          "height": 534,
+          "ratio": "1.35",
+          "type": ""
+        },
+        "button_text_1": {
+          "text": "Shop Now",
+          "lang_params": []
+        },
+        "button_link_1": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "button_style_1": "f-button--white",
+        "button_size_1": " ",
+        "banner_image_2": {
+          "src": "https://cdn.shopify.com/s/files/1/2348/0105/files/image_card_mobile2.webp?v=1709344205&width=720",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": 533,
+          "height": 395,
+          "ratio": "1.35",
+          "type": ""
+        },
+        "banner_image_mobile_2": {
+          "src": "https://cdn.shopify.com/s/files/1/2348/0105/files/image_card_mobile2.webp?v=1709344205&width=720",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": 533,
+          "height": 395,
+          "ratio": "1.35",
+          "type": ""
+        },
+        "button_text_2": {
+          "text": "Shop Now",
+          "lang_params": []
+        },
+        "button_link_2": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "button_style_2": "f-button--white",
+        "button_size_2": " ",
+        "banner_image_3": {
+          "src": "https://cdn.shopify.com/s/files/1/2348/0105/files/banner-card3.webp?v=1709093092&width=720",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": 533,
+          "height": 395,
+          "ratio": "1.35",
+          "type": ""
+        },
+        "banner_image_mobile_3": {
+          "src": "https://cdn.shopify.com/s/files/1/2348/0105/files/banner-card3.webp?v=1709093092&width=720",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": 533,
+          "height": 395,
+          "ratio": "1.35",
+          "type": ""
+        },
+        "button_text_3": {
+          "text": "Shop Now",
+          "lang_params": []
+        },
+        "button_link_3": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "button_style_3": "f-button--white",
+        "button_size_3": " ",
+        "banner_image_4": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "banner_image_mobile_4": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "button_text_4": {
+          "text": "Shop Now",
+          "lang_params": []
+        },
+        "button_link_4": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "button_style_4": "f-button--white",
+        "button_size_4": " ",
+        "padding_top": 0,
+        "padding_bottom": 50,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "带滑块的图像-1",
+        "lang_params": {
+          "en": "Image with slider 1",
+          "tw": "帶有滑桿的圖像-1"
+        }
+      }
+    },
+    "collection-list-aYklJNUg3b": {
+      "type": "collection-list",
+      "blocks": {
+        "collection_block_1": {
+          "name": {
+            "text": "专辑",
+            "lang_params": {
+              "en": "Collection",
+              "tw": "專輯"
+            }
+          },
+          "type": "collection_block",
+          "settings": {
+            "collection": {
+              "section_item_type": "product_collection",
+              "section_item_param": {"id": ""},
+              "section_item_data": ""
+            },
+            "title": {
+              "text": "Top",
+              "lang_params": []
+            },
+            "item_image": {
+              "src": "https://cdn.shopify.com/s/files/1/2348/0105/files/c1.jpg?v=1709095071&width=360",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 360,
+              "height": 360,
+              "ratio": "1.00",
+              "type": ""
+            }
+          }
+        },
+        "collection_block_2": {
+          "name": {
+            "text": "专辑",
+            "lang_params": {
+              "en": "Collection",
+              "tw": "專輯"
+            }
+          },
+          "type": "collection_block",
+          "settings": {
+            "collection": {
+              "section_item_type": "product_collection",
+              "section_item_param": {"id": "" },
+              "section_item_data": ""
+            },
+            "title": {
+              "text": "Shirts",
+              "lang_params": []
+            },
+            "item_image": {
+              "src": "https://cdn.shopify.com/s/files/1/2348/0105/files/c2.jpg?v=1709095071&width=360",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 360,
+              "height": 360,
+              "ratio": "1.00",
+              "type": ""
+            }
+          }
+        },
+        "collection_block_3": {
+          "name": {
+            "text": "专辑",
+            "lang_params": {
+              "en": "Collection",
+              "tw": "專輯"
+            }
+          },
+          "type": "collection_block",
+          "settings": {
+            "collection": {
+              "section_item_type": "product_collection",
+              "section_item_param": {"id": "" },
+              "section_item_data": ""
+            },
+            "title": {
+              "text": "Sunglasses",
+              "lang_params": []
+            },
+            "item_image": {
+              "src": "https://cdn.shopify.com/s/files/1/2348/0105/files/c3.jpg?v=1709095071&width=360",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 360,
+              "height": 360,
+              "ratio": "1.00",
+              "type": ""
+            }
+          }
+        },
+        "collection_block_4": {
+          "name": {
+            "text": "专辑",
+            "lang_params": {
+              "en": "Collection",
+              "tw": "專輯"
+            }
+          },
+          "type": "collection_block",
+          "settings": {
+            "collection": {
+              "section_item_type": "product_collection",
+              "section_item_param": {"id": "" },
+              "section_item_data": ""
+            },
+            "title": {
+              "text": "Shorts",
+              "lang_params": []
+            },
+            "item_image": {
+              "src": "https://cdn.shopify.com/s/files/1/2348/0105/files/c4.jpg?v=1709095071&width=360",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 360,
+              "height": 360,
+              "ratio": "1.00",
+              "type": ""
+            }
+          }
+        },
+        "collection_block_qjw5m4": {
+          "name": {
+            "text": "专辑",
+            "lang_params": {
+              "en": "Collection",
+              "tw": "專輯"
+            }
+          },
+          "type": "collection_block",
+          "settings": {
+            "collection": {
+              "section_item_type": "product_collection",
+              "section_item_param": {"id": ""},
+              "section_item_data": ""
+            },
+            "title": {
+              "text": "Leather Bags",
+              "lang_params": []
+            },
+            "item_image": {
+              "src": "https://cdn.shopify.com/s/files/1/2348/0105/files/c5.jpg?v=1709095071&width=360",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 360,
+              "height": 360,
+              "ratio": "1.00",
+              "type": ""
+            }
+          }
+        }
+      },
+      "block_order": [
+        "collection_block_1",
+        "collection_block_2",
+        "collection_block_3",
+        "collection_block_4",
+        "collection_block_qjw5m4"
+      ],
+      "settings": {
+        "cardID": "collection-list-aYklJNUg3b",
+        "visibility": true,
+        "heading": {
+          "text": "Living out every single day and <br> be brave to show off your own true colors",
+          "lang_params": []
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "Mirox store",
+          "lang_params": []
+        },
+        "description": {
+          "text": "Our new cozy collection is made with environmentally friendly materials and<br>\nsimple to care for so you can stay cozy wherever .",
+          "lang_params": []
+        },
+        "button_label": {
+          "text": "Shop Collection",
+          "lang_params": []
+        },
+        "button_link": {
+          "url_type": 2,
+          "url_value": "/collections/grid-4-columns",
+          "object_id": 58,
+          "object_title": "Grid 4 columns"
+        },
+        "button_style": "f-button--link",
+        "header_alignment": "center",
+        "color_scheme": "default",
+        "container": "container-fluid",
+        "layout": "grid",
+        "expanded": true,
+        "card_style": "standard",
+        "text_alignment": "center",
+        "hover_effect": "scaling-up",
+        "article_image_aspect_ratio": "1/1",
+        "image_cropping": true,
+        "image_rounded": false,
+        "items_per_row": 5,
+        "item_gap": 12,
+        "enable_slider": false,
+        "show_pagination": false,
+        "show_navigation": false,
+        "autorotate": false,
+        "autorotate_speed": 5,
+        "mobile_disable_slider": false,
+        "use_scroll_mobile": true,
+        "mobile_gap": 10,
+        "hidden_slide_control_mobile": false,
+        "padding_top": 62,
+        "padding_bottom": 20,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "专辑列表",
+        "lang_params": {
+          "en": "Collection list",
+          "tw": "專輯列表"
+        }
+      }
+    },
+    "lookbook-fLiPWd1j3q": {
+      "type": "lookbook",
+      "blocks": {
+        "lookbook-slider_YLcNsM": {
+          "name": {
+            "text": "画册滑块",
+            "lang_params": {
+              "en": "Lookbook slider",
+              "tw": "畫冊滑塊"
+            }
+          },
+          "type": "lookbook-slider",
+          "settings": {
+            "color_scheme": "default",
+            "sub_title": {
+              "text": "",
+              "lang_params": []
+            },
+            "title": {
+              "text": "Shop this look",
+              "lang_params": { }
+            },
+            "heading_size": "h3",
+            "text": {
+              "text": "",
+              "lang_params": []
+            },
+            "content_alignment": "left",
+            "text_color": "black",
+            "image": {
+              "src": "https://cdn.shopify.com/s/files/1/2348/0105/files/lookbook_dba71ebc-8fbc-45d5-837e-f4c44f4d5c6d.webp?v=1709093492&width=1500",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 1170,
+              "height": 1500,
+              "ratio": "0.78",
+              "type": ""
+            },
+            "image_position": "left",
+            "button_style": "light",
+            "color_scheme_hovered": "default",
+            "top_1": 31,
+            "left_1": 53,
+            "product_1": {
+              "section_item_type": "product",
+              "section_item_param": {"id": "" },
+              "section_item_data": ""
+            },
+            "top_2": 51,
+            "left_2": 50,
+            "product_2": {
+              "section_item_type": "product",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            },
+            "top_3": 61,
+            "left_3": 48,
+            "product_3": {
+              "section_item_type": "product",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            },
+            "top_4": 0,
+            "left_4": 0,
+            "product_4": {
+              "section_item_type": "product",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            },
+            "top_5": 20,
+            "left_5": 0,
+            "product_5": {
+              "section_item_type": "product",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            },
+            "product_per_view": "1",
+            "show_pagination": true,
+            "pagination_style": "fraction",
+            "show_navigation": true,
+            "pcard_layout": " ",
+            "pcard_image_ratio": " ",
+            "hide_title": false
+          }
+        }
+      },
+      "block_order": [
+        "lookbook-slider_YLcNsM"
+      ],
+      "settings": {
+        "cardID": "lookbook-fLiPWd1j3q",
+        "visibility": true,
+        "heading": {
+          "text": "",
+          "lang_params": []
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "description": {
+          "text": "",
+          "lang_params": []
+        },
+        "header_alignment": "center",
+        "container": "container-fluid",
+        "color_scheme": null,
+        "image_aspect_ratio": "3/4",
+        "use_scroll_mobile": true,
+        "padding_top": 20,
+        "padding_bottom": 50,
+        "animations": "inherit",
+        "enable_bg_zoom_effect": true,
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "产品画册",
+        "lang_params": {
+          "en": "Lookbook",
+          "tw": "產品畫冊"
+        }
+      }
+    },
+    "brand-list-U6g6PsK68i": {
+      "type": "brand-list",
+      "blocks": {
+        "image_1": {
+          "name": {
+            "text": "图片",
+            "lang_params": {
+              "en": "Image",
+              "tw": "圖片"
+            }
+          },
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "https://cdn.shopify.com/s/files/1/2348/0105/files/logo-1.webp?v=1708485695&width=165",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 320,
+              "height": 162,
+              "ratio": "1.98",
+              "type": ""
+            },
+            "image_by_url": null,
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "max_width": "150px"
+          }
+        },
+        "image_2": {
+          "name": {
+            "text": "图片",
+            "lang_params": {
+              "en": "Image",
+              "tw": "圖片"
+            }
+          },
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "https://cdn.shopify.com/s/files/1/2348/0105/files/logo-2.webp?v=1708485695&width=165",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 320,
+              "height": 162,
+              "ratio": "1.98",
+              "type": ""
+            },
+            "image_by_url": null,
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "max_width": "150px"
+          }
+        },
+        "image_3": {
+          "name": {
+            "text": "图片",
+            "lang_params": {
+              "en": "Image",
+              "tw": "圖片"
+            }
+          },
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "https://cdn.shopify.com/s/files/1/2348/0105/files/logo-3.webp?v=1708485694&width=165",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 315,
+              "height": 157,
+              "ratio": "2.01",
+              "type": ""
+            },
+            "image_by_url": null,
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "max_width": "150px"
+          }
+        },
+        "image_4": {
+          "name": {
+            "text": "图片",
+            "lang_params": {
+              "en": "Image",
+              "tw": "圖片"
+            }
+          },
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "https://cdn.shopify.com/s/files/1/2348/0105/files/logo-5.webp?v=1708485695&width=165",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 320,
+              "height": 162,
+              "ratio": "1.98",
+              "type": ""
+            },
+            "image_by_url": null,
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "max_width": "150px"
+          }
+        },
+        "image_F6grFq": {
+          "name": {
+            "text": "图片",
+            "lang_params": {
+              "en": "Image",
+              "tw": "圖片"
+            }
+          },
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "https://cdn.shopify.com/s/files/1/2348/0105/files/logo-4.webp?v=1708485695&width=165",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 320,
+              "height": 162,
+              "ratio": "1.98",
+              "type": ""
+            },
+            "image_by_url": null,
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "max_width": "150px"
+          }
+        },
+        "image_BWUV5d": {
+          "name": {
+            "text": "图片",
+            "lang_params": {
+              "en": "Image",
+              "tw": "圖片"
+            }
+          },
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "https://cdn.shopify.com/s/files/1/2348/0105/files/logo-6.webp?v=1708485695&width=165",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 320,
+              "height": 162,
+              "ratio": "1.98",
+              "type": ""
+            },
+            "image_by_url": null,
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "max_width": "150px"
+          }
+        }
+      },
+      "block_order": [
+        "image_1",
+        "image_2",
+        "image_3",
+        "image_4",
+        "image_F6grFq",
+        "image_BWUV5d"
+      ],
+      "settings": {
+        "cardID": "brand-list-U6g6PsK68i",
+        "visibility": true,
+        "heading": {
+          "text": "Featured in Press",
+          "lang_params": []
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "header_alignment": "center",
+        "container": "container-fluid",
+        "color_scheme": "default",
+        "item_per_row": 6,
+        "column_gap": 0,
+        "row_gap": 30,
+        "column_gap_mobile": 10,
+        "row_gap_mobile": 10,
+        "enable_slider": false,
+        "show_nav": false,
+        "show_pagination": false,
+        "autorotate": false,
+        "autorotate_speed": 3,
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": " .f-section__heading {\n    font-size: 18px;\n    font-weight: 500;\n}"
+      },
+      "name": {
+        "text": "品牌列表",
+        "lang_params": {
+          "en": "Brands list",
+          "tw": "品牌列表"
+        }
+      }
+    },
+    "testimonials-3NvENPCqYf": {
+      "type": "testimonials",
+      "blocks": {
+        "testimonial_1": {
+          "name": {
+            "text": "客户评价",
+            "lang_params": {
+              "en": "Testimonial",
+              "tw": "客戶評價"
+            }
+          },
+          "type": "testimonial",
+          "settings": {
+            "title": {
+              "text": "Love it so much",
+              "lang_params": []
+            },
+            "description": {
+              "text": "Was I in Hawaii?! No. Did I feel like I was in Hawaii?! No, because it’s snowing outside. But, would I wear this in Hawaii ❤️",
+              "lang_params": []
+            },
+            "footer": {
+              "text": "Jared S.",
+              "lang_params": []
+            },
+            "image": {
+              "src": "https://cdn.shopify.com/s/files/1/2348/0105/files/testi1.png?v=1709093682&width=360",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 360,
+              "height": 360,
+              "ratio": "1",
+              "type": ""
+            },
+            "image_text": {
+              "text": "",
+              "lang_params": []
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "product": {
+              "section_item_type": "product",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            }
+          }
+        },
+        "testimonial_2": {
+          "name": {
+            "text": "客户评价",
+            "lang_params": {
+              "en": "Testimonial",
+              "tw": "客戶評價"
+            }
+          },
+          "type": "testimonial",
+          "settings": {
+            "title": {
+              "text": "Love it so much",
+              "lang_params": []
+            },
+            "description": {
+              "text": "Always getting compliments from family, friends, and strangers. Always getting compliments from family, friends, and strangers.🤗 🙌",
+              "lang_params": []
+            },
+            "footer": {
+              "text": "Alyssa A.",
+              "lang_params": []
+            },
+            "image": {
+              "src": "https://cdn.shopify.com/s/files/1/2348/0105/files/testi2.png?v=1709093681&width=360",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 360,
+              "height": 360,
+              "ratio": "1",
+              "type": ""
+            },
+            "image_text": {
+              "text": "",
+              "lang_params": []
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "product": {
+              "section_item_type": "product",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            }
+          }
+        },
+        "testimonial_3": {
+          "name": {
+            "text": "客户评价",
+            "lang_params": {
+              "en": "Testimonial",
+              "tw": "客戶評價"
+            }
+          },
+          "type": "testimonial",
+          "settings": {
+            "title": {
+              "text": "Love it so much",
+              "lang_params": []
+            },
+            "description": {
+              "text": "Hands down one of the best shirts I’ve ever owned.  Fits great, feels amazing, seems to stay cool and is somewhat water resistant. ",
+              "lang_params": []
+            },
+            "footer": {
+              "text": "Ben B.",
+              "lang_params": []
+            },
+            "image": {
+              "src": "https://cdn.shopify.com/s/files/1/2348/0105/files/testi3.png?v=1709300551",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 200,
+              "height": 200,
+              "ratio": "1",
+              "type": ""
+            },
+            "image_text": {
+              "text": "",
+              "lang_params": []
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "product": {
+              "section_item_type": "product",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            }
+          }
+        },
+        "testimonial_4": {
+          "name": {
+            "text": "客户评价",
+            "lang_params": {
+              "en": "Testimonial",
+              "tw": "客戶評價"
+            }
+          },
+          "type": "testimonial",
+          "settings": {
+            "title": {
+              "text": "Love it so much",
+              "lang_params": []
+            },
+            "description": {
+              "text": "Was I in Hawaii?! No. Did I feel like I was in Hawaii?! No, because it’s snowing outside. But, would I wear this in Hawaii ❤️",
+              "lang_params": []
+            },
+            "footer": {
+              "text": "Dean D. US",
+              "lang_params": []
+            },
+            "image": {
+              "src": "https://cdn.shopify.com/s/files/1/2348/0105/files/testi1.png?v=1709093682&width=360",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 360,
+              "height": 360,
+              "ratio": "1",
+              "type": ""
+            },
+            "image_text": {
+              "text": "",
+              "lang_params": []
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "product": {
+              "section_item_type": "product",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            }
+          }
+        },
+        "testimonial_5": {
+          "name": {
+            "text": "客户评价",
+            "lang_params": {
+              "en": "Testimonial",
+              "tw": "客戶評價"
+            }
+          },
+          "type": "testimonial",
+          "settings": {
+            "title": {
+              "text": "Love it so much",
+              "lang_params": []
+            },
+            "description": {
+              "text": "\"Short dress in a printed viscose weave with a round neckline, opening with a button at the back of the Seams with small frill trims at the waist and on the sleeves and skirt. Unlined.\"",
+              "lang_params": []
+            },
+            "footer": {
+              "text": "Dean D. US",
+              "lang_params": []
+            },
+            "image": {
+              "src": "https://cdn.shopify.com/s/files/1/2348/0105/files/testi2.png?v=1709093681&width=360",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 360,
+              "height": 360,
+              "ratio": "1",
+              "type": ""
+            },
+            "image_text": {
+              "text": "",
+              "lang_params": []
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "product": {
+              "section_item_type": "product",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            }
+          }
+        },
+        "testimonial_6": {
+          "name": {
+            "text": "客户评价",
+            "lang_params": {
+              "en": "Testimonial",
+              "tw": "客戶評價"
+            }
+          },
+          "type": "testimonial",
+          "settings": {
+            "title": {
+              "text": "Love it so much",
+              "lang_params": []
+            },
+            "description": {
+              "text": "Always getting compliments from family, friends, and strangers. 🤗 🙌",
+              "lang_params": []
+            },
+            "footer": {
+              "text": "John D.",
+              "lang_params": []
+            },
+            "image": {
+              "src": "https://cdn.shopify.com/s/files/1/2348/0105/files/testi3.png?v=1709300551",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 200,
+              "height": 200,
+              "ratio": "1",
+              "type": ""
+            },
+            "image_text": {
+              "text": "",
+              "lang_params": []
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "product": {
+              "section_item_type": "product",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            }
+          }
+        }
+      },
+      "block_order": [
+        "testimonial_1",
+        "testimonial_2",
+        "testimonial_3",
+        "testimonial_4",
+        "testimonial_5",
+        "testimonial_6"
+      ],
+      "settings": {
+        "cardID": "testimonials-3NvENPCqYf",
+        "visibility": true,
+        "heading": {
+          "text": "Happy Customers",
+          "lang_params": []
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "description": {
+          "text": "",
+          "lang_params": []
+        },
+        "header_alignment": "center",
+        "container": "container-fluid",
+        "color_scheme": "footer",
+        "design": "testimonials-3",
+        "show_stars": true,
+        "autorotate": false,
+        "show_navigation": true,
+        "show_pagination": true,
+        "star_color": "#000",
+        "item_color_scheme": "default",
+        "padding_top": 100,
+        "padding_bottom": 100,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ".f-svg-icon {\n  width: 12px;\n  height: 12px;\n}\n.f-stars {\n  column-gap: 2px;\n}\n@media (min-width: 1280px) {\n  .f-testimonials__header {\n    margin-bottom: 40px;\n  }\n}\n@media (max-width: 767px) {\n  .f-testimonials__header {\n    margin-bottom: 24px;\n  }\n  .f-section__header {\n    text-align: center;\n  }\n}"
+      },
+      "name": {
+        "text": "客户评价",
+        "lang_params": {
+          "en": "Testimonials",
+          "tw": "客戶評價"
+        }
+      }
+    },
+    "gallery-FrXjSB10sy": {
+      "type": "gallery",
+      "blocks": {
+        "image_1": {
+          "name": {
+            "text": "图片",
+            "lang_params": {
+              "en": "Image",
+              "tw": "圖片"
+            }
+          },
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "https://cdn.shopify.com/s/files/1/2348/0105/files/ins-main-5.jpg?v=1739162906&width=360",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 360,
+              "height": 360,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "link": {
+              "url_type": 8,
+              "url_value": "https://www.instagram.com/",
+              "object_id": "",
+              "object_title": ""
+            }
+          }
+        },
+        "image_2": {
+          "name": {
+            "text": "图片",
+            "lang_params": {
+              "en": "Image",
+              "tw": "圖片"
+            }
+          },
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "https://cdn.shopify.com/s/files/1/2348/0105/files/ins-main-7.jpg?v=1739163056&width=360",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 360,
+              "height": 360,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "link": {
+              "url_type": 8,
+              "url_value": "https://www.instagram.com/",
+              "object_id": "",
+              "object_title": ""
+            }
+          }
+        },
+        "image_4": {
+          "name": {
+            "text": "图片",
+            "lang_params": {
+              "en": "Image",
+              "tw": "圖片"
+            }
+          },
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "https://cdn.shopify.com/s/files/1/2348/0105/files/ins-main-9.jpg?v=1739169744&width=360",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 360,
+              "height": 360,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "link": {
+              "url_type": 8,
+              "url_value": "https://www.instagram.com/",
+              "object_id": "",
+              "object_title": ""
+            }
+          }
+        },
+        "image_5": {
+          "name": {
+            "text": "图片",
+            "lang_params": {
+              "en": "Image",
+              "tw": "圖片"
+            }
+          },
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "https://cdn.shopify.com/s/files/1/2348/0105/files/ins-main-2.jpg?v=1739162905&width=360",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 360,
+              "height": 360,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "link": {
+              "url_type": 8,
+              "url_value": "https://www.instagram.com/",
+              "object_id": "",
+              "object_title": ""
+            }
+          }
+        }
+      },
+      "block_order": [
+        "image_1",
+        "image_2",
+        "image_4",
+        "image_5"
+      ],
+      "settings": {
+        "cardID": "gallery-FrXjSB10sy",
+        "visibility": true,
+        "heading": {
+          "text": "Follow us Instagram",
+          "lang_params": []
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "description": {
+          "text": "Tag  in your Instagram photos for a chance to be featured here.<br>\nFind more inspiration on <a href=\"#\">our Instagram.</a>",
+          "lang_params": []
+        },
+        "button_label": {
+          "text": "",
+          "lang_params": []
+        },
+        "button_link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "button_style": "f-button--primary",
+        "header_alignment": "center",
+        "container": "container-full",
+        "color_scheme": "default",
+        "color_scheme_content": "default",
+        "icon": "instagram",
+        "layout": "grid",
+        "grid_columns": 4,
+        "column_gap": 11,
+        "row_gap": 0,
+        "columns_mobile": "2",
+        "mobile_gap": 10,
+        "use_scroll_mobile": true,
+        "padding_top": 50,
+        "padding_bottom": 100,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "图库图片",
+        "lang_params": {
+          "en": "Gallery images",
+          "tw": "圖庫圖片"
+        }
+      }
+    }
+  },
+  "order": [
+    "slider-GaSMg0nxAV",
+    "product-tabs-j7cwTGOSOd",
+    "banner-with-slider-5YBeIF1exC",
+    "collection-list-aYklJNUg3b",
+    "lookbook-fLiPWd1j3q",
+    "brand-list-U6g6PsK68i",
+    "testimonials-3NvENPCqYf",
+    "gallery-FrXjSB10sy"
+  ]
+}

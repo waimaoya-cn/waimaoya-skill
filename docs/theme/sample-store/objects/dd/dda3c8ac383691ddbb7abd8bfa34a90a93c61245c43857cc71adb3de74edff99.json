@@ -1,0 +1,149 @@
+{
+  "sections": {
+    "collection-header": {
+      "type": "main-collection-page-header",
+      "settings": {
+        "color_scheme": "dark",
+        "container": "w-full",
+        "layout": "inside",
+        "image_position": "background",
+        "enable_parallax": false,
+        "parallax_direction": "vertical",
+        "text_alignment": "center",
+        "text_color": "inherit",
+        "upper_title": false,
+        "show_desc": true,
+        "collection_all_desc": {
+          "text": "",
+          "lang_params": []
+        },
+        "padding_top": 66,
+        "padding_bottom": 68,
+        "enable_bg_zoom_effect": true,
+        "cardID": "collection-header",
+        "visibility": true,
+        "bg_image": {
+          "src": "https://cdn.shopify.com/s/files/1/2348/0105/files/collection-banner-section.jpg?v=1709194155&width=2000",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": 2000,
+          "height": 394,
+          "ratio": "5.08",
+          "type": ""
+        },
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "blocks": [],
+      "block_order": [],
+      "name": {
+        "text": "集合横幅",
+        "lang_params": {
+          "en": "Collection banner",
+          "tw": "精選橫幅"
+        }
+      }
+    },
+    "main": {
+      "type": "main-collection-product-grid",
+      "blocks": {
+        "banner_promotion_KppNc9": {
+          "type": "banner_promotion",
+          "settings": {
+            "color_scheme": "dark",
+            "text_size": "medium",
+            "text_color": "white",
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "content_position": "bottom_center",
+            "content_alignment": "center",
+            "title": {
+              "text": "SALE UP TO 25% OFF",
+              "lang_params": []
+            },
+            "subtitle": {
+              "text": "Online Exclusive",
+              "lang_params": []
+            },
+            "button_label": {
+              "text": "Shop The Sale",
+              "lang_params": []
+            },
+            "button_style": "f-button--secondary",
+            "button_size": " ",
+            "button_fixed": false,
+            "image": {
+              "src": "https://cdn.shopify.com/s/files/1/2348/0105/files/collection-filter-promotion.webp?v=1708486296&width=2000",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 520,
+              "height": 760,
+              "ratio": "0.68",
+              "type": ""
+            },
+            "mobile_image": {
+              "src": "https://cdn.shopify.com/s/files/1/2348/0105/files/collection-filter-promotion.webp?v=1708486296&width=2000",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 520,
+              "height": 760,
+              "ratio": "0.68",
+              "type": ""
+            }
+          }
+        }
+      },
+      "block_order": [
+        "banner_promotion_KppNc9"
+      ],
+      "settings": {
+        "container": "container-fluid",
+        "grid_layout": "grid",
+        "grid_columns": "4",
+        "show_columns_switcher": true,
+        "pagination_limit": 16,
+        "paginate_type": "paginate",
+        "show_sorting": true,
+        "show_filter": true,
+        "filters_type": "storefront_filters",
+        "sidebar": "fixed",
+        "sidebar_title": {
+          "text": "Filters",
+          "lang_params": []
+        },
+        "limit_height_widget": true,
+        "limit_height": 300,
+        "change_product_variant_on_fitlering": true,
+        "show_product_count": true,
+        "collapsed_groups": "Product type, Brand, Vendor, Size",
+        "color_swatches": "color,colour,couleur,farbe",
+        "color_swatches_design": "list",
+        "cardID": "main",
+        "visibility": true,
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "产品列表",
+        "lang_params": {
+          "en": "Product listing",
+          "tw": "產品列表"
+        }
+      }
+    }
+  },
+  "order": [
+    "collection-header",
+    "main"
+  ]
+}

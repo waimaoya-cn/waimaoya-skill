@@ -1,0 +1,300 @@
+{
+  "module": "prodshipping",
+  "label": "商品详情页运费",
+  "apis": [
+    {
+      "id": "get",
+      "label": "商品详情页运费-获取配置",
+      "method": "GET",
+      "path": "/api/skill/addons-prodshipping/get",
+      "params": {},
+      "note": "获取基础配置(开关/运费计算/匹配规则/图标/跳转链接/风格颜色)。先get再set。B2C专属。",
+      "returns": "{ status, shipping_status, shipping_show_type, icon_type, icon_value, url, diy_color }；返回字段: code, message, primary_color, label_color, text_color, background_color, border_color",
+      "params_query": {}
+    },
+    {
+      "id": "set",
+      "label": "商品详情页运费-保存配置",
+      "method": "POST",
+      "path": "/api/skill/addons-prodshipping/set",
+      "params": {
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "插件开启状态，1开启，2关闭"
+        },
+        "shipping_status": {
+          "type": "int",
+          "required": true,
+          "note": "运费计算状态，1开启，2关闭。关闭后，将不显示运费的计算；运费计算开关 1=开 2=关"
+        },
+        "shipping_show_type": {
+          "type": "int",
+          "required": true,
+          "note": "运费匹配规则：1代表优先匹配金额最小的运费，2按照运费设置的优先级依次匹配；1=优先最小金额运费 2=按优先级依次匹配"
+        },
+        "icon_type": {
+          "type": "int",
+          "required": true,
+          "note": "图标类型：1代表常用图标；1=常用图标"
+        },
+        "icon_value": {
+          "type": "string",
+          "required": true,
+          "note": "具体的 icon 图标名称，可填写的值：icon-jiaotongyunshu、icon-lunchuan、icon-feiji、icon-huoche、icon-shandian、icon-jiaofu，只能是这 6 个值中的其中一个；6选1：icon-jiaotongyunshu/icon-lunchuan/icon-feiji/icon-huoche/icon-shandian/icon-jiaofu"
+        },
+        "url": {
+          "type": "string",
+          "required": false,
+          "note": "跳转链接。跳转完整链接请输入 http:// 或 https:// 开头；站内跳转时链接必须以 / 开头（譬如 /product/xxxx、/coupon/xxxxx）；跳转链接：http(s)开头或/开头站内"
+        },
+        "diy_color": {
+          "type": "object",
+          "required": true,
+          "note": "风格颜色，详见下方说明；风格颜色(primary_color等)"
+        },
+        "primary_color": {
+          "type": "string",
+          "required": true,
+          "note": "主要文字颜色"
+        },
+        "label_color": {
+          "type": "string",
+          "required": true,
+          "note": "标题颜色"
+        },
+        "text_color": {
+          "type": "string",
+          "required": true,
+          "note": "描述文字颜色"
+        },
+        "background_color": {
+          "type": "string",
+          "required": true,
+          "note": "背景色"
+        },
+        "border_color": {
+          "type": "string",
+          "required": true,
+          "note": "分割线颜色"
+        }
+      },
+      "note": "保存基础配置。按字段更新，未提交字段保持原值（实测确认）。B2C专属插件。",
+      "returns": "[object Object]；返回字段: code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "list",
+      "label": "商品详情页运费-列表",
+      "method": "GET",
+      "path": "/api/skill/addons-prodshipping/list",
+      "params": {},
+      "note": "分页运费方案列表。",
+      "returns": "{ list:[], total, pageSize, totalPage }；返回字段: list, total, pageSize, totalPage, id, shop_id, status, name, position, product_type, product_value, content",
+      "params_query": {
+        "pageNum": {
+          "type": "int",
+          "required": false,
+          "note": "当前页码，从 1 开始，缺省为 1"
+        },
+        "pageSize": {
+          "type": "int",
+          "required": false,
+          "note": "每页条数，缺省为 20"
+        }
+      }
+    },
+    {
+      "id": "info",
+      "label": "商品详情页运费-详情",
+      "method": "GET",
+      "path": "/api/skill/addons-prodshipping/info",
+      "params": {},
+      "note": "方案详情(含content)。更新前先info。",
+      "returns": "方案对象(直接返回，含status/name/position/product_type/product_value/content)；返回字段: code, message, icon_type, icon_value, title, note, url",
+      "params_query": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "方案 ID"
+        }
+      }
+    },
+    {
+      "id": "create",
+      "label": "商品详情页运费-创建",
+      "method": "POST",
+      "path": "/api/skill/addons-prodshipping/create",
+      "params": {
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "运费方案状态，1开启，2关闭"
+        },
+        "name": {
+          "type": "string",
+          "required": true,
+          "note": "方案名称"
+        },
+        "position": {
+          "type": "int",
+          "required": true,
+          "note": "权重，0 为最小值，值越大排序越靠前；权重0起，越大越靠前"
+        },
+        "product_type": {
+          "type": "int",
+          "required": true,
+          "note": "关联的商品：1代表全部商品，2代表指定专辑，3代表指定商品；1=全部商品 2=指定专辑 3=指定商品"
+        },
+        "product_value": {
+          "type": "Array[int]",
+          "required": true,
+          "note": "具体的值：product_type 为 1 时为空数组即可；为 2 时这里为商品专辑 id 数组；为 3 时这里为商品 id 数组；type=1空数组；2=专辑ID；3=商品ID"
+        },
+        "content": {
+          "type": "Array[Object]",
+          "required": true,
+          "note": "具体的运输文字条款，详见下方说明；运输条款，每项{icon_type,icon_value,title,note,url?}"
+        },
+        "icon_type": {
+          "type": "int",
+          "required": true,
+          "note": "图标类型：1常用图标"
+        },
+        "icon_value": {
+          "type": "string",
+          "required": true,
+          "note": "图标具体的值，从可用的值里面选择一个。可用的值为：icon-saleorderreturnManage、icon-a-30、icon-zhiliangguanli、icon-mianfeiling、icon-zhekouquan、icon-xinyongqia、icon-meiyuan4、icon-qianbao、icon-a-ziyuan81、icon-shuaka、icon-renzhenghege、icon-liwu、icon-huojian、icon-suo、icon-xueli、icon-huanjing、icon-tongji、icon-youjian1、icon-fapiao、icon-fenxiang"
+        },
+        "title": {
+          "type": "Object",
+          "required": true,
+          "note": "标题，支持多语言。含 `name`（默认文字）和 `lang_params`（多语言翻译对象），店铺支持的多语言列表可通过 [店铺支持的多语言列表](docs/shop-info/languages.md) 获取"
+        },
+        "note": {
+          "type": "Object",
+          "required": true,
+          "note": "说明文字，支持多语言。含 `name`（默认文字）和 `lang_params`（多语言翻译对象），店铺支持的多语言列表可通过 [店铺支持的多语言列表](docs/shop-info/languages.md) 获取"
+        },
+        "url": {
+          "type": "string",
+          "required": false,
+          "note": "跳转链接。跳转完整链接请输入 http:// 或 https:// 开头；站内跳转时链接必须以 / 开头（譬如 /product/xxxx、/coupon/xxxxx）"
+        }
+      },
+      "note": "创建运费方案。content的icon_value 20选1(见docs/prodshipping/create.md)；title/note多语言{name,lang_params}。",
+      "returns": "创建的方案对象(含id)；返回字段: code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "update",
+      "label": "商品详情页运费-更新",
+      "method": "POST",
+      "path": "/api/skill/addons-prodshipping/update",
+      "params": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "方案 ID"
+        },
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "运费方案状态，1开启，2关闭"
+        },
+        "name": {
+          "type": "string",
+          "required": true,
+          "note": "方案名称"
+        },
+        "position": {
+          "type": "int",
+          "required": true,
+          "note": "权重，0 为最小值，值越大排序越靠前"
+        },
+        "product_type": {
+          "type": "int",
+          "required": true,
+          "note": "关联的商品：1代表全部商品，2代表指定专辑，3代表指定商品"
+        },
+        "product_value": {
+          "type": "Array[int]",
+          "required": true,
+          "note": "具体的值：product_type 为 1 时为空数组即可；为 2 时这里为商品专辑 id 数组；为 3 时这里为商品 id 数组"
+        },
+        "content": {
+          "type": "Array[Object]",
+          "required": true,
+          "note": "具体的运输文字条款，详见下方说明"
+        },
+        "icon_type": {
+          "type": "int",
+          "required": true,
+          "note": "图标类型：1常用图标"
+        },
+        "icon_value": {
+          "type": "string",
+          "required": true,
+          "note": "图标具体的值，从可用的值里面选择一个。可用的值为：icon-saleorderreturnManage、icon-a-30、icon-zhiliangguanli、icon-mianfeiling、icon-zhekouquan、icon-xinyongqia、icon-meiyuan4、icon-qianbao、icon-a-ziyuan81、icon-shuaka、icon-renzhenghege、icon-liwu、icon-huojian、icon-suo、icon-xueli、icon-huanjing、icon-tongji、icon-youjian1、icon-fapiao、icon-fenxiang"
+        },
+        "title": {
+          "type": "Object",
+          "required": true,
+          "note": "标题，支持多语言。含 `name`（默认文字）和 `lang_params`（多语言翻译对象），店铺支持的多语言列表可通过 [店铺支持的多语言列表](docs/shop-info/languages.md) 获取"
+        },
+        "note": {
+          "type": "Object",
+          "required": true,
+          "note": "说明文字，支持多语言。含 `name`（默认文字）和 `lang_params`（多语言翻译对象），店铺支持的多语言列表可通过 [店铺支持的多语言列表](docs/shop-info/languages.md) 获取"
+        },
+        "url": {
+          "type": "string",
+          "required": false,
+          "note": "跳转链接。跳转完整链接请输入 http:// 或 https:// 开头；站内跳转时链接必须以 / 开头（譬如 /product/xxxx、/coupon/xxxxx）"
+        }
+      },
+      "note": "更新方案。先info。",
+      "returns": "更新后的方案对象；返回字段: code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "change-status",
+      "label": "商品详情页运费-更改状态",
+      "method": "POST",
+      "path": "/api/skill/addons-prodshipping/change-status",
+      "params": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "方案 ID"
+        },
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "状态，1开启，2关闭"
+        }
+      },
+      "note": "开启/关闭单个方案。",
+      "returns": "[object Object]；返回字段: code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "delete",
+      "label": "商品详情页运费-删除",
+      "method": "POST",
+      "path": "/api/skill/addons-prodshipping/delete",
+      "params": {
+        "ids": {
+          "type": "Array[int]",
+          "required": true,
+          "note": "要删除的方案 ID 数组，支持批量删除"
+        }
+      },
+      "note": "批量删除。不可逆。",
+      "returns": "[object Object]；返回字段: code, data, message",
+      "danger": true,
+      "warning": "删除不可恢复",
+      "params_query": {}
+    }
+  ]
+}

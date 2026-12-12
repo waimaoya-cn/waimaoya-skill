@@ -1,0 +1,978 @@
+{
+  "sections": {
+    "custom-code-671ByF2B04": {
+      "type": "custom-code",
+      "blocks": [],
+      "block_order": [],
+      "settings": {
+        "cardID": "custom-code-671ByF2B04",
+        "visibility": true,
+        "custom_css": ".f-section__subheading,\n.f-richtext__subtitle,\n.f-hero__subtitle {\n  font-size: 15px;\n  line-height: 1.2;\n  letter-spacing: 0.1em;\n  margin-bottom: 25px;\n  font-weight: 600;\n}\n\n.sf__index-icon-box-1 .f-icon-box {\n  padding: 50px 30px;\n  border-radius: 15px;\n}\n.sf__index-icon-box-1 .f-icon-box__heading {\n  font-size: 24px;\n  line-height: 1.5;\n  margin-bottom: 12px;\n  font-weight: 600;\n}\n\n.sf__index-img-with-text .f-richtext__subtitle {\n  margin-bottom: 56px;\n}\n\n.sf__index-custom-content {\n  background-image: url(\"https://cdn.shopify.com/s/files/1/0595/7291/2305/files/bg-1.jpg?v=1631810354\");\n  background-size: cover;\n  background-position: bottom center;\n  background-repeat: no-repeat;\n}\n\n.sf__index-custom-content ul.sf__custom-list li {\n  display: grid;\n  grid-template-columns: 48px auto;\n  grid-gap: 40px;\n  margin-bottom: 50px;\n}\n.sf__index-custom-content ul.sf__custom-list li:last-child {\n  margin-bottom: 0;\n}\n.sf__index-custom-content ul.sf__custom-list .content_box h3 {\n  margin-bottom: 10px;\n  margin-top: 0;\n}\n\n.sf__index-custom-content-1 .sf__tab-item-content,\n.sf__index-custom-content ul.sf__custom-list .content_box p {\n--color-sub-text: #696969;\ncolor: #696969 !important;\n}\n\n.sf__index-hero .f-hero {\n  border-radius: 15px;\n}\n.sf__index-hero .f-hero__content h3 {\n  font-size: 40px;\n  line-height: 1.3;\n  font-weight: 600;\n  margin-bottom: 15px;\n}\n.sf__index-hero .f-hero__content .f-hero__text {\n  margin-bottom: 0;\n}\n.sf__index-custom-content-1 .f-custom-content__block-text {\n  align-items: flex-start;\n}\n.sf__index-custom-content-1\n  .sf__tabs-custom\n  .sf__tab-item\n  .sf__tab-item-label::before {\n  right: 5px;\n}\n.sf__index-custom-content-1 .sf__tabs-custom .sf__tab-item .sf__tab-item-label {\n  font-weight: 600;\n  font-size: 20px;\n  line-height: 1.6;\n  padding: 3px 0;\n}\n.sf__index-custom-content-1\n  .sf__tabs-custom\n  .sf__tab-item\n  .sf__tab-item-content {\n  color: var(--color-sub-text);\n}\n.sf__index-hero-2 .f-hero__content h3 {\n  font-size: 40px;\n  font-weight: 600;\n  margin-bottom: 10px;\n  line-height: 1.3;\n}\n.sf__index-hero-2 .f-hero__content .f-hero__text {\n  margin-bottom: 50px;\n}\n\n@media (min-width: 768px) {\n  .sf__index-hero-2 .f-hero__content {\n    padding: 70px 55px 80px;\n    background: #fff;\n    border-radius: 15px;\n  }\n}\n\n@media (min-width: 1536px) {\n  .sf__index-custom-content .f-section__header {\n    margin-bottom: 100px;\n  }\n  .sf__index-custom-content .f-section-py {\n    padding-bottom: 200px;\n  }\n}\n\n@media (min-width: 1921px) {\n  .sf__index-custom-content {\n    background-position: top;\n  }\n}\n\n@media (max-width: 767px) {\n  .sf__index-icon-box-1 .f-icon-box {\n    padding: 30px 16px;\n  }\n  .sf__index-icon-box-1 .f-icon-box__heading {\n    font-size: 20px;\n  }\n  .sf__index-icon-box-1 .f-icon-box__inner {\n    align-items: flex-start;\n  }\n  .f-section__subheading,\n  .f-richtext__subtitle,\n  .f-hero__subtitle {\n    font-size: 12px;\n    margin-bottom: 10px;\n  }\n  .sf__index-img-with-text .f-richtext__subtitle {\n    margin-bottom: 30px;\n  }\n  .sf__index-img-with-text .f-richtext__subtitle img {\n    max-width: 60px;\n  }\n  .sf__index-custom-content {\n    background-image: none;\n  }\n  .sf__index-custom-content ul.sf__custom-list .content_box h3 {\n    font-size: 18px;\n    margin-bottom: 5px;\n  }\n  .sf__index-custom-content ul.sf__custom-list li {\n    grid-template-columns: 30px auto;\n    grid-gap: 20px;\n    margin-bottom: 30px;\n  }\n  .sf__index-custom-content-1\n    .sf__tabs-custom\n    .sf__tab-item\n    .sf__tab-item-label {\n    font-size: 18px;\n    padding-right: 15px;\n  }\n  .sf__index-custom-content-1 .sf__tabs-custom .sf__tab-item {\n    margin-bottom: 20px;\n  }\n  .sf__index-hero .f-hero__content h3,\n  .sf__index-hero-2 .f-hero__content h3 {\n    font-size: 30px;\n  }\n  .sf__index-hero-2 .f-hero__content .f-hero__text {\n    margin-bottom: 30px;\n  }\n}"
+      },
+      "name": {
+        "text": "自定义CSS代码",
+        "lang_params": {
+          "en": "Custom css code",
+          "tw": "自定義CSS代碼"
+        }
+      }
+    },
+    "slider-LOkxWvwh6Y": {
+      "type": "slider",
+      "blocks": {
+        "slider_item_1": {
+          "name": {
+            "text": "图片幻灯片",
+            "lang_params": {
+              "en": "Image slide",
+              "tw": "圖片幻燈片"
+            }
+          },
+          "type": "slider_item",
+          "settings": {
+            "background": {
+              "src": "https://next.minimog.co/cdn/shop/files/1_bee5c8c6-17df-421b-bde5-8262bb2e896d.jpg?v=1631803519&width=2000",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 2000,
+              "height": 915,
+              "ratio": "2.19",
+              "type": ""
+            },
+            "mb_background": {
+              "src": "https://next.minimog.co/cdn/shop/files/speaker.jpg?v=1631873091&width=1000",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 750,
+              "height": 600,
+              "ratio": "1.25",
+              "type": ""
+            },
+            "content_in_container": false,
+            "content_position": "left middle",
+            "text_alignment": "left",
+            "text_size": "large",
+            "text_color": "black",
+            "subheading": {
+              "text": "",
+              "lang_params": []
+            },
+            "title": {
+              "text": "Innovative,<br> wireless home <br> speaker",
+              "lang_params": []
+            },
+            "description": {
+              "text": "Designed to be positioned up against the wall on a shelf or side table.",
+              "lang_params": []
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_text": {
+              "text": "Shop now",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--secondary",
+            "button_size": " ",
+            "second_button_text": {
+              "text": "",
+              "lang_params": []
+            },
+            "second_button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "second_button_style": "f-button--primary",
+            "second_button_size": " ",
+            "show_footer": false,
+            "footer_alignment": "end",
+            "footer_text": {
+              "text": "New Collection",
+              "lang_params": []
+            },
+            "footer_button": {
+              "text": "Shop Now",
+              "lang_params": []
+            },
+            "footer_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "enable_preload_image": null
+          }
+        }
+      },
+      "block_order": [
+        "slider_item_1"
+      ],
+      "settings": {
+        "cardID": "slider-LOkxWvwh6Y",
+        "visibility": true,
+        "container": "w-full",
+        "slideshow_height": "adapt",
+        "show_overlay": false,
+        "dots_position": "bottom",
+        "dots_color": "dark",
+        "show_dots": false,
+        "show_arrows": false,
+        "autorotate": false,
+        "autorotate_speed": 5,
+        "use_content_above": false,
+        "animations": "inherit",
+        "custom_class": "sf__index-slideshow",
+        "custom_css": ""
+      },
+      "name": {
+        "text": "幻灯片",
+        "lang_params": {
+          "en": "Slideshow",
+          "tw": "幻燈片"
+        }
+      }
+    },
+    "icon-box-I7ITnXXnnk": {
+      "type": "icon-box",
+      "blocks": {
+        "iconbox_1": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": "default",
+            "image": {
+              "src": "https://next.minimog.co/cdn/shop/files/icon-1.png?v=1631805548",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 220,
+              "height": 200,
+              "ratio": "1.10",
+              "type": ""
+            },
+            "image_by_url": null,
+            "title": {
+              "text": "Track focus",
+              "lang_params": []
+            },
+            "description": {
+              "text": "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolr sint occaecat cupidatat non proiden",
+              "lang_params": []
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        },
+        "iconbox_2": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": "default",
+            "image": {
+              "src": "https://next.minimog.co/cdn/shop/files/icon-2.png?v=1631805584",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 226,
+              "height": 198,
+              "ratio": "1.14",
+              "type": ""
+            },
+            "image_by_url": null,
+            "title": {
+              "text": "Hear more",
+              "lang_params": []
+            },
+            "description": {
+              "text": "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolr sint occaecat cupidatat non proiden",
+              "lang_params": []
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        },
+        "iconbox_3": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": "default",
+            "image": {
+              "src": "https://next.minimog.co/cdn/shop/files/icon-3.png?v=1631805600",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 226,
+              "height": 198,
+              "ratio": "1.14",
+              "type": ""
+            },
+            "image_by_url": null,
+            "title": {
+              "text": "Listion longer",
+              "lang_params": []
+            },
+            "description": {
+              "text": "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolr sint occaecat cupidatat non proiden",
+              "lang_params": []
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        },
+        "iconbox_rNg2ke": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": "default",
+            "image": {
+              "src": "https://next.minimog.co/cdn/shop/files/icon-4.png?v=1631805615",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 226,
+              "height": 198,
+              "ratio": "1.14",
+              "type": ""
+            },
+            "image_by_url": null,
+            "title": {
+              "text": "Roam free",
+              "lang_params": []
+            },
+            "description": {
+              "text": "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolr sint occaecat cupidatat non proiden",
+              "lang_params": []
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        },
+        "iconbox_HvMm9k": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": "default",
+            "image": {
+              "src": "https://next.minimog.co/cdn/shop/files/icon-5.png?v=1631805629",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 226,
+              "height": 198,
+              "ratio": "1.14",
+              "type": ""
+            },
+            "image_by_url": null,
+            "title": {
+              "text": "Filter more",
+              "lang_params": []
+            },
+            "description": {
+              "text": "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolr sint occaecat cupidatat non proiden",
+              "lang_params": []
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        }
+      },
+      "block_order": [
+        "iconbox_1",
+        "iconbox_2",
+        "iconbox_3",
+        "iconbox_rNg2ke",
+        "iconbox_HvMm9k"
+      ],
+      "settings": {
+        "cardID": "icon-box-I7ITnXXnnk",
+        "visibility": true,
+        "container": "container-fluid",
+        "color_scheme": "default",
+        "heading": {
+          "text": "Find the right connected speaker for you",
+          "lang_params": []
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "SIGNATURE SOUND, ALL AROUND",
+          "lang_params": []
+        },
+        "description": {
+          "text": "",
+          "lang_params": []
+        },
+        "header_alignment": "center",
+        "item_per_row": 5,
+        "item_gap": 30,
+        "item_gap_mobile": 16,
+        "pcard_image_ratio": "original",
+        "card_style": "vertical",
+        "image_max_width": "80px",
+        "content_alignment": "start",
+        "hover_effect": "scaling-up",
+        "enable_slider": false,
+        "show_pagination": false,
+        "show_navigation": false,
+        "use_scroll_mobile": true,
+        "use_grid_column_mb": false,
+        "padding_top": 100,
+        "padding_bottom": 0,
+        "animations": "inherit",
+        "custom_class": "sf__index-icon-box-1",
+        "custom_css": ""
+      },
+      "name": {
+        "text": "特色促销",
+        "lang_params": {
+          "en": "Featured promotion",
+          "tw": "特色促銷"
+        }
+      }
+    },
+    "image-with-text-9TPQjf2Z3o": {
+      "type": "image-with-text",
+      "blocks": [],
+      "block_order": [],
+      "settings": {
+        "cardID": "image-with-text-9TPQjf2Z3o",
+        "visibility": true,
+        "heading": {
+          "text": "",
+          "lang_params": []
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "container": "container-fluid",
+        "color_scheme": "default",
+        "item_gap": 60,
+        "item_gap_mobile": 30,
+        "layout": "left",
+        "image_column_size": "7",
+        "image_overlap": null,
+        "show_image_reverse": null,
+        "hover_effect": false,
+        "image_animation": "none",
+        "image": {
+          "src": "https://next.minimog.co/cdn/shop/files/image-1.jpg?v=1631808086&width=533",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": 533,
+          "height": 573,
+          "ratio": "0.93",
+          "type": ""
+        },
+        "link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "image_2": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "link_2": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "second_image_offset_top": 10,
+        "title": {
+          "text": "Find the right connected<br> speaker for you",
+          "lang_params": { }
+        },
+        "sub_title": {
+          "text": "<img src=\"https://cdn.shopify.com/s/files/1/0595/7291/2305/files/Group1.svg?v=1631809007\">",
+          "lang_params": []
+        },
+        "text": {
+          "text": "Enjoy rich, immersive sound in every room. Each speaker is carefully hand tuned by our engineers to give you the best quality listening experience in your space. Hear the difference.Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.",
+          "lang_params": { }
+        },
+        "text_size": "medium",
+        "content_alignment": "left",
+        "button_label": {
+          "text": "Read more",
+          "lang_params": { }
+        },
+        "button_link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "button_style": "f-button--primary",
+        "button_size": " ",
+        "padding_top": 30,
+        "padding_bottom": 50,
+        "animations": "inherit",
+        "custom_class": "sf__index-img-with-text",
+        "custom_css": ""
+      },
+      "name": {
+        "text": "图文模块",
+        "lang_params": {
+          "en": "Image with text",
+          "tw": "圖文模塊"
+        }
+      }
+    },
+    "image-with-text-gjLYJUeKXv": {
+      "type": "image-with-text",
+      "blocks": [],
+      "block_order": [],
+      "settings": {
+        "cardID": "image-with-text-gjLYJUeKXv",
+        "visibility": true,
+        "heading": {
+          "text": "",
+          "lang_params": []
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "container": "container-fluid",
+        "color_scheme": "default",
+        "item_gap": 60,
+        "item_gap_mobile": 30,
+        "layout": "right",
+        "image_column_size": "7",
+        "image_overlap": null,
+        "show_image_reverse": null,
+        "hover_effect": false,
+        "image_animation": "none",
+        "image": {
+          "src": "https://next.minimog.co/cdn/shop/files/image-2.jpg?v=1631809356&width=940",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": 533,
+          "height": 475,
+          "ratio": "1.12",
+          "type": ""
+        },
+        "link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "image_2": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "link_2": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "second_image_offset_top": 10,
+        "title": {
+          "text": "Welcomes you with a<br>\n human touch",
+          "lang_params": { }
+        },
+        "sub_title": {
+          "text": "<img src=\"https://cdn.shopify.com/s/files/1/0595/7291/2305/files/Group2.svg?v=1631809600\">",
+          "lang_params": []
+        },
+        "text": {
+          "text": "Enjoy rich, immersive sound in every room. Each speaker is carefully hand tuned by our engineers to give you the best quality listening experience in your space. Hear the difference.Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.",
+          "lang_params": { }
+        },
+        "text_size": "medium",
+        "content_alignment": "left",
+        "button_label": {
+          "text": "Read more  ",
+          "lang_params": { }
+        },
+        "button_link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "button_style": "f-button--link",
+        "button_size": " ",
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "animations": "inherit",
+        "custom_class": "sf__index-img-with-text",
+        "custom_css": ""
+      },
+      "name": {
+        "text": "图文模块",
+        "lang_params": {
+          "en": "Image with text",
+          "tw": "圖文模塊"
+        }
+      }
+    },
+    "featured-collection-YYXwf212iV": {
+      "type": "featured-collection",
+      "blocks": [],
+      "block_order": [],
+      "settings": {
+        "cardID": "featured-collection-YYXwf212iV",
+        "visibility": true,
+        "heading": {
+          "text": "Choose your style",
+          "lang_params": {}
+        },
+        "heading_size": "h2",
+        "subheading": {
+          "text": "BEAUTIFUL DESIGN",
+          "lang_params": []
+        },
+        "description": {
+          "text": "",
+          "lang_params": []
+        },
+        "header_alignment": "center",
+        "color_scheme": "default",
+        "container": "container-fluid",
+        "collection": {
+          "section_item_type": "product_collection_products",
+          "section_item_param": {
+            "id": ""
+          },
+          "section_item_data": ""
+        },
+        "show_countdown": false,
+        "countdown_end_date": null,
+        "product_to_show": 3,
+        "items_per_row": 3,
+        "item_gap": 30,
+        "pcard_layout": " ",
+        "pcard_image_ratio": " ",
+        "hide_title": false,
+        "enable_slider": true,
+        "show_pagination": false,
+        "show_navigation": false,
+        "show_button_on_header": null,
+        "show_button_on_bottom": null,
+        "button_text": {
+          "text": "",
+          "lang_params": { }
+        },
+        "button_style": "f-button--primary",
+        "button_size": " ",
+        "mobile_disable_slider": false,
+        "use_scroll_mobile": true,
+        "item_gap_mobile": 16,
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "精选商品系列",
+        "lang_params": {
+          "en": "Featured collection",
+          "tw": "精選商品系列"
+        }
+      }
+    },
+    "image-with-text-2-0Dvsqs0BaV": {
+      "type": "image-with-text-2",
+      "blocks": [],
+      "block_order": [],
+      "settings": {
+        "cardID": "image-with-text-2-0Dvsqs0BaV",
+        "visibility": true,
+        "color_scheme": "default",
+        "container": "container-fluid",
+        "hero_size": "adapt",
+        "show_overlay": true,
+        "image": {
+          "src": "https://next.minimog.co/cdn/shop/files/bg-2.jpg?v=1631841535&width=2000",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": 1400,
+          "height": 469,
+          "ratio": "2.99",
+          "type": ""
+        },
+        "image_link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "parallax": false,
+        "parallax_direction": "vertical",
+        "content_in_container": false,
+        "content_position": "left middle",
+        "text_alignment": "left",
+        "text_size": "medium",
+        "text_color": "white",
+        "title": {
+          "text": "Maximise the sound <br>performance",
+          "lang_params": []
+        },
+        "subtitle": {
+          "text": "BEAUTIFUL DESIGN",
+          "lang_params": []
+        },
+        "text": {
+          "text": "Designed to be positioned up against the wall on a shelf or side table.",
+          "lang_params": []
+        },
+        "button_label": {
+          "text": "",
+          "lang_params": []
+        },
+        "button_link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "button_style": "f-button--primary",
+        "button_size": " ",
+        "text_alignment_mobile": "center",
+        "mb_image": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "use_content_above": false,
+        "animations": "inherit",
+        "enable_bg_zoom_effect": false,
+        "custom_class": "sf__index-hero",
+        "custom_css": ""
+      },
+      "name": {
+        "text": "图文叠加",
+        "lang_params": {
+          "en": "Image with text overlay",
+          "tw": "圖文疊加"
+        }
+      }
+    },
+    "featured-collection-ZdidgEcwfP": {
+      "type": "featured-collection",
+      "blocks": [],
+      "block_order": [],
+      "settings": {
+        "cardID": "featured-collection-ZdidgEcwfP",
+        "visibility": true,
+        "heading": {
+          "text": "Featured collection",
+          "lang_params": { }
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "description": {
+          "text": "",
+          "lang_params": []
+        },
+        "header_alignment": "center",
+        "color_scheme": "default",
+        "container": "container-fluid",
+        "collection": {
+          "section_item_type": "product_collection_products",
+          "section_item_param": {
+            "id": ""
+          },
+          "section_item_data": ""
+        },
+        "show_countdown": false,
+        "countdown_end_date": null,
+        "product_to_show": 8,
+        "items_per_row": 4,
+        "item_gap": 30,
+        "pcard_layout": " ",
+        "pcard_image_ratio": " ",
+        "hide_title": false,
+        "enable_slider": true,
+        "show_pagination": true,
+        "show_navigation": true,
+        "show_button_on_header": null,
+        "show_button_on_bottom": null,
+        "button_text": {
+          "text": "Shop more",
+          "lang_params": { }
+        },
+        "button_style": "f-button--primary",
+        "button_size": " ",
+        "mobile_disable_slider": false,
+        "use_scroll_mobile": true,
+        "item_gap_mobile": 16,
+        "padding_top": 68,
+        "padding_bottom": 50,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "精选商品系列",
+        "lang_params": {
+          "en": "Featured collection",
+          "tw": "精選商品系列"
+        }
+      }
+    },
+    "image-with-text-2-ac8UXVk088": {
+      "type": "image-with-text-2",
+      "blocks": [],
+      "block_order": [],
+      "settings": {
+        "cardID": "image-with-text-2-ac8UXVk088",
+        "visibility": true,
+        "color_scheme": "default",
+        "container": "w-full",
+        "hero_size": "adapt",
+        "show_overlay": false,
+        "image": {
+          "src": "https://next.minimog.co/cdn/shop/files/bg-3.jpg?v=1631869693&width=2000",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": 720,
+          "height": 293,
+          "ratio": "2.46",
+          "type": ""
+        },
+        "image_link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "parallax": false,
+        "parallax_direction": "vertical",
+        "content_in_container": false,
+        "content_position": "right middle",
+        "text_alignment": "center",
+        "text_size": "medium",
+        "text_color": "black",
+        "title": {
+          "text": "Sound and style for<br> every home",
+          "lang_params": []
+        },
+        "subtitle": {
+          "text": "",
+          "lang_params": []
+        },
+        "text": {
+          "text": "<p>Each speaker is carefully hand tuned by our engineers to<br> give you the best quality listening experience in your <br>space. Hear the difference.</p>",
+          "lang_params": []
+        },
+        "button_label": {
+          "text": "download product sheet",
+          "lang_params": []
+        },
+        "button_link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "button_style": "f-button--secondary",
+        "button_size": " ",
+        "text_alignment_mobile": "center",
+        "mb_image": {
+          "src": "https://next.minimog.co/cdn/shop/files/bg-3.jpg?v=1631869693&width=1400",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": 2000,
+          "height": 813,
+          "ratio": "2.46",
+          "type": ""
+        },
+        "use_content_above": false,
+        "animations": "inherit",
+        "enable_bg_zoom_effect": true,
+        "custom_class": "sf__index-hero-2",
+        "custom_css": ""
+      },
+      "name": {
+        "text": "图文叠加",
+        "lang_params": {
+          "en": "Image with text overlay",
+          "tw": "圖文疊加"
+        }
+      }
+    }
+  },
+  "order": [
+    "custom-code-671ByF2B04",
+    "slider-LOkxWvwh6Y",
+    "icon-box-I7ITnXXnnk",
+    "image-with-text-9TPQjf2Z3o",
+    "image-with-text-gjLYJUeKXv",
+    "featured-collection-YYXwf212iV",
+    "image-with-text-2-0Dvsqs0BaV",
+    "featured-collection-ZdidgEcwfP",
+    "image-with-text-2-ac8UXVk088"
+  ]
+}

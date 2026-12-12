@@ -1,0 +1,249 @@
+{
+  "module": "popup",
+  "label": "弹窗公告",
+  "apis": [
+    {
+      "id": "list",
+      "label": "弹窗公告-列表",
+      "method": "GET",
+      "path": "/api/skill/addons-popup/list",
+      "params": {},
+      "note": "分页获取弹窗公告列表。返回含完整 diy_style/trigger_condition/target_customer，可作为创建/更新的同类型模板源。",
+      "returns": "{ list: [弹窗], total, pageSize, totalPage }；返回字段: code, message",
+      "params_query": {
+        "pageNum": {
+          "type": "int",
+          "required": false,
+          "note": "页码，从 1 开始。不传默认第 1 页；页码，从1开始，默认1"
+        },
+        "pageSize": {
+          "type": "int",
+          "required": false,
+          "note": "每页数量。不传默认 20 条；每页数量，默认20"
+        }
+      }
+    },
+    {
+      "id": "info",
+      "label": "弹窗公告-详细",
+      "method": "GET",
+      "path": "/api/skill/addons-popup/info",
+      "params": {},
+      "note": "获取单个弹窗完整数据。更新前先info；也可作为同类型创建的模板源。id为空报105001001。",
+      "returns": "弹窗完整对象（直接返回：id/name/status/type/diy_style/trigger_condition/target_customer/active_begin/active_end/rebate_id）；返回字段: code, message",
+      "params_query": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "弹窗公告 ID"
+        }
+      }
+    },
+    {
+      "id": "field",
+      "label": "弹窗公告-字段说明",
+      "method": "REF",
+      "path": "",
+      "note": "纯参考文档（非接口）：diy_style/trigger_condition/target_customer 复杂字段完整说明与10种类型结构差异。创建/更新弹窗前必读。",
+      "doc": "docs/popup/field.md"
+    },
+    {
+      "id": "create",
+      "label": "弹窗公告-创建",
+      "method": "POST",
+      "path": "/api/skill/addons-popup/create",
+      "params": {
+        "type": {
+          "type": "string",
+          "required": true,
+          "note": "弹窗公告类型，通过 [弹窗公告-类型列表](docs/popup/types.md) 获取；类型code（subscribe_1..campaign_rebate），见types接口"
+        },
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "状态：1开启，2关闭；1开启 2关闭"
+        },
+        "name": {
+          "type": "string",
+          "required": true,
+          "note": "弹窗公告名称；弹窗名称，最长60字符"
+        },
+        "diy_style": {
+          "type": "Object",
+          "required": true,
+          "note": "弹窗公告的样式配置，详见 弹窗公告-字段说明；弹窗公告的样式配置，详见 [弹窗公告-字段说明](waimaoya-skill-api-addons-popup-field.md)；样式配置，10种类型结构不同，按类型构造，见docs/popup/field.md"
+        },
+        "trigger_condition": {
+          "type": "Object",
+          "required": true,
+          "note": "弹窗公告的触发条件配置，详见 弹窗公告-字段说明；弹窗公告的触发条件配置，详见 [弹窗公告-字段说明](waimaoya-skill-api-addons-popup-field.md)；触发条件，全类型通用结构，见docs/popup/field.md"
+        },
+        "target_customer": {
+          "type": "Array",
+          "required": true,
+          "note": "弹窗公告的顾客范围配置，详见 弹窗公告-字段说明；弹窗公告的顾客范围配置，详见 [弹窗公告-字段说明](waimaoya-skill-api-addons-popup-field.md)；顾客范围，全类型通用3元素结构，见docs/popup/field.md"
+        },
+        "active_begin": {
+          "type": "string",
+          "required": true,
+          "note": "生效时间-开始时间，如 `2026-04-11 16:05:28；生效开始时间 YYYY-MM-DD HH:mm:ss"
+        },
+        "active_end": {
+          "type": "string",
+          "required": false,
+          "note": "生效时间-结束时间，不传或传 `\"0\"` 代表长期有效；非长期有效时传 `YYYY-MM-DD HH:mm:ss` 格式；0=长期有效(默认)；否则 YYYY-MM-DD HH:mm:ss"
+        },
+        "rebate_id": {
+          "type": "int",
+          "required": false,
+          "note": "进行中的满减活动 ID，当 type 为 `campaign_rebate`（满减活动）时必填。获取流程：先调用 [满减活动-类型](docs/rebate/types.md) 得到满减活动类型，再调用 [满减活动-列表](docs/rebate/list.md)（rebate_status=2）获取进行中满减活动列表，取 `list[0].id` 填入。详细流程见 [弹窗公告-字段说明](waimaoya-skill-api-addons-popup-field.md)；campaign_rebate必填(进行中满减活动ID)；其他类型传0"
+        }
+      },
+      "note": "创建弹窗。建议先从list/info获取同类型弹窗完整数据作模板再修改。保存失败报105001002(见message具体原因)。",
+      "returns": "创建的弹窗完整对象（含新id）；返回字段: code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "update",
+      "label": "弹窗公告-更新",
+      "method": "POST",
+      "path": "/api/skill/addons-popup/update",
+      "params": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "弹窗公告 ID"
+        },
+        "type": {
+          "type": "string",
+          "required": true,
+          "note": "弹窗公告类型，通过 [弹窗公告-类型列表](docs/popup/types.md) 获取；类型code，见types接口"
+        },
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "状态：1开启，2关闭；1开启 2关闭"
+        },
+        "name": {
+          "type": "string",
+          "required": true,
+          "note": "弹窗公告名称；弹窗名称，最长60字符"
+        },
+        "diy_style": {
+          "type": "Object",
+          "required": true,
+          "note": "弹窗公告的样式配置，详见 弹窗公告-字段说明；弹窗公告的样式配置，详见 [弹窗公告-字段说明](waimaoya-skill-api-addons-popup-field.md)；样式配置，按类型构造，见docs/popup/field.md"
+        },
+        "trigger_condition": {
+          "type": "Object",
+          "required": true,
+          "note": "弹窗公告的触发条件配置，详见 弹窗公告-字段说明；弹窗公告的触发条件配置，详见 [弹窗公告-字段说明](waimaoya-skill-api-addons-popup-field.md)；触发条件，通用结构，见docs/popup/field.md"
+        },
+        "target_customer": {
+          "type": "Array",
+          "required": true,
+          "note": "弹窗公告的顾客范围配置，详见 弹窗公告-字段说明；弹窗公告的顾客范围配置，详见 [弹窗公告-字段说明](waimaoya-skill-api-addons-popup-field.md)；顾客范围，通用3元素结构，见docs/popup/field.md"
+        },
+        "active_begin": {
+          "type": "string",
+          "required": true,
+          "note": "生效时间-开始时间，如 `2026-04-11 16:05:28；YYYY-MM-DD HH:mm:ss"
+        },
+        "active_end": {
+          "type": "string",
+          "required": false,
+          "note": "生效时间-结束时间，不传或传 `\"0\"` 代表长期有效；非长期有效时传 `YYYY-MM-DD HH:mm:ss` 格式；0=长期有效；否则 YYYY-MM-DD HH:mm:ss"
+        },
+        "rebate_id": {
+          "type": "int",
+          "required": false,
+          "note": "进行中的满减活动 ID，当 type 为 `campaign_rebate`（满减活动）时必填。获取流程：先调用 [满减活动-类型](docs/rebate/types.md) 得到满减活动类型，再调用 [满减活动-列表](docs/rebate/list.md)（rebate_status=2）获取进行中满减活动列表，取 `list[0].id` 填入。详细流程见 [弹窗公告-字段说明](waimaoya-skill-api-addons-popup-field.md)；campaign_rebate必填；其他类型传0"
+        }
+      },
+      "note": "全量更新：所有字段整体提交，先info再改。保存失败报105001002。",
+      "returns": "更新后的弹窗完整对象；返回字段: code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "delete",
+      "label": "弹窗公告-删除",
+      "method": "POST",
+      "path": "/api/skill/addons-popup/delete",
+      "params": {
+        "ids": {
+          "type": "Array[int]",
+          "required": true,
+          "note": "弹窗公告 ID 数组，如 `[87]`、`[85, 88]；弹窗ID数组，如[85, 88]"
+        }
+      },
+      "note": "批量删除，不可逆，删除后前台不再展示。ids非法报105001003；失败报105001004。",
+      "returns": "[object Object]；返回字段: code, data, message",
+      "danger": true,
+      "warning": "删除不可恢复",
+      "params_query": {}
+    },
+    {
+      "id": "types",
+      "label": "弹窗公告-类型列表",
+      "method": "GET",
+      "path": "/api/skill/addons-popup/get-types",
+      "params": {},
+      "note": "获取全部弹窗类型code，创建/更新时type字段必须为该code之一。",
+      "returns": "[{ text, code }] 10种类型；返回字段: code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "change-status",
+      "label": "弹窗公告-更改状态",
+      "method": "POST",
+      "path": "/api/skill/addons-popup/change-status",
+      "params": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "弹窗公告 ID"
+        },
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "状态：1开启，2关闭；1开启 2关闭"
+        }
+      },
+      "note": "开启/关闭弹窗。失败报105001005(弹窗不存在或status非1/2)。",
+      "returns": "[object Object]；返回字段: code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "copy",
+      "label": "弹窗公告-复制",
+      "method": "POST",
+      "path": "/api/skill/addons-popup/copy",
+      "params": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "弹窗公告 ID"
+        }
+      },
+      "note": "复制生成新副本（样式/触发条件/顾客范围相同），副本可在list查看。失败报105001006。",
+      "returns": "[object Object]；返回字段: code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "get-rebate-info",
+      "label": "弹窗公告-得到满减活动详情",
+      "method": "GET",
+      "path": "/api/skill/addons-popup/get-by-rebate-id",
+      "params": {},
+      "note": "按rebate_id查询关联的满减弹窗。未关联时data.popup可能为空。",
+      "returns": "{ popup: 弹窗对象或空 }（注意active_begin为时间戳）；返回字段: code, message",
+      "params_query": {
+        "rebate_id": {
+          "type": "int",
+          "required": true,
+          "note": "满减活动 ID"
+        }
+      }
+    }
+  ]
+}

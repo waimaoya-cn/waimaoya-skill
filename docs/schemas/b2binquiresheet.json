@@ -1,0 +1,52 @@
+{
+  "module": "b2binquiresheet",
+  "label": "B2B询价表",
+  "apis": [
+    {
+      "id": "config-get",
+      "label": "B2B询价表-获取配置",
+      "method": "GET",
+      "path": "/api/skill/addons-b2binquiresheet/get",
+      "params": {},
+      "note": "获取B2B询价表(询盘单)前台展示配置。B2B专属插件。先get再set。B2C返回10000025,未购插件返回10000014。",
+      "returns": "{ status, show_in_collection, show_in_product, position, form_show_type }；返回字段: code, message",
+      "params_query": {}
+    },
+    {
+      "id": "config-set",
+      "label": "B2B询价表-保存配置",
+      "method": "POST",
+      "path": "/api/skill/addons-b2binquiresheet/set",
+      "params": {
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "插件开关：`1` 开启，`2` 关闭"
+        },
+        "show_in_collection": {
+          "type": "int",
+          "required": true,
+          "note": "商品专辑页展示：`1` 开启（显示侧栏询盘单列表），`2` 关闭"
+        },
+        "show_in_product": {
+          "type": "int",
+          "required": true,
+          "note": "商品详情页展示：`1` 开启（显示侧栏询盘单列表），`2` 关闭"
+        },
+        "position": {
+          "type": "int",
+          "required": true,
+          "note": "显示位置：`1` 左上，`2` 左，`3` 左下，`4` 右上，`5` 右，`6` 右下"
+        },
+        "form_show_type": {
+          "type": "int",
+          "required": true,
+          "note": "询盘模式：`1` 弹窗（当前页显示），`2` 跳转（独立页面）"
+        }
+      },
+      "note": "全量覆盖,漏传字段不报错而是静默重置为默认值,必须先get拿完整5字段底本再set。B2B专属插件。",
+      "returns": "[object Object]；返回字段: code, message, data",
+      "params_query": {}
+    }
+  ]
+}

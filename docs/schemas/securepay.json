@@ -1,0 +1,352 @@
+{
+  "module": "securepay",
+  "label": "支付安全徽标",
+  "apis": [
+    {
+      "id": "site-secure-get-page-types",
+      "label": "网站安全-页面类型",
+      "method": "GET",
+      "path": "/api/skill/addons-securepay/get-site-secure-types",
+      "note": "获取网站安全支持的页面类型列表（用于各页面安全配置）。",
+      "returns": "code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "site-secure-get",
+      "label": "网站安全-获取配置",
+      "method": "GET",
+      "path": "/api/skill/addons-securepay/site-secure-get",
+      "note": "获取网站安全**全局设置**（安全标题、图标、主题色）。",
+      "returns": "code, data, message, name, lang_params",
+      "params_query": {}
+    },
+    {
+      "id": "site-secure-info",
+      "label": "网站安全-详细",
+      "method": "GET",
+      "path": "/api/skill/addons-securepay/site-secure-info",
+      "note": "获取网站安全某页面配置的详细信息（独立详情接口，按 `id` 返回单条配置）。`id` 需先从 [网站安全-列表](docs/securepay/site-secure-list.md) 获取。",
+      "returns": "code, data, message",
+      "params_query": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "配置 ID，需先从 [网站安全-列表](docs/securepay/site-secure-list.md) 获取"
+        }
+      }
+    },
+    {
+      "id": "site-secure-list",
+      "label": "网站安全-列表",
+      "method": "GET",
+      "path": "/api/skill/addons-securepay/site-secure-list",
+      "note": "获取网站安全各页面的安全配置列表（每个页面对应一条配置，含 id，后续保存需使用）。",
+      "returns": "code, data, message, title, description, lang_params, name, lang_params",
+      "params_query": {
+        "pageNum": {
+          "type": "int",
+          "required": false,
+          "note": "页码，默认 1"
+        },
+        "pageSize": {
+          "type": "int",
+          "required": false,
+          "note": "每页数量，默认 20"
+        }
+      }
+    },
+    {
+      "id": "site-secure-popup-get",
+      "label": "网站安全-弹窗-获取配置",
+      "method": "GET",
+      "path": "/api/skill/addons-securepay/site-secure-popup-get",
+      "note": "获取网站安全**弹窗设置**。网站安全弹窗，是点击安全标识后显示的弹窗，本接口返回弹窗内的文字信息配置。",
+      "returns": "code, data, message, name, lang_params",
+      "params_query": {}
+    },
+    {
+      "id": "site-secure-popup-set",
+      "label": "网站安全-弹窗-保存配置",
+      "method": "POST",
+      "path": "/api/skill/addons-securepay/site-secure-popup-set",
+      "note": "保存网站安全**弹窗设置**。网站安全弹窗，是点击安全标识后显示的安全内容弹窗，本接口配置弹窗里面的文字信息。post 参数都是必填。",
+      "returns": "code, data, message",
+      "params": {
+        "popup_status": {
+          "type": "int",
+          "required": true,
+          "note": "弹窗开启状态：1开启，2关闭"
+        },
+        "popup_description": {
+          "type": "Object",
+          "required": true,
+          "note": "描述内容，支持多语言"
+        },
+        "popup_title_text": {
+          "type": "Object",
+          "required": true,
+          "note": "已认证文案，支持多语言"
+        },
+        "popup_copywriting": {
+          "type": "Array",
+          "required": true,
+          "note": "自定义文案，每一个子项是一个文字行的配置，支持多语言"
+        },
+        "popup_detail_show": {
+          "type": "int",
+          "required": true,
+          "note": "是否锚文本（显示详情）：1是，2否。开启后，在弹窗的底部有一个锚文本，可以点击跳转"
+        },
+        "popup_detail_show_a": {
+          "type": "Object",
+          "required": false,
+          "note": "锚文本的文字，支持多语言，当 popup_detail_show 值为 1 时有效（必填）"
+        },
+        "popup_detail_show_url": {
+          "type": "string",
+          "required": false,
+          "note": "锚文本的 URL，http 开头，用于跳转，当 popup_detail_show 值为 1 时有效（必填）"
+        },
+        "name": {
+          "type": "string",
+          "required": false,
+          "note": "默认语言内容"
+        },
+        "lang_params": {
+          "type": "Object",
+          "required": false,
+          "note": "各语言内容，key 为语言代码（fi/ja/lo/cn/id/sv/pl/en 等）"
+        }
+      }
+    },
+    {
+      "id": "site-secure-save",
+      "label": "网站安全-保存",
+      "method": "POST",
+      "path": "/api/skill/addons-securepay/site-secure-save",
+      "note": "保存网站安全各页面的安全文案配置。**本接口比较特殊：不支持创建，只可以更新，因此参数 id 必填。**",
+      "returns": "code, data, message",
+      "params": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": ""
+        },
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": ""
+        },
+        "page_type": {
+          "type": "string",
+          "required": true,
+          "note": ""
+        },
+        "client_type": {
+          "type": "Array[int]",
+          "required": true,
+          "note": ""
+        },
+        "title": {
+          "type": "object|array",
+          "required": true,
+          "note": "account/product 为数组；其他页面按 API 文档使用对象，不可统一按数组处理"
+        }
+      }
+    },
+    {
+      "id": "site-secure-set",
+      "label": "网站安全-保存配置",
+      "method": "POST",
+      "path": "/api/skill/addons-securepay/site-secure-set",
+      "note": "保存网站安全**全局设置**（安全标题、图标、主题色）。post 参数都是必填。",
+      "returns": "code, data, message",
+      "params": {
+        "title": {
+          "type": "Object",
+          "required": true,
+          "note": "安全标题，支持多语言"
+        },
+        "icon": {
+          "type": "string",
+          "required": true,
+          "note": "安全图标，应用于网络安全（增强）的图标显示，值为 1、2、3、4、5、6、7、8 数字编号，代表不同的图标"
+        },
+        "color": {
+          "type": "string",
+          "required": true,
+          "note": "风格颜色，应用于网络安全（增强）的主题色（如 #0CE88C）"
+        },
+        "name": {
+          "type": "string",
+          "required": false,
+          "note": "默认语言内容"
+        },
+        "lang_params": {
+          "type": "Object",
+          "required": false,
+          "note": "各语言内容，key 为语言代码（fi/ja/lo/cn/id/sv/pl/en 等）"
+        }
+      }
+    },
+    {
+      "id": "trust-badge-delete",
+      "label": "信任徽章-删除",
+      "method": "POST",
+      "path": "/api/skill/addons-securepay/trust-badge-delete",
+      "note": "删除信任徽章（按 ids 批量删除）。",
+      "returns": "code, data, message",
+      "params": {
+        "ids": {
+          "type": "Array",
+          "required": true,
+          "note": "徽章 ID 数组，如 `[4]`"
+        }
+      }
+    },
+    {
+      "id": "trust-badge-icon-list",
+      "label": "信任徽章-icon图标列表",
+      "method": "GET",
+      "path": "/api/skill/addons-securepay/get-trust-badge-icon-list",
+      "note": "获取信任徽章可选的图标列表（按分类返回），用于保存信任徽章时选择图标。",
+      "returns": "code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "trust-badge-info",
+      "label": "信任徽章-详细",
+      "method": "GET",
+      "path": "/api/skill/addons-securepay/trust-badge-info",
+      "note": "获取信任徽章详细信息（按徽章 ID）。",
+      "returns": "code, data, message",
+      "params_query": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "徽章 ID"
+        }
+      }
+    },
+    {
+      "id": "trust-badge-list",
+      "label": "信任徽章-列表",
+      "method": "GET",
+      "path": "/api/skill/addons-securepay/trust-badge-list",
+      "note": "获取信任徽章列表（分页），可查看每个页面的信任徽章组合。",
+      "returns": "code, data, message",
+      "params_query": {
+        "pageNum": {
+          "type": "int",
+          "required": false,
+          "note": "页码，默认 1"
+        },
+        "pageSize": {
+          "type": "int",
+          "required": false,
+          "note": "每页数量，默认 20"
+        }
+      }
+    },
+    {
+      "id": "trust-badge-save",
+      "label": "信任徽章-保存",
+      "method": "POST",
+      "path": "/api/skill/addons-securepay/trust-badge-save",
+      "note": "创建或编辑信任徽章（全量更新）。",
+      "returns": "code, data, message",
+      "params": {
+        "id": {
+          "type": "int",
+          "required": false,
+          "note": "徽章 ID（编辑时传；创建时可不传或传 0）"
+        },
+        "name": {
+          "type": "string",
+          "required": false,
+          "note": "默认语言内容"
+        },
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "状态：1开启，2关闭"
+        },
+        "title": {
+          "type": "Object",
+          "required": true,
+          "note": "标题，支持多语言，用于前台显示"
+        },
+        "icon": {
+          "type": "Array",
+          "required": false,
+          "note": "图标样式，通过 [信任徽章-icon图标列表](docs/securepay/trust-badge-icon-list.md) 获取"
+        },
+        "weight": {
+          "type": "int",
+          "required": true,
+          "note": "权重（优先级），填写数字即可，数字越大优先级越高"
+        },
+        "size_type": {
+          "type": "int",
+          "required": true,
+          "note": "徽章尺寸：1常规尺寸，2小尺寸，3大尺寸（仅对 PC 端生效，移动端尺寸固定且一排显示 4 个图标）"
+        },
+        "width_type": {
+          "type": "int",
+          "required": true,
+          "note": "徽章宽度：1自动铺满，2限制最大宽度（仅对 PC 端生效，移动端固定为自动铺满）"
+        },
+        "width_max": {
+          "type": "string",
+          "required": false,
+          "note": "最大宽度（单位 px），当 width_type 值为 2 的时候有效"
+        },
+        "align_type": {
+          "type": "int",
+          "required": true,
+          "note": "对齐方式：1左对齐，2居中，3右对齐（width_type 为 2 时生效）"
+        },
+        "icon_type": {
+          "type": "int",
+          "required": true,
+          "note": "图标样式：1代表图标周围没有边框的模式，3代表图标周围有边框的模式。可以使用的值：1、3"
+        },
+        "title_color": {
+          "type": "string",
+          "required": false,
+          "note": "标题颜色（如 #000000）"
+        },
+        "client_type": {
+          "type": "Array",
+          "required": false,
+          "note": "显示端口：1 PC 端，2 移动端，3 平板端。可以多选，数组格式，建议传全"
+        },
+        "page_type": {
+          "type": "string",
+          "required": false,
+          "note": "显示的页面：checkout（结账页）、cart（购物车）、product（商品详情页）。接口不校验取值（传其他值如 `all` 也能创建成功，但前台无法正常展示，请仍按上述 3 个值使用）"
+        },
+        "show_detail_type": {
+          "type": "int",
+          "required": true,
+          "note": "显示详情：1开启，2关闭"
+        },
+        "detail_url": {
+          "type": "string",
+          "required": false,
+          "note": "跳转链接，http 开头的 URL。当 show_detail_type 值为 1 时有效"
+        },
+        "detail_title": {
+          "type": "Object",
+          "required": false,
+          "note": "查看文案（按钮文字），支持多语言。当 show_detail_type 值为 1 时有效"
+        },
+        "lang_params": {
+          "type": "Object",
+          "required": false,
+          "note": "各语言内容，key 为语言代码（cn/ja/ko/tw/en 等）"
+        }
+      }
+    }
+  ]
+}

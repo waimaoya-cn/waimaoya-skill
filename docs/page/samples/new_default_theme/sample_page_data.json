@@ -1,0 +1,134 @@
+[
+  {
+    "identity": "common",
+    "name": {
+      "text": "公共",
+      "lang_params": {
+        "en": "Common",
+        "tw": "公共"
+      }
+    },
+    "page_data": [
+      {
+        "identity": "common",
+        "name": {
+          "text": "标签样式",
+          "lang_params": {
+            "en": "Tab Style",
+            "tw": "標籤樣式"
+          }
+        },
+        "image": "__SITE_ATTACHMENT_BASE__/theme/market_page/market_cover/tab-style.webp",
+        "demo": ""
+      },
+      {
+        "identity": "services-style",
+        "name": {
+          "text": "服务风格 ",
+          "lang_params": {
+            "en": "Services Style",
+            "tw": "服務風格"
+          }
+        },
+        "image": "__SITE_ATTACHMENT_BASE__/theme/market_page/market_cover/services-style.webp",
+        "demo": ""
+      },
+      {
+        "identity": "pricing",
+        "name": {
+          "text": "产品定价",
+          "lang_params": {
+            "en": "Product pricing",
+            "tw": "產品定價"
+          }
+        },
+        "image": "__SITE_ATTACHMENT_BASE__/theme/market_page/market_cover/pricing-style.webp",
+        "demo": ""
+      },
+      {
+        "identity": "full-width",
+        "name": {
+          "text": "全宽",
+          "lang_params": {
+            "en": "Full Width",
+            "tw": "全寬"
+          }
+        },
+        "image": "__SITE_ATTACHMENT_BASE__/theme/market_page/market_cover/full-width.webp",
+        "demo": ""
+      },
+      {
+        "identity": "dark",
+        "name": {
+          "text": "暗黑",
+          "lang_params": {
+            "en": "Darkness",
+            "tw": "暗黑"
+          }
+        },
+        "image": "__SITE_ATTACHMENT_BASE__/theme/market_page/market_cover/dark.webp",
+        "demo": ""
+      },
+      {
+        "identity": "subscribe",
+        "name": {
+          "text": "邮件订阅",
+          "lang_params": {
+            "en": "Subscribe",
+            "tw": "郵件訂閱"
+          }
+        },
+        "image": "__SITE_ATTACHMENT_BASE__/theme/market_page/market_cover/subscribe.webp",
+        "demo": ""
+      },
+      {
+        "identity": "company-profile",
+        "name": {
+          "text": "公司介绍",
+          "lang_params": {
+            "en": "Company Profile",
+            "tw": "公司介紹"
+          }
+        },
+        "image": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/market/market-4.webp",
+        "demo": ""
+      },
+      {
+        "identity": "services",
+        "name": {
+          "text": "服务能力",
+          "lang_params": {
+            "en": "Services",
+            "tw": "服務能力"
+          }
+        },
+        "image": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/market/market-12.webp",
+        "demo": ""
+      },
+      {
+        "identity": "team",
+        "name": {
+          "text": "团队",
+          "lang_params": {
+            "en": "Team",
+            "tw": "團隊"
+          }
+        },
+        "image": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/market/market-5.webp",
+        "demo": ""
+      },
+      {
+        "identity": "faqs",
+        "name": {
+          "text": "常见问题",
+          "lang_params": {
+            "en": "FAQs",
+            "tw": "常見問題"
+          }
+        },
+        "image": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/market/market-6.webp",
+        "demo": ""
+      }
+    ]
+  }
+]

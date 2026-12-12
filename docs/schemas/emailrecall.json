@@ -1,0 +1,521 @@
+{
+  "module": "emailrecall",
+  "label": "订单强化召回",
+  "apis": [
+    {
+      "id": "activities-delete",
+      "label": "订单强化召回-召回活动-删除",
+      "method": "POST",
+      "path": "/api/skill/addons-emailrecall/activities-delete",
+      "note": "删除订单强化召回的**召回活动**（按 ids 批量删除）。",
+      "returns": "code, data, message",
+      "params": {
+        "ids": {
+          "type": "Array",
+          "required": true,
+          "note": "活动 ID 数组，如 `[24]`"
+        }
+      }
+    },
+    {
+      "id": "activities-info",
+      "label": "订单强化召回-召回活动-详情",
+      "method": "GET",
+      "path": "/api/skill/addons-emailrecall/activities-info",
+      "note": "获取订单强化召回**单个召回活动**的详细信息（按活动 ID）。",
+      "returns": "code, data, message",
+      "params_query": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "活动 ID"
+        }
+      }
+    },
+    {
+      "id": "activities-list",
+      "label": "订单强化召回-召回活动-列表",
+      "method": "GET",
+      "path": "/api/skill/addons-emailrecall/activities-list",
+      "note": "获取订单强化召回的**召回活动列表**（分页）。召回活动即消息队列组合（多封邮件和短信的集合体），每个活动可设置订单匹配条件。",
+      "returns": "code, data, message",
+      "params_query": {
+        "pageNum": {
+          "type": "int",
+          "required": false,
+          "note": "页码，默认 1"
+        },
+        "pageSize": {
+          "type": "int",
+          "required": false,
+          "note": "每页数量，默认 20"
+        }
+      }
+    },
+    {
+      "id": "activities-message-delete",
+      "label": "订单强化召回-召回活动-消息-删除",
+      "method": "POST",
+      "path": "/api/skill/addons-emailrecall/delete-activities-message",
+      "note": "删除订单强化召回的**活动消息**（按 message_ids 批量删除）。",
+      "returns": "code, data, message",
+      "params": {
+        "message_ids": {
+          "type": "Array",
+          "required": true,
+          "note": "消息 ID 数组，如 `[33]`"
+        }
+      }
+    },
+    {
+      "id": "activities-message-info",
+      "label": "订单强化召回-召回活动-消息-详情",
+      "method": "GET",
+      "path": "/api/skill/addons-emailrecall/get-activities-message-info",
+      "note": "获取订单强化召回**单个活动消息**的详细信息（按消息 ID）。",
+      "returns": "code, data, message",
+      "params_query": {
+        "message_id": {
+          "type": "int",
+          "required": true,
+          "note": "消息 ID"
+        }
+      }
+    },
+    {
+      "id": "activities-message-list",
+      "label": "订单强化召回-召回活动-消息-列表",
+      "method": "GET",
+      "path": "/api/skill/addons-emailrecall/get-activities-message-list",
+      "note": "获取订单强化召回**指定召回活动下的消息列表**（按活动 ID）。一个召回活动包含多个消息（邮件/短信），各个消息按照不同的时间自动发送。",
+      "returns": "code, data, message",
+      "params_query": {
+        "activities_id": {
+          "type": "int",
+          "required": true,
+          "note": "活动 ID"
+        }
+      }
+    },
+    {
+      "id": "activities-message-save",
+      "label": "订单强化召回-召回活动-消息-保存",
+      "method": "POST",
+      "path": "/api/skill/addons-emailrecall/save-activities-message",
+      "note": "创建或编辑订单强化召回的**活动消息**（全量更新）。一个召回活动包含多个消息（邮件/短信），各个消息按照不同的时间自动发送。",
+      "returns": "code, data, message",
+      "params": {
+        "id": {
+          "type": "int",
+          "required": false,
+          "note": "消息 ID：创建则不填写，更新则必填"
+        },
+        "name": {
+          "type": "string",
+          "required": true,
+          "note": "消息名称"
+        },
+        "activities_id": {
+          "type": "int",
+          "required": true,
+          "note": "活动 ID，通过 [订单强化召回-召回活动-列表](docs/emailrecall/activities-list.md)、[订单强化召回-召回活动-详情](docs/emailrecall/activities-info.md) 得到活动 ID（召回活动和消息是一对多关系：一个召回活动包含多个消息，各个消息按照不同的时间进行自动发送邮件或短信）"
+        },
+        "c_date_time_type": {
+          "type": "int",
+          "required": true,
+          "note": "时间间隔类型：1代表距离订单创建时间，2代表距离订单更新时间。与 c_date_time 搭配使用"
+        },
+        "c_date_time": {
+          "type": "int",
+          "required": true,
+          "note": "时间间隔，单位：分钟。当 c_date_time_type 为 1，含义为：订单匹配当前营销活动后，该消息发送的条件是订单创建后多长时间进行发送；当 c_date_time_type 为 2，含义为：订单更新后多长时间进行该消息的发送"
+        },
+        "c_activities_email_opened": {
+          "type": "int",
+          "required": true,
+          "note": "消息条件：1已参与活动，2未参与活动，3无限制。详细说明：一个订单匹配一个营销活动，一个营销活动由多个邮件消息和多个短信消息组成。系统可以追踪邮件是否打开（目前只能追踪邮件是否打开，无法追踪短信是否打开），当顾客打开过营销活动的任意一封邮件，都将视为已参与活动顾客；如果客户没有打开过营销活动的任意一封邮件，都将视为未参与活动的顾客"
+        },
+        "type": {
+          "type": "int",
+          "required": true,
+          "note": "消息类型：1邮件类型，2短信类型"
+        },
+        "template_id": {
+          "type": "int",
+          "required": true,
+          "note": "消息模版 ID，通过 [订单强化召回-消息模版-下拉条列表](docs/emailrecall/message-template-select-list.md) 获取"
+        },
+        "is_send_end_activities": {
+          "type": "int",
+          "required": true,
+          "note": "是否结束活动：1代表消息发送后结束营销活动，2代表消息发送后不结束营销活动（营销活动结束，就意味着该召回活动结束，不会再发送消息邮件短信等）"
+        },
+        "coupon_code": {
+          "type": "string",
+          "required": false,
+          "note": "优惠券券码，通过 [优惠券-列表-已激活列表](docs/coupon/active-list.md) 获取。说明：需要先创建优惠券，选择优惠券后，用户通过邮件或短信的 url 打开链接，优惠券将在前台商城订单结账页面自动生效。也可以在消息模板中通过变量获取优惠券码字符串（详细参看消息模板编辑页面右侧的模板变量信息）"
+        },
+        "discount": {
+          "type": "number",
+          "required": false,
+          "note": "优惠金额（或优惠比例，可含 % 后缀，如 `33% OFF`）。保存后可以在消息模板中通过变量获取优惠券码字符串（详细参看消息模板编辑页面右侧的模板变量信息）"
+        }
+      }
+    },
+    {
+      "id": "activities-save",
+      "label": "订单强化召回-召回活动-保存",
+      "method": "POST",
+      "path": "/api/skill/addons-emailrecall/activities-save",
+      "note": "创建或编辑订单强化召回的**召回活动**（全量更新）。召回活动即消息队列组合（多封邮件和短信的集合体），可设置订单匹配条件。",
+      "returns": "code, data, message",
+      "params": {
+        "id": {
+          "type": "int",
+          "required": false,
+          "note": "活动 ID（编辑时传；创建时不传）"
+        },
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "召回活动状态：1开启，2关闭。**活动还没有消息时，status 会被强制设置为 2（关闭），即使提交 status=1 也会被强制改为 2**，保存接口响应会直接返回实际值 2；需先调用 [订单强化召回-召回活动-消息-保存](docs/emailrecall/activities-message-save.md) 添加消息，再调用本接口将 status 改为 1 开启"
+        },
+        "position": {
+          "type": "int",
+          "required": true,
+          "note": "优先级，填写数字即可，数字越大优先级越高"
+        },
+        "name": {
+          "type": "string",
+          "required": true,
+          "note": "活动名称"
+        },
+        "c_country_code": {
+          "type": "string",
+          "required": false,
+          "note": "指定国家/地区，匹配订单的收货地址中的国家/地区。空字符串代表无限制。获取国家列表通过 [得到国家和省列表](docs/shop-info/country_list.md)"
+        },
+        "c_language_code": {
+          "type": "string",
+          "required": false,
+          "note": "指定语言，匹配订单结账时的网站语言。空字符串代表无限制。获取店铺支持的语言列表 [店铺支持的多语言列表](docs/shop-info/languages.md)"
+        },
+        "c_currency_code": {
+          "type": "string",
+          "required": false,
+          "note": "指定货币，匹配订单的货币。空字符串代表无限制。获取店铺支持的货币列表 [店铺支持的多货币信息](docs/shop-info/currencies.md)"
+        },
+        "c_order_amount_min": {
+          "type": "number",
+          "required": false,
+          "note": "订单价格范围-最低金额。最低金额和最高金额都填写才有效，否则代表不限制订单金额"
+        },
+        "c_order_amount_max": {
+          "type": "number",
+          "required": false,
+          "note": "订单价格范围-最高金额。最低金额和最高金额都填写才有效，否则代表不限制订单金额"
+        },
+        "c_order_history_amount_min": {
+          "type": "number",
+          "required": false,
+          "note": "用户历史已支付订单金额范围-最低金额（用户之前所有历史订单的总金额）。都填写才有效，否则代表不限制"
+        },
+        "c_order_history_amount_max": {
+          "type": "number",
+          "required": false,
+          "note": "用户历史已支付订单金额范围-最高金额。都填写才有效，否则代表不限制"
+        },
+        "c_order_history_count_min": {
+          "type": "int",
+          "required": false,
+          "note": "用户历史支付订单数量范围-最低订单数量（用户所有历史订单的总个数）。都填写才有效，否则代表不限制"
+        },
+        "c_order_history_count_max": {
+          "type": "int",
+          "required": false,
+          "note": "用户历史支付订单数量范围-最高订单数量。都填写才有效，否则代表不限制"
+        },
+        "c_throw_order_time_interval": {
+          "type": "int",
+          "required": true,
+          "note": "弃单时间间隔，当前丢弃的订单和该用户上一个弃单的时间间隔，单位：分钟"
+        },
+        "c_order_history_first_create_begin": {
+          "type": "string",
+          "required": false,
+          "note": "用户首次支付下单时间范围-开始时间（格式：2026-08-03 03:25:59）。都填写才有效，否则代表不限制"
+        },
+        "c_order_history_first_create_end": {
+          "type": "string",
+          "required": false,
+          "note": "用户首次支付下单时间范围-结束时间。都填写才有效，否则代表不限制"
+        },
+        "c_order_history_last_create_begin": {
+          "type": "string",
+          "required": false,
+          "note": "用户最后支付下单时间范围-开始时间。都填写才有效，否则代表不限制"
+        },
+        "c_order_history_last_create_end": {
+          "type": "string",
+          "required": false,
+          "note": "用户最后支付下单时间范围-结束时间。都填写才有效，否则代表不限制"
+        },
+        "payment_status": {
+          "type": "int",
+          "required": true,
+          "note": "订单条件-订单状态：1代表未支付订单，2代表支付中订单"
+        },
+        "is_end_pending_order": {
+          "type": "int",
+          "required": true,
+          "note": "结束已匹配的未支付活动：1代表结束已匹配的未支付活动，2代表不结束。（订单结账页面保存收货地址后匹配一个「未支付」营销活动；订单发起支付后进入状态「支付中」，匹配一个「支付中」营销活动，如果匹配成功，是否结束前面已经匹配的「未支付」营销活动）"
+        },
+        "c_order_product_type": {
+          "type": "int",
+          "required": true,
+          "note": "商品适用范围：1订单商品全部包含，2订单商品部分包含，3不限制。**必须传 1/2/3**，传其他值（如 0、4、9）保存会失败，提示 `activities save fail"
+        },
+        "c_order_product_ids": {
+          "type": "Array",
+          "required": false,
+          "note": "商品 ID 数组，当 c_order_product_type 为 1 或 2 时填写。注意：后端**不校验**该数组是否为空，传空数组也会保存成功；返回时无商品返回空字符串 `\"\"`，有商品时返回数组"
+        },
+        "max_time": {
+          "type": "int",
+          "required": true,
+          "note": "强制结束天数。创建营销活动后，如果营销活动没有结束，一旦超过最大时间将会被强制结束，必须设置一个大于 0 的值"
+        }
+      }
+    },
+    {
+      "id": "get",
+      "label": "订单强化召回-获取配置",
+      "method": "GET",
+      "path": "/api/skill/addons-emailrecall/get",
+      "note": "获取订单强化召回插件的配置信息（开启状态、系统默认召回状态、短信商品标题最大长度）。",
+      "returns": "code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "message-email-default-theme",
+      "label": "订单强化召回-消息模版-默认邮件模版",
+      "method": "GET",
+      "path": "/api/skill/addons-emailrecall/get-default-email-template",
+      "note": "获取订单强化召回插件的**默认邮件模版**（html + liquid 语法）。**该 API 的作用：邮件模版重置为默认模版，可以通过该 API 获取默认邮件模版。**当邮件模版被修改后需要恢复系统默认样式时，通过本接口获取默认模版内容重新保存即可。",
+      "returns": "code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "message-email-vars",
+      "label": "订单强化召回-消息模版-邮件变量",
+      "method": "GET",
+      "path": "/api/skill/addons-emailrecall/get-email-vars",
+      "note": "获取订单强化召回**邮件模版中可以使用的变量列表**（liquid 变量，`{{ }}` 格式），用于编辑邮件模版时插入对应变量。",
+      "returns": "data.vars[]（var/label/cn/tw/en）；order.recalled_at 为成功下单时间（召回成功时间），即订单 recall_status 更改为 3 时的时间，不是订单创建时间。",
+      "warning": "邮件必须保留 order.track_image；line.* 仅能在 order.items 的 Liquid 循环中使用。",
+      "params_query": {}
+    },
+    {
+      "id": "message-sms-default-theme",
+      "label": "订单强化召回-消息模版-默认短信模版",
+      "method": "GET",
+      "path": "/api/skill/addons-emailrecall/get-default-sms-template",
+      "note": "获取订单强化召回插件的**默认短信模版**（`${}` 变量格式）。**该 API 的作用：短信模版重置为默认模版，可以通过该 API 获取默认短信模版。**当短信模版被修改后需要恢复系统默认内容时，通过本接口获取默认模版内容重新保存即可。",
+      "returns": "code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "message-sms-vars",
+      "label": "订单强化召回-消息模版-短信变量",
+      "method": "GET",
+      "path": "/api/skill/addons-emailrecall/get-sms-vars",
+      "note": "获取订单强化召回**短信模版中可以使用的变量列表**（`${}` 格式），用于编辑短信模版时插入对应变量。",
+      "returns": "code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "message-system-example-email-theme",
+      "label": "订单强化召回-消息模版-系统示例邮件模版列表",
+      "method": "GET",
+      "path": "/api/skill/addons-emailrecall/get-all-theme-template",
+      "note": "获取订单强化召回插件的**系统示例邮件模版列表**（内置多套示例模版，含模版名称、邮件主题、html 内容）。**该 API 的作用：创建不同类型的邮件消息时，可以从系统示例邮件模版列表中选择一个**（如默认、无折扣、有折扣等场景）。",
+      "returns": "code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "message-template-delete",
+      "label": "订单强化召回-消息模版-删除",
+      "method": "POST",
+      "path": "/api/skill/addons-emailrecall/delete-template",
+      "note": "删除订单强化召回的**消息模版**（按 template_ids 批量删除）。",
+      "returns": "code, data, message",
+      "params": {
+        "template_ids": {
+          "type": "Array",
+          "required": true,
+          "note": "消息模版 ID 数组，如 `[2]`"
+        }
+      }
+    },
+    {
+      "id": "message-template-info",
+      "label": "订单强化召回-消息模版-详细",
+      "method": "GET",
+      "path": "/api/skill/addons-emailrecall/get-template-info",
+      "note": "获取订单强化召回**单个消息模版**的详细信息（按模版 ID）。",
+      "returns": "code, data, message",
+      "params_query": {
+        "template_id": {
+          "type": "int",
+          "required": true,
+          "note": "消息模版 ID"
+        }
+      }
+    },
+    {
+      "id": "message-template-list",
+      "label": "订单强化召回-消息模版-列表",
+      "method": "GET",
+      "path": "/api/skill/addons-emailrecall/get-template-list",
+      "note": "获取订单强化召回的**消息模版列表**（分页），包含邮件和短信类型的消息模版。",
+      "returns": "code, data, message",
+      "params_query": {
+        "pageNum": {
+          "type": "int",
+          "required": false,
+          "note": "页码，默认 1"
+        },
+        "pageSize": {
+          "type": "int",
+          "required": false,
+          "note": "每页数量，默认 20"
+        }
+      }
+    },
+    {
+      "id": "message-template-save",
+      "label": "订单强化召回-消息模版-保存",
+      "method": "POST",
+      "path": "/api/skill/addons-emailrecall/save-template",
+      "note": "创建或编辑订单强化召回的**消息模版**（全量更新）。消息模版分为**邮件类型**和**短信类型**，不同 type 提交的字段不同。",
+      "returns": "code, data, message",
+      "params": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "消息模版 ID（编辑时必填；新建时传 0）"
+        },
+        "type": {
+          "type": "int",
+          "required": true,
+          "note": "消息类型：1邮件类型，2短信类型"
+        },
+        "name": {
+          "type": "string",
+          "required": true,
+          "note": "消息名称，后台识别记录用，不会出现在短信或邮件中"
+        },
+        "note": {
+          "type": "string",
+          "required": false,
+          "note": "备注说明"
+        },
+        "email_subject": {
+          "type": "string",
+          "required": false,
+          "note": "邮件标题（当 type 值为 1 的时候有效）"
+        },
+        "email_body_html": {
+          "type": "string",
+          "required": false,
+          "note": "邮件内容（当 type 值为 1 的时候有效，html + liquid 语法）。**邮件内容中必须包含变量 `{{ order.track_image }}`**（用于追踪邮件打开状态），否则保存会失败，提示 `message template save fail"
+        },
+        "sms_component_info": {
+          "type": "Object",
+          "required": false,
+          "note": "短信组件信息（当 type 值为 2 的时候有效）。**必填且不能为空**，否则保存失败，提示 `message template save fail"
+        }
+      }
+    },
+    {
+      "id": "message-template-select-list",
+      "label": "订单强化召回-消息模版-下拉条列表",
+      "method": "GET",
+      "path": "/api/skill/addons-emailrecall/get-template-arr",
+      "note": "获取订单强化召回的**消息模版下拉条列表**（所有已保存的消息模版，含类型），用于后台选择消息模版时展示。",
+      "returns": "code, data, message",
+      "params_query": {
+        "type": {
+          "type": "int",
+          "required": false,
+          "note": "模版类型筛选：1邮件类型，2短信类型。不传返回全部模版"
+        }
+      }
+    },
+    {
+      "id": "order-info",
+      "label": "订单强化召回-营销订单-详细",
+      "method": "GET",
+      "path": "/api/skill/addons-emailrecall/order-info",
+      "note": "获取订单强化召回**单个营销订单**的详细信息（按营销订单 ID），包含订单匹配的活动、已发送的活动消息（含消息模版）、以及消息发送日志（时间轴）。",
+      "returns": "code, data, message",
+      "params_query": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "营销订单 ID"
+        }
+      }
+    },
+    {
+      "id": "order-list",
+      "label": "订单强化召回-营销订单-列表",
+      "method": "GET",
+      "path": "/api/skill/addons-emailrecall/order-list",
+      "note": "获取订单强化召回的**营销订单列表**（分页）。营销订单：未支付订单通过条件匹配营销活动后创建，进行消息队列的发送。列表可查看订单匹配的营销活动、活动进展状态、召回状态等。",
+      "returns": "code, data, message",
+      "params_query": {
+        "pageNum": {
+          "type": "int",
+          "required": false,
+          "note": "页码，默认 1"
+        },
+        "pageSize": {
+          "type": "int",
+          "required": false,
+          "note": "每页数量，默认 20"
+        },
+        "order_number": {
+          "type": "string",
+          "required": false,
+          "note": "订单编号筛选（可按订单编号精确查询）"
+        }
+      }
+    },
+    {
+      "id": "set",
+      "label": "订单强化召回-保存配置",
+      "method": "POST",
+      "path": "/api/skill/addons-emailrecall/set",
+      "note": "保存订单强化召回插件的配置信息（开启状态、系统默认召回状态、短信商品标题最大长度）。",
+      "returns": "code, data, message",
+      "params": {
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "开启状态：1开启，2关闭"
+        },
+        "system_recall": {
+          "type": "int",
+          "required": true,
+          "note": "原有邮件召回状态：1开启，2关闭。配置好强化召回邮件后，使用插件的召回营销即可，建议关闭系统默认的邮件召回功能"
+        },
+        "sms_product_title_length": {
+          "type": "int",
+          "required": true,
+          "note": "召回消息标题的最大长度。如果使用短信，在短信中显示商品标题，可在此设置商品标题的最大长度，如果字符超过这个长度将会被截取。阿里云短信参数的最大值是 40，因此这里最大设置的值为 40"
+        }
+      }
+    }
+  ]
+}

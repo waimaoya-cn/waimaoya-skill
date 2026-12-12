@@ -1,0 +1,269 @@
+{
+  "module": "cloudstorage",
+  "label": "云存储",
+  "apis": [
+    {
+      "id": "get",
+      "label": "云存储-获取配置",
+      "method": "GET",
+      "path": "/api/skill/addons-cloudstorage/get",
+      "params": {},
+      "note": "获取当前存储配置。⚠get→set字段改名：engine→storage_engine、image_press_rate→storage_image_press_rate；各引擎对象需展开为storage_*前缀字段(实测确认)。另返回force_use_admin_config/is_manager_use_local(服务端托管相关)。",
+      "returns": "{ force_use_admin_config, is_manager_use_local, storage_type, engine, image_press_rate, ftp, aliyun, qiniu, tencent, amazon_s3 }",
+      "params_query": {}
+    },
+    {
+      "id": "set",
+      "label": "云存储-保存配置",
+      "method": "POST",
+      "path": "/api/skill/addons-cloudstorage/set",
+      "params": {
+        "storage_type": {
+          "type": "string",
+          "required": true,
+          "note": "存储方式，1托管存储，2独立存储。托管存储指的是使用服务端后台的统一存储，不需要自己单独配置；独立存储指的是店铺单独进行配置存储。当 storage_type 为 1 的时候，下面的值都不需要配置；1=托管存储(无需配置引擎) 2=独立存储"
+        },
+        "storage_engine": {
+          "type": "string",
+          "required": true,
+          "note": "当前的存储方式，通过 [云存储-存储引擎列表](docs/cloudstorage/storage-engines.md) 接口，得到存储引擎的下拉条，进行选择值。当前的存储方式必须配置，譬如 storage_engine 值为 aliyun，那么 aliyun 存储部分必须配置；local/ftp/aliyun/qiniu/tencent/amazon_s3；来自storage-engines"
+        },
+        "storage_image_press_rate": {
+          "type": "string",
+          "required": true,
+          "note": "通过 [云存储-图片压缩比率](cloudstorage/image-press-rates.md) 接口，得到图片压缩的下拉条数据，进行选择值；通过 [云存储-图片压缩比率](../cloudstorage/image-press-rates.md) 接口，得到图片压缩的下拉条数据，进行选择值；通过 [云存储-图片压缩比率](docs/cloudstorage/image-press-rates.md) 接口，得到图片压缩的下拉条数据，进行选择值；图片压缩比率；来自image-press-rates"
+        },
+        "storage_aliyun_access_key_id": {
+          "type": "string",
+          "required": true,
+          "note": "阿里云 Access Key ID"
+        },
+        "storage_aliyun_access_key_secret": {
+          "type": "string",
+          "required": true,
+          "note": "阿里云 Access Key Secret"
+        },
+        "storage_aliyun_endpoint": {
+          "type": "string",
+          "required": false,
+          "note": "阿里云 endpoint"
+        },
+        "storage_aliyun_bucketName": {
+          "type": "string",
+          "required": true,
+          "note": "阿里云 bucket，通过 [云存储-阿里云BucketList](docs/cloudstorage/aliyun-bucket-list.md) 获取。需要先将 storage_aliyun_access_key_id 和 storage_aliyun_access_key_secret 填写好，然后作为参数传递过来，得到阿里云 bucket 列表下拉条，然后进行选择值"
+        },
+        "storage_aliyun_https": {
+          "type": "string",
+          "required": true,
+          "note": "是否 https，1代表是，2代表否"
+        },
+        "storage_qiniu_access_key_id": {
+          "type": "string",
+          "required": true,
+          "note": "七牛云 Access Key"
+        },
+        "storage_qiniu_access_key_secret": {
+          "type": "string",
+          "required": true,
+          "note": "七牛云 Secret Key"
+        },
+        "storage_qiniu_endpoint": {
+          "type": "string",
+          "required": true,
+          "note": "七牛云 endpoint"
+        },
+        "storage_qiniu_bucketName": {
+          "type": "string",
+          "required": true,
+          "note": "七牛云 bucket"
+        },
+        "storage_qiniu_https": {
+          "type": "string",
+          "required": true,
+          "note": "是否 https，1代表是，2代表否"
+        },
+        "storage_tencent_secret_id": {
+          "type": "string",
+          "required": true,
+          "note": "腾讯云 Secret ID"
+        },
+        "storage_tencent_secret_key": {
+          "type": "string",
+          "required": true,
+          "note": "腾讯云 Secret Key"
+        },
+        "storage_tencent_bucket": {
+          "type": "string",
+          "required": true,
+          "note": "腾讯云 bucket，通过 [云存储-腾讯云BucketList](docs/cloudstorage/cos-bucket-list.md) 获取。需要先将 storage_tencent_secret_id 和 storage_tencent_secret_key 填写好，然后作为参数传递过来，得到腾讯云 bucket 列表下拉条，然后进行选择值"
+        },
+        "storage_tencent_endpoint": {
+          "type": "string",
+          "required": false,
+          "note": "腾讯云 endpoint"
+        },
+        "storage_tencent_https": {
+          "type": "string",
+          "required": true,
+          "note": "是否 https，1代表是，2代表否"
+        },
+        "storage_tencent_region": {
+          "type": "string",
+          "required": true,
+          "note": "存储区域"
+        },
+        "storage_amazon_s3_access_key": {
+          "type": "string",
+          "required": true,
+          "note": "Access Key"
+        },
+        "storage_amazon_s3_secret_key": {
+          "type": "string",
+          "required": true,
+          "note": "Secret Key"
+        },
+        "storage_amazon_s3_region": {
+          "type": "string",
+          "required": true,
+          "note": "存储区域，也就是 Region。如果您使用的是 Amazon S3，那么需要根据说明填写该值，譬如 us-east-2；如果您使用的是 CloudFlare R2，那么需要填写值 auto"
+        },
+        "storage_amazon_s3_endpoint": {
+          "type": "string",
+          "required": false,
+          "note": "endpoint。如果您使用 Amazon S3，那么您不需要填写该选项；如果您使用其他的遵循 Amazon S3 API 规范的云存储（非常多的厂商都支持 S3 API，譬如 Wasabi），则需要填写该值。譬如 Cloudflare R2，填写的格式为：https://r2.cloudflarestorage.com/image"
+        },
+        "storage_amazon_s3_bucket_name": {
+          "type": "string",
+          "required": true,
+          "note": "Bucket Name，即您创建的 bucket 名称。如果您要使用自定义域名，而且用的是 Amazon S3，那么该名称必须以您的域名命名，然后将您的域名按照 CNAME 的方式进行解析（譬如：1. 将命名 bucket 名称为 images.example.com；2. 域名解析：images.example.com CNAME images.example.com.s3.us-east-1.amazonaws.com）。如果您用的其他的云存储，譬如 Cloudflare R2，那么填写值即可，譬如：38495338111111ec6b1ac2c322222255"
+        },
+        "storage_amazon_s3_is_custom_domain": {
+          "type": "string",
+          "required": true,
+          "note": "使用自定义域名，1是，2否。如果您选择是：如果使用的是 Amazon S3，那么您的 Bucket Name 必须按照说明命名，以及做 CNAME 解析，详细参看 Bucket Name 的备注信息，下面的自定义域名输入框不需要填写；如果您使用的是其他的云存储，那么下面的自定义域名输入框，您必须填写"
+        },
+        "storage_amazon_s3_custom_domain_str": {
+          "type": "string",
+          "required": false,
+          "note": "自定义域名，storage_amazon_s3_is_custom_domain 值为 2 的时候必填。如果您使用的是 Amazon S3，那么您勾选使用自定义域名后，可以不填写该值，自定义域名将通过 bucket name 生成（当然，您也可以在这里填写自定义域名）；如果您使用其他的云存储（遵循 S3 协议的云存储），那么您必须填写自定义域名，格式为：https://image.domain.com"
+        },
+        "storage_amazon_s3_custom_middle_image_size": {
+          "type": "string",
+          "required": false,
+          "note": "图片裁剪的宽度，单位 px。默认不需要填写（系统默认 400 宽度），如果您业务确定需要自定义裁剪的图片的宽度，那么您可以在这里定义宽度。当您一旦自定义了宽度，并开始了上传图片，那么不要修改此宽度的值，否则专辑产品列表页面将出现找不到商品图片（因为图片是上传的时候提前裁剪好的，保存到 S3，更改宽度后，原来上传的图片将无法找到新宽度对应的图，您需要重新上传主图）"
+        },
+        "storage_ftp_server": {
+          "type": "string",
+          "required": true,
+          "note": "FTP server"
+        },
+        "storage_ftp_username": {
+          "type": "string",
+          "required": true,
+          "note": "FTP username"
+        },
+        "storage_ftp_password": {
+          "type": "string",
+          "required": true,
+          "note": "FTP password"
+        },
+        "storage_ftp_dir": {
+          "type": "string",
+          "required": true,
+          "note": "文件夹路径。文件夹路径需要以 / 开头，如果存放到 FTP 的根目录，则填写 / 即可"
+        },
+        "storage_ftp_domain": {
+          "type": "string",
+          "required": true,
+          "note": "访问域名"
+        },
+        "storage_ftp_port": {
+          "type": "string",
+          "required": true,
+          "note": "端口"
+        },
+        "storage_ftp_custom_middle_image_size": {
+          "type": "string",
+          "required": false,
+          "note": "图片裁剪的宽度。默认不需要填写（系统默认 400 宽度），如果您业务确定需要自定义裁剪的图片的宽度，那么您可以在这里定义宽度。当您一旦自定义了宽度，并开始了上传图片，那么不要修改此宽度的值，否则专辑产品列表页面将出现找不到商品图片（因为图片是上传的时候提前裁剪好的，保存到 FTP，更改宽度后，原来上传的图片将无法找到新宽度对应的图，您需要重新上传主图）"
+        }
+      },
+      "note": "保存配置。storage_type=1时引擎字段全免；=2时按storage_engine配置对应引擎字段(storage_aliyun_*/storage_tencent_*等，见docs/cloudstorage/set.md)。",
+      "returns": "[object Object]；返回字段: code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "aliyun-bucket-list",
+      "label": "云存储-阿里云BucketList",
+      "method": "GET",
+      "path": "/api/skill/addons-cloudstorage/get-aliyun-bucket-list",
+      "params": {},
+      "note": "获取阿里云bucket列表。需先填好AccessKey。",
+      "returns": "[{bucketName, bucketPointName, bucket}]",
+      "params_query": {
+        "engine_name": {
+          "type": "string",
+          "required": true,
+          "note": "存储引擎名称，固定传 aliyun；固定传aliyun"
+        },
+        "access_key_id": {
+          "type": "string",
+          "required": true,
+          "note": "阿里云 Access Key ID"
+        },
+        "access_key_secret": {
+          "type": "string",
+          "required": true,
+          "note": "阿里云 Access Key Secret"
+        }
+      }
+    },
+    {
+      "id": "cos-bucket-list",
+      "label": "云存储-腾讯云BucketList",
+      "method": "GET",
+      "path": "/api/skill/addons-cloudstorage/get-cos-bucket-list",
+      "params": {},
+      "note": "获取腾讯云bucket列表。",
+      "returns": "[{bucket, region}]",
+      "params_query": {
+        "engine_name": {
+          "type": "string",
+          "required": true,
+          "note": "存储引擎名称，固定传 tencent；固定传tencent"
+        },
+        "secret_id": {
+          "type": "string",
+          "required": true,
+          "note": "腾讯云 Secret ID"
+        },
+        "secret_key": {
+          "type": "string",
+          "required": true,
+          "note": "腾讯云 Secret Key"
+        }
+      }
+    },
+    {
+      "id": "storage-engines",
+      "label": "云存储-存储引擎列表",
+      "method": "GET",
+      "path": "/api/skill/addons-cloudstorage/get-storage-engines",
+      "params": {},
+      "note": "可用存储引擎下拉(local/ftp/aliyun/qiniu/tencent/amazon_s3)。set的storage_engine来源。",
+      "returns": "引擎列表；返回字段: code, label",
+      "params_query": {}
+    },
+    {
+      "id": "image-press-rates",
+      "label": "云存储-图片压缩比率",
+      "method": "GET",
+      "path": "/api/skill/addons-cloudstorage/get-image-press-rates",
+      "params": {},
+      "note": "图片压缩比率下拉。set的storage_image_press_rate来源。",
+      "returns": "比率列表；返回字段: 1 ~ 10",
+      "params_query": {}
+    }
+  ]
+}

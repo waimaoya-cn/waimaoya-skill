@@ -1,0 +1,35 @@
+{
+  "module": "japancheckout",
+  "label": "日本订单结账页",
+  "apis": [
+    {
+      "id": "get",
+      "label": "日本订单结账页-获取配置",
+      "method": "GET",
+      "path": "/api/skill/addons-japancheckout/get",
+      "note": "获取日本订单结账页插件的配置信息（插件状态、启用条件）。",
+      "returns": "code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "set",
+      "label": "日本订单结账页-保存配置",
+      "method": "POST",
+      "path": "/api/skill/addons-japancheckout/set",
+      "note": "保存日本订单结账页插件的配置信息（插件状态、启用条件）。",
+      "returns": "code, data, message",
+      "params": {
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "插件状态：1开启，2关闭"
+        },
+        "condition": {
+          "type": "int",
+          "required": true,
+          "note": "启用条件，值为下面的几个：1代表前台商城的语言是日语，2代表前台商城的货币是日币，3代表前台商城的货币是日币并且语言是日语，4代表强制使用日本订单结账页效果"
+        }
+      }
+    }
+  ]
+}

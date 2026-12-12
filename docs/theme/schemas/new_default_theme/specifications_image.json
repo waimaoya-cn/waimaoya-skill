@@ -1,0 +1,490 @@
+{
+  "name": {
+    "text": "规格图片",
+    "lang_params": {
+      "en": "Specifications Image",
+      "tw": "規格圖片"
+    }
+  },
+  "disabled_on": {
+    "groups": [
+      "header",
+      "footer"
+    ]
+  },
+  "settings": [
+    {
+      "type": "header",
+      "content": {
+        "text": "布局设置",
+        "lang_params": {
+          "en": "Layout Settings",
+          "tw": "佈局設置"
+        }
+      }
+    },
+    {
+      "type": "select",
+      "id": "container",
+      "label": {
+        "text": "容器类型",
+        "lang_params": {
+          "en": "Container type",
+          "tw": "容器類型"
+        }
+      },
+      "default": "container-fluid",
+      "options": [
+        {
+          "value": "container-fluid",
+          "label": {
+            "text": "默认",
+            "lang_params": {
+              "en": "Default",
+              "tw": "默認"
+            }
+          }
+        },
+        {
+          "value": "w-full",
+          "label": {
+            "text": "全宽",
+            "lang_params": {
+              "en": "Full width",
+              "tw": "全寬"
+            }
+          }
+        },
+        {
+          "value": "container",
+          "label": {
+            "text": "使用容器盒",
+            "lang_params": {
+              "en": "Use container box",
+              "tw": "使用容器盒"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": {
+        "text": "配色方案",
+        "lang_params": {
+          "en": "Color scheme",
+          "tw": "配色方案"
+        }
+      }
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "分组标题",
+        "lang_params": {
+          "en": "Group Title",
+          "tw": "分組標題"
+        }
+      }
+    },
+    {
+      "type": "language_input",
+      "id": "group_title",
+      "label": {
+        "text": "分组标题",
+        "lang_params": {
+          "en": "Group title",
+          "tw": "分組標題"
+        }
+      },
+      "default": "Tech Specs",
+      "info": {
+        "text": "可留空不显示",
+        "lang_params": {
+          "en": "Leave blank to hide",
+          "tw": "可留空不顯示"
+        }
+      }
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "Tab 设置",
+        "lang_params": {
+          "en": "Tab Settings",
+          "tw": "Tab 設置"
+        }
+      }
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "图片设置",
+        "lang_params": {
+          "en": "Image Settings",
+          "tw": "圖片設置"
+        }
+      }
+    },
+    {
+      "type": "select",
+      "id": "image_aspect_ratio",
+      "label": {
+        "text": "图片比例",
+        "lang_params": {
+          "en": "Image ratio",
+          "tw": "圖片比例"
+        }
+      },
+      "default": "adapt",
+      "options": [
+        {
+          "value": "adapt",
+          "label": {
+            "text": "自适应图片",
+            "lang_params": {
+              "en": "Adapt to image",
+              "tw": "自適應圖片"
+            }
+          }
+        },
+        {
+          "value": "1/1",
+          "label": {
+            "text": "正方形 (1:1)",
+            "lang_params": {
+              "en": "Square (1:1)",
+              "tw": "正方形 (1:1)"
+            }
+          }
+        },
+        {
+          "value": "3/4",
+          "label": {
+            "text": "纵向 (3:4)",
+            "lang_params": {
+              "en": "Portrait (3:4)",
+              "tw": "縱向 (3:4)"
+            }
+          }
+        },
+        {
+          "value": "4/3",
+          "label": {
+            "text": "横向 (4:3)",
+            "lang_params": {
+              "en": "Landscape (4:3)",
+              "tw": "橫向 (4:3)"
+            }
+          }
+        },
+        {
+          "value": "16/9",
+          "label": {
+            "text": "宽屏 (16:9)",
+            "lang_params": {
+              "en": "Widescreen (16:9)",
+              "tw": "寬屏 (16:9)"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "range",
+      "id": "image_radius",
+      "label": {
+        "text": "图片圆角 (px)",
+        "lang_params": {
+          "en": "Image border radius (px)",
+          "tw": "圖片圓角 (px)"
+        }
+      },
+      "unit": "px",
+      "min": 0,
+      "max": 40,
+      "step": 2,
+      "default": 8
+    },
+    {
+      "type": "range",
+      "id": "gap",
+      "label": {
+        "text": "Tab 与图片间距 (px)",
+        "lang_params": {
+          "en": "Tab to image gap (px)",
+          "tw": "Tab 與圖片間距 (px)"
+        }
+      },
+      "unit": "px",
+      "min": 8,
+      "max": 80,
+      "step": 4,
+      "default": 40
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "区块内边距",
+        "lang_params": {
+          "en": "Section Padding",
+          "tw": "區塊內邊距"
+        }
+      }
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": {
+        "text": "顶部内边距",
+        "lang_params": {
+          "en": "Padding Top",
+          "tw": "頂部內邊距"
+        }
+      },
+      "default": 50,
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": {
+        "text": "底部内边距",
+        "lang_params": {
+          "en": "Padding Bottom",
+          "tw": "底部內邊距"
+        }
+      },
+      "default": 50,
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "unit": "px"
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "动画效果",
+        "lang_params": {
+          "en": "Animations",
+          "tw": "動畫效果"
+        }
+      }
+    },
+    {
+      "type": "select",
+      "id": "animations",
+      "label": {
+        "text": "视图中可见动画",
+        "lang_params": {
+          "en": "Visible in the view animation",
+          "tw": "視圖中可見動畫"
+        }
+      },
+      "default": "inherit",
+      "options": [
+        {
+          "value": "inherit",
+          "label": {
+            "text": "继承全局设置",
+            "lang_params": {
+              "en": "Inherit global setting",
+              "tw": "繼承全局設置"
+            }
+          }
+        },
+        {
+          "value": "fade-in",
+          "label": {
+            "text": "淡入",
+            "lang_params": {
+              "en": "Fade in",
+              "tw": "淡入"
+            }
+          }
+        },
+        {
+          "value": "fade-in-up",
+          "label": {
+            "text": "向上淡入",
+            "lang_params": {
+              "en": "Fade in up",
+              "tw": "向上淡入"
+            }
+          }
+        },
+        {
+          "value": "fade-in-left",
+          "label": {
+            "text": "向左淡入",
+            "lang_params": {
+              "en": "Fade in left",
+              "tw": "向左淡入"
+            }
+          }
+        },
+        {
+          "value": "fade-in-right",
+          "label": {
+            "text": "向右淡入",
+            "lang_params": {
+              "en": "Fade in right",
+              "tw": "向右淡入"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "自定义属性",
+        "lang_params": {
+          "en": "Custom Attributes",
+          "tw": "自訂屬性"
+        }
+      }
+    },
+    {
+      "type": "text",
+      "id": "custom_class",
+      "label": {
+        "text": "自定义 classes",
+        "lang_params": {
+          "en": "Custom classes",
+          "tw": "自訂 classes"
+        }
+      }
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "自定义 CSS 代码",
+        "lang_params": {
+          "en": "Custom CSS code",
+          "tw": "自訂 CSS 程式碼"
+        }
+      }
+    },
+    {
+      "type": "text",
+      "id": "custom_css",
+      "input_type": "textarea",
+      "rows": 4,
+      "label": {
+        "text": "CSS 仅限此卡片使用",
+        "lang_params": {
+          "en": "CSS is only used for this card",
+          "tw": "CSS 僅此卡片使用"
+        }
+      },
+      "default": "",
+      "info": {
+        "text": "您可以在这里填写自定义 CSS",
+        "lang_params": {
+          "en": "You can fill in custom CSS here",
+          "tw": "您可以在這裡填寫自訂 CSS"
+        }
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "type": "spec_image",
+      "name": {
+        "text": "规格图片 Tab",
+        "lang_params": {
+          "en": "Specification Image Tab",
+          "tw": "規格圖片 Tab"
+        }
+      },
+      "limit": 20,
+      "settings": [
+        {
+          "type": "language_input",
+          "id": "tab_name",
+          "label": {
+            "text": "Tab 名称",
+            "lang_params": {
+              "en": "Tab name",
+              "tw": "Tab 名稱"
+            }
+          },
+          "default": "Overview"
+        },
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": {
+            "text": "PC 端图片",
+            "lang_params": {
+              "en": "Desktop image",
+              "tw": "PC 端圖片"
+            }
+          },
+          "recommended_image_size": {
+            "width": 1200,
+            "height": 800
+          },
+          "info": {
+            "text": "推荐尺寸: 1200 x 800px",
+            "lang_params": {
+              "en": "Recommended: 1200 x 800px",
+              "tw": "推薦尺寸: 1200 x 800px"
+            }
+          }
+        },
+        {
+          "type": "image_picker",
+          "id": "mobile_image",
+          "label": {
+            "text": "移动端图片",
+            "lang_params": {
+              "en": "Mobile image",
+              "tw": "移動端圖片"
+            }
+          },
+          "recommended_image_size": {
+            "width": 600,
+            "height": 600
+          },
+          "info": {
+            "text": "推荐尺寸: 600 x 600px，留空则使用 PC 图片",
+            "lang_params": {
+              "en": "Recommended: 600 x 600px, leave blank to use desktop image",
+              "tw": "推薦尺寸: 600 x 600px，留空則使用 PC 圖片"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": {
+        "text": "规格图片",
+        "lang_params": {
+          "en": "Specifications Image",
+          "tw": "規格圖片"
+        }
+      },
+      "card_type": "static",
+      "category": "",
+      "settings": {
+        "group_title": "Tech Specs"
+      },
+      "blocks": [
+        {
+          "type": "spec_image",
+          "settings": {
+            "tab_name": "Elite 400"
+          }
+        }
+      ]
+    }
+  ]
+}

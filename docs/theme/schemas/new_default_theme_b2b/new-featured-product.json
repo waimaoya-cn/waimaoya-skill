@@ -1,0 +1,836 @@
+{
+  "name": {
+    "text": "精选商品",
+    "lang_params": {
+      "en": "Featured product",
+      "tw": "精選商品"
+    }
+  },
+  "disabled_on": {
+    "groups": [
+      "header",
+      "footer"
+    ]
+  },
+  "settings": [
+    {
+      "type": "header",
+      "content": {
+        "text": "常规设置",
+        "lang_params": {
+          "en": "General",
+          "tw": "常規設定"
+        }
+      }
+    },
+    {
+      "type": "select",
+      "id": "container",
+      "label": {
+        "text": "容器类型",
+        "lang_params": {
+          "en": "Container type",
+          "tw": "容器類型"
+        }
+      },
+      "default": "container",
+      "options": [
+        {
+          "value": "container-fluid",
+          "label": {
+            "text": "默认",
+            "lang_params": {
+              "en": "Default",
+              "tw": "默認"
+            }
+          }
+        },
+        {
+          "value": "w-full",
+          "label": {
+            "text": "全宽",
+            "lang_params": {
+              "en": "Full width",
+              "tw": "全寬"
+            }
+          }
+        },
+        {
+          "value": "container",
+          "label": {
+            "text": "使用容器盒子",
+            "lang_params": {
+              "en": "Use container box",
+              "tw": "使用容器盒子"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": {
+        "text": "配色方案",
+        "lang_params": {
+          "en": "Color scheme",
+          "tw": "配色方案"
+        }
+      }
+    },
+    {
+      "type": "section_item_type:product",
+      "id": "featured_product",
+      "label": {
+        "text": "产品",
+        "lang_params": {
+          "en": "Product",
+          "tw": "產品"
+        }
+      }
+    },
+    {
+      "type": "checkbox",
+      "id": "enable_variant_group_images",
+      "label": {
+        "text": "启用变体组图片",
+        "lang_params": {
+          "en": "Enable variant group images",
+          "tw": "啟用變體組圖片"
+        }
+      },
+      "default": false
+    },
+    {
+      "type": "range",
+      "id": "column_gap",
+      "label": {
+        "text": "项目间距",
+        "lang_params": {
+          "en": "Item gap",
+          "tw": "項目間距"
+        }
+      },
+      "min": 0,
+      "max": 200,
+      "step": 5,
+      "default": 100,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "column_gap_mobile",
+      "label": {
+        "text": "移动端项目间距",
+        "lang_params": {
+          "en": "Item gap mobile",
+          "tw": "移動端項目間距"
+        }
+      },
+      "min": 0,
+      "max": 50,
+      "step": 5,
+      "default": 30,
+      "unit": "px"
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "媒体设置",
+        "lang_params": {
+          "en": "Media",
+          "tw": "媒體設定"
+        }
+      }
+    },
+    {
+      "type": "select",
+      "id": "image_placement",
+      "label": {
+        "text": "媒体位置",
+        "lang_params": {
+          "en": "Media placement",
+          "tw": "媒體位置"
+        }
+      },
+      "options": [
+        {
+          "label": {
+            "text": "左",
+            "lang_params": {
+              "en": "Left",
+              "tw": "左"
+            }
+          },
+          "value": "left"
+        },
+        {
+          "label": {
+            "text": "右",
+            "lang_params": {
+              "en": "Right",
+              "tw": "右"
+            }
+          },
+          "value": "right"
+        }
+      ],
+      "default": "left"
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "区块内边距",
+        "lang_params": {
+          "en": "Section Padding",
+          "tw": "區塊內邊距"
+        }
+      }
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": {
+        "text": "上内边距",
+        "lang_params": {
+          "en": "Padding Top",
+          "tw": "上內邊距"
+        }
+      },
+      "default": 50,
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": {
+        "text": "下内边距",
+        "lang_params": {
+          "en": "Padding Bottom",
+          "tw": "下內邊距"
+        }
+      },
+      "default": 50,
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "unit": "px"
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "动画效果",
+        "lang_params": {
+          "en": "Animations",
+          "tw": "動畫效果"
+        }
+      }
+    },
+    {
+      "type": "select",
+      "id": "animations",
+      "label": {
+        "text": "进入视窗动画",
+        "lang_params": {
+          "en": "Visible in the view animation",
+          "tw": "進入視窗動畫"
+        }
+      },
+      "default": "inherit",
+      "options": [
+        {
+          "value": "inherit",
+          "label": {
+            "text": "继承全局设置",
+            "lang_params": {
+              "en": "Inherit global setting",
+              "tw": "繼承全局設置"
+            }
+          }
+        },
+        {
+          "value": "fade-in",
+          "label": {
+            "text": "淡入",
+            "lang_params": {
+              "en": "Fade in",
+              "tw": "淡入"
+            }
+          }
+        },
+        {
+          "value": "fade-in-up",
+          "label": {
+            "text": "向上淡入",
+            "lang_params": {
+              "en": "Fade in up",
+              "tw": "向上淡入"
+            }
+          }
+        },
+        {
+          "value": "fade-in-left",
+          "label": {
+            "text": "向左淡入",
+            "lang_params": {
+              "en": "Fade in left",
+              "tw": "向左淡入"
+            }
+          }
+        },
+        {
+          "value": "fade-in-right",
+          "label": {
+            "text": "向右淡入",
+            "lang_params": {
+              "en": "Fade in right",
+              "tw": "向右淡入"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "自定义属性",
+        "lang_params": {
+          "en": "Custom Attributes",
+          "tw": "自訂屬性"
+        }
+      }
+    },
+    {
+      "type": "text",
+      "id": "custom_class",
+      "label": {
+        "text": "自定义classes",
+        "lang_params": {
+          "en": "Custom classes",
+          "tw": "自訂classes"
+        }
+      }
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "自定义css代码",
+        "lang_params": {
+          "en": "Custom css code",
+          "tw": "自訂css程式碼"
+        }
+      }
+    },
+    {
+      "type": "text",
+      "id": "custom_css",
+      "input_type": "textarea",
+      "rows": 4,
+      "label": {
+        "text": "CSS仅限此卡片使用",
+        "lang_params": {
+          "en": "CSS is only used for this card",
+          "tw": "css僅此卡片使用"
+        }
+      },
+      "default": "",
+      "info": {
+        "text": "您可以在这里填写自定义css，譬如： h2 { font-size:20px }。若要将自定义样式添加到您的整个在线商店，请到全局配置里面添加css",
+        "lang_params": {
+          "en": "You can fill in custom CSS here, for example: h2 { font-size:20px }. To add custom styles to your entire online store, please add CSS in the global configuration",
+          "tw": "您可以在這裡填寫自訂css，譬如： h2 { font-size:20px }。若要將自訂樣式新增至您的整個線上商店，請到全域配置裡面新增css"
+        }
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "type": "title",
+      "name": {
+        "text": "商品标题",
+        "lang_params": {
+          "en": "Product title",
+          "tw": "商品標題"
+        }
+      },
+      "limit": 1
+    },
+    {
+      "type": "price",
+      "name": {
+        "text": "价格",
+        "lang_params": {
+          "en": "Price",
+          "tw": "價格"
+        }
+      },
+      "limit": 1,
+      "settings": [
+        {
+          "type": "checkbox",
+          "id": "show_saving",
+          "default": false,
+          "label": {
+            "text": "显示节省金额",
+            "lang_params": {
+              "en": "Show saving amount",
+              "tw": "顯示節省金額"
+            }
+          }
+        },
+        {
+          "type": "select",
+          "label": {
+            "text": "类型",
+            "lang_params": {
+              "en": "Type",
+              "tw": "類型"
+            }
+          },
+          "id": "sale_badge_type",
+          "default": "percentage",
+          "options": [
+            {
+              "label": {
+                "text": "百分比",
+                "lang_params": {
+                  "en": "Percentage",
+                  "tw": "百分比"
+                }
+              },
+              "value": "percentage"
+            },
+            {
+              "label": {
+                "text": "文本",
+                "lang_params": {
+                  "en": "Text",
+                  "tw": "文本"
+                }
+              },
+              "value": "text"
+            },
+            {
+              "label": {
+                "text": "固定金额",
+                "lang_params": {
+                  "en": "Fixed amount",
+                  "tw": "固定金額"
+                }
+              },
+              "value": "fixed_amount"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "variant_picker",
+      "name": {
+        "text": "变体选择器",
+        "lang_params": {
+          "en": "Variants selector",
+          "tw": "變體選擇器"
+        }
+      },
+      "limit": 1
+    },
+    {
+      "type": "buy_buttons",
+      "name": {
+        "text": "购买按钮",
+        "lang_params": {
+          "en": "Variants selector",
+          "tw": "購買按鈕"
+        }
+      },
+      "limit": 1,
+      "settings": [
+        {
+          "type": "checkbox",
+          "id": "show_quantity_selector",
+          "default": true,
+          "label": {
+            "text": "显示数量选择器",
+            "lang_params": {
+              "en": "Show quantity selector",
+              "tw": "顯示數量選擇器"
+            }
+          }
+        },
+        {
+          "type": "checkbox",
+          "id": "show_atc_button",
+          "default": true,
+          "label": {
+            "text": "显示加入购物车按钮",
+            "lang_params": {
+              "en": "Show Add-to-cart button",
+              "tw": "顯示加入購物車按鈕"
+            }
+          }
+        },
+        {
+          "type": "checkbox",
+          "id": "show_dynamic_checkout",
+          "default": true,
+          "label": {
+            "text": "显示动态结账按钮",
+            "lang_params": {
+              "en": "Show dynamic checkout buttons",
+              "tw": "顯示動態結賬按鈕"
+            }
+          },
+          "info": {
+            "text": "使用您商店提供的支付方式，客户可以看到他们偏好的选项，如PayPal或Apple Pay。[了解更多](https://help.shopify.com/manual/using-themes/change-the-layout/dynamic-checkout)",
+            "lang_params": {
+              "en": "Using the payment methods available on your store, customers see their preferred option, like PayPal or Apple Pay. [Learn more](https://help.shopify.com/manual/using-themes/change-the-layout/dynamic-checkout)",
+              "tw": "使用您商店提供的支付方式，客戶可以看到他們偏好的選項，如PayPal或Apple Pay。[了解更多](https://help.shopify.com/manual/using-themes/change-the-layout/dynamic-checkout)"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "description",
+      "name": {
+        "text": "完整描述",
+        "lang_params": {
+          "en": "Full description",
+          "tw": "完整描述"
+        }
+      },
+      "limit": 1
+    },
+    {
+      "type": "text",
+      "name": {
+        "text": "文本",
+        "lang_params": {
+          "en": "Text",
+          "tw": "文字"
+        }
+      },
+      "settings": [
+        {
+          "type": "language_input",
+          "id": "text",
+          "default": "Text block",
+          "label": {
+            "text": "文本",
+            "lang_params": {
+              "en": "Text",
+              "tw": "文本"
+            }
+          }
+        },
+        {
+          "type": "select",
+          "label": {
+            "text": "文本样式",
+            "lang_params": {
+              "en": "Text style",
+              "tw": "文本樣式"
+            }
+          },
+          "id": "text_style",
+          "default": "body",
+          "options": [
+            {
+              "label": {
+                "text": "正文文本",
+                "lang_params": {
+                  "en": "Body text",
+                  "tw": "正文文本"
+                }
+              },
+              "value": "body"
+            },
+            {
+              "label": {
+                "text": "副标题",
+                "lang_params": {
+                  "en": "Subtitle",
+                  "tw": "副標題"
+                }
+              },
+              "value": "subtitle"
+            },
+            {
+              "label": {
+                "text": "大写字母",
+                "lang_params": {
+                  "en": "Uppercase",
+                  "tw": "大寫字母"
+                }
+              },
+              "value": "uppercase"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "custom_text",
+      "name": {
+        "text": "富文本",
+        "lang_params": {
+          "en": "Richtext",
+          "tw": "富文本"
+        }
+      },
+      "settings": [
+        {
+          "type": "language_input",
+          "input_type": "textarea",
+          "rows": 4,
+          "id": "content",
+          "label": {
+            "text": "自定义文本",
+            "lang_params": {
+              "en": "Custom text",
+              "tw": "自定義文本"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "shipping",
+      "name": {
+        "text": "货运信息",
+        "lang_params": {
+          "en": "Shipping information",
+          "tw": "貨運資訊"
+        }
+      },
+      "limit": 1,
+      "settings": [
+        {
+          "type": "checkbox",
+          "id": "show_delivery_times",
+          "label": {
+            "text": "显示预计送达时间",
+            "lang_params": {
+              "en": "Show delivery estimation",
+              "tw": "顯示預計送達時間"
+            }
+          },
+          "info": {
+            "text": "如何生成送达时间？",
+            "lang_params": {
+              "en": "How delivery times are generated?",
+              "tw": "如何生成送達時間？"
+            }
+          },
+          "default": true
+        },
+        {
+          "type": "language_input",
+          "id": "deliver_text",
+          "label": {
+            "text": "送达时间文字",
+            "lang_params": {
+              "en": "Delivery text",
+              "tw": "送達時間文字"
+            }
+          },
+          "default": "Estimated Delivery:"
+        },
+        {
+          "type": "text",
+          "id": "deliver_days",
+          "label": {
+            "text": "送达天数：",
+            "lang_params": {
+              "en": "Deliver in:",
+              "tw": "送達天數："
+            }
+          },
+          "info": {
+            "text": "天（±2天）",
+            "lang_params": {
+              "en": "days (+/- 2 days)",
+              "tw": "天（±2天）"
+            }
+          },
+          "default": "7"
+        },
+        {
+          "type": "text",
+          "id": "date_format",
+          "label": {
+            "text": "日期格式",
+            "lang_params": {
+              "en": "Date format",
+              "tw": "日期格式"
+            }
+          },
+          "default": "%m/%d",
+          "info": {
+            "text": "示例：%m/%d [了解更多日期格式。](http://strftime.net/)",
+            "lang_params": {
+              "en": "Example: %m/%d [Learn more about date format here.](http://strftime.net/)",
+              "tw": "示例：%m/%d [了解更多日期格式。](http://strftime.net/)"
+            }
+          }
+        },
+        {
+          "type": "checkbox",
+          "id": "show_shipping_text",
+          "label": {
+            "text": "显示配送说明",
+            "lang_params": {
+              "en": "Show Shipping text",
+              "tw": "顯示配送說明"
+            }
+          },
+          "default": true
+        },
+        {
+          "type": "language_input",
+          "id": "shipping_text",
+          "input_type": "textarea",
+          "rows": 4,
+          "label": {
+            "text": "配送说明",
+            "lang_params": {
+              "en": "Shipping text",
+              "tw": "配送說明"
+            }
+          },
+          "default": {
+            "text": "<p><strong>Free Shipping & Returns: </strong>On all orders over $75</p>",
+            "lang_params": {}
+          }
+        }
+      ]
+    },
+    {
+      "type": "trust_badge",
+      "name": {
+        "text": "信任徽章",
+        "lang_params": {
+          "en": "Trust badge",
+          "tw": "信任徽章"
+        }
+      },
+      "limit": 1,
+      "settings": [
+        {
+          "type": "language_input",
+          "id": "trust_badges_text",
+          "label": {
+            "text": "标题",
+            "lang_params": {
+              "en": "Heading",
+              "tw": "標題"
+            }
+          },
+          "default": {
+            "text": "<p>Guarantee safe & secure checkout</p>",
+            "lang_params": {}
+          }
+        },
+        {
+          "type": "image_picker",
+          "id": "trust_badges_image",
+          "label": {
+            "text": "信任徽章图片",
+            "lang_params": {
+              "en": "Trust badges image",
+              "tw": "信任徽章圖片"
+            }
+          },
+          "recommended_image_size": {
+            "width": 500,
+            "height": 235
+          },
+          "info": {
+            "text": "建议使用 500 x 235 像素",
+            "lang_params": {
+              "en": "500 x 235 recommended",
+              "tw": "建議 500 x 235 像素"
+            }
+          }
+        },
+        {
+          "type": "text",
+          "id": "trust_badges_image_width",
+          "label": {
+            "text": "图片宽度",
+            "lang_params": {
+              "en": "Image width",
+              "tw": "圖片寬度"
+            }
+          },
+          "default": "100%"
+        },
+        {
+          "type": "select",
+          "label": {
+            "text": "标题位置",
+            "lang_params": {
+              "en": "Heading position",
+              "tw": "標題位置"
+            }
+          },
+          "id": "position",
+          "default": "below",
+          "options": [
+            {
+              "label": {
+                "text": "文字在图片上方",
+                "lang_params": {
+                  "en": "Text above image",
+                  "tw": "文字在圖片上方"
+                }
+              },
+              "value": "above"
+            },
+            {
+              "label": {
+                "text": "文字在图片下方",
+                "lang_params": {
+                  "en": "Text below image",
+                  "tw": "文字在圖片下方"
+                }
+              },
+              "value": "below"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": {
+        "text": "精选商品",
+        "lang_params": {
+          "en": "Featured product",
+          "tw": "精選商品"
+        }
+      },
+      "card_type": "",
+      "category": "",
+      "blocks": [
+        {
+          "type": "title"
+        },
+        {
+          "type": "price"
+        },
+        {
+          "type": "variant_picker"
+        },
+        {
+          "type": "buy_buttons"
+        }
+      ]
+    }
+  ]
+}

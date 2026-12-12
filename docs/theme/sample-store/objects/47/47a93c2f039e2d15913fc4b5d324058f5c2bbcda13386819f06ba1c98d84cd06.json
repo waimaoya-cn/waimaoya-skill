@@ -1,0 +1,1401 @@
+{
+  "sections": {
+    "custom-code-dikJrhxuKS": {
+      "type": "custom-code",
+      "blocks": [],
+      "block_order": [],
+      "settings": {
+        "cardID": "custom-code-dikJrhxuKS",
+        "visibility": true,
+        "custom_css": ".f-custom--image-card .f-richtext__title {\n  font-size: 26px;\n  line-height: 1.38;\n}\n.f-custom--image-card .f-image-card__content {\n  padding: 25px;\n}\n.f-custom--image-card .f-image-card__content-inner {\n  display: grid;\n  height: 100%;\n}\n.f-custom--image-card .f-richtext__button {\n  align-self: end;\n  justify-self: baseline;\n  margin-top: 12px;\n}\n.f-custom--image-card .f-section-my {\n  margin-top: 30px;\n}\n\n.f-custom--banner .custom__html-block {\n  padding: 56px 48px;\n  background-image: url(\"https://cdn.shopify.com/s/files/1/0042/0750/9567/files/10_caf6ff67-7343-426b-9fdb-b61dd702f87a.jpg?v=1623059274\");\n  background-repeat: no-repeat;\n  background-size: cover;\n  display: flex;\n  border-radius: 10px;\n}\n.f-custom--banner .left__content h3 {\n  font-size: 36px;\n  line-height: 50px;\n  margin-bottom: 15px;\n}\n.f-custom--banner .left__content p {\n  color: var(--color-sub-text);\n}\n.f-custom--banner .right__content span {\n  font-size: 18px;\n  color: #777;\n  text-decoration: line-through;\n  margin-bottom: 15px;\n  display: block;\n}\n.f-custom--banner .right__content h3 {\n  color: #e02b2b;\n  font-size: 30px;\n  margin-bottom: 25px;\n}\n\n.f-slide__subtitle {\n  color: #e02b2b;\n  font-weight: 600;\n}\n\n@media (min-width: 768px) {\n  .f-custom--image-card .image__card-heading {\n    font-size: 1.625rem;\n    line-height: 1.4;\n  }\n  body .f-slider .f-slider-controls--absolute[class*=-bottom-] .swiper-pagination {\n    bottom: 40px;\n  }\n}\n@media (min-width: 1024px) {\n  .f-custom--banner .left__content {\n    margin-right: 150px;\n  }\n}\n\n@media(min-width: 1536px) {\n  .f-collection-list--home{\n    --column-gap: 100px;\n  }\n}\n\n@media (max-width: 767px) {\n  .f-collection-list--home {\n    --mobile-column-width: 37vw;\n  }\n  .f-custom--banner .custom__html-block {\n    display: flex;\n    flex-direction: column;\n    padding: 2rem 0;\n    text-align: center;\n  }\n  .f-icon-box--home .f-icon-box__inner {\n    display: flex;\n    flex-direction: row;\n    align-items: flex-start;\n  }\n  .f-icon-box--home .f-icon-box__content {\n    text-align: left;\n    margin-top: 0 !important;\n    margin-left: 15px;\n  }\n  .f-icon-box--home .f-icon-box__content br {\n    display: none;\n  }\n  .f-icon-box--home .f-icon-box__heading {\n    font-size: 18px;\n  }\n  .f-icon-box--home .f-icon-box__icon {\n    width: 50px !important;\n  }\n}"
+      },
+      "name": {
+        "text": "自定义CSS代码",
+        "lang_params": {
+          "en": "Custom css code",
+          "tw": "自定義CSS代碼"
+        }
+      }
+    },
+    "slider-usLPZmD3TH": {
+      "type": "slider",
+      "blocks": {
+        "slider_item_1": {
+          "name": {
+            "text": "图片幻灯片",
+            "lang_params": {
+              "en": "Image slide",
+              "tw": "圖片幻燈片"
+            }
+          },
+          "type": "slider_item",
+          "settings": {
+            "background": {
+              "src": "https://niches.minimog.co/cdn/shop/files/3_9ab00890-e60f-4787-a27c-ce8b24acc181.jpg?v=1623056115&width=2000",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 2000,
+              "height": 521,
+              "ratio": "3.84",
+              "type": ""
+            },
+            "mb_background": {
+              "src": "https://niches.minimog.co/cdn/shop/files/mb_slider1_62fd597e-19e1-4131-80a2-cee1b2112f72.jpg?v=1630570857&width=1000",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 750,
+              "height": 600,
+              "ratio": "1.25",
+              "type": ""
+            },
+            "content_in_container": true,
+            "content_position": "left middle",
+            "text_alignment": "left",
+            "text_size": "medium",
+            "text_color": "black",
+            "subheading": {
+              "text": "🔥  Hot Deal This Week",
+              "lang_params": []
+            },
+            "title": {
+              "text": "Bluetooth Wireless <br>Earbuds Headphone",
+              "lang_params": []
+            },
+            "description": {
+              "text": "",
+              "lang_params": []
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_text": {
+              "text": "Shop Now",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--secondary",
+            "button_size": " ",
+            "second_button_text": {
+              "text": "",
+              "lang_params": []
+            },
+            "second_button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "second_button_style": "f-button--primary",
+            "second_button_size": " ",
+            "show_footer": false,
+            "footer_alignment": "end",
+            "footer_text": {
+              "text": "New Collection",
+              "lang_params": []
+            },
+            "footer_button": {
+              "text": "Shop Now",
+              "lang_params": []
+            },
+            "footer_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "enable_preload_image": null
+          }
+        },
+        "slider_item_2": {
+          "name": {
+            "text": "图片幻灯片",
+            "lang_params": {
+              "en": "Image slide",
+              "tw": "圖片幻燈片"
+            }
+          },
+          "type": "slider_item",
+          "settings": {
+            "background": {
+              "src": "https://niches.minimog.co/cdn/shop/files/2_266d0deb-7450-4fa1-a6ac-e45f7497e0ee.jpg?v=1623056019&width=2000",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 2000,
+              "height": 521,
+              "ratio": "3.84",
+              "type": ""
+            },
+            "mb_background": {
+              "src": "https://niches.minimog.co/cdn/shop/files/mb_slider3_8da1d9be-cbe3-471e-a235-b12b8ff0031b.jpg?v=1630570857&width=1000",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 750,
+              "height": 600,
+              "ratio": "1.25",
+              "type": ""
+            },
+            "content_in_container": true,
+            "content_position": "left middle",
+            "text_alignment": "left",
+            "text_size": "medium",
+            "text_color": "black",
+            "subheading": {
+              "text": "🔥  Hot Deal This Week",
+              "lang_params": []
+            },
+            "title": {
+              "text": "Camera AI Human<br> Detection Waterproof",
+              "lang_params": []
+            },
+            "description": {
+              "text": "",
+              "lang_params": []
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_text": {
+              "text": "Shop now",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--secondary",
+            "button_size": " ",
+            "second_button_text": {
+              "text": "",
+              "lang_params": []
+            },
+            "second_button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "second_button_style": "f-button--primary",
+            "second_button_size": " ",
+            "show_footer": false,
+            "footer_alignment": "end",
+            "footer_text": {
+              "text": "New Collection",
+              "lang_params": []
+            },
+            "footer_button": {
+              "text": "Shop Now",
+              "lang_params": []
+            },
+            "footer_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "enable_preload_image": null
+          }
+        },
+        "slider_item_3": {
+          "name": {
+            "text": "图片幻灯片",
+            "lang_params": {
+              "en": "Image slide",
+              "tw": "圖片幻燈片"
+            }
+          },
+          "type": "slider_item",
+          "settings": {
+            "background": {
+              "src": "https://niches.minimog.co/cdn/shop/files/1_170581bd-e53b-49ba-9e94-296528342965.jpg?v=1623056097&width=2000",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 2000,
+              "height": 521,
+              "ratio": "3.84",
+              "type": ""
+            },
+            "mb_background": {
+              "src": "https://niches.minimog.co/cdn/shop/files/mb_slider2_066abae6-016e-4a1e-ac50-311f4ba64db5.jpg?v=1630570857&width=1000",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 750,
+              "height": 600,
+              "ratio": "1.25",
+              "type": ""
+            },
+            "content_in_container": true,
+            "content_position": "left middle",
+            "text_alignment": "left",
+            "text_size": "medium",
+            "text_color": "black",
+            "subheading": {
+              "text": "🔥  Hot Deal This Week",
+              "lang_params": []
+            },
+            "title": {
+              "text": "Portable Bluetooth<br> \n4.2 Speaker",
+              "lang_params": []
+            },
+            "description": {
+              "text": "",
+              "lang_params": []
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_text": {
+              "text": "Shop now",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--secondary",
+            "button_size": " ",
+            "second_button_text": {
+              "text": "",
+              "lang_params": []
+            },
+            "second_button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "second_button_style": "f-button--primary",
+            "second_button_size": " ",
+            "show_footer": false,
+            "footer_alignment": "end",
+            "footer_text": {
+              "text": "New Collection",
+              "lang_params": []
+            },
+            "footer_button": {
+              "text": "Shop Now",
+              "lang_params": []
+            },
+            "footer_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "enable_preload_image": null
+          }
+        }
+      },
+      "block_order": [
+        "slider_item_1",
+        "slider_item_2",
+        "slider_item_3"
+      ],
+      "settings": {
+        "cardID": "slider-usLPZmD3TH",
+        "visibility": true,
+        "container": "w-full",
+        "slideshow_height": "adapt",
+        "show_overlay": false,
+        "dots_position": "bottom",
+        "dots_color": "dark",
+        "show_dots": true,
+        "show_arrows": false,
+        "autorotate": true,
+        "autorotate_speed": 5,
+        "use_content_above": false,
+        "animations": "inherit",
+        "custom_class": "f-slider--home",
+        "custom_css": ""
+      },
+      "name": {
+        "text": "幻灯片",
+        "lang_params": {
+          "en": "Slideshow",
+          "tw": "幻燈片"
+        }
+      }
+    },
+    "custom-content-npj6Fsgi8U": {
+      "type": "custom-content",
+      "blocks": {
+        "image_card_nhDZs7": {
+          "name": {
+            "text": "图片卡",
+            "lang_params": {
+              "en": "Image card",
+              "tw": "圖片卡"
+            }
+          },
+          "type": "image_card",
+          "settings": {
+            "width": "33%",
+            "color_scheme": "default",
+            "content_position": "top_left",
+            "content_alignment": "left",
+            "text_size": "small",
+            "text_color": "black",
+            "image": {
+              "src": "https://niches.minimog.co/cdn/shop/files/1_b855e460-c4e4-4a12-acb9-794580f072f2.jpg?v=1623057066&width=2000",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 740,
+              "height": 440,
+              "ratio": "1.68",
+              "type": ""
+            },
+            "mobile_image": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "title": {
+              "text": "New Generation<br/> Power Bank",
+              "lang_params": []
+            },
+            "subtitle": {
+              "text": "",
+              "lang_params": []
+            },
+            "description": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_label": {
+              "text": "Show Now",
+              "lang_params": []
+            },
+            "button_style": "f-button--link",
+            "button_size": " ",
+            "button_fixed": false,
+            "use_content_above": true,
+            "animations": "inherit"
+          }
+        },
+        "image_card_lqrKlM": {
+          "name": {
+            "text": "图片卡",
+            "lang_params": {
+              "en": "Image card",
+              "tw": "圖片卡"
+            }
+          },
+          "type": "image_card",
+          "settings": {
+            "width": "33%",
+            "color_scheme": "default",
+            "content_position": "top_left",
+            "content_alignment": "left",
+            "text_size": "medium",
+            "text_color": "black",
+            "image": {
+              "src": "https://niches.minimog.co/cdn/shop/files/2_864edaa5-61ec-4e33-8d6e-b4da70280769.jpg?v=1623057083&width=2000",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 740,
+              "height": 440,
+              "ratio": "1.68",
+              "type": ""
+            },
+            "mobile_image": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "title": {
+              "text": "Sonos Radio HD<br/>  is here",
+              "lang_params": []
+            },
+            "subtitle": {
+              "text": "",
+              "lang_params": []
+            },
+            "description": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_label": {
+              "text": "Shop Now",
+              "lang_params": []
+            },
+            "button_style": "f-button--link",
+            "button_size": " ",
+            "button_fixed": false,
+            "use_content_above": true,
+            "animations": "inherit"
+          }
+        },
+        "image_card_YBR4S5": {
+          "name": {
+            "text": "图片卡",
+            "lang_params": {
+              "en": "Image card",
+              "tw": "圖片卡"
+            }
+          },
+          "type": "image_card",
+          "settings": {
+            "width": "33%",
+            "color_scheme": "default",
+            "content_position": "top_left",
+            "content_alignment": "left",
+            "text_size": "medium",
+            "text_color": "black",
+            "image": {
+              "src": "https://niches.minimog.co/cdn/shop/files/3_34a44e13-6b25-44c9-80be-8dcc3404a132.jpg?v=1623057098&width=2000",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 740,
+              "height": 440,
+              "ratio": "1.68",
+              "type": ""
+            },
+            "mobile_image": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "title": {
+              "text": "Modern & Style<br/>  Headphones",
+              "lang_params": []
+            },
+            "subtitle": {
+              "text": "",
+              "lang_params": []
+            },
+            "description": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_label": {
+              "text": "Shop Now",
+              "lang_params": []
+            },
+            "button_style": "f-button--link",
+            "button_size": " ",
+            "button_fixed": false,
+            "use_content_above": true,
+            "animations": "inherit"
+          }
+        }
+      },
+      "block_order": [
+        "image_card_nhDZs7",
+        "image_card_lqrKlM",
+        "image_card_YBR4S5"
+      ],
+      "settings": {
+        "cardID": "custom-content-npj6Fsgi8U",
+        "visibility": true,
+        "heading": {
+          "text": "",
+          "lang_params": []
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "description": {
+          "text": "",
+          "lang_params": []
+        },
+        "header_alignment": "center",
+        "container": "container",
+        "color_scheme": "default",
+        "content_color_scheme": "default",
+        "background_image": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "background_image_mobile": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "enable_parallax": false,
+        "parallax_direction": "vertical",
+        "gap": 30,
+        "gap_mobile": 16,
+        "use_scroll_mobile": false,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "custom_class": "f-custom--image-card",
+        "custom_css": ""
+      },
+      "name": {
+        "text": "自定义版块",
+        "lang_params": {
+          "en": "Custom content",
+          "tw": "自定義板塊"
+        }
+      }
+    },
+    "collection-list-kTGytXcoZs": {
+      "type": "collection-list",
+      "blocks": {
+        "collection_block_1": {
+          "name": {
+            "text": "专辑",
+            "lang_params": {
+              "en": "Collection",
+              "tw": "專輯"
+            }
+          },
+          "type": "collection_block",
+          "settings": {
+            "collection": {
+              "section_item_type": "product_collection",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            },
+            "title": {
+              "text": "Headphones",
+              "lang_params": []
+            },
+            "item_image": {
+              "src": "https://niches.minimog.co/cdn/shop/files/4_644978b1-731c-442a-97b7-7789d03d4f8e.jpg?v=1623057369&width=360",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 360,
+              "height": 360,
+              "ratio": "1.00",
+              "type": ""
+            }
+          }
+        },
+        "collection_block_2": {
+          "name": {
+            "text": "专辑",
+            "lang_params": {
+              "en": "Collection",
+              "tw": "專輯"
+            }
+          },
+          "type": "collection_block",
+          "settings": {
+            "collection": {
+              "section_item_type": "product_collection",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            },
+            "title": {
+              "text": "Speakers",
+              "lang_params": []
+            },
+            "item_image": {
+              "src": "https://niches.minimog.co/cdn/shop/files/5_eabc1b5d-8b1b-4803-be3e-18cdb6b3f927.jpg?v=1623057385&width=360",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 360,
+              "height": 360,
+              "ratio": "1.00",
+              "type": ""
+            }
+          }
+        },
+        "collection_block_3": {
+          "name": {
+            "text": "专辑",
+            "lang_params": {
+              "en": "Collection",
+              "tw": "專輯"
+            }
+          },
+          "type": "collection_block",
+          "settings": {
+            "collection": {
+              "section_item_type": "product_collection",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            },
+            "title": {
+              "text": "Smart Phones",
+              "lang_params": []
+            },
+            "item_image": {
+              "src": "https://niches.minimog.co/cdn/shop/files/6_78c78f76-88a4-4850-8274-f3f89fc1f708.jpg?v=1623057403&width=360",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 360,
+              "height": 360,
+              "ratio": "1.00",
+              "type": ""
+            }
+          }
+        },
+        "collection_block_nmVH3T": {
+          "name": {
+            "text": "专辑",
+            "lang_params": {
+              "en": "Collection",
+              "tw": "專輯"
+            }
+          },
+          "type": "collection_block",
+          "settings": {
+            "collection": {
+              "section_item_type": "product_collection",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            },
+            "title": {
+              "text": "Computers",
+              "lang_params": []
+            },
+            "item_image": {
+              "src": "https://niches.minimog.co/cdn/shop/files/7_501599af-b823-45a3-b090-e5cfa39cecfa.jpg?v=1623057416&width=360",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 360,
+              "height": 360,
+              "ratio": "1.00",
+              "type": ""
+            }
+          }
+        },
+        "collection_block_5AYI8l": {
+          "name": {
+            "text": "专辑",
+            "lang_params": {
+              "en": "Collection",
+              "tw": "專輯"
+            }
+          },
+          "type": "collection_block",
+          "settings": {
+            "collection": {
+              "section_item_type": "product_collection",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            },
+            "title": {
+              "text": "Cameras",
+              "lang_params": []
+            },
+            "item_image": {
+              "src": "https://niches.minimog.co/cdn/shop/files/8_80c862d6-90d6-488c-8156-6628533124ec.jpg?v=1623057432&width=360",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 360,
+              "height": 360,
+              "ratio": "1.00",
+              "type": ""
+            }
+          }
+        }
+      },
+      "block_order": [
+        "collection_block_1",
+        "collection_block_2",
+        "collection_block_3",
+        "collection_block_nmVH3T",
+        "collection_block_5AYI8l"
+      ],
+      "settings": {
+        "cardID": "collection-list-kTGytXcoZs",
+        "visibility": true,
+        "heading": {
+          "text": "Trending Collection",
+          "lang_params": []
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "description": {
+          "text": "",
+          "lang_params": []
+        },
+        "button_label": {
+          "text": "",
+          "lang_params": []
+        },
+        "button_link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "button_style": "f-button--primary",
+        "header_alignment": "center",
+        "color_scheme": "default",
+        "container": "container",
+        "layout": "grid",
+        "expanded": true,
+        "card_style": "standard",
+        "text_alignment": "center",
+        "hover_effect": "scaling-up",
+        "article_image_aspect_ratio": "1/1",
+        "image_cropping": true,
+        "image_rounded": true,
+        "items_per_row": 5,
+        "item_gap": 50,
+        "enable_slider": false,
+        "show_pagination": false,
+        "show_navigation": false,
+        "autorotate": false,
+        "autorotate_speed": 5,
+        "mobile_disable_slider": false,
+        "use_scroll_mobile": true,
+        "mobile_gap": 20,
+        "hidden_slide_control_mobile": false,
+        "padding_top": 100,
+        "padding_bottom": 0,
+        "animations": "inherit",
+        "custom_class": "f-collection-list--home",
+        "custom_css": ""
+      },
+      "name": {
+        "text": "专辑列表",
+        "lang_params": {
+          "en": "Collection list",
+          "tw": "專輯列表"
+        }
+      }
+    },
+    "featured-collection-LMyvQHnTmu": {
+      "type": "featured-collection",
+      "blocks": [],
+      "block_order": [],
+      "settings": {
+        "cardID": "featured-collection-LMyvQHnTmu",
+        "visibility": true,
+        "heading": {
+          "text": "This week’s highlights",
+          "lang_params": { }
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "description": {
+          "text": "",
+          "lang_params": []
+        },
+        "header_alignment": "center",
+        "color_scheme": "default",
+        "container": "container",
+        "collection": {
+          "section_item_type": "product_collection_products",
+          "section_item_param": {
+            "id": "",
+            "title": "",
+            "handle": ""
+          },
+          "section_item_data": ""
+        },
+        "show_countdown": false,
+        "countdown_end_date": null,
+        "product_to_show": 8,
+        "items_per_row": 4,
+        "item_gap": 30,
+        "pcard_layout": " ",
+        "pcard_image_ratio": " ",
+        "hide_title": false,
+        "enable_slider": false,
+        "show_pagination": false,
+        "show_navigation": false,
+        "show_button_on_header": null,
+        "show_button_on_bottom": null,
+        "button_text": {
+          "text": "",
+          "lang_params": {}
+        },
+        "button_style": "f-button--primary",
+        "button_size": " ",
+        "mobile_disable_slider": false,
+        "use_scroll_mobile": true,
+        "item_gap_mobile": 10,
+        "padding_top": 100,
+        "padding_bottom": 100,
+        "animations": "inherit",
+        "custom_class": "f-collection--home",
+        "custom_css": ""
+      },
+      "name": {
+        "text": "精选商品系列",
+        "lang_params": {
+          "en": "Featured collection",
+          "tw": "精選商品系列"
+        }
+      }
+    },
+    "custom-content-VGEGzoxv3n": {
+      "type": "custom-content",
+      "blocks": {
+        "html_AuFttc": {
+          "name": {
+            "text": "自定义HTML",
+            "lang_params": {
+              "en": "Custom HTML",
+              "tw": "自定義HTML"
+            }
+          },
+          "type": "html",
+          "settings": {
+            "code": "<div class=\"custom__html-block\">\n<div class=\"left__content\">\n<h3>Sony Headphone<br>\nDiscount 20%</h3>\n<p>Whether you’re out to play or stepping out to<br> make a fashionable statement.</p>\n</div>\n<div class=\"right__content\">\n<span>$139.00</span><h3>$129.00</h3>\n<a href=\"#\" class=\"f-button f-button--primary\">Shop Now</a>\n</div>\n</div>",
+            "width": "100%",
+            "animations": "inherit"
+          }
+        }
+      },
+      "block_order": [
+        "html_AuFttc"
+      ],
+      "settings": {
+        "cardID": "custom-content-VGEGzoxv3n",
+        "visibility": true,
+        "heading": {
+          "text": "",
+          "lang_params": []
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "description": {
+          "text": "",
+          "lang_params": []
+        },
+        "header_alignment": "center",
+        "container": "container",
+        "color_scheme": "default",
+        "content_color_scheme": "default",
+        "background_image": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "background_image_mobile": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "enable_parallax": false,
+        "parallax_direction": "vertical",
+        "gap": 30,
+        "gap_mobile": 16,
+        "use_scroll_mobile": false,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "custom_class": "f-custom--banner",
+        "custom_css": ""
+      },
+      "name": {
+        "text": "自定义版块",
+        "lang_params": {
+          "en": "Custom content",
+          "tw": "自定義板塊"
+        }
+      }
+    },
+    "featured-collection-dYcN0THVeA": {
+      "type": "featured-collection",
+      "blocks": [],
+      "block_order": [],
+      "settings": {
+        "cardID": "featured-collection-dYcN0THVeA",
+        "visibility": true,
+        "heading": {
+          "text": "Recommend for you",
+          "lang_params": {}
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "description": {
+          "text": "",
+          "lang_params": []
+        },
+        "header_alignment": "center",
+        "color_scheme": "default",
+        "container": "container",
+        "collection": {
+          "section_item_type": "product_collection_products",
+          "section_item_param": {
+            "id": "",
+            "title": "",
+            "handle": ""
+          },
+          "section_item_data": ""
+        },
+        "show_countdown": false,
+        "countdown_end_date": null,
+        "product_to_show": 8,
+        "items_per_row": 4,
+        "item_gap": 30,
+        "pcard_layout": " ",
+        "pcard_image_ratio": " ",
+        "hide_title": false,
+        "enable_slider": true,
+        "show_pagination": true,
+        "show_navigation": true,
+        "show_button_on_header": null,
+        "show_button_on_bottom": null,
+        "button_text": {
+          "text": "",
+          "lang_params": []
+        },
+        "button_style": "f-button--primary",
+        "button_size": " ",
+        "mobile_disable_slider": false,
+        "use_scroll_mobile": true,
+        "item_gap_mobile": 10,
+        "padding_top": 100,
+        "padding_bottom": 0,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "精选商品系列",
+        "lang_params": {
+          "en": "Featured collection",
+          "tw": "精選商品系列"
+        }
+      }
+    },
+    "image-with-text-6EyqGzOQ5f": {
+      "type": "image-with-text",
+      "blocks": [],
+      "block_order": [],
+      "settings": {
+        "cardID": "image-with-text-6EyqGzOQ5f",
+        "visibility": true,
+        "heading": {
+          "text": "",
+          "lang_params": []
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "container": "container",
+        "color_scheme": "scheme-7967ade5-7ccd-4c6e-9584-c2e68cc33773",
+        "item_gap": 100,
+        "item_gap_mobile": 30,
+        "layout": "left",
+        "image_column_size": "6",
+        "image_overlap": null,
+        "show_image_reverse": null,
+        "hover_effect": false,
+        "image_animation": "none",
+        "image": {
+          "src": "https://niches.minimog.co/cdn/shop/files/9_b9fea98b-252e-488c-a145-a0ef0c5f14aa.jpg?v=1623057957&width=533",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": 533,
+          "height": 358,
+          "ratio": "1.49",
+          "type": ""
+        },
+        "link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "image_2": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "link_2": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "second_image_offset_top": 10,
+        "title": {
+          "text": "Get the Ultimate Desktop<br> Setup for Productivity",
+          "lang_params": { }
+        },
+        "sub_title": {
+          "text": "",
+          "lang_params": []
+        },
+        "text": {
+          "text": "Explore our latest and greatest electronics and <br/>accessories  their new features will be sure to blow <br/>your mind and your workflow.",
+          "lang_params": {}
+        },
+        "text_size": "small",
+        "content_alignment": "left",
+        "button_label": {
+          "text": "Shop Setup",
+          "lang_params": []
+        },
+        "button_link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "button_style": "f-button--primary",
+        "button_size": " ",
+        "padding_top": 100,
+        "padding_bottom": 0,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "图文模块",
+        "lang_params": {
+          "en": "Image with text",
+          "tw": "圖文模塊"
+        }
+      }
+    },
+    "icon-box-TbPngzUP7d": {
+      "type": "icon-box",
+      "blocks": {
+        "iconbox_1": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": "default",
+            "image": {
+              "src": "https://niches.minimog.co/cdn/shop/files/free_shipping.png?v=1623058821",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 62,
+              "height": 62,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "image_by_url": null,
+            "title": {
+              "text": "Free Shipping",
+              "lang_params": []
+            },
+            "description": {
+              "text": "Get complimentary ground shipping on every <br/> order.Don’t love it? Send it back, on us.",
+              "lang_params": []
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        },
+        "iconbox_2": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": null,
+            "image": {
+              "src": "https://niches.minimog.co/cdn/shop/files/earn_point.png?v=1623058871",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 62,
+              "height": 62,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "image_by_url": null,
+            "title": {
+              "text": "Earn Points",
+              "lang_params": []
+            },
+            "description": {
+              "text": "Join Minimog Rewards to earn gift cardsand enjoy exclusive member benefits.",
+              "lang_params": []
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        },
+        "iconbox_3": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": null,
+            "image": {
+              "src": "https://niches.minimog.co/cdn/shop/files/money_back.png?v=1623058833",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 62,
+              "height": 62,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "image_by_url": null,
+            "title": {
+              "text": "Money Back Gurantee",
+              "lang_params": []
+            },
+            "description": {
+              "text": "We believe getting dressed should be the easiest part of your day.",
+              "lang_params": []
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        }
+      },
+      "block_order": [
+        "iconbox_1",
+        "iconbox_2",
+        "iconbox_3"
+      ],
+      "settings": {
+        "cardID": "icon-box-TbPngzUP7d",
+        "visibility": true,
+        "container": "container",
+        "color_scheme": "default",
+        "heading": {
+          "text": "",
+          "lang_params": []
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "description": {
+          "text": "",
+          "lang_params": []
+        },
+        "header_alignment": "center",
+        "item_per_row": 3,
+        "item_gap": 30,
+        "item_gap_mobile": 10,
+        "pcard_image_ratio": " ",
+        "card_style": "vertical",
+        "image_max_width": "70px",
+        "content_alignment": "center",
+        "hover_effect": "none",
+        "enable_slider": false,
+        "show_pagination": false,
+        "show_navigation": false,
+        "use_scroll_mobile": false,
+        "use_grid_column_mb": false,
+        "padding_top": 100,
+        "padding_bottom": 80,
+        "animations": "inherit",
+        "custom_class": "f-icon-box--home",
+        "custom_css": ""
+      },
+      "name": {
+        "text": "特色促销",
+        "lang_params": {
+          "en": "Featured promotion",
+          "tw": "特色促銷"
+        }
+      }
+    }
+  },
+  "order": [
+    "custom-code-dikJrhxuKS",
+    "slider-usLPZmD3TH",
+    "custom-content-npj6Fsgi8U",
+    "collection-list-kTGytXcoZs",
+    "featured-collection-LMyvQHnTmu",
+    "custom-content-VGEGzoxv3n",
+    "featured-collection-dYcN0THVeA",
+    "image-with-text-6EyqGzOQ5f",
+    "icon-box-TbPngzUP7d"
+  ]
+}

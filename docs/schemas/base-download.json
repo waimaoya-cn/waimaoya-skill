@@ -1,0 +1,76 @@
+{
+  "module": "base-download",
+  "label": "下载文件（基础）",
+  "entry": "docs/base-download.md",
+  "apis": [
+    {
+      "id": "list",
+      "label": "下载文件-列表",
+      "method": "GET",
+      "path": "/api/skill/base-download/list",
+      "params_query": {
+        "pageNum": {
+          "type": "int",
+          "required": false,
+          "note": "页码，从 1 开始，默认 1"
+        },
+        "pageSize": {
+          "type": "int",
+          "required": false,
+          "note": "每页数量，默认 20"
+        },
+        "type": {
+          "type": "int",
+          "required": false,
+          "note": "文件类型，对应 [文件-类型](base-download/types.md) 返回的 `type_code`，如 `4` 表示 excel；文件类型，对应 [文件-类型](../base-download/types.md) 返回的 `type_code`，如 `4` 表示 excel；文件类型，对应 [文件-类型](docs/base-download/types.md) 返回的 `type_code`，如 `4` 表示 excel"
+        }
+      },
+      "note": "分页查询。type 对应 types 接口的 type_code（如 4=excel）。path 非 http 开头需拼接 attachment_url。",
+      "returns": "[object Object]；返回字段: code, message",
+      "params": {}
+    },
+    {
+      "id": "types",
+      "label": "文件-类型",
+      "method": "GET",
+      "path": "/api/skill/base-download/get-file-types",
+      "note": "无参数。返回 type_code/text/code；type_code 用于 list 接口的 type 过滤参数。",
+      "returns": "[object Object]；返回字段: code, message, data",
+      "params_query": {},
+      "params": {}
+    },
+    {
+      "id": "upload",
+      "label": "下载文件-上传文件",
+      "method": "POST",
+      "path": "/api/skill/base-download/upload",
+      "note": "multipart/form-data，字段 files=本地文件。统一入口用 --form 传文件，不支持 JSON body。",
+      "returns": "[object Object]；返回字段: code, message",
+      "params_query": {},
+      "params": {
+        "files": {
+          "type": "file",
+          "required": true,
+          "note": "要上传的本地文件，通过 `@` 指定本地文件路径"
+        }
+      }
+    },
+    {
+      "id": "delete",
+      "label": "下载文件-删除文件",
+      "method": "POST",
+      "path": "/api/skill/base-download/delete",
+      "params": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "文件 id，从 [下载文件-列表](base-download/list.md) 获取；文件 id，从 [下载文件-列表](../base-download/list.md) 获取；文件 id，从 [下载文件-列表](docs/base-download/list.md) 获取"
+        }
+      },
+      "note": "删除不可恢复。id 来自 list 接口。",
+      "danger": true,
+      "returns": "[object Object]；返回字段: code, message, data",
+      "params_query": {}
+    }
+  ]
+}

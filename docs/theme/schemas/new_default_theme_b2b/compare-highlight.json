@@ -1,0 +1,615 @@
+{
+  "name": {
+    "text": "对比卡片",
+    "lang_params": {
+      "en": "Compare Card",
+      "tw": "對比卡片"
+    }
+  },
+  "disabled_on": {
+    "groups": [
+      "header",
+      "footer"
+    ]
+  },
+  "settings": [
+    {
+      "type": "select",
+      "id": "container",
+      "label": {
+        "text": "容器类型",
+        "lang_params": {
+          "en": "Container type",
+          "tw": "容器類型"
+        }
+      },
+      "default": "container-fluid",
+      "options": [
+        {
+          "value": "container-fluid",
+          "label": {
+            "text": "默认",
+            "lang_params": {
+              "en": "Default",
+              "tw": "默認"
+            }
+          }
+        },
+        {
+          "value": "container-narrow",
+          "label": {
+            "text": "窄宽度",
+            "lang_params": {
+              "en": "Narrow width",
+              "tw": "窄寬度"
+            }
+          }
+        },
+        {
+          "value": "w-full",
+          "label": {
+            "text": "全宽",
+            "lang_params": {
+              "en": "Full width",
+              "tw": "全寬"
+            }
+          }
+        },
+        {
+          "value": "container",
+          "label": {
+            "text": "使用容器盒",
+            "lang_params": {
+              "en": "Use container box",
+              "tw": "使用容器盒"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": {
+        "text": "配色方案",
+        "lang_params": {
+          "en": "Color scheme",
+          "tw": "配色方案"
+        }
+      }
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "区块标题",
+        "lang_params": {
+          "en": "Section header",
+          "tw": "區塊標題"
+        }
+      }
+    },
+    {
+      "type": "language_input",
+      "id": "heading",
+      "label": {
+        "text": "主标题",
+        "lang_params": {
+          "en": "Heading",
+          "tw": "主標題"
+        }
+      },
+      "default": "See which one suits you better?"
+    },
+    {
+      "type": "language_input",
+      "input_type": "textarea",
+      "rows": 3,
+      "id": "subheading",
+      "label": {
+        "text": "副标题",
+        "lang_params": {
+          "en": "Subheading",
+          "tw": "副標題"
+        }
+      }
+    },
+    {
+      "type": "language_input",
+      "input_type": "textarea",
+      "rows": 3,
+      "id": "description",
+      "label": {
+        "text": "描述内容",
+        "lang_params": {
+          "en": "Description",
+          "tw": "描述內容"
+        }
+      }
+    },
+    {
+      "type": "select",
+      "id": "header_alignment",
+      "label": {
+        "text": "标题对齐方式",
+        "lang_params": {
+          "en": "Header alignment",
+          "tw": "標題對齊方式"
+        }
+      },
+      "default": "left",
+      "options": [
+        {
+          "value": "left",
+          "label": {
+            "text": "左对齐",
+            "lang_params": {
+              "en": "Left",
+              "tw": "左對齊"
+            }
+          }
+        },
+        {
+          "value": "center",
+          "label": {
+            "text": "居中",
+            "lang_params": {
+              "en": "Center",
+              "tw": "居中"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "显示选项",
+        "lang_params": {
+          "en": "Display options",
+          "tw": "顯示選項"
+        }
+      }
+    },
+    {
+      "type": "checkbox",
+      "id": "show_param_names",
+      "label": {
+        "text": "显示参数名（左侧列）",
+        "lang_params": {
+          "en": "Show parameter names (left column)",
+          "tw": "顯示參數名（左側列）"
+        }
+      },
+      "default": true
+    },
+    {
+      "type": "checkbox",
+      "id": "show_borders",
+      "label": {
+        "text": "显示表格边框线",
+        "lang_params": {
+          "en": "Show table borders",
+          "tw": "顯示表格邊框線"
+        }
+      },
+      "default": true
+    },
+    {
+      "type": "range",
+      "id": "mobile_block_width",
+      "label": {
+        "text": "移动端每个产品列宽度（%）",
+        "lang_params": {
+          "en": "Mobile block width (%)",
+          "tw": "行動裝置每個產品欄寬度（%）"
+        }
+      },
+      "default": 50,
+      "min": 30,
+      "max": 75,
+      "step": 5,
+      "unit": "%"
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "对比项间距",
+        "lang_params": {
+          "en": "Item gap",
+          "tw": "對比項間距"
+        }
+      }
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "内边距",
+        "lang_params": {
+          "en": "Section Padding",
+          "tw": "內邊距"
+        }
+      }
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": {
+        "text": "顶部内边距 (px)",
+        "lang_params": {
+          "en": "Padding Top (px)",
+          "tw": "頂部內邊距 (px)"
+        }
+      },
+      "default": 50,
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": {
+        "text": "底部内边距 (px)",
+        "lang_params": {
+          "en": "Padding Bottom (px)",
+          "tw": "底部內邊距 (px)"
+        }
+      },
+      "default": 50,
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "unit": "px"
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "高级设置",
+        "lang_params": {
+          "en": "Advanced",
+          "tw": "高級設置"
+        }
+      }
+    },
+    {
+      "type": "select",
+      "id": "animations",
+      "label": {
+        "text": "视图中可见动画",
+        "lang_params": {
+          "en": "Visible in the view animation",
+          "tw": "視圖中可見動畫"
+        }
+      },
+      "default": "inherit",
+      "options": [
+        {
+          "value": "inherit",
+          "label": {
+            "text": "继承全局设置",
+            "lang_params": {
+              "en": "Inherit global setting",
+              "tw": "繼承全局設置"
+            }
+          }
+        },
+        {
+          "value": "fade-in",
+          "label": {
+            "text": "淡入",
+            "lang_params": {
+              "en": "Fade in",
+              "tw": "淡入"
+            }
+          }
+        },
+        {
+          "value": "fade-in-up",
+          "label": {
+            "text": "向上淡入",
+            "lang_params": {
+              "en": "Fade in up",
+              "tw": "向上淡入"
+            }
+          }
+        },
+        {
+          "value": "fade-in-left",
+          "label": {
+            "text": "向左淡入",
+            "lang_params": {
+              "en": "Fade in left",
+              "tw": "向左淡入"
+            }
+          }
+        },
+        {
+          "value": "fade-in-right",
+          "label": {
+            "text": "向右淡入",
+            "lang_params": {
+              "en": "Fade in right",
+              "tw": "向右淡入"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "custom_class",
+      "label": {
+        "text": "自定义 classes",
+        "lang_params": {
+          "en": "Custom classes",
+          "tw": "自訂 classes"
+        }
+      }
+    },
+    {
+      "type": "text",
+      "id": "custom_css",
+      "input_type": "textarea",
+      "rows": 4,
+      "label": {
+        "text": "自定义 CSS（仅此卡片）",
+        "lang_params": {
+          "en": "Custom CSS (only for this card)",
+          "tw": "自訂 CSS（僅此卡片）"
+        }
+      },
+      "default": "",
+      "info": {
+        "text": "例如：.item-title { font-size: 20px; }。如需全局样式，请到全局配置中设置。",
+        "lang_params": {
+          "en": "e.g.: .item-title { font-size: 20px; }. To add global styles, please set them in global configuration.",
+          "tw": "例如：.item-title { font-size: 20px; }。如需全局樣式，請到全局配置中設置。"
+        }
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "type": "item",
+      "name": {
+        "text": "对比项",
+        "lang_params": {
+          "en": "Compare item",
+          "tw": "對比項"
+        }
+      },
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": {
+            "text": "产品图片",
+            "lang_params": {
+              "en": "Product image",
+              "tw": "產品圖片"
+            }
+          },
+          "recommended_image_size": {
+            "width": 300,
+            "height": 300
+          },
+          "info": {
+            "text": "建议 300x300px",
+            "lang_params": {
+              "en": "Recommended 300x300px",
+              "tw": "建議 300x350px"
+            }
+          }
+        },
+        {
+          "type": "text",
+          "id": "max_width",
+          "label": {
+            "text": "图片宽度（px）",
+            "lang_params": {
+              "en": "Image width (px)",
+              "tw": "圖片寬度（px）"
+            }
+          },
+          "default": "150px",
+          "placeholder": {
+            "text": "如：100px",
+            "lang_params": {
+              "en": "eg: 100px",
+              "tw": "例：100px"
+            }
+          },
+          "info": {
+            "text": "留空使用原始宽度",
+            "lang_params": {
+              "en": "Leave blank to use original width.",
+              "tw": "留空使用原始寬度"
+            }
+          }
+        },
+        {
+          "type": "language_input",
+          "id": "title",
+          "label": {
+            "text": "产品名称",
+            "lang_params": {
+              "en": "Product title",
+              "tw": "產品名稱"
+            }
+          },
+          "default": "Product name"
+        },
+        {
+          "type": "language_input",
+          "input_type": "textarea",
+          "rows": 3,
+          "id": "subtitle",
+          "label": {
+            "text": "副标题（可选）",
+            "lang_params": {
+              "en": "Subtitle (optional)",
+              "tw": "副標題（可選）"
+            }
+          }
+        },
+        {
+          "type": "language_input",
+          "input_type": "textarea",
+          "rows": 3,
+          "id": "description",
+          "label": {
+            "text": "描述内容",
+            "lang_params": {
+              "en": "Description",
+              "tw": "描述內容"
+            }
+          }
+        },
+        {
+          "type": "select",
+          "id": "text_size",
+          "label": {
+            "text": "文字大小",
+            "lang_params": {
+              "en": "Text size",
+              "tw": "文字大小"
+            }
+          },
+          "default": "medium",
+          "options": [
+            {
+              "value": "small",
+              "label": {
+                "text": "小",
+                "lang_params": {
+                  "en": "Small",
+                  "tw": "小"
+                }
+              }
+            },
+            {
+              "label": {
+                "text": "中等",
+                "lang_params": {
+                  "en": "Medium",
+                  "tw": "中等"
+                }
+              },
+              "value": "medium"
+            },
+            {
+              "label": {
+                "text": "大号",
+                "lang_params": {
+                  "en": "Large",
+                  "tw": "大號"
+                }
+              },
+              "value": "large"
+            }
+          ]
+        },
+        {
+          "type": "language_input",
+          "id": "button_text",
+          "label": {
+            "text": "按钮文字（可选）",
+            "lang_params": {
+              "en": "Button text (optional)",
+              "tw": "按鈕文字（可選）"
+            }
+          }
+        },
+        {
+          "type": "url",
+          "id": "button_url",
+          "label": {
+            "text": "按钮链接（可选）",
+            "lang_params": {
+              "en": "Button URL (optional)",
+              "tw": "按鈕連結（可選）"
+            }
+          },
+          "default": ""
+        },
+        {
+          "type": "header",
+          "content": {
+            "text": "高亮设置",
+            "lang_params": {
+              "en": "Highlight settings",
+              "tw": "高亮設置"
+            }
+          }
+        },
+        {
+          "type": "checkbox",
+          "id": "highlight_enabled",
+          "label": {
+            "text": "启用高亮（作为主产品）",
+            "lang_params": {
+              "en": "Enable highlight (as main product)",
+              "tw": "啟用高亮（作為主產品）"
+            }
+          },
+          "default": false
+        },
+        {
+          "type": "color",
+          "id": "highlight_bg_color",
+          "label": {
+            "text": "高亮背景色",
+            "lang_params": {
+              "en": "Highlight background color",
+              "tw": "高亮背景顏色"
+            }
+          },
+          "default": "#f0f0f0"
+        },
+        {
+          "type": "language_input",
+          "input_type": "textarea",
+          "rows": 10,
+          "id": "params_text",
+          "label": {
+            "text": "参数列表",
+            "lang_params": {
+              "en": "Parameter list",
+              "tw": "參數列表"
+            }
+          },
+          "default": "Resolution:${4K/60fps},\nGimbal:${Dual-axis},\nWeight:${151g}",
+          "info": {
+            "text": "使用英文逗号分隔每组参数。格式：key:${value}。示例：battery:${14+ day battery life}，power:${Wireless PowerPack}。参数值可包含换行，但避免在值内使用逗号（以免被分割）。最多支持30组。",
+            "lang_params": {
+              "en": "Separate each parameter group with a comma. Format: key:${value}. Example: battery:${14+ day battery life}, power:${Wireless PowerPack}. Value may contain line breaks but avoid using commas inside value (to prevent splitting). Max 30 groups.",
+              "tw": "使用英文逗號分隔每組參數。格式：key:${value}。範例：battery:${14+ day battery life}, power:${Wireless PowerPack}。參數值可包含換行，但避免在值內使用逗號（以免被分割）。最多支援30組。"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": {
+        "text": "对比卡片",
+        "lang_params": {
+          "en": "Compare Card",
+          "tw": "對比卡片"
+        }
+      },
+      "card_type": "static",
+      "category": "",
+      "blocks": [
+        {
+          "type": "item"
+        },
+        {
+          "type": "item"
+        }
+      ]
+    }
+  ]
+}

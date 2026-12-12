@@ -1,0 +1,608 @@
+{
+  "name": {
+    "text": "集合横幅",
+    "lang_params": {
+      "en": "Collection banner",
+      "tw": "精選橫幅"
+    }
+  },
+  "settings": [
+    {
+      "type": "header",
+      "content": {
+        "text": "通用设置",
+        "lang_params": {
+          "en": "General",
+          "tw": "一般設定"
+        }
+      }
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": {
+        "text": "配色方案",
+        "lang_params": {
+          "en": "Color scheme",
+          "tw": "配色方案"
+        }
+      }
+    },
+    {
+      "type": "select",
+      "id": "container",
+      "label": {
+        "text": "容器类型",
+        "lang_params": {
+          "en": "Container type",
+          "tw": "容器類型"
+        }
+      },
+      "default": "container",
+      "options": [
+        {
+          "value": "container-fluid",
+          "label": {
+            "text": "默认",
+            "lang_params": {
+              "en": "Default",
+              "tw": "默認"
+            }
+          }
+        },
+        {
+          "value": "w-full",
+          "label": {
+            "text": "全宽",
+            "lang_params": {
+              "en": "Full width",
+              "tw": "全寬"
+            }
+          }
+        },
+        {
+          "value": "container",
+          "label": {
+            "text": "使用容器框",
+            "lang_params": {
+              "en": "Use container box",
+              "tw": "使用容器框"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "面包屑导航",
+        "lang_params": {
+          "en": "Breadcrumb",
+          "tw": "麵包屑導航"
+        }
+      }
+    },
+    {
+      "type": "select",
+      "id": "layout",
+      "label": {
+        "text": "布局",
+        "lang_params": {
+          "en": "Layout",
+          "tw": "佈局"
+        }
+      },
+      "default": "outside",
+      "options": [
+        {
+          "value": "outside",
+          "label": {
+            "text": "外部面包屑",
+            "lang_params": {
+              "en": "Breadcrumb outside",
+              "tw": "外部麵包屑"
+            }
+          }
+        },
+        {
+          "value": "outside_no_border",
+          "label": {
+            "text": "外部面包屑无边框",
+            "lang_params": {
+              "en": "Breadcrumb outside no border",
+              "tw": "外部麵包屑無邊框"
+            }
+          }
+        },
+        {
+          "value": "inside",
+          "label": {
+            "text": "内部面包屑",
+            "lang_params": {
+              "en": "Breadcrumb inside",
+              "tw": "內部麵包屑"
+            }
+          }
+        },
+        {
+          "value": "without_breadcrumb",
+          "label": {
+            "text": "无面包屑",
+            "lang_params": {
+              "en": "Without breadcrumb",
+              "tw": "無麵包屑"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "设置",
+        "lang_params": {
+          "en": "Settings",
+          "tw": "設置"
+        }
+      }
+    },
+    {
+      "type": "image_picker",
+      "id": "bg_image",
+      "label": {
+        "text": "图片",
+        "lang_params": {
+          "en": "Image",
+          "tw": "圖片"
+        }
+      },
+      "recommended_image_size": {
+        "width": 1920,
+        "height": 450
+      },
+      "info": {
+        "text": "建议使用 1920 x 450 像素,仅当专辑未设置封面图时生效；如专辑已设置封面图，则优先显示专辑封面。",
+        "lang_params": {
+          "en": "1920 x 450 recommended,If the cover image of the current album has been set, the album cover will be displayed first.",
+          "tw": "建議 1920 x 450 像素,僅在專輯未設定封面圖時生效；若專輯已設定封面圖，則優先顯示專輯封面。"
+        }
+      }
+    },
+    {
+      "type": "select",
+      "id": "image_position",
+      "label": {
+        "text": "图片位置",
+        "lang_params": {
+          "en": "Image position",
+          "tw": "圖片位置"
+        }
+      },
+      "default": "top",
+      "options": [
+        {
+          "value": "top",
+          "label": {
+            "text": "顶部",
+            "lang_params": {
+              "en": "Top",
+              "tw": "頂部"
+            }
+          }
+        },
+        {
+          "value": "right",
+          "label": {
+            "text": "右侧",
+            "lang_params": {
+              "en": "Right",
+              "tw": "右側"
+            }
+          }
+        },
+        {
+          "value": "bottom",
+          "label": {
+            "text": "底部",
+            "lang_params": {
+              "en": "Bottom",
+              "tw": "底部"
+            }
+          }
+        },
+        {
+          "value": "left",
+          "label": {
+            "text": "左侧",
+            "lang_params": {
+              "en": "Left",
+              "tw": "左側"
+            }
+          }
+        },
+        {
+          "value": "background",
+          "label": {
+            "text": "使用图片作为背景",
+            "lang_params": {
+              "en": "Use image as background",
+              "tw": "使用圖片作為背景"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "checkbox",
+      "id": "enable_parallax",
+      "label": {
+        "text": "启用视差效果",
+        "lang_params": {
+          "en": "Enable parallax effect",
+          "tw": "啟用視差效果"
+        }
+      },
+      "default": false,
+      "info": {
+        "text": "仅在图片位置设置为\"使用图片作为背景\"时有效",
+        "lang_params": {
+          "en": "Works only if the Image position is set to \"Use image as background\"",
+          "tw": "僅在圖片位置設置為\"使用圖片作為背景\"時有效"
+        }
+      }
+    },
+    {
+      "type": "select",
+      "id": "parallax_direction",
+      "label": {
+        "text": "视差方向",
+        "lang_params": {
+          "en": "Parallax direction",
+          "tw": "視差方向"
+        }
+      },
+      "info": {
+        "text": "滚动查看视差效果",
+        "lang_params": {
+          "en": "Scroll to view the parallax effect",
+          "tw": "滾動查看視差效果"
+        }
+      },
+      "default": "vertical",
+      "options": [
+        {
+          "value": "vertical",
+          "label": {
+            "text": "垂直",
+            "lang_params": {
+              "en": "Vertical",
+              "tw": "垂直"
+            }
+          }
+        },
+        {
+          "value": "horizontal",
+          "label": {
+            "text": "水平",
+            "lang_params": {
+              "en": "Horizontal",
+              "tw": "水平"
+            }
+          }
+        },
+        {
+          "value": "zoom",
+          "label": {
+            "text": "缩放",
+            "lang_params": {
+              "en": "Zoom",
+              "tw": "縮放"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "内容设置",
+        "lang_params": {
+          "en": "Content settings",
+          "tw": "內容設置"
+        }
+      }
+    },
+    {
+      "type": "select",
+      "id": "text_alignment",
+      "label": {
+        "text": "内容对齐",
+        "lang_params": {
+          "en": "Content alignment",
+          "tw": "內容對齊"
+        }
+      },
+      "default": "left",
+      "options": [
+        {
+          "value": "left",
+          "label": {
+            "text": "左对齐",
+            "lang_params": {
+              "en": "Left",
+              "tw": "左對齊"
+            }
+          }
+        },
+        {
+          "value": "center",
+          "label": {
+            "text": "居中",
+            "lang_params": {
+              "en": "Center",
+              "tw": "居中"
+            }
+          }
+        },
+        {
+          "value": "right",
+          "label": {
+            "text": "右对齐",
+            "lang_params": {
+              "en": "Right",
+              "tw": "右對齊"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "select",
+      "id": "text_color",
+      "label": {
+        "text": "文本颜色",
+        "lang_params": {
+          "en": "Text color",
+          "tw": "文本顏色"
+        }
+      },
+      "options": [
+        {
+          "label": {
+            "text": "深色",
+            "lang_params": {
+              "en": "Dark",
+              "tw": "深色"
+            }
+          },
+          "value": "black"
+        },
+        {
+          "label": {
+            "text": "浅色",
+            "lang_params": {
+              "en": "Light",
+              "tw": "淺色"
+            }
+          },
+          "value": "white"
+        },
+        {
+          "label": {
+            "text": "继承",
+            "lang_params": {
+              "en": "Inherit",
+              "tw": "繼承"
+            }
+          },
+          "value": "inherit"
+        }
+      ],
+      "default": "inherit"
+    },
+    {
+      "type": "checkbox",
+      "id": "upper_title",
+      "label": {
+        "text": "标题大写",
+        "lang_params": {
+          "en": "Uppercase title",
+          "tw": "標題大寫"
+        }
+      },
+      "default": false
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "描述",
+        "lang_params": {
+          "en": "Description",
+          "tw": "描述"
+        }
+      }
+    },
+    {
+      "type": "checkbox",
+      "id": "show_desc",
+      "label": {
+        "text": "显示描述",
+        "lang_params": {
+          "en": "Show description",
+          "tw": "顯示描述"
+        }
+      },
+      "default": false
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "区块内边距",
+        "lang_params": {
+          "en": "Section Padding",
+          "tw": "區塊內邊距"
+        }
+      }
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": {
+        "text": "上内边距",
+        "lang_params": {
+          "en": "Padding Top",
+          "tw": "上內邊距"
+        }
+      },
+      "default": 50,
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": {
+        "text": "下内边距",
+        "lang_params": {
+          "en": "Padding Bottom",
+          "tw": "下內邊距"
+        }
+      },
+      "default": 50,
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "unit": "px"
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "动画效果",
+        "lang_params": {
+          "en": "Animations",
+          "tw": "動畫效果"
+        }
+      }
+    },
+    {
+      "type": "checkbox",
+      "id": "enable_bg_zoom_effect",
+      "label": {
+        "text": "启用背景缩放效果",
+        "lang_params": {
+          "en": "Enable background zoom effect",
+          "tw": "啟用背景縮放效果"
+        }
+      },
+      "default": true
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "自定义属性",
+        "lang_params": {
+          "en": "Custom Attributes",
+          "tw": "自訂屬性"
+        }
+      }
+    },
+    {
+      "type": "text",
+      "id": "custom_class",
+      "label": {
+        "text": "自定义classes",
+        "lang_params": {
+          "en": "Custom classes",
+          "tw": "自訂classes"
+        }
+      }
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "自定义css代码",
+        "lang_params": {
+          "en": "Custom css code",
+          "tw": "自訂css程式碼"
+        }
+      }
+    },
+    {
+      "type": "text",
+      "id": "custom_css",
+      "input_type": "textarea",
+      "rows": 4,
+      "label": {
+        "text": "CSS仅限此卡片使用",
+        "lang_params": {
+          "en": "CSS is only used for this card",
+          "tw": "css僅此卡片使用"
+        }
+      },
+      "default": "",
+      "info": {
+        "text": "您可以在这里填写自定义css，譬如： h2 { font-size:20px }。若要将自定义样式添加到您的整个在线商店，请到全局配置里面添加css",
+        "lang_params": {
+          "en": "You can fill in custom CSS here, for example: h2 { font-size:20px }. To add custom styles to your entire online store, please add CSS in the global configuration",
+          "tw": "您可以在這裡填寫自訂css，譬如： h2 { font-size:20px }。若要將自訂樣式新增至您的整個線上商店，請到全域配置裡面新增css"
+        }
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "type": "banner",
+      "name": {
+        "text": "自定义横幅",
+        "lang_params": {
+          "en": "Custom banner",
+          "tw": "自定義橫幅"
+        }
+      },
+      "settings": [
+        {
+          "type": "collection",
+          "id": "collection",
+          "label": {
+            "text": "集合",
+            "lang_params": {
+              "en": "Collection",
+              "tw": "集合"
+            }
+          },
+          "info": {
+            "text": "选择一个集合来显示此横幅",
+            "lang_params": {
+              "en": "Choose a collection to show this banner",
+              "tw": "選擇一個集合來顯示此橫幅"
+            }
+          }
+        },
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": {
+            "text": "图片",
+            "lang_params": {
+              "en": "Image",
+              "tw": "圖片"
+            }
+          },
+          "recommended_image_size": {
+            "width": 1920,
+            "height": 450
+          },
+          "info": {
+            "text": "建议使用 1920 x 450 像素",
+            "lang_params": {
+              "en": "1920 x 450 recommended",
+              "tw": "建議 1920 x 450 像素"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

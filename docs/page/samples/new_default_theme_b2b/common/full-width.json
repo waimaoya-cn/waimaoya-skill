@@ -1,0 +1,1641 @@
+{
+  "sections": {
+    "image-with-text-2-NrcAqy7SZu": {
+      "type": "image-with-text-2",
+      "blocks": [],
+      "block_order": [],
+      "settings": {
+        "cardID": "image-with-text-2-NrcAqy7SZu",
+        "visibility": true,
+        "color_scheme": null,
+        "container": "w-full",
+        "hero_size": "adapt",
+        "show_overlay": false,
+        "image": {
+          "src": "__SITE_ATTACHMENT_BASE__/theme/market_page/full-width/KV_b83e3ee3-a3d5-451d-9341-020ff24281f0.webp",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": 3840,
+          "height": 1860,
+          "ratio": "2.06",
+          "type": ""
+        },
+        "image_link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "parallax": false,
+        "parallax_direction": "vertical",
+        "content_in_container": false,
+        "content_position": "center top",
+        "text_alignment": "center",
+        "text_size": "medium",
+        "text_color": "black",
+        "title": {
+          "text": "Professional Fast Charging All in a Nano\n",
+          "lang_params": []
+        },
+        "subtitle": {
+          "text": "Nano",
+          "lang_params": []
+        },
+        "text": {
+          "text": "Compact and Reliable Lineup for Your iPhone",
+          "lang_params": []
+        },
+        "button_label": {
+          "text": "Get a Quote",
+          "lang_params": []
+        },
+        "button_link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "button_style": "f-button--primary",
+        "button_size": " ",
+        "text_alignment_mobile": "center",
+        "mb_image": {
+          "src": "__SITE_ATTACHMENT_BASE__/theme/market_page/full-width/Hero_Banner.webp",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": 780,
+          "height": 1320,
+          "ratio": "0.59",
+          "type": ""
+        },
+        "use_content_above": true,
+        "padding_top": 1,
+        "padding_bottom": 1,
+        "animations": "inherit",
+        "enable_bg_zoom_effect": true,
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "图文叠加",
+        "lang_params": {
+          "en": "Image with text overlay",
+          "tw": "圖文疊加"
+        }
+      }
+    },
+    "rich-text-zy4V9Xtf3l": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_1": {
+          "name": {
+            "text": "标题",
+            "lang_params": {
+              "en": "Heading",
+              "tw": "標題"
+            }
+          },
+          "type": "heading",
+          "settings": {
+            "heading": {
+              "text": "Discover the Latest Products",
+              "lang_params": []
+            },
+            "heading_size": "h2"
+          }
+        },
+        "text_2": {
+          "name": {
+            "text": "文本",
+            "lang_params": {
+              "en": "Text",
+              "tw": "文本"
+            }
+          },
+          "type": "text",
+          "settings": {
+            "text": {
+              "text": "<span style=\"color:##00BEFA;\">45W</span> Fast Charging for the New iPhone, Plus More Features",
+              "lang_params": []
+            }
+          }
+        }
+      },
+      "block_order": [
+        "heading_1",
+        "text_2"
+      ],
+      "settings": {
+        "cardID": "rich-text-zy4V9Xtf3l",
+        "visibility": true,
+        "container": "container-fluid",
+        "color_scheme": "default",
+        "content_alignment": "center",
+        "image_1": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "image_2": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "image_3": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "padding_top": 10,
+        "padding_bottom": 10,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "富文本",
+        "lang_params": {
+          "en": "Rich text",
+          "tw": "富文本"
+        }
+      }
+    },
+    "slider-dF2956PCQl": {
+      "type": "slider",
+      "blocks": {
+        "slider_item_1": {
+          "name": {
+            "text": "图片幻灯片",
+            "lang_params": {
+              "en": "Image slide",
+              "tw": "圖片幻燈片"
+            }
+          },
+          "type": "slider_item",
+          "settings": {
+            "background": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_page/full-width/25M4-1.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 2560,
+              "height": 1200,
+              "ratio": "2.13",
+              "type": ""
+            },
+            "mb_background": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            },
+            "content_in_container": false,
+            "content_position": "center middle",
+            "text_alignment": "center",
+            "text_size": "medium",
+            "text_color": "black",
+            "subheading": {
+              "text": "",
+              "lang_params": []
+            },
+            "title": {
+              "text": "",
+              "lang_params": []
+            },
+            "description": {
+              "text": "",
+              "lang_params": []
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_text": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--primary",
+            "button_size": " ",
+            "second_button_text": {
+              "text": "",
+              "lang_params": []
+            },
+            "second_button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "second_button_style": "f-button--primary",
+            "second_button_size": " ",
+            "show_footer": false,
+            "footer_alignment": "end",
+            "footer_text": {
+              "text": "New Collection",
+              "lang_params": []
+            },
+            "footer_button": {
+              "text": "Get a Quote",
+              "lang_params": []
+            },
+            "footer_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "enable_preload_image": null
+          }
+        },
+        "slider_item_2": {
+          "name": {
+            "text": "图片幻灯片",
+            "lang_params": {
+              "en": "Image slide",
+              "tw": "圖片幻燈片"
+            }
+          },
+          "type": "slider_item",
+          "settings": {
+            "background": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_page/full-width/2692_0b2ea078-91aa-43c1-b614-9a3615bcafa3.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 2560,
+              "height": 1200,
+              "ratio": "2.13",
+              "type": ""
+            },
+            "mb_background": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            },
+            "content_in_container": false,
+            "content_position": "center middle",
+            "text_alignment": "center",
+            "text_size": "medium",
+            "text_color": "black",
+            "subheading": {
+              "text": "",
+              "lang_params": []
+            },
+            "title": {
+              "text": "",
+              "lang_params": []
+            },
+            "description": {
+              "text": "",
+              "lang_params": []
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_text": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--primary",
+            "button_size": " ",
+            "second_button_text": {
+              "text": "",
+              "lang_params": []
+            },
+            "second_button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "second_button_style": "f-button--primary",
+            "second_button_size": " ",
+            "show_footer": false,
+            "footer_alignment": "end",
+            "footer_text": {
+              "text": "New Collection",
+              "lang_params": []
+            },
+            "footer_button": {
+              "text": "Get a Quote",
+              "lang_params": []
+            },
+            "footer_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "enable_preload_image": null
+          }
+        },
+        "slider_item_3": {
+          "name": {
+            "text": "图片幻灯片",
+            "lang_params": {
+              "en": "Image slide",
+              "tw": "圖片幻燈片"
+            }
+          },
+          "type": "slider_item",
+          "settings": {
+            "background": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_page/full-width/1665_56532a21-5449-4616-afd4-69049610eb4e.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 2560,
+              "height": 1200,
+              "ratio": "2.13",
+              "type": ""
+            },
+            "mb_background": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            },
+            "content_in_container": false,
+            "content_position": "center middle",
+            "text_alignment": "center",
+            "text_size": "medium",
+            "text_color": "black",
+            "subheading": {
+              "text": "",
+              "lang_params": []
+            },
+            "title": {
+              "text": "",
+              "lang_params": []
+            },
+            "description": {
+              "text": "",
+              "lang_params": []
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_text": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--primary",
+            "button_size": " ",
+            "second_button_text": {
+              "text": "",
+              "lang_params": []
+            },
+            "second_button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "second_button_style": "f-button--primary",
+            "second_button_size": " ",
+            "show_footer": false,
+            "footer_alignment": "end",
+            "footer_text": {
+              "text": "New Collection",
+              "lang_params": []
+            },
+            "footer_button": {
+              "text": "Get a Quote",
+              "lang_params": []
+            },
+            "footer_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "enable_preload_image": null
+          }
+        },
+        "slider_item_vSKYjV": {
+          "name": {
+            "text": "图片幻灯片",
+            "lang_params": {
+              "en": "Image slide",
+              "tw": "圖片幻燈片"
+            }
+          },
+          "type": "slider_item",
+          "settings": {
+            "background": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_page/full-width/121A_4ad1bc28-33b3-4a07-8c48-20565bc3d662.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 2560,
+              "height": 1200,
+              "ratio": "2.13",
+              "type": ""
+            },
+            "mb_background": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            },
+            "content_in_container": false,
+            "content_position": "center middle",
+            "text_alignment": "center",
+            "text_size": "medium",
+            "text_color": "black",
+            "subheading": {
+              "text": "",
+              "lang_params": []
+            },
+            "title": {
+              "text": "",
+              "lang_params": []
+            },
+            "description": {
+              "text": "",
+              "lang_params": []
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_text": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--primary",
+            "button_size": " ",
+            "second_button_text": {
+              "text": "",
+              "lang_params": []
+            },
+            "second_button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "second_button_style": "f-button--primary",
+            "second_button_size": " ",
+            "show_footer": false,
+            "footer_alignment": "end",
+            "footer_text": {
+              "text": "New Collection",
+              "lang_params": []
+            },
+            "footer_button": {
+              "text": "Get a Quote",
+              "lang_params": []
+            },
+            "footer_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "enable_preload_image": null
+          }
+        },
+        "slider_item_6Yue6c": {
+          "name": {
+            "text": "图片幻灯片",
+            "lang_params": {
+              "en": "Image slide",
+              "tw": "圖片幻燈片"
+            }
+          },
+          "type": "slider_item",
+          "settings": {
+            "background": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_page/full-width/1638-B_df53c216-5854-4bf3-b9bd-f8b5b487d789.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 2560,
+              "height": 1200,
+              "ratio": "2.13",
+              "type": ""
+            },
+            "mb_background": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            },
+            "content_in_container": false,
+            "content_position": "center middle",
+            "text_alignment": "center",
+            "text_size": "medium",
+            "text_color": "black",
+            "subheading": {
+              "text": "",
+              "lang_params": []
+            },
+            "title": {
+              "text": "",
+              "lang_params": []
+            },
+            "description": {
+              "text": "",
+              "lang_params": []
+            },
+            "image_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_text": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--primary",
+            "button_size": " ",
+            "second_button_text": {
+              "text": "",
+              "lang_params": []
+            },
+            "second_button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "second_button_style": "f-button--primary",
+            "second_button_size": " ",
+            "show_footer": false,
+            "footer_alignment": "end",
+            "footer_text": {
+              "text": "New Collection",
+              "lang_params": []
+            },
+            "footer_button": {
+              "text": "Get a Quote",
+              "lang_params": []
+            },
+            "footer_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "enable_preload_image": null
+          }
+        }
+      },
+      "block_order": [
+        "slider_item_6Yue6c",
+        "slider_item_vSKYjV",
+        "slider_item_1",
+        "slider_item_2",
+        "slider_item_3"
+      ],
+      "settings": {
+        "cardID": "slider-dF2956PCQl",
+        "visibility": true,
+        "container": "container-fluid",
+        "slideshow_height": "large",
+        "show_overlay": false,
+        "dots_position": "bottom",
+        "dots_color": "dark",
+        "show_dots": true,
+        "show_arrows": false,
+        "autorotate": false,
+        "effect": "fade",
+        "autorotate_speed": 5,
+        "use_content_above": false,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "幻灯片",
+        "lang_params": {
+          "en": "Slideshow",
+          "tw": "幻燈片"
+        }
+      }
+    },
+    "custom-content-2wjO5zt8qH": {
+      "type": "custom-content",
+      "blocks": {
+        "image_PgaVxS": {
+          "name": {
+            "text": "图片",
+            "lang_params": {
+              "en": "Image",
+              "tw": "圖片"
+            }
+          },
+          "type": "image",
+          "settings": {
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_page/full-width/1_592e97c5-b097-4648-8c8a-1dd92f53e850.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 2560,
+              "height": 1000,
+              "ratio": "2.56",
+              "type": ""
+            },
+            "mb_background": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "width": "100%",
+            "alignment": "center",
+            "animations": "inherit",
+            "block_custom_class": null
+          }
+        }
+      },
+      "block_order": [
+        "image_PgaVxS"
+      ],
+      "settings": {
+        "cardID": "custom-content-2wjO5zt8qH",
+        "visibility": true,
+        "heading": {
+          "text": "",
+          "lang_params": []
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "description": {
+          "text": "",
+          "lang_params": []
+        },
+        "header_alignment": "center",
+        "container": "container-fluid",
+        "color_scheme": null,
+        "content_color_scheme": null,
+        "background_image": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "background_image_mobile": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "enable_parallax": false,
+        "parallax_direction": "vertical",
+        "gap": 30,
+        "gap_mobile": 16,
+        "use_scroll_mobile": false,
+        "padding_top": 5,
+        "padding_bottom": 5,
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "自定义版块",
+        "lang_params": {
+          "en": "Custom content",
+          "tw": "自定義板塊"
+        }
+      }
+    },
+    "image-with-text-1-itsP1fuqvl": {
+      "type": "image-with-text-1",
+      "blocks": {
+        "item_1": {
+          "name": {
+            "text": "横幅",
+            "lang_params": {
+              "en": "Banner",
+              "tw": "橫幅"
+            }
+          },
+          "type": "item",
+          "settings": {
+            "color_scheme": null,
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_page/full-width/cah-17-pc.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 1446,
+              "height": 932,
+              "ratio": "1.55",
+              "type": ""
+            },
+            "mobile_image": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "content_position": "center_center",
+            "content_alignment": "center",
+            "text_size": "medium",
+            "text_color": "black",
+            "title": {
+              "text": "",
+              "lang_params": []
+            },
+            "subtitle": {
+              "text": " ",
+              "lang_params": []
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_style": "f-button--primary",
+            "button_size": " ",
+            "button_fixed": false
+          }
+        },
+        "item_2": {
+          "name": {
+            "text": "横幅",
+            "lang_params": {
+              "en": "Banner",
+              "tw": "橫幅"
+            }
+          },
+          "type": "item",
+          "settings": {
+            "color_scheme": null,
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_page/full-width/Frame_2147226193.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 1096,
+              "height": 932,
+              "ratio": "1.18",
+              "type": ""
+            },
+            "mobile_image": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "content_position": "center_center",
+            "content_alignment": "center",
+            "text_size": "medium",
+            "text_color": "black",
+            "title": {
+              "text": "",
+              "lang_params": []
+            },
+            "subtitle": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_style": "f-button--primary",
+            "button_size": " ",
+            "button_fixed": false
+          }
+        },
+        "item_3": {
+          "name": {
+            "text": "横幅",
+            "lang_params": {
+              "en": "Banner",
+              "tw": "橫幅"
+            }
+          },
+          "type": "item",
+          "settings": {
+            "color_scheme": null,
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_page/full-width/Activeshield.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 548,
+              "height": 466,
+              "ratio": "1.18",
+              "type": ""
+            },
+            "mobile_image": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "content_position": "center_center",
+            "content_alignment": "center",
+            "text_size": "medium",
+            "text_color": "black",
+            "title": {
+              "text": "",
+              "lang_params": []
+            },
+            "subtitle": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_style": "f-button--primary",
+            "button_size": " ",
+            "button_fixed": false
+          }
+        },
+        "item_4": {
+          "name": {
+            "text": "横幅",
+            "lang_params": {
+              "en": "Banner",
+              "tw": "橫幅"
+            }
+          },
+          "type": "item",
+          "settings": {
+            "color_scheme": null,
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_page/full-width/Frame_2147226190_1.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 2160,
+              "height": 1398,
+              "ratio": "1.55",
+              "type": ""
+            },
+            "mobile_image": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "content_position": "center_center",
+            "content_alignment": "center",
+            "text_size": "medium",
+            "text_color": "black",
+            "title": {
+              "text": "",
+              "lang_params": []
+            },
+            "subtitle": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_style": "f-button--primary",
+            "button_size": " ",
+            "button_fixed": false
+          }
+        },
+        "item_5": {
+          "name": {
+            "text": "横幅",
+            "lang_params": {
+              "en": "Banner",
+              "tw": "橫幅"
+            }
+          },
+          "type": "item",
+          "settings": {
+            "color_scheme": null,
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_page/full-width/Frame_2147226193.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 1096,
+              "height": 932,
+              "ratio": "1.18",
+              "type": ""
+            },
+            "mobile_image": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "content_position": "center_center",
+            "content_alignment": "center",
+            "text_size": "medium",
+            "text_color": "black",
+            "title": {
+              "text": "",
+              "lang_params": []
+            },
+            "subtitle": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": []
+            },
+            "button_style": "f-button--primary",
+            "button_size": " ",
+            "button_fixed": false
+          }
+        }
+      },
+      "block_order": [
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4",
+        "item_5"
+      ],
+      "settings": {
+        "cardID": "image-with-text-1-itsP1fuqvl",
+        "visibility": true,
+        "heading": {
+          "text": "",
+          "lang_params": []
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "description": {
+          "text": "",
+          "lang_params": []
+        },
+        "header_alignment": "center",
+        "container": "w-full",
+        "color_scheme": null,
+        "layout": "layout_1",
+        "gap": 30,
+        "use_scroll_mobile": false,
+        "mobile_gap": 10,
+        "padding_top": 5,
+        "padding_bottom": 50,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ".f-section-py{\nmargin-top:0;\nmargin-bottom:0;\n}"
+      },
+      "name": {
+        "text": "图片卡片",
+        "lang_params": {
+          "en": "Image cards",
+          "tw": "圖片卡片"
+        }
+      }
+    },
+    "image-with-text-2-IuIOZ2mdR4": {
+      "type": "image-with-text-2",
+      "blocks": [],
+      "block_order": [],
+      "settings": {
+        "cardID": "image-with-text-2-IuIOZ2mdR4",
+        "visibility": true,
+        "color_scheme": null,
+        "container": "w-full",
+        "hero_size": "adapt",
+        "show_overlay": false,
+        "image": {
+          "src": "__SITE_ATTACHMENT_BASE__/theme/market_page/full-width/1665_4e7ba34c-b672-49e9-9a6c-889df4795b2c.webp",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": 3840,
+          "height": 1860,
+          "ratio": "2.06",
+          "type": ""
+        },
+        "image_link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "parallax": false,
+        "parallax_direction": "vertical",
+        "content_in_container": false,
+        "content_position": "right middle",
+        "text_alignment": "left",
+        "text_size": "medium",
+        "text_color": "black",
+        "title": {
+          "text": "Card-Like Slim Power <br> for iPhone Air",
+          "lang_params": []
+        },
+        "subtitle": {
+          "text": "Nano Power Bank (5K, MagGo, Slim)",
+          "lang_params": []
+        },
+        "text": {
+          "text": "Qi2 Power Bank with a <span style=\"color:#00BEFA\">0.34\"</span> Slim Build, Sleeker Than an Apple Pencil.",
+          "lang_params": []
+        },
+        "button_label": {
+          "text": "View More",
+          "lang_params": []
+        },
+        "button_link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "button_style": "f-button--primary",
+        "button_size": " ",
+        "text_alignment_mobile": "center",
+        "mb_image": {
+          "src": "__SITE_ATTACHMENT_BASE__/theme/market_page/full-width/Frame_2147226214.webp",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": 780,
+          "height": 1296,
+          "ratio": "0.60",
+          "type": ""
+        },
+        "use_content_above": false,
+        "padding_top": 1,
+        "padding_bottom": 10,
+        "animations": "inherit",
+        "enable_bg_zoom_effect": true,
+        "custom_class": null,
+        "custom_css": ".f-section-py,.f-hero-section{\nmargin-top:0;\nmargin-bottom:0;\npadding-top:0;\npadding-bottom:0;\n}"
+      },
+      "name": {
+        "text": "图文叠加",
+        "lang_params": {
+          "en": "Image with text overlay",
+          "tw": "圖文疊加"
+        }
+      }
+    },
+    "image-with-text-2-xy4scqN2FX": {
+      "type": "image-with-text-2",
+      "blocks": [],
+      "block_order": [],
+      "settings": {
+        "cardID": "image-with-text-2-xy4scqN2FX",
+        "visibility": true,
+        "color_scheme": null,
+        "container": "w-full",
+        "hero_size": "adapt",
+        "show_overlay": false,
+        "image": {
+          "src": "__SITE_ATTACHMENT_BASE__/theme/market_page/full-width/1638_e0733495-df41-4fc2-b8b1-cacd8cf86581.webp",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": 3840,
+          "height": 1860,
+          "ratio": "2.06",
+          "type": ""
+        },
+        "image_link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "parallax": false,
+        "parallax_direction": "vertical",
+        "content_in_container": false,
+        "content_position": "left middle",
+        "text_alignment": "left",
+        "text_size": "medium",
+        "text_color": "black",
+        "title": {
+          "text": "Card-Like Slim Power <br> for iPhone Air",
+          "lang_params": []
+        },
+        "subtitle": {
+          "text": "Nano Power Bank (5K, MagGo, Slim)",
+          "lang_params": []
+        },
+        "text": {
+          "text": "Qi2 Power Bank with a <span style=\"color:#00BEFA\">0.34\"</span> Slim Build, Sleeker Than an Apple Pencil",
+          "lang_params": []
+        },
+        "button_label": {
+          "text": "View More",
+          "lang_params": []
+        },
+        "button_link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "button_style": "f-button--primary",
+        "button_size": " ",
+        "text_alignment_mobile": "center",
+        "mb_image": {
+          "src": "__SITE_ATTACHMENT_BASE__/theme/market_page/full-width/1638_44cba7d9-1e35-4070-a162-b2e678f1dba6.webp",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": 1170,
+          "height": 1944,
+          "ratio": "0.60",
+          "type": ""
+        },
+        "use_content_above": false,
+        "padding_top": 10,
+        "padding_bottom": 10,
+        "animations": "inherit",
+        "enable_bg_zoom_effect": true,
+        "custom_class": null,
+        "custom_css": ".f-section-py,.f-hero-section{\nmargin-top:0;\nmargin-bottom:0;\npadding-top:0;\npadding-bottom:0;\n}"
+      },
+      "name": {
+        "text": "图文叠加",
+        "lang_params": {
+          "en": "Image with text overlay",
+          "tw": "圖文疊加"
+        }
+      }
+    },
+    "image-with-text-2-D3xDG38P15": {
+      "type": "image-with-text-2",
+      "blocks": [],
+      "block_order": [],
+      "settings": {
+        "cardID": "image-with-text-2-D3xDG38P15",
+        "visibility": true,
+        "color_scheme": null,
+        "container": "w-full",
+        "hero_size": "adapt",
+        "show_overlay": false,
+        "image": {
+          "src": "__SITE_ATTACHMENT_BASE__/theme/market_page/full-width/121a_d0fc8854-eddd-4c39-a72b-c2e3f516cebf.webp",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": 3840,
+          "height": 1860,
+          "ratio": "2.06",
+          "type": ""
+        },
+        "image_link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "parallax": false,
+        "parallax_direction": "vertical",
+        "content_in_container": false,
+        "content_position": "left top",
+        "text_alignment": "left",
+        "text_size": "medium",
+        "text_color": "black",
+        "title": {
+          "text": "Performance in Miniature",
+          "lang_params": []
+        },
+        "subtitle": {
+          "text": "Nano Charger (70W, 3 Ports)",
+          "lang_params": []
+        },
+        "text": {
+          "text": "Power a MacBook Pro to 50% in 35 Min with <span style=\"color:#00BEFA\">70W</span>  From Any USB‑C Port",
+          "lang_params": []
+        },
+        "button_label": {
+          "text": "View More",
+          "lang_params": []
+        },
+        "button_link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "button_style": "f-button--primary",
+        "button_size": " ",
+        "text_alignment_mobile": "center",
+        "mb_image": {
+          "src": "__SITE_ATTACHMENT_BASE__/theme/market_page/full-width/121A_f69b03bc-983f-4a7a-b11c-b8881b6e0180.webp",
+          "alt": {
+            "text": "",
+            "lang_params": []
+          },
+          "width": 1170,
+          "height": 1948,
+          "ratio": "0.60",
+          "type": ""
+        },
+        "use_content_above": true,
+        "padding_top": 10,
+        "padding_bottom": 10,
+        "animations": "inherit",
+        "enable_bg_zoom_effect": true,
+        "custom_class": null,
+        "custom_css": ".f-section-py,.f-hero-section{\nmargin-top:0;\nmargin-bottom:0;\npadding-top:0;\npadding-bottom:0;\n}"
+      },
+      "name": {
+        "text": "图文叠加",
+        "lang_params": {
+          "en": "Image with text overlay",
+          "tw": "圖文疊加"
+        }
+      }
+    },
+    "collection-tabs-cKI2ih4Blv": {
+      "type": "collection-tabs",
+      "blocks": {
+        "collection_1": {
+          "name": {
+            "text": "专辑",
+            "lang_params": {
+              "en": "Collection",
+              "tw": "專輯"
+            }
+          },
+          "type": "collection",
+          "settings": {
+            "collection": {
+              "section_item_type": "product_collection",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            },
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_page/full-width/nanoWave_sence_pc_2.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 1536,
+              "height": 1480,
+              "ratio": "1.04",
+              "type": ""
+            },
+            "heading": {
+              "text": "Nano Power Bank (10K, 45W, Built-In Retractable USB-C Cable)",
+              "lang_params": []
+            },
+            "heading_size": "h4",
+            "text": {
+              "text": " ",
+              "lang_params": []
+            },
+            "icon": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            }
+          }
+        },
+        "collection_2": {
+          "name": {
+            "text": "专辑",
+            "lang_params": {
+              "en": "Collection",
+              "tw": "專輯"
+            }
+          },
+          "type": "collection",
+          "settings": {
+            "collection": {
+              "section_item_type": "product_collection",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            },
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_page/full-width/nanoWave_sence_pc_1.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 1536,
+              "height": 1480,
+              "ratio": "1.04",
+              "type": ""
+            },
+            "heading": {
+              "text": "Nano Charger (35W, Built-In Retractable USB-C Cable)",
+              "lang_params": []
+            },
+            "heading_size": "h4",
+            "text": {
+              "text": " ",
+              "lang_params": []
+            },
+            "icon": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            }
+          }
+        },
+        "collection_3": {
+          "name": {
+            "text": "专辑",
+            "lang_params": {
+              "en": "Collection",
+              "tw": "專輯"
+            }
+          },
+          "type": "collection",
+          "settings": {
+            "collection": {
+              "section_item_type": "product_collection",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            },
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_page/full-width/image_22_1_0071ffbb-c8f9-4cae-bc36-8ab7d69efb30.webp",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": 1536,
+              "height": 1480,
+              "ratio": "1.04",
+              "type": ""
+            },
+            "heading": {
+              "text": "MagGo Power Bank (10K, Slim)",
+              "lang_params": []
+            },
+            "heading_size": "h4",
+            "text": {
+              "text": " ",
+              "lang_params": []
+            },
+            "icon": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": []
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            }
+          }
+        }
+      },
+      "block_order": [
+        "collection_1",
+        "collection_2",
+        "collection_3"
+      ],
+      "settings": {
+        "cardID": "collection-tabs-cKI2ih4Blv",
+        "visibility": true,
+        "container": "container-fluid",
+        "color_scheme": null,
+        "header_alignment": "center",
+        "heading": {
+          "text": "",
+          "lang_params": []
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": []
+        },
+        "description": {
+          "text": "",
+          "lang_params": []
+        },
+        "image_position": "left",
+        "image_ratio": "1/1",
+        "prefix_header": "ordinal_number",
+        "trigger_behavior": "hover",
+        "autoplay": true,
+        "autoplay_duration": 5,
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "专辑Tab",
+        "lang_params": {
+          "en": "Collection tabs",
+          "tw": "專輯Tab"
+        }
+      }
+    }
+  },
+  "order": [
+    "image-with-text-2-NrcAqy7SZu",
+    "rich-text-zy4V9Xtf3l",
+    "slider-dF2956PCQl",
+    "custom-content-2wjO5zt8qH",
+    "image-with-text-1-itsP1fuqvl",
+    "image-with-text-2-IuIOZ2mdR4",
+    "image-with-text-2-xy4scqN2FX",
+    "image-with-text-2-D3xDG38P15",
+    "collection-tabs-cKI2ih4Blv"
+  ]
+}

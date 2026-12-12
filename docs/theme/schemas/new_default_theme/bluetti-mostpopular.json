@@ -1,0 +1,244 @@
+{
+  "name": {
+    "text": "精选商品营销卡",
+    "lang_params": {
+      "en": "Featured products",
+      "tw": "精選商品營銷卡"
+    }
+  },
+  "disabled_on": {
+    "groups": [
+      "header",
+      "footer"
+    ]
+  },
+  "settings": [
+    {
+      "type": "language_input",
+      "id": "heading",
+      "label": {
+        "text": "标题",
+        "lang_params": {
+          "en": "Heading",
+          "tw": "標題"
+        }
+      },
+      "default": {
+        "text": "Most Popular",
+        "lang_params": {}
+      }
+    },
+    {
+      "type": "language_input",
+      "id": "tab_1",
+      "label": {
+        "text": "分类Tab 1",
+        "lang_params": {
+          "en": "Tab 1",
+          "tw": "分類Tab 1"
+        }
+      },
+      "default": {
+        "text": "Home Battery Backup",
+        "lang_params": {}
+      }
+    },
+    {
+      "type": "language_input",
+      "id": "tab_2",
+      "label": {
+        "text": "分类Tab 2",
+        "lang_params": {
+          "en": "Tab 2",
+          "tw": "分類Tab 2"
+        }
+      },
+      "default": {
+        "text": "Portable Power Station",
+        "lang_params": {}
+      }
+    },
+    {
+      "type": "language_input",
+      "id": "tab_3",
+      "label": {
+        "text": "分类Tab 3",
+        "lang_params": {
+          "en": "Tab 3",
+          "tw": "分類Tab 3"
+        }
+      },
+      "default": {
+        "text": "Solar Generators",
+        "lang_params": {}
+      }
+    },
+    {
+      "type": "language_input",
+      "id": "tab_4",
+      "label": {
+        "text": "分类Tab 4",
+        "lang_params": {
+          "en": "Tab 4",
+          "tw": "分類Tab 4"
+        }
+      },
+      "default": {
+        "text": "Alternator Charger",
+        "lang_params": {}
+      }
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "高级",
+        "lang_params": {
+          "en": "Advanced",
+          "tw": "進階"
+        }
+      }
+    },
+    {
+      "type": "checkbox",
+      "id": "visibility",
+      "label": {
+        "text": "显示",
+        "lang_params": {
+          "en": "Visible",
+          "tw": "顯示"
+        }
+      },
+      "default": true
+    },
+    {
+      "type": "textarea",
+      "id": "custom_css",
+      "label": {
+        "text": "自定义CSS",
+        "lang_params": {
+          "en": "Custom CSS",
+          "tw": "自定義CSS"
+        }
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "type": "product",
+      "name": {
+        "text": "商品卡",
+        "lang_params": {
+          "en": "Product card",
+          "tw": "商品卡"
+        }
+      },
+      "settings": [
+        {
+          "type": "language_input",
+          "id": "name",
+          "label": {
+            "text": "名称",
+            "lang_params": {
+              "en": "Name",
+              "tw": "名稱"
+            }
+          }
+        },
+        {
+          "type": "language_input",
+          "id": "slogan",
+          "label": {
+            "text": "卖点",
+            "lang_params": {
+              "en": "Slogan",
+              "tw": "賣點"
+            }
+          }
+        },
+        {
+          "type": "language_input",
+          "id": "spec",
+          "label": {
+            "text": "参数",
+            "lang_params": {
+              "en": "Spec",
+              "tw": "參數"
+            }
+          }
+        },
+        {
+          "type": "language_input",
+          "id": "price",
+          "label": {
+            "text": "价格",
+            "lang_params": {
+              "en": "Price",
+              "tw": "價格"
+            }
+          }
+        },
+        {
+          "type": "language_input",
+          "id": "old_price",
+          "label": {
+            "text": "划线原价",
+            "lang_params": {
+              "en": "Old price",
+              "tw": "劃線原價"
+            }
+          }
+        },
+        {
+          "type": "language_input",
+          "id": "badge",
+          "label": {
+            "text": "徽章",
+            "lang_params": {
+              "en": "Badge",
+              "tw": "徽章"
+            }
+          }
+        },
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": {
+            "text": "产品图",
+            "lang_params": {
+              "en": "Image",
+              "tw": "產品圖"
+            }
+          }
+        },
+        {
+          "type": "url",
+          "id": "link",
+          "label": {
+            "text": "链接",
+            "lang_params": {
+              "en": "Link",
+              "tw": "連結"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "card_type": "static",
+      "category": "图片",
+      "blocks": [
+        {
+          "type": "product"
+        },
+        {
+          "type": "product"
+        },
+        {
+          "type": "product"
+        }
+      ]
+    }
+  ]
+}

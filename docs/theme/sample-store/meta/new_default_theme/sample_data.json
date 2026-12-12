@@ -1,0 +1,811 @@
+[
+  {
+    "identity": "main",
+    "name": {
+      "text": "主站 / 主模板",
+      "lang_params": {
+        "en": "Main",
+        "tw": ""
+      }
+    },
+    "image": "main.webp",
+    "demo": "https://your-store.example/",
+    "best_for": [
+      "通用",
+      "综合",
+      "全能"
+    ],
+    "color_palette": "白色/极简",
+    "complexity": "high",
+    "recommend_level": "low",
+    "complexity_note": "卡片多/结构复杂/装修难度大"
+  },
+  {
+    "identity": "baby",
+    "name": {
+      "text": "母婴",
+      "lang_params": {
+        "en": "Baby",
+        "tw": ""
+      }
+    },
+    "image": "baby.webp",
+    "demo": "",
+    "best_for": [
+      "母婴",
+      "婴儿",
+      "儿童",
+      "可爱",
+      "亲子"
+    ],
+    "color_palette": "粉嫩/柔和"
+  },
+  {
+    "identity": "bags",
+    "name": {
+      "text": "包",
+      "lang_params": {
+        "en": "Bags",
+        "tw": ""
+      }
+    },
+    "image": "bags.webp",
+    "demo": "",
+    "best_for": [
+      "箱包",
+      "手袋",
+      "包包",
+      "皮具"
+    ],
+    "color_palette": "时尚/简约"
+  },
+  {
+    "identity": "bike",
+    "name": {
+      "text": "自行车",
+      "lang_params": {
+        "en": "Bike",
+        "tw": ""
+      }
+    },
+    "image": "bike.webp",
+    "demo": "https://your-store.example/?preview_theme_id=225",
+    "best_for": [
+      "自行车",
+      "骑行",
+      "户外运动"
+    ],
+    "color_palette": "运动/活力"
+  },
+  {
+    "identity": "book",
+    "name": {
+      "text": "书",
+      "lang_params": {
+        "en": "Book",
+        "tw": ""
+      }
+    },
+    "image": "book.webp",
+    "demo": "",
+    "best_for": [
+      "书籍",
+      "文具",
+      "书店",
+      "文创"
+    ],
+    "color_palette": "文艺/极简"
+  },
+  {
+    "identity": "boutique",
+    "name": {
+      "text": "精品店",
+      "lang_params": {
+        "en": "Boutique",
+        "tw": ""
+      }
+    },
+    "image": "boutique.webp",
+    "demo": "https://your-store.example/?preview_theme_id=214",
+    "best_for": [
+      "时尚女装",
+      "服装",
+      "服饰",
+      "精品店",
+      "连衣裙"
+    ],
+    "color_palette": "时尚/轻奢",
+    "complexity": "high",
+    "recommend_level": "low",
+    "complexity_note": "卡片多/结构复杂/装修难度大"
+  },
+  {
+    "identity": "ceramic",
+    "name": {
+      "text": "陶瓷",
+      "lang_params": {
+        "en": "Ceramic",
+        "tw": ""
+      }
+    },
+    "image": "ceramic.webp",
+    "demo": "https://your-store.example/?preview_theme_id=226",
+    "best_for": [
+      "陶瓷",
+      "家居",
+      "餐具",
+      "工艺品"
+    ],
+    "color_palette": "自然/温暖"
+  },
+  {
+    "identity": "christmas",
+    "name": {
+      "text": "圣诞主题",
+      "lang_params": {
+        "en": "Christmas",
+        "tw": ""
+      }
+    },
+    "image": "christmas.webp",
+    "demo": "https://your-store.example/?preview_theme_id=216",
+    "best_for": [
+      "圣诞",
+      "节日",
+      "礼品",
+      "装饰"
+    ],
+    "color_palette": "红绿/节日"
+  },
+  {
+    "identity": "coffee",
+    "name": {
+      "text": "咖啡",
+      "lang_params": {
+        "en": "Coffee",
+        "tw": ""
+      }
+    },
+    "image": "coffee.webp",
+    "demo": "",
+    "best_for": [
+      "咖啡",
+      "餐饮",
+      "烘焙",
+      "极简"
+    ],
+    "color_palette": "米色/暖"
+  },
+  {
+    "identity": "electronic",
+    "name": {
+      "text": "电子产品",
+      "lang_params": {
+        "en": "Electronic",
+        "tw": ""
+      }
+    },
+    "image": "electronic.webp",
+    "demo": "",
+    "best_for": [
+      "电子产品",
+      "数码",
+      "科技",
+      "3C"
+    ],
+    "color_palette": "科技/蓝灰"
+  },
+  {
+    "identity": "grove",
+    "name": {
+      "text": "小树林风",
+      "lang_params": {
+        "en": "Grove",
+        "tw": ""
+      }
+    },
+    "image": "grove.webp",
+    "demo": "https://your-store.example/?preview_theme_id=217",
+    "best_for": [
+      "自然",
+      "森林",
+      "植物",
+      "户外"
+    ],
+    "color_palette": "自然/绿"
+  },
+  {
+    "identity": "gym",
+    "name": {
+      "text": "健身",
+      "lang_params": {
+        "en": "Gym",
+        "tw": ""
+      }
+    },
+    "image": "gym.webp",
+    "demo": "https://your-store.example/?preview_theme_id=224",
+    "best_for": [
+      "健身",
+      "运动",
+      "体育",
+      "训练"
+    ],
+    "color_palette": "黑底/荧光"
+  },
+  {
+    "identity": "halloween",
+    "name": {
+      "text": "万圣节",
+      "lang_params": {
+        "en": "Halloween",
+        "tw": ""
+      }
+    },
+    "image": "halloween.webp",
+    "demo": "",
+    "best_for": [
+      "万圣节",
+      "节日",
+      "派对"
+    ],
+    "color_palette": "暗黑/橙紫"
+  },
+  {
+    "identity": "jewelry",
+    "name": {
+      "text": "珠宝首饰",
+      "lang_params": {
+        "en": "Jewelry",
+        "tw": ""
+      }
+    },
+    "image": "jewelry.webp",
+    "demo": "https://your-store.example/?preview_theme_id=221",
+    "best_for": [
+      "珠宝",
+      "首饰",
+      "饰品",
+      "手表"
+    ],
+    "color_palette": "黑白金/奢华"
+  },
+  {
+    "identity": "keyboard",
+    "name": {
+      "text": "键盘/外设",
+      "lang_params": {
+        "en": "Keyboard",
+        "tw": ""
+      }
+    },
+    "image": "keyboard.webp",
+    "demo": "https://your-store.example/?preview_theme_id=222",
+    "best_for": [
+      "键盘",
+      "外设",
+      "电竞",
+      "电脑配件"
+    ],
+    "color_palette": "黑底/蓝光"
+  },
+  {
+    "identity": "parade",
+    "name": {
+      "text": "节日巡游 / 巡展风",
+      "lang_params": {
+        "en": "Parade",
+        "tw": ""
+      }
+    },
+    "image": "parade.webp",
+    "demo": "https://your-store.example/?preview_theme_id=219",
+    "best_for": [
+      "派对",
+      "庆典",
+      "时尚",
+      "度假"
+    ],
+    "color_palette": "亮色/多彩",
+    "complexity": "high",
+    "recommend_level": "low",
+    "complexity_note": "卡片多/结构复杂/装修难度大"
+  },
+  {
+    "identity": "pet",
+    "name": {
+      "text": "宠物",
+      "lang_params": {
+        "en": "Pet",
+        "tw": ""
+      }
+    },
+    "image": "pet.webp",
+    "demo": "https://your-store.example/?preview_theme_id=229",
+    "best_for": [
+      "宠物",
+      "宠物用品",
+      "猫狗"
+    ],
+    "color_palette": "自然/暖"
+  },
+  {
+    "identity": "pod",
+    "name": {
+      "text": "个性定制店/按需印刷店",
+      "lang_params": {
+        "en": "POD Store",
+        "tw": ""
+      }
+    },
+    "image": "pod.webp",
+    "demo": "https://your-store.example/?preview_theme_id=220",
+    "best_for": [
+      "科技",
+      "数码",
+      "电子"
+    ],
+    "color_palette": "白/科技"
+  },
+  {
+    "identity": "sapphire",
+    "name": {
+      "text": "蓝宝石",
+      "lang_params": {
+        "en": "Sapphire",
+        "tw": ""
+      }
+    },
+    "image": "sapphire.webp",
+    "demo": "https://your-store.example/?preview_theme_id=215",
+    "best_for": [
+      "珠宝",
+      "首饰",
+      "蓝宝石",
+      "配饰"
+    ],
+    "color_palette": "蓝/奢华"
+  },
+  {
+    "identity": "smartlight",
+    "name": {
+      "text": "智能灯",
+      "lang_params": {
+        "en": "Smart light",
+        "tw": ""
+      }
+    },
+    "image": "smartlight.webp",
+    "demo": "",
+    "best_for": [
+      "智能灯",
+      "灯具",
+      "智能家居"
+    ],
+    "color_palette": "暖橙/科技"
+  },
+  {
+    "identity": "sneaker",
+    "name": {
+      "text": "运动鞋",
+      "lang_params": {
+        "en": "Sneaker",
+        "tw": ""
+      }
+    },
+    "image": "sneaker.webp",
+    "demo": "https://your-store.example/?preview_theme_id=218",
+    "best_for": [
+      "运动鞋",
+      "潮牌",
+      "鞋类",
+      "街头"
+    ],
+    "color_palette": "潮流/活力"
+  },
+  {
+    "identity": "speaker",
+    "name": {
+      "text": "音响",
+      "lang_params": {
+        "en": "Speaker",
+        "tw": ""
+      }
+    },
+    "image": "speaker.webp",
+    "demo": "https://your-store.example/?preview_theme_id=212",
+    "best_for": [
+      "音箱",
+      "音频",
+      "数码",
+      "音响"
+    ],
+    "color_palette": "黑/科技"
+  },
+  {
+    "identity": "surfboard",
+    "name": {
+      "text": "冲浪板",
+      "lang_params": {
+        "en": "Surfboard",
+        "tw": ""
+      }
+    },
+    "image": "surboard.webp",
+    "demo": "https://your-store.example/?preview_theme_id=210",
+    "best_for": [
+      "冲浪",
+      "海边",
+      "度假",
+      "夏季",
+      "沙滩"
+    ],
+    "color_palette": "海边/清爽"
+  },
+  {
+    "identity": "watch",
+    "name": {
+      "text": "手表",
+      "lang_params": {
+        "en": "Watch",
+        "tw": ""
+      }
+    },
+    "image": "watch.webp",
+    "demo": "",
+    "best_for": [
+      "手表",
+      "腕表",
+      "配饰",
+      "精品"
+    ],
+    "color_palette": "极简/黑"
+  },
+  {
+    "identity": "industry",
+    "name": {
+      "text": "行业",
+      "lang_params": {
+        "en": "Industry",
+        "tw": "行業"
+      }
+    },
+    "image": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/market/market-4.webp",
+    "demo": "",
+    "best_for": [
+      "工业",
+      "制造",
+      "公司官网",
+      "企业介绍",
+      "B2B风格B2C"
+    ],
+    "color_palette": "深蓝灰/工业白",
+    "complexity": "high",
+    "recommend_level": "normal",
+    "complexity_note": "首页公司信息/业务介绍卡片多，适合文字内容多的企业官网型站点"
+  },
+  {
+    "identity": "engineering",
+    "name": {
+      "text": "工程",
+      "lang_params": {
+        "en": "Engineering",
+        "tw": "工程"
+      }
+    },
+    "image": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/market/market-5.webp",
+    "demo": "",
+    "best_for": [
+      "工程",
+      "公司官网",
+      "项目案例",
+      "技术实力"
+    ],
+    "color_palette": "深蓝灰",
+    "complexity": "high",
+    "recommend_level": "normal",
+    "complexity_note": "含 side-collage-tabs/team-members 等公司展示卡，公司官网属性强"
+  },
+  {
+    "identity": "construction",
+    "name": {
+      "text": "施工",
+      "lang_params": {
+        "en": "Construction",
+        "tw": "施工"
+      }
+    },
+    "image": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/market/market-6.webp",
+    "demo": "",
+    "best_for": [
+      "建筑",
+      "施工",
+      "公司官网",
+      "工程"
+    ],
+    "color_palette": "灰/黄黑警示",
+    "complexity": "medium",
+    "recommend_level": "normal",
+    "complexity_note": "公司实力+项目展示，文字内容较多"
+  },
+  {
+    "identity": "build_forge",
+    "name": {
+      "text": "施工2",
+      "lang_params": {
+        "en": "Construction2",
+        "tw": "施工2"
+      }
+    },
+    "image": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/market/market-7.webp",
+    "demo": "",
+    "best_for": [
+      "锻造",
+      "工业制造",
+      "工厂"
+    ],
+    "color_palette": "工业灰/黑",
+    "complexity": "medium",
+    "recommend_level": "normal",
+    "complexity_note": "工厂/工艺展示型首页"
+  },
+  {
+    "identity": "laboratory",
+    "name": {
+      "text": "实验室",
+      "lang_params": {
+        "en": "Laboratory",
+        "tw": "實驗室"
+      }
+    },
+    "image": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/market/market-8.webp",
+    "demo": "",
+    "best_for": [
+      "实验室",
+      "科研",
+      "检测",
+      "医疗"
+    ],
+    "color_palette": "蓝白",
+    "complexity": "medium",
+    "recommend_level": "normal",
+    "complexity_note": "机构/科研型公司官网"
+  },
+  {
+    "identity": "metallurgy",
+    "name": {
+      "text": "冶金学",
+      "lang_params": {
+        "en": "Metallurgy",
+        "tw": "冶金學"
+      }
+    },
+    "image": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/market/market-9.webp",
+    "demo": "",
+    "best_for": [
+      "冶金",
+      "金属加工",
+      "材料"
+    ],
+    "color_palette": "灰/黑金",
+    "complexity": "medium",
+    "recommend_level": "normal",
+    "complexity_note": "重工/材料企业官网型"
+  },
+  {
+    "identity": "oil_gas",
+    "name": {
+      "text": "石油 & 天然气",
+      "lang_params": {
+        "en": "Oil & Gas",
+        "tw": "石油 & 天然氣"
+      }
+    },
+    "image": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/market/market-10.webp",
+    "demo": "",
+    "best_for": [
+      "石油",
+      "天然气",
+      "能源"
+    ],
+    "color_palette": "深蓝/橙",
+    "complexity": "medium",
+    "recommend_level": "normal",
+    "complexity_note": "能源行业公司官网型"
+  },
+  {
+    "identity": "renewable_energy",
+    "name": {
+      "text": "可再生能源",
+      "lang_params": {
+        "en": "Renewable Energy",
+        "tw": "可再生能源"
+      }
+    },
+    "image": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/market/market-11.webp",
+    "demo": "",
+    "best_for": [
+      "新能源",
+      "可再生能源",
+      "光伏",
+      "风电"
+    ],
+    "color_palette": "绿/蓝",
+    "complexity": "medium",
+    "recommend_level": "normal",
+    "complexity_note": "新能源公司官网型，适合文字内容多的品牌站"
+  },
+  {
+    "identity": "factory",
+    "name": {
+      "text": "工厂",
+      "lang_params": {
+        "en": "Factory",
+        "tw": "工廠"
+      }
+    },
+    "image": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/market/market-12.webp",
+    "demo": "",
+    "best_for": [
+      "工厂",
+      "制造",
+      "供应链",
+      "代工"
+    ],
+    "color_palette": "工业蓝灰",
+    "complexity": "high",
+    "recommend_level": "normal",
+    "complexity_note": "工厂实力/产能展示卡多，公司官网属性强"
+  },
+  {
+    "identity": "robotic",
+    "name": {
+      "text": "机器人",
+      "lang_params": {
+        "en": "Robotic",
+        "tw": "機器人"
+      }
+    },
+    "image": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/market/market-13.webp",
+    "demo": "",
+    "best_for": [
+      "机器人",
+      "自动化设备",
+      "智能硬件"
+    ],
+    "color_palette": "科技黑/蓝",
+    "complexity": "medium",
+    "recommend_level": "normal",
+    "complexity_note": "科技公司官网型"
+  },
+  {
+    "identity": "architecture",
+    "name": {
+      "text": "建筑",
+      "lang_params": {
+        "en": "Architecture",
+        "tw": "建築"
+      }
+    },
+    "image": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/market/market-14.webp",
+    "demo": "",
+    "best_for": [
+      "建筑",
+      "设计",
+      "空间",
+      "房产"
+    ],
+    "color_palette": "黑白极简",
+    "complexity": "medium",
+    "recommend_level": "normal",
+    "complexity_note": "设计/建筑公司官网型"
+  },
+  {
+    "identity": "manufacturing",
+    "name": {
+      "text": "制造",
+      "lang_params": {
+        "en": "Manufacturing",
+        "tw": "製造"
+      }
+    },
+    "image": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/market/market-15.webp",
+    "demo": "",
+    "best_for": [
+      "制造",
+      "代工",
+      "OEM",
+      "工厂"
+    ],
+    "color_palette": "工业灰",
+    "complexity": "medium",
+    "recommend_level": "normal",
+    "complexity_note": "制造企业官网型，适合商品少的品牌站"
+  },
+  {
+    "identity": "automation",
+    "name": {
+      "text": "自动化",
+      "lang_params": {
+        "en": "Automation",
+        "tw": "自動化"
+      }
+    },
+    "image": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/market/market-16.webp",
+    "demo": "",
+    "best_for": [
+      "自动化",
+      "产线",
+      "工业设备"
+    ],
+    "color_palette": "科技蓝",
+    "complexity": "medium",
+    "recommend_level": "normal",
+    "complexity_note": "工业自动化公司官网型"
+  },
+  {
+    "identity": "abode",
+    "name": {
+      "text": "居所",
+      "lang_params": {
+        "en": "Abode",
+        "tw": "居所"
+      }
+    },
+    "image": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/market/market-17.webp",
+    "demo": "",
+    "best_for": [
+      "家居",
+      "住宅",
+      "房地产",
+      "空间"
+    ],
+    "color_palette": "暖白/木色",
+    "complexity": "medium",
+    "recommend_level": "normal",
+    "complexity_note": "家居/空间公司官网型"
+  },
+  {
+    "identity": "textile_industry",
+    "name": {
+      "text": "纺织工业",
+      "lang_params": {
+        "en": "Textile industry",
+        "tw": "紡織工業"
+      }
+    },
+    "image": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/market/market-18.webp",
+    "demo": "",
+    "best_for": [
+      "纺织",
+      "面料",
+      "服装供应链"
+    ],
+    "color_palette": "米白/中性",
+    "complexity": "medium",
+    "recommend_level": "normal",
+    "complexity_note": "纺织行业公司官网型"
+  },
+  {
+    "identity": "agriculture_industry",
+    "name": {
+      "text": "农业-工业",
+      "lang_params": {
+        "en": "Agriculture-industry",
+        "tw": "農業-工業"
+      }
+    },
+    "image": "__SITE_ATTACHMENT_BASE__/theme/new_default_theme_b2b/market/market-19.webp",
+    "demo": "",
+    "best_for": [
+      "农业",
+      "农机",
+      "种植",
+      "园艺"
+    ],
+    "color_palette": "自然绿/土色",
+    "complexity": "medium",
+    "recommend_level": "normal",
+    "complexity_note": "农业公司官网型"
+  }
+]

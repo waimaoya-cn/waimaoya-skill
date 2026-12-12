@@ -1,0 +1,840 @@
+{
+  "sections": {
+    "custom-content-HNbXp8gmom": {
+      "type": "custom-content",
+      "blocks": {
+        "image_card_LC9gk5": {
+          "name": {
+            "text": "图片卡",
+            "lang_params": {
+              "en": "Image card",
+              "tw": "圖片卡"
+            }
+          },
+          "type": "image_card",
+          "settings": {
+            "width": "100%",
+            "color_scheme": null,
+            "content_position": "center_center",
+            "content_alignment": "center",
+            "text_size": "medium",
+            "text_color": "inherit",
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/Battery/Elite%20400-US-PC@1x-1769134036283-e68f.webp",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": 3942,
+              "height": 1923,
+              "ratio": "2.05",
+              "type": ""
+            },
+            "mobile_image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/Battery/overview-mb%20(1)-1769133947912-17dc.webp",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": 960,
+              "height": 1280,
+              "ratio": "0.75",
+              "type": ""
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "title": {
+              "text": "",
+              "lang_params": {}
+            },
+            "subtitle": {
+              "text": "",
+              "lang_params": {}
+            },
+            "description": {
+              "text": "",
+              "lang_params": {}
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": {}
+            },
+            "button_style": "f-button--primary",
+            "button_size": " ",
+            "button_fixed": false,
+            "use_content_above": false,
+            "animations": "inherit"
+          }
+        }
+      },
+      "block_order": [
+        "image_card_LC9gk5"
+      ],
+      "settings": {
+        "cardID": "custom-content-HNbXp8gmom",
+        "visibility": true,
+        "heading": {
+          "text": "Power Everything, Go Anywhere",
+          "lang_params": {}
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": {}
+        },
+        "description": {
+          "text": "A rolling power station delivering up to 4 kWh for home backup\n\n ",
+          "lang_params": {}
+        },
+        "header_alignment": "center",
+        "container": "container-fluid",
+        "color_scheme": null,
+        "content_color_scheme": null,
+        "background_image": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": {}
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "background_image_mobile": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": {}
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "enable_parallax": false,
+        "parallax_direction": "vertical",
+        "gap": 30,
+        "gap_mobile": 16,
+        "use_scroll_mobile": false,
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "自定义版块",
+        "lang_params": {
+          "en": "Custom content",
+          "tw": "自定義板塊"
+        }
+      }
+    },
+    "custom-content-K8OlgpSsEV": {
+      "type": "custom-content",
+      "blocks": {
+        "video_zd0eGJ": {
+          "name": {
+            "text": "视频",
+            "lang_params": {
+              "en": "Video",
+              "tw": "視頻"
+            }
+          },
+          "type": "video",
+          "settings": {
+            "video_type": "local",
+            "f_video": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              }
+            },
+            "video_link": {
+              "id": "_9VUPq3SxOc",
+              "type": "youtube",
+              "url": "https://www.youtube.com/watch?v=_9VUPq3SxOc"
+            },
+            "ratio": "16:9",
+            "image": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            },
+            "video_title": {
+              "text": "",
+              "lang_params": {}
+            },
+            "text_size": "medium",
+            "text_color": "white",
+            "play_style": "solid",
+            "play_size": "medium",
+            "autoplay": true,
+            "loop": true,
+            "muted": true,
+            "show_controls": false,
+            "width": "100%",
+            "alignment": "start",
+            "animations": "inherit"
+          }
+        }
+      },
+      "block_order": [
+        "video_zd0eGJ"
+      ],
+      "settings": {
+        "cardID": "custom-content-K8OlgpSsEV",
+        "visibility": true,
+        "heading": {
+          "text": "Lightest 3.8kWh Power Station — 35% Lighter Than Others.",
+          "lang_params": {}
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": {}
+        },
+        "description": {
+          "text": "Built to move with a handle and two wheels. gives you 3,840 Wh of right-sized energy to keep your home running or power your adventures. No bulky setup. No extra costs. Just reliable power, wherever life takes you. \n",
+          "lang_params": {}
+        },
+        "header_alignment": "center",
+        "container": "container-fluid",
+        "color_scheme": null,
+        "content_color_scheme": null,
+        "background_image": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": {}
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "background_image_mobile": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": {}
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "enable_parallax": false,
+        "parallax_direction": "vertical",
+        "gap": 30,
+        "gap_mobile": 16,
+        "use_scroll_mobile": false,
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "自定义版块",
+        "lang_params": {
+          "en": "Custom content",
+          "tw": "自定義板塊"
+        }
+      }
+    },
+    "specifications_image-rd25NrD4Dh": {
+      "type": "specifications_image",
+      "blocks": {
+        "spec_image_1": {
+          "name": {
+            "text": "规格图片 Tab",
+            "lang_params": {
+              "en": "Specification Image Tab",
+              "tw": "規格圖片 Tab"
+            }
+          },
+          "type": "spec_image",
+          "settings": {
+            "tab_name": {
+              "text": "product",
+              "lang_params": {}
+            },
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/Battery/%E4%BA%A7%E5%93%81%E5%8F%82%E6%95%B0%E5%9B%BE_PC%E7%AB%AF-1775635811182-b2fb.webp",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": 3840,
+              "height": 1920,
+              "ratio": "2.00",
+              "type": ""
+            },
+            "mobile_image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/Battery/%E4%BA%A7%E5%93%81%E5%8F%82%E6%95%B0%E5%9B%BE_mb%E7%AB%AF-1775635818236-bed5.webp",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": 960,
+              "height": 1280,
+              "ratio": "0.75",
+              "type": ""
+            }
+          }
+        }
+      },
+      "block_order": [
+        "spec_image_1"
+      ],
+      "settings": {
+        "cardID": "specifications_image-rd25NrD4Dh",
+        "visibility": true,
+        "container": "container-fluid",
+        "color_scheme": null,
+        "group_title": {
+          "text": "Tech Specs",
+          "lang_params": {}
+        },
+        "image_aspect_ratio": "adapt",
+        "image_radius": 8,
+        "gap": 40,
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "规格图片",
+        "lang_params": {
+          "en": "Specifications Image",
+          "tw": "規格圖片"
+        }
+      }
+    },
+    "specifications-VLCc9Hk17X": {
+      "type": "specifications",
+      "blocks": {
+        "spec_1": {
+          "name": {
+            "text": "规格参数",
+            "lang_params": {
+              "en": "Specification",
+              "tw": "規格參數"
+            }
+          },
+          "type": "spec",
+          "settings": {
+            "label": {
+              "text": "Output Power",
+              "lang_params": {}
+            },
+            "value": {
+              "text": "2,600 W",
+              "lang_params": {}
+            },
+            "tooltip": null
+          }
+        },
+        "spec_2": {
+          "name": {
+            "text": "规格参数",
+            "lang_params": {
+              "en": "Specification",
+              "tw": "規格參數"
+            }
+          },
+          "type": "spec",
+          "settings": {
+            "label": {
+              "text": "Capacity",
+              "lang_params": {}
+            },
+            "value": {
+              "text": "3,840 Wh（100 Ah）",
+              "lang_params": {}
+            },
+            "tooltip": null
+          }
+        },
+        "spec_3": {
+          "name": {
+            "text": "规格参数",
+            "lang_params": {
+              "en": "Specification",
+              "tw": "規格參數"
+            }
+          },
+          "type": "spec",
+          "settings": {
+            "label": {
+              "text": "Lifting Power",
+              "lang_params": {}
+            },
+            "value": {
+              "text": "3,900 W",
+              "lang_params": {}
+            },
+            "tooltip": null
+          }
+        },
+        "spec_4": {
+          "name": {
+            "text": "规格参数",
+            "lang_params": {
+              "en": "Specification",
+              "tw": "規格參數"
+            }
+          },
+          "type": "spec",
+          "settings": {
+            "label": {
+              "text": "Multiple Outlets",
+              "lang_params": {}
+            },
+            "value": {
+              "text": "4 × AC Outlets (2,600 W Max.)\n2 × USB-A（15 W Max. each, 30 W total）\n2 × USB-C（100 W Max.）\n1 × Cigarette Lighter Port（120 W Max.）",
+              "lang_params": {}
+            },
+            "tooltip": null
+          }
+        },
+        "spec_5": {
+          "name": {
+            "text": "规格参数",
+            "lang_params": {
+              "en": "Specification",
+              "tw": "規格參數"
+            }
+          },
+          "type": "spec",
+          "settings": {
+            "label": {
+              "text": "Total Outlets",
+              "lang_params": {}
+            },
+            "value": {
+              "text": "9",
+              "lang_params": {}
+            },
+            "tooltip": null
+          }
+        },
+        "spec_6": {
+          "name": {
+            "text": "规格参数",
+            "lang_params": {
+              "en": "Specification",
+              "tw": "規格參數"
+            }
+          },
+          "type": "spec",
+          "settings": {
+            "label": {
+              "text": "Surge Power",
+              "lang_params": {}
+            },
+            "value": {
+              "text": "5,200 W",
+              "lang_params": {}
+            },
+            "tooltip": null
+          }
+        }
+      },
+      "block_order": [
+        "spec_1",
+        "spec_2",
+        "spec_3",
+        "spec_4",
+        "spec_5",
+        "spec_6"
+      ],
+      "settings": {
+        "cardID": "specifications-VLCc9Hk17X",
+        "visibility": true,
+        "container": "container-fluid",
+        "color_scheme": null,
+        "group_title": {
+          "text": "OUTPUT",
+          "lang_params": {}
+        },
+        "columns_pc": 2,
+        "columns_mobile": 1,
+        "gap_horizontal": 80,
+        "gap_vertical": 18,
+        "group_expanded": false,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": "",
+        "group_top": false
+      },
+      "name": {
+        "text": "规格参数",
+        "lang_params": {
+          "en": "Specifications",
+          "tw": "規格參數"
+        }
+      }
+    },
+    "specifications-CIPspFJgGc": {
+      "type": "specifications",
+      "blocks": {
+        "spec_1": {
+          "name": {
+            "text": "规格参数",
+            "lang_params": {
+              "en": "Specification",
+              "tw": "規格參數"
+            }
+          },
+          "type": "spec",
+          "settings": {
+            "label": {
+              "text": "AC Input",
+              "lang_params": {}
+            },
+            "value": {
+              "text": "1,800 W Max., 120 V\n",
+              "lang_params": {}
+            },
+            "tooltip": null
+          }
+        },
+        "spec_2": {
+          "name": {
+            "text": "规格参数",
+            "lang_params": {
+              "en": "Specification",
+              "tw": "規格參數"
+            }
+          },
+          "type": "spec",
+          "settings": {
+            "label": {
+              "text": "Solar Input",
+              "lang_params": {}
+            },
+            "value": {
+              "text": "1,000W Max., 12V–60V, 20A Max.",
+              "lang_params": {}
+            },
+            "tooltip": null
+          }
+        },
+        "spec_3": {
+          "name": {
+            "text": "规格参数",
+            "lang_params": {
+              "en": "Specification",
+              "tw": "規格參數"
+            }
+          },
+          "type": "spec",
+          "settings": {
+            "label": {
+              "text": "Charging Options",
+              "lang_params": {}
+            },
+            "value": {
+              "text": "AC/Solar/Car/Generator/Lead-acid Battery\n",
+              "lang_params": {}
+            },
+            "tooltip": null
+          }
+        }
+      },
+      "block_order": [
+        "spec_1",
+        "spec_2",
+        "spec_3"
+      ],
+      "settings": {
+        "cardID": "specifications-CIPspFJgGc",
+        "visibility": true,
+        "container": "container-fluid",
+        "color_scheme": null,
+        "group_title": {
+          "text": "INPUT",
+          "lang_params": {}
+        },
+        "columns_pc": 2,
+        "columns_mobile": 1,
+        "gap_horizontal": 80,
+        "gap_vertical": 18,
+        "group_expanded": false,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "规格参数",
+        "lang_params": {
+          "en": "Specifications",
+          "tw": "規格參數"
+        }
+      }
+    },
+    "specifications-Kg16CWX652": {
+      "type": "specifications",
+      "blocks": {
+        "spec_1": {
+          "name": {
+            "text": "规格参数",
+            "lang_params": {
+              "en": "Specification",
+              "tw": "規格參數"
+            }
+          },
+          "type": "spec",
+          "settings": {
+            "label": {
+              "text": "Warranty",
+              "lang_params": {}
+            },
+            "value": {
+              "text": "5 Years\n",
+              "lang_params": {}
+            },
+            "tooltip": null
+          }
+        },
+        "spec_2": {
+          "name": {
+            "text": "规格参数",
+            "lang_params": {
+              "en": "Specification",
+              "tw": "規格參數"
+            }
+          },
+          "type": "spec",
+          "settings": {
+            "label": {
+              "text": "UPS Switching Time",
+              "lang_params": {}
+            },
+            "value": {
+              "text": "15 ms\n",
+              "lang_params": {}
+            },
+            "tooltip": null
+          }
+        },
+        "spec_3": {
+          "name": {
+            "text": "规格参数",
+            "lang_params": {
+              "en": "Specification",
+              "tw": "規格參數"
+            }
+          },
+          "type": "spec",
+          "settings": {
+            "label": {
+              "text": "App Control",
+              "lang_params": {}
+            },
+            "value": {
+              "text": "Wi-Fi & Bluetooth\n",
+              "lang_params": {}
+            },
+            "tooltip": null
+          }
+        },
+        "spec_4": {
+          "name": {
+            "text": "规格参数",
+            "lang_params": {
+              "en": "Specification",
+              "tw": "規格參數"
+            }
+          },
+          "type": "spec",
+          "settings": {
+            "label": {
+              "text": "Weight",
+              "lang_params": {}
+            },
+            "value": {
+              "text": "85.98 lbs / 39 kg\n",
+              "lang_params": {}
+            },
+            "tooltip": null
+          }
+        },
+        "spec_5": {
+          "name": {
+            "text": "规格参数",
+            "lang_params": {
+              "en": "Specification",
+              "tw": "規格參數"
+            }
+          },
+          "type": "spec",
+          "settings": {
+            "label": {
+              "text": "Dimensions",
+              "lang_params": {}
+            },
+            "value": {
+              "text": "Without Handle\n432 × 288 × 490 mm (17 × 11.34 × 19.29 in)\nWith Handle\n432 × 288 × 1,042 mm (17 × 11.34 × 41.02 in)",
+              "lang_params": {}
+            },
+            "tooltip": null
+          }
+        },
+        "spec_6": {
+          "name": {
+            "text": "规格参数",
+            "lang_params": {
+              "en": "Specification",
+              "tw": "規格參數"
+            }
+          },
+          "type": "spec",
+          "settings": {
+            "label": {
+              "text": "Discharging Temperature",
+              "lang_params": {}
+            },
+            "value": {
+              "text": "-4°F to 104°F / -20°C to 40°C\n",
+              "lang_params": {}
+            },
+            "tooltip": null
+          }
+        },
+        "spec_rlQloJ": {
+          "name": {
+            "text": "规格参数",
+            "lang_params": {
+              "en": "Specification",
+              "tw": "規格參數"
+            }
+          },
+          "type": "spec",
+          "settings": {
+            "label": {
+              "text": "Storage Temperature",
+              "lang_params": {}
+            },
+            "value": {
+              "text": "14℉ to 104℉ / -10℃ to 40℃\n",
+              "lang_params": {}
+            },
+            "tooltip": null
+          }
+        }
+      },
+      "block_order": [
+        "spec_1",
+        "spec_2",
+        "spec_3",
+        "spec_4",
+        "spec_5",
+        "spec_6",
+        "spec_rlQloJ"
+      ],
+      "settings": {
+        "cardID": "specifications-Kg16CWX652",
+        "visibility": true,
+        "container": "container-fluid",
+        "color_scheme": null,
+        "group_title": {
+          "text": "GENERAL",
+          "lang_params": {}
+        },
+        "columns_pc": 2,
+        "columns_mobile": 1,
+        "gap_horizontal": 80,
+        "gap_vertical": 18,
+        "group_expanded": false,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "规格参数",
+        "lang_params": {
+          "en": "Specifications",
+          "tw": "規格參數"
+        }
+      }
+    },
+    "specifications-lZ9Z0ErPbI": {
+      "type": "specifications",
+      "blocks": {
+        "spec_1": {
+          "name": {
+            "text": "规格参数",
+            "lang_params": {
+              "en": "Specification",
+              "tw": "規格參數"
+            }
+          },
+          "type": "spec",
+          "settings": {
+            "label": {
+              "text": "Battery Type",
+              "lang_params": {}
+            },
+            "value": {
+              "text": "LiFePO₄ (Lithium Iron Phosphate)\n",
+              "lang_params": {}
+            },
+            "tooltip": null
+          }
+        }
+      },
+      "block_order": [
+        "spec_1"
+      ],
+      "settings": {
+        "cardID": "specifications-lZ9Z0ErPbI",
+        "visibility": true,
+        "container": "container-fluid",
+        "color_scheme": null,
+        "group_title": {
+          "text": "BATTERY INFO",
+          "lang_params": {}
+        },
+        "columns_pc": 2,
+        "columns_mobile": 1,
+        "gap_horizontal": 80,
+        "gap_vertical": 18,
+        "group_expanded": false,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "规格参数",
+        "lang_params": {
+          "en": "Specifications",
+          "tw": "規格參數"
+        }
+      }
+    }
+  },
+  "order": [
+    "custom-content-HNbXp8gmom",
+    "custom-content-K8OlgpSsEV",
+    "specifications_image-rd25NrD4Dh",
+    "specifications-VLCc9Hk17X",
+    "specifications-CIPspFJgGc",
+    "specifications-Kg16CWX652",
+    "specifications-lZ9Z0ErPbI"
+  ]
+}

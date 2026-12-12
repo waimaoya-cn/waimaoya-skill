@@ -1,0 +1,1732 @@
+{
+  "sections": {
+    "video-and-text-tab-jfcwf5zjpr": {
+      "type": "video-and-text-tab",
+      "blocks": {
+        "tab_1": {
+          "name": {
+            "text": "Tab",
+            "lang_params": {
+              "en": "Tab",
+              "tw": "Tab"
+            }
+          },
+          "type": "tab",
+          "settings": {
+            "tab_color_scheme": null,
+            "navigation_title": {
+              "text": "4D With Sync+",
+              "lang_params": {}
+            },
+            "video": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/digital_products/cfd011fda7f04697ae9cce18d3e7b25a.HD-1080p-2.5Mbps-56997806.mp4",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              }
+            },
+            "heading": {
+              "text": "",
+              "lang_params": {}
+            },
+            "heading_size": "h2",
+            "subheading": {
+              "text": "",
+              "lang_params": {}
+            },
+            "description": {
+              "text": "",
+              "lang_params": {}
+            },
+            "text_alignment": "center",
+            "button_label": {
+              "text": "",
+              "lang_params": {}
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--primary"
+          }
+        },
+        "tab_2": {
+          "name": {
+            "text": "Tab",
+            "lang_params": {
+              "en": "Tab",
+              "tw": "Tab"
+            }
+          },
+          "type": "tab",
+          "settings": {
+            "tab_color_scheme": null,
+            "navigation_title": {
+              "text": "4D",
+              "lang_params": {}
+            },
+            "video": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/digital_products/12f6b3df9ab1432cadbdb070b58ac8fd.HD-1080p-2.5Mbps-56997807.mp4",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              }
+            },
+            "heading": {
+              "text": "4D",
+              "lang_params": {}
+            },
+            "heading_size": "h2",
+            "subheading": {
+              "text": "",
+              "lang_params": {}
+            },
+            "description": {
+              "text": "",
+              "lang_params": {}
+            },
+            "text_alignment": "center",
+            "button_label": {
+              "text": "",
+              "lang_params": {}
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--primary"
+          }
+        },
+        "tab_fbMSKm": {
+          "name": {
+            "text": "Tab",
+            "lang_params": {
+              "en": "Tab",
+              "tw": "Tab"
+            }
+          },
+          "type": "tab",
+          "settings": {
+            "tab_color_scheme": null,
+            "navigation_title": {
+              "text": "OFF",
+              "lang_params": {}
+            },
+            "video": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/digital_products/1b383ad5fd094a85a862743ba67baf24.HD-1080p-2.5Mbps-56997805.mp4",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              }
+            },
+            "heading": {
+              "text": "OFF",
+              "lang_params": {}
+            },
+            "heading_size": "h2",
+            "subheading": {
+              "text": "",
+              "lang_params": {}
+            },
+            "description": {
+              "text": "",
+              "lang_params": {}
+            },
+            "text_alignment": "center",
+            "button_label": {
+              "text": "",
+              "lang_params": {}
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--primary"
+          }
+        }
+      },
+      "block_order": [
+        "tab_1",
+        "tab_2",
+        "tab_fbMSKm"
+      ],
+      "settings": {
+        "cardID": "video-and-text-tab-jfcwf5zjpr",
+        "visibility": true,
+        "container": "container-fluid",
+        "color_scheme": null,
+        "video_aspect_ratio": "16:9",
+        "loop": true,
+        "muted": true,
+        "padding_top": 50,
+        "padding_bottom": 10,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "视频Tab",
+        "lang_params": {
+          "en": "Video Tabs",
+          "tw": "視頻Tab"
+        }
+      }
+    },
+    "custom-content-3ZvRSybTtA": {
+      "type": "custom-content",
+      "blocks": {
+        "image_card_kcaXSr": {
+          "name": {
+            "text": "图片卡",
+            "lang_params": {
+              "en": "Image card",
+              "tw": "圖片卡"
+            }
+          },
+          "type": "image_card",
+          "settings": {
+            "width": "50%",
+            "color_scheme": null,
+            "content_position": "top_left",
+            "content_alignment": "left",
+            "text_size": "small",
+            "text_color": "white",
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/digital_products/nanoleaf-4dv2-intelligent-color-matching-desktop.webp",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": 2100,
+              "height": 1680,
+              "ratio": "1.25",
+              "type": ""
+            },
+            "mobile_image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/digital_products/nanoleaf-4dv2-intelligent-color-matching-mobile.webp",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": 1005,
+              "height": 1098,
+              "ratio": "0.92",
+              "type": ""
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "title": {
+              "text": "",
+              "lang_params": {}
+            },
+            "subtitle": {
+              "text": "Intelligent Color Matching",
+              "lang_params": {}
+            },
+            "description": {
+              "text": "The 4D Camera scans your screen to precisely map the colors onto your lights with improved accuracy.",
+              "lang_params": {}
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": {}
+            },
+            "button_style": "f-button--primary",
+            "button_size": " ",
+            "button_fixed": false,
+            "use_content_above": true,
+            "animations": "inherit"
+          }
+        },
+        "image_card_7xh3Mt": {
+          "name": {
+            "text": "图片卡",
+            "lang_params": {
+              "en": "Image card",
+              "tw": "圖片卡"
+            }
+          },
+          "type": "image_card",
+          "settings": {
+            "width": "50%",
+            "color_scheme": null,
+            "content_position": "bottom_left",
+            "content_alignment": "left",
+            "text_size": "small",
+            "text_color": "white",
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/digital_products/nanoleaf-4dv2-ultra-flex-zigzag-lightstrip-desktop.webp",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": 2100,
+              "height": 1680,
+              "ratio": "1.25",
+              "type": ""
+            },
+            "mobile_image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/digital_products/nanoleaf-4dv2-ultra-flex-zigzag-lightstrip-mobile.webp",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": 1005,
+              "height": 1098,
+              "ratio": "0.92",
+              "type": ""
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "title": {
+              "text": "",
+              "lang_params": {}
+            },
+            "subtitle": {
+              "text": "Ultra-Flex Zigzag Lightstrip",
+              "lang_params": {}
+            },
+            "description": {
+              "text": "Flexes easily around corners, adheres firmly & effortlessly for seamless installation, and trims down to perfectly fit any TV up to 65\".",
+              "lang_params": {}
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": {}
+            },
+            "button_style": "f-button--primary",
+            "button_size": " ",
+            "button_fixed": false,
+            "use_content_above": true,
+            "animations": "inherit"
+          }
+        },
+        "image_card_EnTHLu": {
+          "name": {
+            "text": "图片卡",
+            "lang_params": {
+              "en": "Image card",
+              "tw": "圖片卡"
+            }
+          },
+          "type": "image_card",
+          "settings": {
+            "width": "100%",
+            "color_scheme": null,
+            "content_position": "center_left",
+            "content_alignment": "left",
+            "text_size": "small",
+            "text_color": "white",
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/digital_products/nanoleaf-4dv2-enhancedwhite-desktop.webp",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": 4290,
+              "height": 1680,
+              "ratio": "2.55",
+              "type": ""
+            },
+            "mobile_image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/digital_products/nanoleaf-4dv2-enhancedwhite-mobile.webp",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": 1005,
+              "height": 1098,
+              "ratio": "0.92",
+              "type": ""
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "title": {
+              "text": "",
+              "lang_params": {}
+            },
+            "subtitle": {
+              "text": "Enhanced White Lighting ",
+              "lang_params": {}
+            },
+            "description": {
+              "text": "With the most crisp and accurate white lighting,<br> both whites and <br> colors look brighter, cleaner and more vivid than ever.",
+              "lang_params": {}
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": {}
+            },
+            "button_style": "f-button--primary",
+            "button_size": " ",
+            "button_fixed": false,
+            "use_content_above": true,
+            "animations": "inherit"
+          }
+        }
+      },
+      "block_order": [
+        "image_card_kcaXSr",
+        "image_card_7xh3Mt",
+        "image_card_EnTHLu"
+      ],
+      "settings": {
+        "cardID": "custom-content-3ZvRSybTtA",
+        "visibility": true,
+        "heading": "",
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": {}
+        },
+        "description": {
+          "text": "",
+          "lang_params": {}
+        },
+        "header_alignment": "center",
+        "container": "container-fluid",
+        "color_scheme": null,
+        "content_color_scheme": null,
+        "background_image": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": {}
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "background_image_mobile": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": {}
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "enable_parallax": false,
+        "parallax_direction": "vertical",
+        "gap": 15,
+        "gap_mobile": 15,
+        "use_scroll_mobile": false,
+        "padding_top": 10,
+        "padding_bottom": 50,
+        "custom_class": null,
+        "custom_css": ".m\\:text-white .f-richtext__description{\ncolor:#FFFFFF;\n\n}"
+      },
+      "name": {
+        "text": "自定义版块",
+        "lang_params": {
+          "en": "Custom content",
+          "tw": "自定義板塊"
+        }
+      }
+    },
+    "collection-tabs-CAzNGyzFK5": {
+      "type": "collection-tabs",
+      "blocks": {
+        "collection_1": {
+          "name": {
+            "text": "专辑",
+            "lang_params": {
+              "en": "Collection",
+              "tw": "專輯"
+            }
+          },
+          "type": "collection",
+          "settings": {
+            "collection": {
+              "section_item_type": "product_collection",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            },
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/digital_products/nanoleaf-4d-true-gamers.webp",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": 2083,
+              "height": 1435,
+              "ratio": "1.45",
+              "type": ""
+            },
+            "heading": {
+              "text": "Movie Buffs",
+              "lang_params": {}
+            },
+            "heading_size": "h4",
+            "text": {
+              "text": "Grab the popcorn and experience movies like never before with lighting that puts you in the centre of every thriller, drama, comedy, or even horror—from the safety of your couch. ",
+              "lang_params": {}
+            },
+            "icon": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            }
+          }
+        },
+        "collection_2": {
+          "name": {
+            "text": "专辑",
+            "lang_params": {
+              "en": "Collection",
+              "tw": "專輯"
+            }
+          },
+          "type": "collection",
+          "settings": {
+            "collection": {
+              "section_item_type": "product_collection",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            },
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/digital_products/nanoleaf-4d-movie-buffs.webp",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": 2083,
+              "height": 1435,
+              "ratio": "1.45",
+              "type": ""
+            },
+            "heading": {
+              "text": "True Gamers",
+              "lang_params": {}
+            },
+            "heading_size": "h4",
+            "text": {
+              "text": "It’s time for a serious upgrade; get VR levels of immersion, without the goggles—or the migraine. Make it rain with every headshot with lighting so immersive it puts haptic feedback to shame.",
+              "lang_params": {}
+            },
+            "icon": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            }
+          }
+        },
+        "collection_3": {
+          "name": {
+            "text": "专辑",
+            "lang_params": {
+              "en": "Collection",
+              "tw": "專輯"
+            }
+          },
+          "type": "collection",
+          "settings": {
+            "collection": {
+              "section_item_type": "product_collection",
+              "section_item_param": {
+                "id": ""
+              },
+              "section_item_data": ""
+            },
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/digital_products/nanoleaf-4d-music-lovers.webp",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": 2083,
+              "height": 1435,
+              "ratio": "1.45",
+              "type": ""
+            },
+            "heading": {
+              "text": "Music Lovers & Karaoke Pros",
+              "lang_params": {}
+            },
+            "heading_size": "h4",
+            "text": {
+              "text": "Feel the beat with sound-reactive mirroring for the front-row concert experience at home. Lights pulse to the sound of your music videos and playlists, perfecting the vibe of any hangout, or taking your karaoke nights to new heights.",
+              "lang_params": {}
+            },
+            "icon": {
+              "src": "",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": "",
+              "height": "",
+              "ratio": "",
+              "type": ""
+            }
+          }
+        }
+      },
+      "block_order": [
+        "collection_1",
+        "collection_2",
+        "collection_3"
+      ],
+      "settings": {
+        "cardID": "collection-tabs-CAzNGyzFK5",
+        "visibility": true,
+        "container": "container-fluid",
+        "color_scheme": null,
+        "header_alignment": "left",
+        "heading": {
+          "text": "Next-Level Entertainment Starts Here",
+          "lang_params": {}
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": {}
+        },
+        "description": {
+          "text": "",
+          "lang_params": {}
+        },
+        "image_position": "right",
+        "image_ratio": "4/3",
+        "prefix_header": "ordinal_number",
+        "trigger_behavior": "hover",
+        "autoplay": false,
+        "autoplay_duration": 5,
+        "padding_top": 10,
+        "padding_bottom": 50,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ".collapsible__button-icon{\ndisplay:none;\n}\n.f-collection-tabs .collapsible__content-inner{\npadding-left:0;\n}"
+      },
+      "name": {
+        "text": "专辑Tab",
+        "lang_params": {
+          "en": "Collection tabs",
+          "tw": "專輯Tab"
+        }
+      }
+    },
+    "custom-content-6JcnJFw8en": {
+      "type": "custom-content",
+      "blocks": {
+        "text_1": {
+          "name": {
+            "text": "文本",
+            "lang_params": {
+              "en": "Text",
+              "tw": "文字"
+            }
+          },
+          "type": "text",
+          "settings": {
+            "title": {
+              "text": "Dial Up the Immersion",
+              "lang_params": {}
+            },
+            "subheading": {
+              "text": "",
+              "lang_params": {}
+            },
+            "text": {
+              "text": "Choose the perfect immersion level for whatever you’re watching to take your entertainment from 1 to 100. Start slow with 1D for ambient background lighting or dial it all the way up to 4D for a direct match that delivers maximum impact.\n",
+              "lang_params": {}
+            },
+            "width": "50%",
+            "alignment": "center",
+            "align_text": "left",
+            "text_size": "small",
+            "text_color": "inherit",
+            "button_label": {
+              "text": "",
+              "lang_params": {}
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--primary",
+            "button_size": " ",
+            "animations": "inherit"
+          }
+        },
+        "video_card_LnX2UX": {
+          "name": {
+            "text": "视频卡片",
+            "lang_params": {
+              "en": "Video card",
+              "tw": "視頻卡片"
+            }
+          },
+          "type": "video_card",
+          "settings": {
+            "width": "50%",
+            "color_scheme": null,
+            "content_position": "center_center",
+            "content_alignment": "center",
+            "text_size": "h2",
+            "text_color": "inherit",
+            "f_video": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/digital_products/43c3b420a4dc4835b90f732e4001afce.HD-720p-4.5Mbps-56998696.mp4",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              }
+            },
+            "video_ratio": "1:1",
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "title": {
+              "text": "",
+              "lang_params": {}
+            },
+            "subtitle": {
+              "text": "",
+              "lang_params": {}
+            },
+            "description": {
+              "text": "",
+              "lang_params": {}
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": {}
+            },
+            "button_style": "f-button--primary",
+            "button_size": " ",
+            "button_fixed": false,
+            "use_content_above": false,
+            "animations": "inherit"
+          }
+        }
+      },
+      "block_order": [
+        "text_1",
+        "video_card_LnX2UX"
+      ],
+      "settings": {
+        "cardID": "custom-content-6JcnJFw8en",
+        "visibility": true,
+        "heading": {
+          "text": "",
+          "lang_params": {}
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": {}
+        },
+        "description": {
+          "text": "",
+          "lang_params": {}
+        },
+        "header_alignment": "center",
+        "container": "container-fluid",
+        "color_scheme": null,
+        "content_color_scheme": null,
+        "background_image": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": {}
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "background_image_mobile": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": {}
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "enable_parallax": false,
+        "parallax_direction": "vertical",
+        "gap": 45,
+        "gap_mobile": 30,
+        "use_scroll_mobile": false,
+        "padding_top": 5,
+        "padding_bottom": 5,
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "自定义版块",
+        "lang_params": {
+          "en": "Custom content",
+          "tw": "自定義板塊"
+        }
+      }
+    },
+    "custom-content-CE4SnUngQz": {
+      "type": "custom-content",
+      "blocks": {
+        "text_1": {
+          "name": {
+            "text": "文本",
+            "lang_params": {
+              "en": "Text",
+              "tw": "文字"
+            }
+          },
+          "type": "text",
+          "settings": {
+            "title": {
+              "text": "Turn Up The Music",
+              "lang_params": {}
+            },
+            "subheading": {
+              "text": "",
+              "lang_params": {}
+            },
+            "text": {
+              "text": "Activate Rhythm with the touch of a button to turn any immersion level into a sound-reactive audio-visual experience. Lights pulse to the beat to turn your space into a larger than life music visualizer, and bring your music videos and playlists to life.\n",
+              "lang_params": {}
+            },
+            "width": "50%",
+            "alignment": "center",
+            "align_text": "left",
+            "text_size": "small",
+            "text_color": "inherit",
+            "button_label": {
+              "text": "",
+              "lang_params": {}
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--primary",
+            "button_size": " ",
+            "animations": "inherit"
+          }
+        },
+        "video_card_LnX2UX": {
+          "name": {
+            "text": "视频卡片",
+            "lang_params": {
+              "en": "Video card",
+              "tw": "視頻卡片"
+            }
+          },
+          "type": "video_card",
+          "settings": {
+            "width": "50%",
+            "color_scheme": null,
+            "content_position": "center_center",
+            "content_alignment": "center",
+            "text_size": "h2",
+            "text_color": "inherit",
+            "f_video": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/digital_products/16254ae762874ef7bc9a094496676f51.HD-1080p-2.5Mbps-56998745.mp4",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              }
+            },
+            "video_ratio": "1:1",
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "title": {
+              "text": "",
+              "lang_params": {}
+            },
+            "subtitle": {
+              "text": "",
+              "lang_params": {}
+            },
+            "description": {
+              "text": "",
+              "lang_params": {}
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": {}
+            },
+            "button_style": "f-button--primary",
+            "button_size": " ",
+            "button_fixed": false,
+            "use_content_above": false,
+            "animations": "inherit"
+          }
+        }
+      },
+      "block_order": [
+        "video_card_LnX2UX",
+        "text_1"
+      ],
+      "settings": {
+        "cardID": "custom-content-CE4SnUngQz",
+        "visibility": true,
+        "heading": {
+          "text": "",
+          "lang_params": {}
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": {}
+        },
+        "description": {
+          "text": "",
+          "lang_params": {}
+        },
+        "header_alignment": "center",
+        "container": "container-fluid",
+        "color_scheme": null,
+        "content_color_scheme": null,
+        "background_image": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": {}
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "background_image_mobile": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": {}
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "enable_parallax": false,
+        "parallax_direction": "vertical",
+        "gap": 45,
+        "gap_mobile": 30,
+        "use_scroll_mobile": false,
+        "padding_top": 5,
+        "padding_bottom": 5,
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "自定义版块",
+        "lang_params": {
+          "en": "Custom content",
+          "tw": "自定義板塊"
+        }
+      }
+    },
+    "image-with-text-AIBiTrshKY": {
+      "type": "image-with-text",
+      "blocks": [],
+      "block_order": [],
+      "settings": {
+        "cardID": "image-with-text-AIBiTrshKY",
+        "visibility": true,
+        "heading": {
+          "text": "",
+          "lang_params": {}
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": {}
+        },
+        "container": "container-fluid",
+        "color_scheme": null,
+        "item_gap": 100,
+        "item_gap_mobile": 30,
+        "layout": "right",
+        "image_column_size": "6",
+        "image_overlap": null,
+        "show_image_reverse": null,
+        "hover_effect": false,
+        "image_animation": "none",
+        "image": {
+          "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/digital_products/nanoleaf-4d-50-device.webp",
+          "alt": {
+            "text": "",
+            "lang_params": {}
+          },
+          "width": 1416,
+          "height": 1200,
+          "ratio": "1.18",
+          "type": ""
+        },
+        "link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "image_2": {
+          "src": "",
+          "alt": {
+            "text": "",
+            "lang_params": {}
+          },
+          "width": "",
+          "height": "",
+          "ratio": "",
+          "type": ""
+        },
+        "link_2": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "second_image_offset_top": 10,
+        "title": {
+          "text": "Sync+ is used to synchronize the image to over 50 devices",
+          "lang_params": {}
+        },
+        "sub_title": {
+          "text": "",
+          "lang_params": {}
+        },
+        "text": {
+          "text": "Beyond the addressable light strips, this product also extends the screen mirroring effect to multiple RGB lights, using colors to illuminate the entire space.",
+          "lang_params": {}
+        },
+        "text_size": "medium",
+        "content_alignment": "left",
+        "button_label": {
+          "text": "",
+          "lang_params": {}
+        },
+        "button_link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "button_style": "f-button--link",
+        "button_size": " ",
+        "padding_top": 10,
+        "padding_bottom": 10,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "图文模块",
+        "lang_params": {
+          "en": "Image with text",
+          "tw": "圖文模塊"
+        }
+      }
+    },
+    "icon-box-b0Vdk8C6oK": {
+      "type": "icon-box",
+      "blocks": {
+        "iconbox_1": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": null,
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/digital_products/4DV2HerowLSOverlay.webp",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": 182,
+              "height": 182,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "image_by_url": null,
+            "title": {
+              "text": "",
+              "lang_params": {}
+            },
+            "description": {
+              "text": "Modern Leather Case",
+              "lang_params": {}
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": {}
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        },
+        "iconbox_2": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": null,
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/digital_products/04-nanoleaf-4dv2-entertainmentroom-desktop_2x_4dbbc5ea-bd91-492b-9e98-16de9899b4e6.webp",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": 182,
+              "height": 182,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "image_by_url": null,
+            "title": {
+              "text": "",
+              "lang_params": {}
+            },
+            "description": {
+              "text": "Wrist Strap",
+              "lang_params": {}
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": {}
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        },
+        "iconbox_3": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": null,
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/digital_products/4-holiday-string-lights-lifestyle-desktop_2x_2724daa8-1099-47cc-b9e7-77702adbd35a.webp",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": 182,
+              "height": 182,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "image_by_url": null,
+            "title": {
+              "text": "",
+              "lang_params": {}
+            },
+            "description": {
+              "text": "65W Slim Adapter",
+              "lang_params": {}
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": {}
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        },
+        "iconbox_FeBaEH": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": null,
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/digital_products/3-holiday-string-lights-lifestyle-desktop_2x_75635e4b-f925-4896-ae9d-9f4040f24d00.webp",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": 182,
+              "height": 182,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "image_by_url": null,
+            "title": {
+              "text": "",
+              "lang_params": {}
+            },
+            "description": {
+              "text": "Universal Cable for Apple Watch",
+              "lang_params": {}
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": {}
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        },
+        "iconbox_M3uLvT": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": null,
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/digital_products/3-holiday-string-lights-desktop_1x_15e9e107-0739-4e38-9575-c76f0d402153.webp",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": 182,
+              "height": 182,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "image_by_url": null,
+            "title": {
+              "text": "",
+              "lang_params": {}
+            },
+            "description": {
+              "text": "ChargeKey",
+              "lang_params": {}
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": {}
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        },
+        "iconbox_m95IaY": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": null,
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/digital_products/2-holiday-string-lights-lifestyle-desktop_2x_be105c03-321a-465e-8caa-fc9464bdc9b8.webp",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": 182,
+              "height": 182,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "image_by_url": null,
+            "title": {
+              "text": "",
+              "lang_params": {}
+            },
+            "description": {
+              "text": "Stand One Max",
+              "lang_params": {}
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": {}
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        }
+      },
+      "block_order": [
+        "iconbox_1",
+        "iconbox_2",
+        "iconbox_3",
+        "iconbox_FeBaEH",
+        "iconbox_M3uLvT",
+        "iconbox_m95IaY"
+      ],
+      "settings": {
+        "cardID": "icon-box-b0Vdk8C6oK",
+        "visibility": true,
+        "container": "container-fluid",
+        "color_scheme": null,
+        "heading": {
+          "text": "Related accessories",
+          "lang_params": {}
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": {}
+        },
+        "description": {
+          "text": "",
+          "lang_params": {}
+        },
+        "header_alignment": "center",
+        "button_label": {
+          "text": "",
+          "lang_params": {}
+        },
+        "button_link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "button_style": "f-button--primary",
+        "button_size": "f-button--small",
+        "item_per_row": 6,
+        "item_gap": 30,
+        "item_gap_mobile": 10,
+        "pcard_image_ratio": "1/1",
+        "card_style": "vertical",
+        "image_max_width": "",
+        "content_alignment": "center",
+        "hover_effect": "scaling-up",
+        "enable_slider": false,
+        "show_pagination": false,
+        "show_navigation": false,
+        "use_scroll_mobile": false,
+        "use_grid_column_mb": true,
+        "padding_top": 10,
+        "padding_bottom": 50,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ""
+      },
+      "name": {
+        "text": "特色卡片",
+        "lang_params": {
+          "en": "Featured  card",
+          "tw": "特色卡片"
+        }
+      }
+    },
+    "icon-box-A5BvQ9fsw8": {
+      "type": "icon-box",
+      "blocks": {
+        "iconbox_1": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": null,
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/digital_products/%E6%B2%9F%E9%80%9A-speak-line.png",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": 200,
+              "height": 200,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "image_by_url": null,
+            "title": {
+              "text": "Help you make a purchase",
+              "lang_params": {}
+            },
+            "description": {
+              "text": "",
+              "lang_params": {}
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": {}
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        },
+        "iconbox_2": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": null,
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/digital_products/%E8%AF%B4%E6%98%8E%E4%B9%A6.png",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": 238,
+              "height": 200,
+              "ratio": "1.19",
+              "type": ""
+            },
+            "image_by_url": null,
+            "title": {
+              "text": "Use Help",
+              "lang_params": {}
+            },
+            "description": {
+              "text": "",
+              "lang_params": {}
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": {}
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        },
+        "iconbox_3": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": null,
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/digital_products/%E4%B8%8B%E8%BD%BD.png",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": 266,
+              "height": 200,
+              "ratio": "1.33",
+              "type": ""
+            },
+            "image_by_url": null,
+            "title": {
+              "text": "Download",
+              "lang_params": {}
+            },
+            "description": {
+              "text": "",
+              "lang_params": {}
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": {}
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        },
+        "iconbox_luJOXt": {
+          "name": {
+            "text": "功能",
+            "lang_params": {
+              "en": "Feature",
+              "tw": "功能"
+            }
+          },
+          "type": "iconbox",
+          "settings": {
+            "card_color_scheme": null,
+            "image": {
+              "src": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/digital_products/%E4%BA%A4%E4%BB%98%E7%BB%8F%E7%90%86%E5%B7%A5%E4%BD%9C%E5%8F%B0%E7%81%B0.png",
+              "alt": {
+                "text": "",
+                "lang_params": {}
+              },
+              "width": 200,
+              "height": 200,
+              "ratio": "1.00",
+              "type": ""
+            },
+            "image_by_url": null,
+            "title": {
+              "text": "Peace of mind exchange",
+              "lang_params": {}
+            },
+            "description": {
+              "text": "",
+              "lang_params": {}
+            },
+            "link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_label": {
+              "text": "",
+              "lang_params": {}
+            },
+            "button_link": {
+              "url_type": "",
+              "url_value": "",
+              "object_id": "",
+              "object_title": ""
+            },
+            "button_style": "f-button--link",
+            "button_size": " "
+          }
+        }
+      },
+      "block_order": [
+        "iconbox_1",
+        "iconbox_2",
+        "iconbox_3",
+        "iconbox_luJOXt"
+      ],
+      "settings": {
+        "cardID": "icon-box-A5BvQ9fsw8",
+        "visibility": true,
+        "container": "container-fluid",
+        "color_scheme": null,
+        "heading": {
+          "text": "",
+          "lang_params": {}
+        },
+        "heading_size": "h3",
+        "subheading": {
+          "text": "",
+          "lang_params": {}
+        },
+        "description": {
+          "text": "",
+          "lang_params": {}
+        },
+        "header_alignment": "center",
+        "button_label": {
+          "text": "",
+          "lang_params": {}
+        },
+        "button_link": {
+          "url_type": "",
+          "url_value": "",
+          "object_id": "",
+          "object_title": ""
+        },
+        "button_style": "f-button--primary",
+        "button_size": "f-button--small",
+        "item_per_row": 4,
+        "item_gap": 30,
+        "item_gap_mobile": 10,
+        "pcard_image_ratio": "original",
+        "card_style": "vertical",
+        "image_max_width": "55px",
+        "content_alignment": "center",
+        "hover_effect": "scaling-up",
+        "enable_slider": false,
+        "show_pagination": false,
+        "show_navigation": false,
+        "use_scroll_mobile": false,
+        "use_grid_column_mb": false,
+        "padding_top": 30,
+        "padding_bottom": 50,
+        "animations": "inherit",
+        "custom_class": null,
+        "custom_css": ".f-icon-box{\n    background: #F8F9FC;\n    padding: 30px;\n    min-height: 215px;\n    display: flex;\n    align-items: center;\n    justify-content: center;\n}"
+      },
+      "name": {
+        "text": "特色卡片",
+        "lang_params": {
+          "en": "Featured  card",
+          "tw": "特色卡片"
+        }
+      }
+    }
+  },
+  "order": [
+    "video-and-text-tab-jfcwf5zjpr",
+    "custom-content-3ZvRSybTtA",
+    "collection-tabs-CAzNGyzFK5",
+    "custom-content-6JcnJFw8en",
+    "custom-content-CE4SnUngQz",
+    "image-with-text-AIBiTrshKY",
+    "icon-box-b0Vdk8C6oK",
+    "icon-box-A5BvQ9fsw8"
+  ]
+}

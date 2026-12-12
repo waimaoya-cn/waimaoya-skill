@@ -1,0 +1,42 @@
+{
+  "module": "goseo",
+  "label": "Google SEO结构化数据",
+  "apis": [
+    {
+      "id": "get",
+      "label": "Google SEO结构化数据-获取",
+      "method": "GET",
+      "path": "/api/skill/addons-goseo/get",
+      "params": {},
+      "note": "获取Google结构化数据配置（logo_status/sitelinks_search_box/product_review）。先get再set。",
+      "returns": "{ logo_status, sitelinks_search_box, product_review }；返回字段: code, message, data",
+      "params_query": {}
+    },
+    {
+      "id": "set",
+      "label": "Google SEO结构化数据-保存",
+      "method": "POST",
+      "path": "/api/skill/addons-goseo/set",
+      "params": {
+        "logo_status": {
+          "type": "int",
+          "required": true,
+          "note": "Logo 徽标：`1` 开启，`2` 关闭。开启后 Google 搜索会在结果和知识面板中展示网站 Logo"
+        },
+        "sitelinks_search_box": {
+          "type": "int",
+          "required": true,
+          "note": "网站链接搜索框：`1` 开启，`2` 关闭。开启后在搜索结果中展示网站内搜索框"
+        },
+        "product_review": {
+          "type": "int",
+          "required": true,
+          "note": "商品信息：`1` 开启，`2` 关闭。开启后在 Google 搜索结果中展示商品信息及评论评星"
+        }
+      },
+      "note": "按字段更新，未提交字段保持原值（实测确认）。先get再set，建议完整提交三字段。",
+      "returns": "[object Object]；返回字段: code, message, data",
+      "params_query": {}
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "module": "autoaddress",
+  "label": "地址信息自动补全",
+  "apis": [
+    {
+      "id": "get",
+      "label": "地址信息自动补全-获取配置",
+      "method": "GET",
+      "path": "/api/skill/addons-autoaddress/get",
+      "params": {},
+      "note": "获取插件配置。⚠️ apikey返回脱敏值（不会泄露完整Key）。仅B2C店铺可用。",
+      "returns": "{ status, apikey(脱敏) }；返回字段: code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "set",
+      "label": "地址信息自动补全-保存配置",
+      "method": "POST",
+      "path": "/api/skill/addons-autoaddress/set",
+      "params": {
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "开启状态：1开启，2关闭；1开启 2关闭"
+        },
+        "apikey": {
+          "type": "string",
+          "required": true,
+          "note": "Google Maps API Key（需启用Places Library）"
+        }
+      },
+      "note": "保存配置。按字段更新（实测：缺apikey保留原Key）；提交脱敏值保留原Key。⚠️ apikey不可恢复：误用非脱敏值覆盖后原Key无法找回，仅改status时勿传apikey。仅B2C可用。",
+      "returns": "[object Object]；返回字段: code, data, message",
+      "params_query": {}
+    }
+  ]
+}

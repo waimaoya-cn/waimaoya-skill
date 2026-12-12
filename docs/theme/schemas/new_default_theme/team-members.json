@@ -1,0 +1,928 @@
+{
+  "name": {
+    "text": "团队成员",
+    "lang_params": {
+      "en": "Team members",
+      "tw": "團隊成員"
+    }
+  },
+  "disabled_on": {
+    "groups": [
+      "header",
+      "footer"
+    ]
+  },
+  "settings": [
+    {
+      "type": "header",
+      "content": {
+        "text": "分区标题",
+        "lang_params": {
+          "en": "Section header",
+          "tw": "分區標題"
+        }
+      }
+    },
+    {
+      "type": "language_input",
+      "id": "heading",
+      "label": {
+        "text": "标题",
+        "lang_params": {
+          "en": "Heading",
+          "tw": "標題"
+        }
+      }
+    },
+    {
+      "type": "select",
+      "id": "heading_size",
+      "label": {
+        "text": "标题大小",
+        "lang_params": {
+          "en": "Heading size",
+          "tw": "標題大小"
+        }
+      },
+      "default": "h3",
+      "options": [
+        {
+          "label": {
+            "text": "小",
+            "lang_params": {
+              "en": "Small",
+              "tw": "小"
+            }
+          },
+          "value": "h4"
+        },
+        {
+          "label": {
+            "text": "中等",
+            "lang_params": {
+              "en": "Medium",
+              "tw": "中等"
+            }
+          },
+          "value": "h3"
+        },
+        {
+          "label": {
+            "text": "大",
+            "lang_params": {
+              "en": "Large",
+              "tw": "大"
+            }
+          },
+          "value": "h2"
+        }
+      ]
+    },
+    {
+      "type": "language_input",
+      "id": "subheading",
+      "label": {
+        "text": "副标题",
+        "lang_params": {
+          "en": "Subheading",
+          "tw": "副標題"
+        }
+      }
+    },
+    {
+      "type": "select",
+      "id": "header_alignment",
+      "label": {
+        "text": "文本对齐",
+        "lang_params": {
+          "en": "Text alignment",
+          "tw": "文本對齊"
+        }
+      },
+      "default": "center",
+      "options": [
+        {
+          "value": "left",
+          "label": {
+            "text": "左对齐",
+            "lang_params": {
+              "en": "Left",
+              "tw": "左對齊"
+            }
+          }
+        },
+        {
+          "value": "center",
+          "label": {
+            "text": "居中",
+            "lang_params": {
+              "en": "Center",
+              "tw": "居中"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "通用设置",
+        "lang_params": {
+          "en": "General",
+          "tw": "通用設置"
+        }
+      }
+    },
+    {
+      "type": "select",
+      "id": "container",
+      "label": {
+        "text": "容器类型",
+        "lang_params": {
+          "en": "Container type",
+          "tw": "容器類型"
+        }
+      },
+      "default": "container-fluid",
+      "options": [
+        {
+          "value": "container-fluid",
+          "label": {
+            "text": "默认",
+            "lang_params": {
+              "en": "Default",
+              "tw": "默認"
+            }
+          }
+        },
+        {
+          "value": "container-full",
+          "label": {
+            "text": "全宽",
+            "lang_params": {
+              "en": "Full width",
+              "tw": "全寬"
+            }
+          }
+        },
+        {
+          "value": "container",
+          "label": {
+            "text": "使用容器盒",
+            "lang_params": {
+              "en": "Use container box",
+              "tw": "使用容器盒"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": {
+        "text": "配色方案",
+        "lang_params": {
+          "en": "Color scheme",
+          "tw": "配色方案"
+        }
+      }
+    },
+    {
+      "type": "select",
+      "id": "card_layout",
+      "label": {
+        "text": "卡片布局",
+        "lang_params": {
+          "en": "Card layout",
+          "tw": "卡片佈局"
+        }
+      },
+      "default": "layout_1",
+      "options": [
+        {
+          "value": "layout_1",
+          "label": {
+            "text": "卡片布局1",
+            "lang_params": {
+              "en": "Card layout 1",
+              "tw": "卡片佈局1"
+            }
+          }
+        },
+        {
+          "value": "layout_2",
+          "label": {
+            "text": "卡片布局2",
+            "lang_params": {
+              "en": "Card layout 2",
+              "tw": "卡片佈局2"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "range",
+      "id": "item_per_row",
+      "label": {
+        "text": "每行图片数",
+        "lang_params": {
+          "en": "Images per row",
+          "tw": "每行圖片數"
+        }
+      },
+      "min": 2,
+      "max": 6,
+      "step": 1,
+      "default": 3
+    },
+    {
+      "type": "range",
+      "id": "column_gap",
+      "label": {
+        "text": "列间距",
+        "lang_params": {
+          "en": "Column gap",
+          "tw": "列間距"
+        }
+      },
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "default": 30,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "row_gap",
+      "label": {
+        "text": "行间距",
+        "lang_params": {
+          "en": "Row gap",
+          "tw": "列間距"
+        }
+      },
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "default": 30,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "row_gap_mobile",
+      "label": {
+        "text": "移动端行间距",
+        "lang_params": {
+          "en": "Row gap mobile",
+          "tw": "行動列間距"
+        }
+      },
+      "min": 0,
+      "max": 30,
+      "step": 2,
+      "default": 16,
+      "unit": "px"
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "轮播设置",
+        "lang_params": {
+          "en": "Carousel settings",
+          "tw": "輪播設置"
+        }
+      }
+    },
+    {
+      "type": "checkbox",
+      "id": "carousel_enable",
+      "label": {
+        "text": "启用轮播图",
+        "lang_params": {
+          "en": "Enable carousel",
+          "tw": "啟用輪播圖"
+        }
+      },
+      "default": false
+    },
+    {
+      "type": "checkbox",
+      "id": "carousel_autoplay",
+      "label": {
+        "text": "自动播放",
+        "lang_params": {
+          "en": "Auto play",
+          "tw": "自動播放"
+        }
+      },
+      "default": false
+    },
+    {
+      "type": "range",
+      "id": "carousel_speed",
+      "label": {
+        "text": "切换间隔",
+        "lang_params": {
+          "en": "Change slides every",
+          "tw": "切換間隔"
+        }
+      },
+      "info": {
+        "text": "自动播放时生效",
+        "lang_params": {
+          "en": "Works when auto play is on",
+          "tw": "自動播放時生效"
+        }
+      },
+      "min": 2,
+      "max": 10,
+      "step": 1,
+      "unit": "s",
+      "default": 5
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "分区内边距",
+        "lang_params": {
+          "en": "Section Padding",
+          "tw": "分區內邊距"
+        }
+      }
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": {
+        "text": "上内边距",
+        "lang_params": {
+          "en": "Padding Top",
+          "tw": "上內邊距"
+        }
+      },
+      "default": 50,
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": {
+        "text": "下内边距",
+        "lang_params": {
+          "en": "Padding Bottom",
+          "tw": "下內邊距"
+        }
+      },
+      "default": 50,
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "unit": "px"
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "动画效果",
+        "lang_params": {
+          "en": "Animations",
+          "tw": "動畫效果"
+        }
+      }
+    },
+    {
+      "type": "select",
+      "id": "animations",
+      "label": {
+        "text": "视图中可见动画",
+        "lang_params": {
+          "en": "Visible in the view animation",
+          "tw": "視圖中可見動畫"
+        }
+      },
+      "default": "inherit",
+      "options": [
+        {
+          "value": "inherit",
+          "label": {
+            "text": "继承全局设置",
+            "lang_params": {
+              "en": "Inherit global setting",
+              "tw": "繼承全局設置"
+            }
+          }
+        },
+        {
+          "value": "fade-in",
+          "label": {
+            "text": "淡入",
+            "lang_params": {
+              "en": "Fade in",
+              "tw": "淡入"
+            }
+          }
+        },
+        {
+          "value": "fade-in-up",
+          "label": {
+            "text": "向上淡入",
+            "lang_params": {
+              "en": "Fade in up",
+              "tw": "向上淡入"
+            }
+          }
+        },
+        {
+          "value": "fade-in-left",
+          "label": {
+            "text": "向左淡入",
+            "lang_params": {
+              "en": "Fade in left",
+              "tw": "向左淡入"
+            }
+          }
+        },
+        {
+          "value": "fade-in-right",
+          "label": {
+            "text": "向右淡入",
+            "lang_params": {
+              "en": "Fade in right",
+              "tw": "向右淡入"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "自定义属性",
+        "lang_params": {
+          "en": "Custom Attributes",
+          "tw": "自訂屬性"
+        }
+      }
+    },
+    {
+      "type": "text",
+      "id": "custom_class",
+      "label": {
+        "text": "自定义classes",
+        "lang_params": {
+          "en": "Custom classes",
+          "tw": "自訂classes"
+        }
+      }
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "自定义css代码",
+        "lang_params": {
+          "en": "Custom css code",
+          "tw": "自訂css程式碼"
+        }
+      }
+    },
+    {
+      "type": "text",
+      "id": "custom_css",
+      "input_type": "textarea",
+      "rows": 4,
+      "label": {
+        "text": "CSS仅限此卡片使用",
+        "lang_params": {
+          "en": "CSS is only used for this card",
+          "tw": "css僅此卡片使用"
+        }
+      },
+      "default": "",
+      "info": {
+        "text": "您可以在这里填写自定义css，譬如： h2 { font-size:20px }。若要将自定义样式添加到您的整个在线商店，请到全局配置里面添加css",
+        "lang_params": {
+          "en": "You can fill in custom CSS here, for example: h2 { font-size:20px }. To add custom styles to your entire online store, please add CSS in the global configuration",
+          "tw": "您可以在這裡填寫自訂css，譬如： h2 { font-size:20px }。若要將自訂樣式新增至您的整個線上商店，請到全域配置裡面新增css"
+        }
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "type": "image_with_text",
+      "name": {
+        "text": "员工",
+        "lang_params": {
+          "en": "Employee",
+          "tw": "員工"
+        }
+      },
+      "settings": [
+        {
+          "type": "header",
+          "content": {
+            "text": "通用设置",
+            "lang_params": {
+              "en": "General settings",
+              "tw": "通用設置"
+            }
+          }
+        },
+        {
+          "type": "color_scheme",
+          "id": "color_scheme",
+          "label": {
+            "text": "配色方案",
+            "lang_params": {
+              "en": "Color scheme",
+              "tw": "配色方案"
+            }
+          }
+        },
+        {
+          "type": "header",
+          "content": {
+            "text": "图片设置",
+            "lang_params": {
+              "en": "Image settings",
+              "tw": "圖片設置"
+            }
+          }
+        },
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": {
+            "text": "图片",
+            "lang_params": {
+              "en": "Image",
+              "tw": "圖片"
+            }
+          },
+          "recommended_image_size": {
+            "width": 400,
+            "height": 400
+          },
+          "info": {
+            "text": "建议使用 400 x 400 像素",
+            "lang_params": {
+              "en": "400 x 400px recommended",
+              "tw": "建議 400 x 400 像素"
+            }
+          }
+        },
+        {
+          "type": "url",
+          "id": "image_link",
+          "label": {
+            "text": "图片链接",
+            "lang_params": {
+              "en": "Image Link",
+              "tw": "圖片連結"
+            }
+          }
+        },
+        {
+          "type": "header",
+          "content": {
+            "text": "内容设置",
+            "lang_params": {
+              "en": "Content settings",
+              "tw": "內容設置"
+            }
+          }
+        },
+        {
+          "type": "language_input",
+          "id": "title",
+          "input_type": "textarea",
+          "rows": 4,
+          "label": {
+            "text": "标题",
+            "lang_params": {
+              "en": "Heading",
+              "tw": "標題"
+            }
+          },
+          "default": "Thomas Bennett"
+        },
+        {
+          "type": "language_input",
+          "id": "sub_title",
+          "input_type": "textarea",
+          "rows": 4,
+          "label": {
+            "text": "副标题",
+            "lang_params": {
+              "en": "Subheading",
+              "tw": "副標題"
+            }
+          }
+        },
+        {
+          "type": "language_input",
+          "id": "text",
+          "input_type": "textarea",
+          "rows": 4,
+          "label": {
+            "text": "文本",
+            "lang_params": {
+              "en": "Text",
+              "tw": "文本"
+            }
+          },
+          "default": "<p>Solar Panel Installer</p>"
+        },
+        {
+          "type": "header",
+          "content": {
+            "text": "社交媒体链接",
+            "lang_params": {
+              "en": "Social links",
+              "tw": "社交媒體鏈接"
+            }
+          }
+        },
+        {
+          "type": "text",
+          "id": "social_twitter_link",
+          "label": {
+            "text": "Twitter链接",
+            "lang_params": {
+              "en": "Twitter link",
+              "tw": "Twitter鏈接"
+            }
+          },
+          "default": "https://twitter.com/"
+        },
+        {
+          "type": "text",
+          "id": "social_facebook_link",
+          "label": {
+            "text": "Facebook链接",
+            "lang_params": {
+              "en": "Facebook link",
+              "tw": "Facebook鏈接"
+            }
+          },
+          "default": "https://facebook.com/"
+        },
+        {
+          "type": "text",
+          "id": "social_pinterest_link",
+          "label": {
+            "text": "Pinterest链接",
+            "lang_params": {
+              "en": "Pinterest link",
+              "tw": "Pinterest鏈接"
+            }
+          },
+          "default": "https://www.pinterest.com/"
+        },
+        {
+          "type": "text",
+          "id": "social_instagram_link",
+          "label": {
+            "text": "Instagram链接",
+            "lang_params": {
+              "en": "Instagram link",
+              "tw": "Instagram鏈接"
+            }
+          }
+        },
+        {
+          "type": "text",
+          "id": "social_snapchat_link",
+          "label": {
+            "text": "Snapchat链接",
+            "lang_params": {
+              "en": "Snapchat link",
+              "tw": "Snapchat鏈接"
+            }
+          }
+        },
+        {
+          "type": "text",
+          "id": "social_tumblr_link",
+          "label": {
+            "text": "Tumblr链接",
+            "lang_params": {
+              "en": "Tumblr link",
+              "tw": "Tumblr鏈接"
+            }
+          }
+        },
+        {
+          "type": "text",
+          "id": "social_youtube_link",
+          "label": {
+            "text": "YouTube链接",
+            "lang_params": {
+              "en": "Youtube link",
+              "tw": "YouTube鏈接"
+            }
+          }
+        },
+        {
+          "type": "text",
+          "id": "social_vimeo_link",
+          "label": {
+            "text": "Vimeo链接",
+            "lang_params": {
+              "en": "Vimeo link",
+              "tw": "Vimeo鏈接"
+            }
+          }
+        },
+        {
+          "type": "text",
+          "id": "social_tiktok_link",
+          "label": {
+            "text": "TikTok链接",
+            "lang_params": {
+              "en": "Tiktok link",
+              "tw": "TikTok鏈接"
+            }
+          }
+        },
+        {
+          "type": "text",
+          "id": "social_discord_link",
+          "label": {
+            "text": "Discord链接",
+            "lang_params": {
+              "en": "Discord link",
+              "tw": "Discord鏈接"
+            }
+          }
+        },
+        {
+          "type": "text",
+          "id": "social_whatsapp_link",
+          "label": {
+            "text": "WhatsApp链接",
+            "lang_params": {
+              "en": "Whatsapp link",
+              "tw": "WhatsApp鏈接"
+            }
+          }
+        },
+        {
+          "type": "text",
+          "id": "social_spotify_link",
+          "label": {
+            "text": "Spotify链接",
+            "lang_params": {
+              "en": "Spotify link",
+              "tw": "Spotify鏈接"
+            }
+          }
+        },
+        {
+          "type": "text",
+          "id": "social_linkedin_link",
+          "label": {
+            "text": "LinkedIn链接",
+            "lang_params": {
+              "en": "Linkedin link",
+              "tw": "LinkedIn鏈接"
+            }
+          }
+        },
+        {
+          "type": "text",
+          "id": "social_line_link",
+          "label": {
+            "text": "Line链接",
+            "lang_params": {
+              "en": "Line link",
+              "tw": "Line鏈接"
+            }
+          }
+        },
+        {
+          "type": "select",
+          "id": "text_size",
+          "label": {
+            "text": "文本大小",
+            "lang_params": {
+              "en": "Text size",
+              "tw": "文本大小"
+            }
+          },
+          "options": [
+            {
+              "value": "small",
+              "label": {
+                "text": "小",
+                "lang_params": {
+                  "en": "Small",
+                  "tw": "小"
+                }
+              }
+            },
+            {
+              "value": "medium",
+              "label": {
+                "text": "中",
+                "lang_params": {
+                  "en": "Medium",
+                  "tw": "中"
+                }
+              }
+            },
+            {
+              "value": "large",
+              "label": {
+                "text": "大",
+                "lang_params": {
+                  "en": "Large",
+                  "tw": "大"
+                }
+              }
+            }
+          ],
+          "default": "medium"
+        },
+        {
+          "type": "select",
+          "id": "text_alignment",
+          "label": {
+            "text": "文本对齐",
+            "lang_params": {
+              "en": "Text alignment",
+              "tw": "文本對齊"
+            }
+          },
+          "default": "center",
+          "options": [
+            {
+              "value": "left",
+              "label": {
+                "text": "左对齐",
+                "lang_params": {
+                  "en": "Left",
+                  "tw": "左對齊"
+                }
+              }
+            },
+            {
+              "value": "center",
+              "label": {
+                "text": "居中",
+                "lang_params": {
+                  "en": "Center",
+                  "tw": "居中"
+                }
+              }
+            },
+            {
+              "value": "right",
+              "label": {
+                "text": "右对齐",
+                "lang_params": {
+                  "en": "Right",
+                  "tw": "右對齊"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": {
+        "text": "团队成员",
+        "lang_params": {
+          "en": "Team members",
+          "tw": "團隊成員"
+        }
+      },
+      "card_type": "static",
+      "category": {
+        "text": "企业",
+        "lang_params": {
+          "en": "Enterprise",
+          "tw": "企業"
+        }
+      },
+      "blocks": [
+        {
+          "type": "image_with_text"
+        },
+        {
+          "type": "image_with_text"
+        },
+        {
+          "type": "image_with_text"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "module": "livechat",
+  "label": "在线聊天",
+  "apis": [
+    {
+      "id": "get",
+      "label": "在线聊天-获取配置",
+      "method": "GET",
+      "path": "/api/skill/addons-livechat/get",
+      "note": "获取在线聊天插件的配置信息（开启状态、第三方聊天工具的 js 代码）。",
+      "returns": "code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "set",
+      "label": "在线聊天-保存配置",
+      "method": "POST",
+      "path": "/api/skill/addons-livechat/set",
+      "note": "保存在线聊天插件的配置信息（开启状态、第三方聊天工具的 js 代码）。",
+      "returns": "code, data, message",
+      "params": {
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "开启状态：1开启，2关闭"
+        },
+        "js_code": {
+          "type": "string",
+          "required": true,
+          "note": "在线聊天的 js 代码（完整代码，含外层 `<script>` 标签）"
+        }
+      }
+    }
+  ]
+}

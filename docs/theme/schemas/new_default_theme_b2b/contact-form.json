@@ -1,0 +1,427 @@
+{
+  "name": {
+    "text": "Contact表单",
+    "lang_params": {
+      "en": "Contact form",
+      "tw": "Contact表單"
+    }
+  },
+  "disabled_on": {
+    "groups": [
+      "header",
+      "footer"
+    ]
+  },
+  "settings": [
+    {
+      "type": "selector_contact_us",
+      "id": "wap_selector_contact_us"
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "常规",
+        "lang_params": {
+          "en": "General",
+          "tw": "一般"
+        }
+      }
+    },
+    {
+      "type": "select",
+      "id": "pc_position",
+      "label": {
+        "text": "电脑端显示位置",
+        "lang_params": {
+          "en": "PC Display location",
+          "tw": "電腦端顯示位置"
+        }
+      },
+      "options": [
+        {
+          "value": "left",
+          "label": {
+            "text": "左侧",
+            "lang_params": {
+              "en": "On the left",
+              "tw": "左側"
+            }
+          }
+        },
+        {
+          "value": "right",
+          "label": {
+            "text": "右侧",
+            "lang_params": {
+              "en": "Right side",
+              "tw": "右側"
+            }
+          }
+        }
+      ],
+      "default": "right"
+    },
+    {
+      "type": "select",
+      "id": "container",
+      "label": {
+        "text": "容器类型",
+        "lang_params": {
+          "en": "Container type",
+          "tw": "容器類型"
+        }
+      },
+      "default": "container-fluid",
+      "options": [
+        {
+          "value": "container-fluid",
+          "label": {
+            "text": "默认",
+            "lang_params": {
+              "en": "Default",
+              "tw": "默認"
+            }
+          }
+        },
+        {
+          "value": "w-full",
+          "label": {
+            "text": "全宽",
+            "lang_params": {
+              "en": "Full width",
+              "tw": "全寬"
+            }
+          }
+        },
+        {
+          "value": "container",
+          "label": {
+            "text": "使用容器盒",
+            "lang_params": {
+              "en": "Use container box",
+              "tw": "使用容器盒"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "language_input",
+      "id": "title",
+      "label": {
+        "text": "标题",
+        "lang_params": {
+          "en": "Heading",
+          "tw": "標題"
+        }
+      },
+      "default": {
+        "text": "We would love to hear from you.",
+        "lang_params": {}
+      }
+    },
+    {
+      "type": "language_input",
+      "id": "description",
+      "input_type": "textarea",
+      "rows": 4,
+      "label": {
+        "text": "描述",
+        "lang_params": {
+          "en": "Description",
+          "tw": "描述"
+        }
+      },
+      "default": {
+        "text": "If you’ve got great products your making or looking to work with us then drop us a line.",
+        "lang_params": {}
+      },
+      "info": {
+        "text": "允许自定义 HTML",
+        "lang_params": {
+          "en": "Allow custom HTML",
+          "tw": "允許自訂 HTML"
+        }
+      }
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "Contact 表单",
+        "lang_params": {
+          "en": "Contact form",
+          "tw": "Contact 表單"
+        }
+      }
+    },
+    {
+      "type": "checkbox",
+      "id": "show_name",
+      "label": {
+        "text": "显示姓名",
+        "lang_params": {
+          "en": "Show field name",
+          "tw": "顯示姓名"
+        }
+      },
+      "default": true
+    },
+    {
+      "type": "checkbox",
+      "id": "show_phone",
+      "label": {
+        "text": "显示电话号码",
+        "lang_params": {
+          "en": "Show field phone number",
+          "tw": "顯示電話號碼"
+        }
+      },
+      "default": false
+    },
+    {
+      "type": "checkbox",
+      "id": "show_signup_email",
+      "label": {
+        "text": "自动填充登录邮箱",
+        "lang_params": {
+          "en": "Show email sign up",
+          "tw": "自動填入登入信箱"
+        }
+      },
+      "default": true
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "动画",
+        "lang_params": {
+          "en": "Animations",
+          "tw": "動畫"
+        }
+      }
+    },
+    {
+      "type": "select",
+      "id": "animations",
+      "label": {
+        "text": "进入视图时动画效果",
+        "lang_params": {
+          "en": "Visible in the view animation",
+          "tw": "進入視圖時動畫效果"
+        }
+      },
+      "default": "inherit",
+      "options": [
+        {
+          "value": "inherit",
+          "label": {
+            "text": "继承全局配置",
+            "lang_params": {
+              "en": "Inherit global setting",
+              "tw": "繼承全域配置"
+            }
+          }
+        },
+        {
+          "value": "fade-in",
+          "label": {
+            "text": "淡入",
+            "lang_params": {
+              "en": "Fade in",
+              "tw": "淡入"
+            }
+          }
+        },
+        {
+          "value": "fade-in-up",
+          "label": {
+            "text": "向上淡入",
+            "lang_params": {
+              "en": "Fade in up",
+              "tw": "向上淡入"
+            }
+          }
+        },
+        {
+          "value": "fade-in-left",
+          "label": {
+            "text": "左侧淡入",
+            "lang_params": {
+              "en": "Fade in left",
+              "tw": "左側淡入"
+            }
+          }
+        },
+        {
+          "value": "fade-in-right",
+          "label": {
+            "text": "右侧淡入",
+            "lang_params": {
+              "en": "Fade in right",
+              "tw": "右側淡入"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "自定义属性",
+        "lang_params": {
+          "en": "Custom Attributes",
+          "tw": "自訂屬性"
+        }
+      }
+    },
+    {
+      "type": "text",
+      "id": "custom_class",
+      "label": {
+        "text": "自定义classes",
+        "lang_params": {
+          "en": "Custom classes",
+          "tw": "自訂classes"
+        }
+      }
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "自定义css代码",
+        "lang_params": {
+          "en": "Custom css code",
+          "tw": "自訂css程式碼"
+        }
+      }
+    },
+    {
+      "type": "text",
+      "id": "custom_css",
+      "input_type": "textarea",
+      "rows": 4,
+      "label": {
+        "text": "CSS仅限此卡片使用",
+        "lang_params": {
+          "en": "CSS is only used for this card",
+          "tw": "css僅此卡片使用"
+        }
+      },
+      "default": "",
+      "info": {
+        "text": "您可以在这里填写自定义css，譬如： h2 { font-size:20px }。若要将自定义样式添加到您的整个在线商店，请到全局配置里面添加css",
+        "lang_params": {
+          "en": "You can fill in custom CSS here, for example: h2 { font-size:20px }. To add custom styles to your entire online store, please add CSS in the global configuration",
+          "tw": "您可以在這裡填寫自訂css，譬如： h2 { font-size:20px }。若要將自訂樣式新增至您的整個線上商店，請到全域配置裡面新增css"
+        }
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "type": "textblock",
+      "name": {
+        "text": "文本块",
+        "lang_params": {
+          "en": "Text block",
+          "tw": "文字區塊"
+        }
+      },
+      "settings": [
+        {
+          "type": "language_input",
+          "id": "title",
+          "label": {
+            "text": "标题",
+            "lang_params": {
+              "en": "Heading",
+              "tw": "標題"
+            }
+          },
+          "default": {
+            "text": "Block Title",
+            "lang_params": {}
+          }
+        },
+        {
+          "type": "language_input",
+          "id": "content",
+          "input_type": "textarea",
+          "rows": 4,
+          "label": {
+            "text": "内容",
+            "lang_params": {
+              "en": "Content",
+              "tw": "內容"
+            }
+          },
+          "default": {
+            "text": "<p>7895 Qingdao Shandong, CN, <a href='#'>See Our Stores</a></p>",
+            "lang_params": {}
+          },
+          "info": {
+            "text": "允许自定义 HTML",
+            "lang_params": {
+              "en": "Allow custom HTML",
+              "tw": "允許自訂 HTML"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "socialmedia",
+      "name": {
+        "text": "社交媒体",
+        "lang_params": {
+          "en": "Social media",
+          "tw": "社群媒體"
+        }
+      },
+      "settings": [
+        {
+          "type": "language_input",
+          "id": "title",
+          "label": {
+            "text": "标题",
+            "lang_params": {
+              "en": "Heading",
+              "tw": "標題"
+            }
+          },
+          "default": {
+            "text": "Social Media",
+            "lang_params": {}
+          }
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": {
+        "text": "Contact表单",
+        "lang_params": {
+          "en": "Contact form",
+          "tw": "Contact表單"
+        }
+      },
+      "card_type": "form",
+      "category": "",
+      "blocks": [
+        {
+          "type": "textblock"
+        },
+        {
+          "type": "textblock"
+        },
+        {
+          "type": "socialmedia"
+        },
+        {
+          "type": "textblock"
+        }
+      ]
+    }
+  ]
+}

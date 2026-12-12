@@ -1,0 +1,37 @@
+{
+  "module": "goaffpro",
+  "label": "GOAFFPRO插件",
+  "apis": [
+    {
+      "id": "get",
+      "label": "GOAFFPRO-获取配置",
+      "method": "GET",
+      "path": "/api/skill/addons-goaffpro/get",
+      "params": {},
+      "note": "获取GOAFFPRO配置（开启状态/公钥）。status为字符串\"1\"/\"2\"。仅B2C。",
+      "returns": "{ status(字符串), public_key }；返回字段: code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "set",
+      "label": "GOAFFPRO-保存配置",
+      "method": "POST",
+      "path": "/api/skill/addons-goaffpro/set",
+      "params": {
+        "status": {
+          "type": "string",
+          "required": true,
+          "note": "开启状态：1开启，2关闭（接口按字符串处理，返回也是字符串）；开启状态字符串\"1\"/\"2\"（接口按字符串处理）"
+        },
+        "public_key": {
+          "type": "string",
+          "required": true,
+          "note": "Goaffpro公钥"
+        }
+      },
+      "note": "保存GOAFFPRO配置。按字段更新（实测）：未提交字段保留原值；空请求体返回成功但不修改任何配置。status按字符串处理。仅B2C。",
+      "returns": "[object Object]；返回字段: code, data, message",
+      "params_query": {}
+    }
+  ]
+}

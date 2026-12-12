@@ -1,0 +1,89 @@
+{
+  "module": "barrage",
+  "label": "商品购买弹幕",
+  "apis": [
+    {
+      "id": "get",
+      "label": "商品购买弹幕-获取配置",
+      "method": "GET",
+      "path": "/api/skill/addons-barrage/get",
+      "params": {},
+      "note": "获取弹幕插件完整配置。先get再set。未配置过时customers/purchase_copywriting返回空串。",
+      "returns": "{ status, duration, interval_time, background_transparency, customer_type, customers, purchase_copywriting, color_type, background_color, text_color }；返回字段: code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "set",
+      "label": "商品购买弹幕-保存配置",
+      "method": "POST",
+      "path": "/api/skill/addons-barrage/set",
+      "params": {
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "开启状态：1开启，2关闭；1开启 2关闭；API不校验（实测传3会被保存），只应传1/2"
+        },
+        "duration": {
+          "type": "int",
+          "required": true,
+          "note": "弹幕持续时间（秒）"
+        },
+        "interval_time": {
+          "type": "int",
+          "required": true,
+          "note": "间隔时间（弹幕切换，秒）；弹幕切换间隔（秒）"
+        },
+        "background_transparency": {
+          "type": "int",
+          "required": true,
+          "note": "背景透明，百分比；背景透明百分比"
+        },
+        "customer_type": {
+          "type": "int",
+          "required": true,
+          "note": "顾客来源：1真实顾客，2真实顾客+虚拟顾客，3虚拟顾客；1真实顾客 2真实+虚拟 3虚拟顾客"
+        },
+        "customers": {
+          "type": "Array",
+          "required": true,
+          "note": "商品购买弹幕顾客信息（虚拟顾客列表），可为空数组；虚拟顾客列表，可为空数组",
+          "items": {
+            "name": {
+              "type": "string",
+              "required": true,
+              "note": "顾客姓名"
+            },
+            "country_code": {
+              "type": "string",
+              "required": true,
+              "note": "国家代码"
+            }
+          }
+        },
+        "purchase_copywriting": {
+          "type": "Object",
+          "required": true,
+          "note": "购买文案，多语言字段；{name(支持{{name}}占位符), language:{语言简码:文案}}"
+        },
+        "color_type": {
+          "type": "int",
+          "required": true,
+          "note": "自定义样式类型：1默认，2自定义；1默认 2自定义"
+        },
+        "background_color": {
+          "type": "string",
+          "required": true,
+          "note": "背景色（十六进制色值，如 `#29A6F9`）；背景色，如#29A6F9"
+        },
+        "text_color": {
+          "type": "string",
+          "required": true,
+          "note": "文字颜色（十六进制色值，如 `#FFFFFF`）；文字颜色，如#FFFFFF"
+        }
+      },
+      "note": "保存弹幕配置（推荐get→改→set完整提交）。校验器强制全字段必填；API底层实测按字段更新，部分提交虽可成功但不推荐。",
+      "returns": "[object Object]；返回字段: code, data, message",
+      "params_query": {}
+    }
+  ]
+}

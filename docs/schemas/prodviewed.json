@@ -1,0 +1,97 @@
+{
+  "module": "prodviewed",
+  "label": "商品浏览记录",
+  "apis": [
+    {
+      "id": "get",
+      "label": "商品浏览记录-获取配置",
+      "method": "GET",
+      "path": "/api/skill/addons-prodviewed/get",
+      "params": {},
+      "note": "获取配置(开关/打开方式/轮播/按钮/图标/清空/展示页面/位置/自定义样式)。先get再set。",
+      "returns": "{ status, view_type, auto_play, button_type, image_type, clear_all, clear_all_text, clear_all_popup_text, show_type, show_pages, show_position, diy_config }；返回字段: code, message, name, language",
+      "params_query": {}
+    },
+    {
+      "id": "set",
+      "label": "商品浏览记录-保存配置",
+      "method": "POST",
+      "path": "/api/skill/addons-prodviewed/set",
+      "params": {
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "插件：商品浏览记录，开启状态，`1` 开启，`2` 关闭；1=开启 2=关闭"
+        },
+        "view_type": {
+          "type": "int",
+          "required": true,
+          "note": "商品浏览记录里面的商品，进行查看的方式（在商品浏览记录中点击商品，打开该商品页面的方式），`1` 当前浏览器窗口，`2` 浏览器新 tab 窗口；1=当前窗口 2=新tab"
+        },
+        "auto_play": {
+          "type": "int",
+          "required": true,
+          "note": "商品自动轮播（商品浏览记录一次执行展示几个商品，可以通过左右切换的方式查看后面的商品），值：`1` 代表开启，`2` 关闭；1=自动轮播开启 2=关闭"
+        },
+        "button_type": {
+          "type": "int",
+          "required": true,
+          "note": "按钮样式，`1` 代表图文，`2` 代表仅图标，`3` 代表仅文字；1=图文 2=仅图标 3=仅文字"
+        },
+        "image_type": {
+          "type": "int",
+          "required": true,
+          "note": "图标样式，目前有 5 种样式，值为：`1,2,3,4,5`，5 个数字分别代表不同的 5 种样式，填写这里的一个数字即可；图标样式 1~5"
+        },
+        "clear_all": {
+          "type": "int",
+          "required": true,
+          "note": "清空顾客浏览的全部商品功能，`1` 代表开启这个功能，`2` 代表关闭。开启后，在前台商城，商品浏览记录，将出现清空商品历史记录的按钮，点击后清空；1=开启清空功能 2=关闭"
+        },
+        "clear_all_text": {
+          "type": "object",
+          "required": true,
+          "note": "当 `clear_all` 值为 `1`，显示清空按钮，按钮的文字在这里设置，支持多语言。结构见下方「多语言文字结构」；清空按钮文字 {name, language}多语言"
+        },
+        "clear_all_popup_text": {
+          "type": "object",
+          "required": true,
+          "note": "点击清空按钮，出现确认框让顾客进一步确认是否清空商品浏览记录，在确认框里面显示的文字，支持多语言。结构见下方「多语言文字结构」；确认弹窗文字 {name, language}多语言"
+        },
+        "show_type": {
+          "type": "int",
+          "required": true,
+          "note": "在哪些页面显示商品浏览记录，`1` 代表所有页面（不包含购物车，订单结账页等），`2` 代表指定页面；1=所有页面 2=指定页面"
+        },
+        "show_pages": {
+          "type": "array",
+          "required": false,
+          "note": "当 `show_type` 值为 `2`，在这里指定具体的页面，通过 [页面类型列表](docs/shop-info/page_types.md) 得到可以勾选的页面类型列表；show_type=2时必填；页面类型来自page-types"
+        },
+        "show_position": {
+          "type": "int",
+          "required": true,
+          "note": "显示位置：`1` 代表左侧顶部，`2` 左侧中部，`3` 左侧底部，`4` 右侧顶部，`5` 右侧中部，`6` 右侧底部；1=左顶 2=左中 3=左底 4=右顶 5=右中 6=右底"
+        },
+        "diy_config": {
+          "type": "object",
+          "required": true,
+          "note": "自定义样式，详细说明见下方「diy_config 字段说明」；自定义样式{buttonName多语言,buttonBg,buttonColor,clearColor}"
+        },
+        "name": {
+          "type": "string",
+          "required": false,
+          "note": "默认语言下的文字内容"
+        },
+        "language": {
+          "type": "Object",
+          "required": false,
+          "note": "各语言的翻译文字，key 为语言代码（如 `cn` 简体中文），value 为对应语言的文字；没有翻译时为空对象 `{}"
+        }
+      },
+      "note": "保存配置。按字段更新，未提交字段保持原值（实测确认）。⚠多语言结构为{name, language}(非lang_params)；language无翻译时返回[]。diy_config颜色仅vue模版生效。",
+      "returns": "[object Object]；返回字段: code, message, data",
+      "params_query": {}
+    }
+  ]
+}

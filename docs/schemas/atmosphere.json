@@ -1,0 +1,173 @@
+{
+  "module": "atmosphere",
+  "label": "节日装扮",
+  "apis": [
+    {
+      "id": "list",
+      "label": "节日装扮-列表",
+      "method": "GET",
+      "path": "/api/skill/addons-atmosphere/list",
+      "params": {},
+      "note": "分页获取节日装扮列表（基础信息），完整配置用info。支持名称模糊/状态过滤。",
+      "returns": "{ list: [{id,status,title,begin_at,end_at}], total, pageSize, totalPage }；返回字段: code, data, message",
+      "params_query": {
+        "pageNum": {
+          "type": "int",
+          "required": false,
+          "note": "页码，从 1 开始，默认 1（通过 URL 查询参数传递）；页码，默认1"
+        },
+        "pageSize": {
+          "type": "int",
+          "required": false,
+          "note": "每页数量，默认 20（通过 URL 查询参数传递）；每页数量，默认20"
+        },
+        "title": {
+          "type": "string",
+          "required": false,
+          "note": "方案名称关键字，模糊匹配过滤（通过 URL 查询参数传递）；方案名称模糊匹配"
+        },
+        "status": {
+          "type": "int",
+          "required": false,
+          "note": "状态过滤：1开启，2关闭（通过 URL 查询参数传递）；1开启 2关闭"
+        }
+      }
+    },
+    {
+      "id": "info",
+      "label": "节日装扮-详情",
+      "method": "GET",
+      "path": "/api/skill/addons-atmosphere/info",
+      "params": {},
+      "note": "获取单个方案完整配置（头饰/飘落动画/密度/端口/页面/次数/隐藏条件）。id不存在返回200+data=null（非错误）。",
+      "returns": "{id,title,status,begin_at,end_at,image_fixed,image_falling,falling_density_type,device,show_page_type,show_page_value,show_count_type,hidden_type,hidden_value}；返回字段: code, data, message",
+      "params_query": {
+        "id": {
+          "type": "int",
+          "required": true,
+          "note": "节日装扮 ID"
+        }
+      }
+    },
+    {
+      "id": "save",
+      "label": "节日装扮-保存",
+      "method": "POST",
+      "path": "/api/skill/addons-atmosphere/save",
+      "params": {
+        "id": {
+          "type": "int",
+          "required": false,
+          "note": "节日装扮 ID，**更新时必传**，新增时无需传递；更新时必传；新增省略"
+        },
+        "title": {
+          "type": "string",
+          "required": true,
+          "note": "方案名称"
+        },
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "状态：1开启，2关闭；1开启 2关闭"
+        },
+        "begin_at": {
+          "type": "string",
+          "required": true,
+          "note": "活动时间-开始区间，如 `2025-12-17 16:30:32；开始时间 Y-m-d H:i:s"
+        },
+        "end_at": {
+          "type": "string",
+          "required": true,
+          "note": "活动时间-结束区间，如 `2025-12-24 00:00:00；结束时间 Y-m-d H:i:s"
+        },
+        "image_fixed": {
+          "type": "Object",
+          "required": true,
+          "note": "网站头部-页面头饰图片配置；头饰图片：{header_left,header_middle,header_right,footer_left,footer_middle,footer_right}"
+        },
+        "image_falling": {
+          "type": "Object",
+          "required": false,
+          "note": "特殊效果-飘落动画图片配置（选填；填写时须为对象）；飘落动画图片：{img1,img2,img3}（选填）"
+        },
+        "falling_density_type": {
+          "type": "int",
+          "required": true,
+          "note": "动画密度：1紧凑，2常规，3稀疏；1紧凑 2常规 3稀疏"
+        },
+        "show_page_type": {
+          "type": "int",
+          "required": true,
+          "note": "显示页面类型：1全部页面，2指定页面；1全部页面 2指定页面"
+        },
+        "show_page_value": {
+          "type": "Array",
+          "required": false,
+          "note": "指定页面数组（show_page_type=2 时有效），页面类型参看 [页面类型列表](docs/shop-info/page_types.md)；show_page_type=2时填页面类型数组（如[\"home\"]）"
+        },
+        "device": {
+          "type": "Array",
+          "required": true,
+          "note": "显示端口：1PC端，2移动端，3平板电脑。可以多选，数组格式；显示端口可多选：1PC 2移动 3平板"
+        },
+        "show_count_type": {
+          "type": "int",
+          "required": true,
+          "note": "显示次数：1每次加载都显示，2只显示一次，3一天内只显示一次；1每次加载 2只显示一次 3一天一次"
+        },
+        "hidden_type": {
+          "type": "int",
+          "required": true,
+          "note": "隐藏条件：1一定时间后隐藏，2页面滚动后隐藏；1定时隐藏 2滚动后隐藏"
+        },
+        "hidden_value": {
+          "type": "string",
+          "required": true,
+          "note": "隐藏条件值（必填），见下方说明；hidden_type=1填秒数(5/10/15/30/60/90/120)；=2填百分比(25/50/75)"
+        }
+      },
+      "note": "新增（不带id）/更新（带id）节日装扮。⚠️ 更新必须携带status（缺省报108701002 status error，实测）；开启时与其他方案时段重叠返回108701002；begin_at晚于end_at仅status=1时校验；hidden_value不校验取值（实测）。",
+      "returns": "保存后的方案完整数据（含id）；返回字段: code, data, message",
+      "params_query": {}
+    },
+    {
+      "id": "delete",
+      "label": "节日装扮-删除",
+      "method": "POST",
+      "path": "/api/skill/addons-atmosphere/delete",
+      "params": {
+        "ids": {
+          "type": "Array[int]",
+          "required": true,
+          "note": "节日装扮 ID 数组，如 `[13]`、`[12, 13]；方案ID数组"
+        }
+      },
+      "note": "批量删除。ids非法报108701003；删除不存在id报108701004。",
+      "returns": "[object Object]；返回字段: code, data, message",
+      "danger": true,
+      "warning": "删除不可恢复",
+      "params_query": {}
+    },
+    {
+      "id": "change-status",
+      "label": "节日装扮-更改状态",
+      "method": "POST",
+      "path": "/api/skill/addons-atmosphere/change-status",
+      "params": {
+        "ids": {
+          "type": "Array[int]",
+          "required": true,
+          "note": "节日装扮 ID 数组，如 `[12]`、`[12, 13]"
+        },
+        "status": {
+          "type": "int",
+          "required": true,
+          "note": "状态：1开启，2关闭；1开启 2关闭"
+        }
+      },
+      "note": "批量开启/关闭。⚠️ 实测错误码：ids空/非法→108701003；status非法或开启时时间冲突→108701005（message含冲突方案名）。",
+      "returns": "[object Object]；返回字段: code, data, message",
+      "params_query": {}
+    }
+  ]
+}

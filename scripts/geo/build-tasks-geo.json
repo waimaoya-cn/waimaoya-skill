@@ -1,0 +1,268 @@
+{
+  "version": "2.0",
+  "groups": {
+    "api": 5,
+    "crawler": 8,
+    "ai": 5
+  },
+  "tasks": [
+    {
+      "id": "geo-preflight",
+      "stage": "0",
+      "mode": "auto",
+      "deps": [],
+      "command": "node scripts/geo/geo-preflight.js",
+      "group": "api",
+      "timeoutMs": 60000,
+      "retries": 1,
+      "output": "GEO 状态；未开启时确认单含开启项（确认后 --enable 执行）"
+    },
+    {
+      "id": "data-prep",
+      "stage": "1",
+      "mode": "manual",
+      "deps": [
+        "geo-preflight"
+      ],
+      "command": "Agent: 按 data-prep.md 刷新完整源商品快照用于覆盖核验；incremental/repair 只对 geo-diff --list 目标子集生成/写入，不以子集覆盖 products-array.json 全量基线。产出 temp/geo-workflow/site-data.json + product-backup.json 后 --mark data-prep done",
+      "group": "ai",
+      "timeoutMs": 0,
+      "retries": 0,
+      "output": "site-data.json / product-backup.json"
+    },
+    {
+      "id": "source-coverage-gate",
+      "stage": "1.1",
+      "mode": "auto",
+      "deps": [
+        "data-prep"
+      ],
+      "command": "node scripts/geo/geo-source-coverage-verify.js",
+      "group": "api",
+      "timeoutMs": 300000,
+      "retries": 1,
+      "output": "source-coverage-report.json；本地商品快照必须与当前线上商品 ID 集合完全一致"
+    },
+    {
+      "id": "geo-confirm",
+      "stage": "1.5",
+      "mode": "manual",
+      "deps": [
+        "geo-preflight",
+        "data-prep",
+        "source-coverage-gate"
+      ],
+      "command": "Agent: 展示二段式确认单（阶段一信息 5 项 + 确认点 7 项；确认点 2/3/4 分别展示商品标题/商品描述/商品 Meta 的 5 个等级选项含语义，默认均 5 完全重新生成；handle 默认 sync 同步更新，不强制选择）→ 用户逐项确认 → node scripts/geo/geo-confirm.js --make --data=<answers.json> → --mark geo-confirm done（runner 校验 geo-confirm.json，缺失/无效 exit 3 拒绝）",
+      "group": "ai",
+      "timeoutMs": 0,
+      "retries": 0,
+      "output": "geo-confirm.json（用户选择快照，写操作前置）"
+    },
+    {
+      "id": "trust-collect",
+      "stage": "1.2",
+      "mode": "auto",
+      "deps": [
+        "source-coverage-gate"
+      ],
+      "command": "node scripts/geo/geo-trust.js --collect",
+      "group": "api",
+      "timeoutMs": 120000,
+      "retries": 1,
+      "output": "trust-data.json（六类信任信号，站点内可验证）"
+    },
+    {
+      "id": "research",
+      "stage": "2",
+      "mode": "manual",
+      "deps": [
+        "source-coverage-gate"
+      ],
+      "command": "Agent: 按 research.md 执行同行深度采集（full 必做铁律 #22 + R12；incremental/repair 且本轮 category-knowledge.json 已存在时由 runner 条件跳过），产出 category-knowledge.json + research-report.json 后 --mark research done",
+      "group": "ai",
+      "timeoutMs": 600000,
+      "retries": 0,
+      "output": "category-knowledge.json / research-report.json（research-gate 校验）"
+    },
+    {
+      "id": "product-geo-write",
+      "stage": "3",
+      "mode": "manual",
+      "deps": [
+        "research-gate",
+        "geo-confirm",
+        "trust-collect"
+      ],
+      "command": "Agent: 按 product-knowledge.md 与 geo-product-writer.md 从完整证据生成 geo-tasks.json，并逐品复核产出 geo-knowledge-review.json（含真实查询推荐结论），再标记完成；禁止脚本生成审核结果。",
+      "group": "ai",
+      "timeoutMs": 0,
+      "retries": 0,
+      "output": "geo-tasks.json"
+    },
+    {
+      "id": "product-geo-save",
+      "stage": "3.5",
+      "mode": "auto",
+      "deps": [
+        "product-geo-write",
+        "product-knowledge-gate"
+      ],
+      "command": "node scripts/geo/geo-save-batch.js --data=temp/geo-workflow/geo-tasks.json",
+      "group": "api",
+      "timeoutMs": 1800000,
+      "retries": 1,
+      "output": "geo-save-report.json"
+    },
+    {
+      "id": "optimize-write",
+      "stage": "4",
+      "mode": "manual",
+      "deps": [
+        "product-geo-save",
+        "geo-confirm"
+      ],
+      "command": "Agent: 按 商品优化工作流（docs/workflows/geo/optimize-workflow.md）由 AI 生成商品优化内容（title/body_html/meta_title/meta_keywords/meta_description/handle），基于原字段+GEO+规格变体+知识库+铁律（R16：禁止 JS 脚本生成；h2 3-6 且≥3、每 h2 不同角度+阐述段、ul/li、R3/R5/R6/R14），写入 temp/geo-workflow/product-optimizations.json 后 --mark optimize-write done（按 scope 目标子集执行，成功后 geo-diff --mark --opt=ok 回写）",
+      "group": "ai",
+      "timeoutMs": 0,
+      "retries": 0,
+      "output": "product-optimizations.json"
+    },
+    {
+      "id": "optimize-apply",
+      "stage": "4.5",
+      "mode": "auto",
+      "deps": [
+        "optimize-write",
+        "score-gate"
+      ],
+      "command": "node scripts/builder/apply-product-optimizations.js --data=temp/geo-workflow/product-optimizations.json",
+      "group": "api",
+      "timeoutMs": 1800000,
+      "retries": 1,
+      "output": "product-optimization-report.json"
+    },
+    {
+      "id": "entity-geo-write",
+      "stage": "5",
+      "mode": "manual",
+      "deps": [
+        "research-gate",
+        "geo-confirm",
+        "trust-collect"
+      ],
+      "command": "Agent: 按 entity-geo.md 生成专辑/页面/博客专辑/文章 GEO 内容写入 temp/geo-workflow/entity-geo-tasks.json 后 --mark entity-geo-write done",
+      "group": "ai",
+      "timeoutMs": 0,
+      "retries": 0,
+      "output": "entity-geo-tasks.json"
+    },
+    {
+      "id": "entity-geo-save",
+      "stage": "5.5",
+      "mode": "auto",
+      "deps": [
+        "entity-geo-write"
+      ],
+      "command": "node scripts/geo/geo-save-batch.js --data=temp/geo-workflow/entity-geo-tasks.json --report=temp/geo-workflow/geo-save-report-entity.json",
+      "group": "api",
+      "timeoutMs": 1800000,
+      "retries": 1,
+      "output": "geo-save-report-entity.json"
+    },
+    {
+      "id": "llms-prepare",
+      "stage": "5.7",
+      "mode": "manual",
+      "deps": [
+        "product-geo-save",
+        "entity-geo-save"
+      ],
+      "command": "Agent: 按 docs/llms.md 查询 addons-customfile/list?file_name=llms.txt，把现有 body_text 原样写入 temp/geo-workflow/llms-existing.txt（不存在则空文件）；运行 node scripts/builder/generate-llms-txt.js --data=temp/geo-workflow/site-data.json --existing=temp/geo-workflow/llms-existing.txt --out=temp/geo-workflow/llms.txt --baseline=temp/geo-workflow/llms-baseline.txt --review-task=temp/geo-workflow/llms-review-task.json；完成后 --mark llms-prepare done",
+      "group": "ai",
+      "timeoutMs": 0,
+      "retries": 0,
+      "output": "llms-existing.txt / llms.txt / llms-baseline.txt / llms-review-task.json（保留现有内容并含 10 组 GEO 记录）"
+    },
+    {
+      "id": "llms-review",
+      "stage": "5.8",
+      "mode": "manual",
+      "deps": [
+        "llms-prepare"
+      ],
+      "command": "Agent: 当前宿主 AI 按 docs/llms.md 对照商城 site-data.json 宽松核验 llms.txt，默认保留；仅 materially_false 或 wholly_unrelated 可删除并写入 temp/geo-workflow/llms-review.json。运行 node scripts/builder/llms-content-policy.js --file=temp/geo-workflow/llms.txt --baseline=temp/geo-workflow/llms-baseline.txt --review=temp/geo-workflow/llms-review.json，通过后 --mark llms-review done",
+      "group": "ai",
+      "timeoutMs": 0,
+      "retries": 0,
+      "output": "llms-review.json + 结构/语义删除门禁通过"
+    },
+    {
+      "id": "llms-publish",
+      "stage": "5.9",
+      "mode": "manual",
+      "deps": [
+        "llms-review",
+        "geo-confirm"
+      ],
+      "command": "Agent: 按 docs/llms.md 用 addons-customfile/create|update（type=1）提交核验后的完整 llms.txt；保留已有记录 id/status/file_name/type/body_url 必需字段并遵循统一写操作确认门禁。随后公开 GET {public_url}/llms.txt，确认 200、全文一致且 10 组 GEO 记录完整，再 --mark llms-publish done",
+      "group": "ai",
+      "timeoutMs": 0,
+      "retries": 0,
+      "output": "线上 /llms.txt 已更新并公开回读通过"
+    },
+    {
+      "id": "verify",
+      "stage": "6",
+      "mode": "auto",
+      "deps": [
+        "product-geo-save",
+        "optimize-apply",
+        "entity-geo-save",
+        "llms-publish"
+      ],
+      "command": "node scripts/geo/verify-all.js",
+      "group": "api",
+      "timeoutMs": 300000,
+      "retries": 1,
+      "output": "verify-report.json（含 quality-report-final.json、公开知识视图与线上覆盖验收）"
+    },
+    {
+      "id": "research-gate",
+      "stage": "2.5",
+      "mode": "auto",
+      "deps": [
+        "research"
+      ],
+      "command": "node scripts/geo/geo-research-gate.js",
+      "group": "api",
+      "timeoutMs": 60000,
+      "retries": 1,
+      "output": "research-report.json 校验：有效站>=6 达标 / 4-5 降级 / <4 exit 2 阻塞"
+    },
+    {
+      "id": "score-gate",
+      "stage": "4.3",
+      "mode": "manual",
+      "deps": [
+        "optimize-write"
+      ],
+      "command": "Agent: 按 商品优化工作流（docs/workflows/geo/optimize-workflow.md）评分门禁执行（顺序固化 v7.31）：① 先跑 JS 合规门禁（check-description-similarity + check-description-homogeneity，0 AI），errors>0 只重生成、不评分；② 门禁通过后由 AI 逐商品一次评审描述/标题/Meta（合并单次调用）落盘 temp/geo-workflow/ai-rubric-report.json（rules R15）；③ node scripts/geo/check-ai-score.js 校验；全部达标后 --mark score-gate done",
+      "output": "ai-rubric-report.json + 合规门禁（JS 客观检查）+ check-ai-score 校验；AI 评分阈值：描述≥90/标题≥80/Meta≥85/长度≥8",
+      "timeoutMs": 900000,
+      "retries": 1
+    },
+    {
+      "id": "product-knowledge-gate",
+      "stage": "3.3",
+      "mode": "auto",
+      "deps": [
+        "product-geo-write"
+      ],
+      "command": "node scripts/geo/geo-knowledge-gate.js",
+      "group": "api",
+      "timeoutMs": 60000,
+      "retries": 0,
+      "output": "geo-knowledge-report.json; evidence, payload and buyer-query review"
+    }
+  ]
+}

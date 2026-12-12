@@ -1,0 +1,86 @@
+[
+  {
+    "identity": "common",
+    "name": {
+      "text": "公共",
+      "lang_params": {
+        "en": "Common",
+        "tw": "公共"
+      }
+    },
+    "page_data": [
+      {
+        "identity": "usage-scenario",
+        "name": {
+          "text": "使用场景",
+          "lang_params": {
+            "en": "Usage scenario",
+            "tw": "使用場景"
+          }
+        },
+        "image": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/market_cover/usage-scenario.webp",
+        "demo": ""
+      },
+      {
+        "identity": "specifications",
+        "name": {
+          "text": "参数规格",
+          "lang_params": {
+            "en": "Specifications",
+            "tw": "參數規格"
+          }
+        },
+        "image": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/market_cover/specifications.webp",
+        "demo": ""
+      },
+      {
+        "identity": "selling-point",
+        "name": {
+          "text": "产品卖点",
+          "lang_params": {
+            "en": "Selling Point",
+            "tw": "產品賣點"
+          }
+        },
+        "image": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/market_cover/selling-point.webp",
+        "demo": ""
+      },
+      {
+        "identity": "compare",
+        "name": {
+          "text": "产品对比",
+          "lang_params": {
+            "en": "Product Comparison ",
+            "tw": "產品對比"
+          }
+        },
+        "image": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/market_cover/compare.webp",
+        "demo": ""
+      },
+      {
+        "identity": "home-appliances",
+        "name": {
+          "text": "家电",
+          "lang_params": {
+            "en": "Home appliances",
+            "tw": "家電"
+          }
+        },
+        "image": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/market_cover/home-appliances.webp",
+        "demo": ""
+      },
+      {
+        "identity": "bicycle",
+        "name": {
+          "text": "自行车",
+          "lang_params": {
+            "en": "Bicycle",
+            "tw": "自行車"
+          }
+        },
+        "image": "__SITE_ATTACHMENT_BASE__/theme/market_product_page/market_cover/bicycle.webp",
+        "demo": ""
+      }
+    ]
+  }
+]

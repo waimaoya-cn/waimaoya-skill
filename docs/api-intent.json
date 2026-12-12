@@ -1,0 +1,9250 @@
+{
+  "version": "2",
+  "generatedAt": "2026-10-02",
+  "auto": [
+    {
+      "intent": "商品自定义属性",
+      "module": "additionattr",
+      "apis": [
+        "list",
+        "info",
+        "save",
+        "delete",
+        "select-list",
+        "products",
+        "add-and-delete-products",
+        "delete-products"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品自定义属性-列表",
+      "module": "additionattr",
+      "apis": [
+        "list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品自定义属性-详细",
+      "module": "additionattr",
+      "apis": [
+        "info"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品自定义属性-保存",
+      "module": "additionattr",
+      "apis": [
+        "save"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品自定义属性-删除",
+      "module": "additionattr",
+      "apis": [
+        "delete"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品自定义属性-下拉列表",
+      "module": "additionattr",
+      "apis": [
+        "select-list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品自定义属性-商品列表",
+      "module": "additionattr",
+      "apis": [
+        "products"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品自定义属性-更新商品",
+      "module": "additionattr",
+      "apis": [
+        "add-and-delete-products"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品自定义属性-删除商品",
+      "module": "additionattr",
+      "apis": [
+        "delete-products"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "节日装扮",
+      "module": "atmosphere",
+      "apis": [
+        "list",
+        "info",
+        "save",
+        "delete",
+        "change-status"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "节日装扮-列表",
+      "module": "atmosphere",
+      "apis": [
+        "list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "节日装扮-详情",
+      "module": "atmosphere",
+      "apis": [
+        "info"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "节日装扮-保存",
+      "module": "atmosphere",
+      "apis": [
+        "save"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "节日装扮-删除",
+      "module": "atmosphere",
+      "apis": [
+        "delete"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "节日装扮-更改状态",
+      "module": "atmosphere",
+      "apis": [
+        "change-status"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "地址信息自动补全",
+      "module": "autoaddress",
+      "apis": [
+        "get",
+        "set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "地址信息自动补全-获取配置",
+      "module": "autoaddress",
+      "apis": [
+        "get"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "地址信息自动补全-保存配置",
+      "module": "autoaddress",
+      "apis": [
+        "set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "访客国家货币弹窗",
+      "module": "autocurrency",
+      "apis": [
+        "get",
+        "page-types",
+        "set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "访客国家货币弹窗-获取配置",
+      "module": "autocurrency",
+      "apis": [
+        "get"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "访客国家货币弹窗-页面类型",
+      "module": "autocurrency",
+      "apis": [
+        "page-types"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "访客国家货币弹窗-保存配置",
+      "module": "autocurrency",
+      "apis": [
+        "set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "B2B询价表",
+      "module": "b2binquiresheet",
+      "apis": [
+        "config-get",
+        "config-set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "B2B询价表-获取配置",
+      "module": "b2binquiresheet",
+      "apis": [
+        "config-get"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "B2B询价表-保存配置",
+      "module": "b2binquiresheet",
+      "apis": [
+        "config-set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "B2C商品询盘",
+      "module": "b2cinquire",
+      "apis": [
+        "config-get",
+        "config-set",
+        "list",
+        "info",
+        "save",
+        "change-status",
+        "soft-delete",
+        "recover"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "B2C商品询盘-获取配置",
+      "module": "b2cinquire",
+      "apis": [
+        "config-get"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "B2C商品询盘-保存配置",
+      "module": "b2cinquire",
+      "apis": [
+        "config-set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "B2C商品询盘-列表",
+      "module": "b2cinquire",
+      "apis": [
+        "list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "B2C商品询盘-详细",
+      "module": "b2cinquire",
+      "apis": [
+        "info"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "B2C商品询盘-保存",
+      "module": "b2cinquire",
+      "apis": [
+        "save"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "B2C商品询盘-更改状态",
+      "module": "b2cinquire",
+      "apis": [
+        "change-status"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "B2C商品询盘-软删除",
+      "module": "b2cinquire",
+      "apis": [
+        "soft-delete"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "B2C商品询盘-软删除-恢复",
+      "module": "b2cinquire",
+      "apis": [
+        "recover"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品购买弹幕",
+      "module": "barrage",
+      "apis": [
+        "get",
+        "set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品购买弹幕-获取配置",
+      "module": "barrage",
+      "apis": [
+        "get"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品购买弹幕-保存配置",
+      "module": "barrage",
+      "apis": [
+        "set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "下载文件（基础）",
+      "module": "base-download",
+      "apis": [
+        "list",
+        "types",
+        "upload",
+        "delete"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "下载文件-列表",
+      "module": "base-download",
+      "apis": [
+        "list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "文件-类型",
+      "module": "base-download",
+      "apis": [
+        "types"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "下载文件-上传文件",
+      "module": "base-download",
+      "apis": [
+        "upload"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "下载文件-删除文件",
+      "module": "base-download",
+      "apis": [
+        "delete"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "图片管理（基础）",
+      "module": "base-images",
+      "apis": [
+        "list",
+        "upload",
+        "delete"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "图片列表",
+      "module": "base-images",
+      "apis": [
+        "list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "上传图片",
+      "module": "base-images",
+      "apis": [
+        "upload"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "删除图片",
+      "module": "base-images",
+      "apis": [
+        "delete"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "bing插件",
+      "module": "bing",
+      "apis": [
+        "ads-get",
+        "ads-set",
+        "clarity-get",
+        "clarity-set",
+        "feed-list",
+        "feed-info",
+        "feed-save",
+        "feed-delete"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "bing-获取配置",
+      "module": "bing",
+      "apis": [
+        "ads-get"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "bing-保存配置",
+      "module": "bing",
+      "apis": [
+        "ads-set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "bing-Clarity-获取配置",
+      "module": "bing",
+      "apis": [
+        "clarity-get"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "bing-Clarity-保存配置",
+      "module": "bing",
+      "apis": [
+        "clarity-set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "bing-feed-列表",
+      "module": "bing",
+      "apis": [
+        "feed-list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "bing-feed-详细",
+      "module": "bing",
+      "apis": [
+        "feed-info"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "bing-feed-保存",
+      "module": "bing",
+      "apis": [
+        "feed-save"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "bing-feed-删除",
+      "module": "bing",
+      "apis": [
+        "feed-delete"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "屏蔽国家访问",
+      "module": "blockaccess",
+      "apis": [
+        "get",
+        "set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "屏蔽国家访问-获取配置",
+      "module": "blockaccess",
+      "apis": [
+        "get"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "屏蔽国家访问-保存配置",
+      "module": "blockaccess",
+      "apis": [
+        "set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "屏蔽价格",
+      "module": "blockprice",
+      "apis": [
+        "get",
+        "set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "屏蔽价格-获取配置",
+      "module": "blockprice",
+      "apis": [
+        "get"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "屏蔽价格-保存配置",
+      "module": "blockprice",
+      "apis": [
+        "set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "博客文章",
+      "module": "blog-article",
+      "apis": [
+        "list",
+        "info",
+        "create",
+        "update",
+        "publish",
+        "delete",
+        "get_settings",
+        "set_settings"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "文章列表",
+      "module": "blog-article",
+      "apis": [
+        "list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "文章详情",
+      "module": "blog-article",
+      "apis": [
+        "info"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "创建文章",
+      "module": "blog-article",
+      "apis": [
+        "create"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "更新文章（全量）",
+      "module": "blog-article",
+      "apis": [
+        "update"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "批量更新发布状态",
+      "module": "blog-article",
+      "apis": [
+        "publish"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "删除文章",
+      "module": "blog-article",
+      "apis": [
+        "delete"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "获取显示配置",
+      "module": "blog-article",
+      "apis": [
+        "get_settings"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "保存显示配置",
+      "module": "blog-article",
+      "apis": [
+        "set_settings"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "博客专辑",
+      "module": "blog-collection",
+      "apis": [
+        "list",
+        "info",
+        "create",
+        "update",
+        "get_articles",
+        "update_articles",
+        "unbind_article",
+        "set_top",
+        "unset_top",
+        "delete"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "专辑列表",
+      "module": "blog-collection",
+      "apis": [
+        "list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "专辑详情",
+      "module": "blog-collection",
+      "apis": [
+        "info"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "创建专辑",
+      "module": "blog-collection",
+      "apis": [
+        "create"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "更新专辑",
+      "module": "blog-collection",
+      "apis": [
+        "update"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "专辑文章列表",
+      "module": "blog-collection",
+      "apis": [
+        "get_articles"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "批量增删专辑文章",
+      "module": "blog-collection",
+      "apis": [
+        "update_articles"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "解绑单个文章",
+      "module": "blog-collection",
+      "apis": [
+        "unbind_article"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "置顶文章",
+      "module": "blog-collection",
+      "apis": [
+        "set_top"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "取消置顶",
+      "module": "blog-collection",
+      "apis": [
+        "unset_top"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "删除专辑",
+      "module": "blog-collection",
+      "apis": [
+        "delete"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品加购限制",
+      "module": "cartlimit",
+      "apis": [
+        "get",
+        "set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品加购限制-获取配置",
+      "module": "cartlimit",
+      "apis": [
+        "get"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品加购限制-保存配置",
+      "module": "cartlimit",
+      "apis": [
+        "set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "cloudflare saas",
+      "module": "cfsaas",
+      "apis": [
+        "get",
+        "set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "cloudflare saas-获取配置",
+      "module": "cfsaas",
+      "apis": [
+        "get"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "cloudflare saas-保存配置",
+      "module": "cfsaas",
+      "apis": [
+        "set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "云存储",
+      "module": "cloudstorage",
+      "apis": [
+        "get",
+        "set",
+        "aliyun-bucket-list",
+        "cos-bucket-list",
+        "storage-engines",
+        "image-press-rates"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "云存储-获取配置",
+      "module": "cloudstorage",
+      "apis": [
+        "get"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "云存储-保存配置",
+      "module": "cloudstorage",
+      "apis": [
+        "set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "云存储-阿里云BucketList",
+      "module": "cloudstorage",
+      "apis": [
+        "aliyun-bucket-list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "云存储-腾讯云BucketList",
+      "module": "cloudstorage",
+      "apis": [
+        "cos-bucket-list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "云存储-存储引擎列表",
+      "module": "cloudstorage",
+      "apis": [
+        "storage-engines"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "云存储-图片压缩比率",
+      "module": "cloudstorage",
+      "apis": [
+        "image-press-rates"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "专辑商品广告",
+      "module": "colladvertise",
+      "apis": [
+        "list",
+        "info",
+        "create",
+        "update",
+        "change-status",
+        "delete"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "专辑商品广告-列表",
+      "module": "colladvertise",
+      "apis": [
+        "list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "专辑商品广告-详情",
+      "module": "colladvertise",
+      "apis": [
+        "info"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "专辑商品广告-创建",
+      "module": "colladvertise",
+      "apis": [
+        "create"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "专辑商品广告-更新",
+      "module": "colladvertise",
+      "apis": [
+        "update"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "专辑商品广告-更改状态",
+      "module": "colladvertise",
+      "apis": [
+        "change-status"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "专辑商品广告-删除",
+      "module": "colladvertise",
+      "apis": [
+        "delete"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品专辑",
+      "module": "collections",
+      "apis": [
+        "list",
+        "info",
+        "create",
+        "update",
+        "get_products",
+        "update_products",
+        "unbind_product",
+        "set_top",
+        "unset_top",
+        "delete",
+        "filter-all",
+        "filter-current",
+        "filter-save"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "专辑列表",
+      "module": "collections",
+      "apis": [
+        "list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "专辑详情",
+      "module": "collections",
+      "apis": [
+        "info"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "创建专辑",
+      "module": "collections",
+      "apis": [
+        "create"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "更新专辑",
+      "module": "collections",
+      "apis": [
+        "update"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "专辑商品列表",
+      "module": "collections",
+      "apis": [
+        "get_products"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "批量增删专辑商品",
+      "module": "collections",
+      "apis": [
+        "update_products"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "解绑单个商品",
+      "module": "collections",
+      "apis": [
+        "unbind_product"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "置顶商品",
+      "module": "collections",
+      "apis": [
+        "set_top"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "取消置顶商品",
+      "module": "collections",
+      "apis": [
+        "unset_top"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "删除专辑",
+      "module": "collections",
+      "apis": [
+        "delete"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "全部过滤属性",
+      "module": "collections",
+      "apis": [
+        "filter-all"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "当前过滤属性",
+      "module": "collections",
+      "apis": [
+        "filter-current"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "保存过滤属性",
+      "module": "collections",
+      "apis": [
+        "filter-save"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "专辑商品动态排序",
+      "module": "collsort",
+      "apis": [
+        "get",
+        "set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "专辑商品动态排序-获取配置",
+      "module": "collsort",
+      "apis": [
+        "get"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "专辑商品动态排序-保存配置",
+      "module": "collsort",
+      "apis": [
+        "set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "专辑规格主图",
+      "module": "collvariantimage",
+      "apis": [
+        "get",
+        "set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "专辑规格主图-获取配置",
+      "module": "collvariantimage",
+      "apis": [
+        "get"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "专辑规格主图-保存配置",
+      "module": "collvariantimage",
+      "apis": [
+        "set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品属性色卡",
+      "module": "colorcard",
+      "apis": [
+        "get",
+        "set",
+        "list",
+        "info",
+        "create",
+        "update",
+        "delete"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品属性色卡-获取配置",
+      "module": "colorcard",
+      "apis": [
+        "get"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品属性色卡-保存配置",
+      "module": "colorcard",
+      "apis": [
+        "set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品属性色卡-列表",
+      "module": "colorcard",
+      "apis": [
+        "list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品属性色卡-详情",
+      "module": "colorcard",
+      "apis": [
+        "info"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品属性色卡-创建",
+      "module": "colorcard",
+      "apis": [
+        "create"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品属性色卡-更新",
+      "module": "colorcard",
+      "apis": [
+        "update"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品属性色卡-删除",
+      "module": "colorcard",
+      "apis": [
+        "delete"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "contacts自定义表单",
+      "module": "contactsform",
+      "apis": [
+        "change-position",
+        "delete",
+        "get",
+        "info",
+        "list",
+        "save",
+        "set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "contacts自定义表单-更改位置",
+      "module": "contactsform",
+      "apis": [
+        "change-position"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "contacts自定义表单-删除",
+      "module": "contactsform",
+      "apis": [
+        "delete"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "contacts自定义表单-获取配置",
+      "module": "contactsform",
+      "apis": [
+        "get"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "contacts自定义表单-详细",
+      "module": "contactsform",
+      "apis": [
+        "info"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "contacts自定义表单-列表",
+      "module": "contactsform",
+      "apis": [
+        "list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "contacts自定义表单-保存",
+      "module": "contactsform",
+      "apis": [
+        "save"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "contacts自定义表单-保存配置",
+      "module": "contactsform",
+      "apis": [
+        "set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "优惠券",
+      "module": "coupon",
+      "apis": [
+        "list",
+        "active-list",
+        "info",
+        "create",
+        "update",
+        "delete",
+        "disable",
+        "generate",
+        "statistics-info",
+        "statistics-list",
+        "statistics-all"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "优惠券列表",
+      "module": "coupon",
+      "apis": [
+        "list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "进行中优惠券列表",
+      "module": "coupon",
+      "apis": [
+        "active-list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "优惠券详情",
+      "module": "coupon",
+      "apis": [
+        "info"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "创建优惠券",
+      "module": "coupon",
+      "apis": [
+        "create"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "更新优惠券",
+      "module": "coupon",
+      "apis": [
+        "update"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "删除优惠券",
+      "module": "coupon",
+      "apis": [
+        "delete"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "提前结束优惠券",
+      "module": "coupon",
+      "apis": [
+        "disable"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "生成优惠券码",
+      "module": "coupon",
+      "apis": [
+        "generate"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "单个优惠券统计",
+      "module": "coupon",
+      "apis": [
+        "statistics-info"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "所有优惠券统计列表",
+      "module": "coupon",
+      "apis": [
+        "statistics-list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "优惠券汇总统计",
+      "module": "coupon",
+      "apis": [
+        "statistics-all"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "多货币",
+      "module": "currency",
+      "apis": [
+        "get",
+        "set",
+        "all-currencies",
+        "get-rate"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "多货币-获取配置",
+      "module": "currency",
+      "apis": [
+        "get"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "多货币-保存配置",
+      "module": "currency",
+      "apis": [
+        "set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "多货币-所有货币列表",
+      "module": "currency",
+      "apis": [
+        "all-currencies"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "多货币-获取实时货币汇率",
+      "module": "currency",
+      "apis": [
+        "get-rate"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "客户管理",
+      "module": "customer",
+      "apis": [
+        "list",
+        "info",
+        "create",
+        "update",
+        "delete",
+        "order_list",
+        "address_list",
+        "contacts_list",
+        "contacts_info",
+        "contacts_status"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "客户列表",
+      "module": "customer",
+      "apis": [
+        "list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "客户详情",
+      "module": "customer",
+      "apis": [
+        "info"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "创建客户",
+      "module": "customer",
+      "apis": [
+        "create"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "更新客户",
+      "module": "customer",
+      "apis": [
+        "update"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "删除客户",
+      "module": "customer",
+      "apis": [
+        "delete"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "客户订单列表",
+      "module": "customer",
+      "apis": [
+        "order_list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "客户收货地址列表",
+      "module": "customer",
+      "apis": [
+        "address_list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "客户留言列表",
+      "module": "customer",
+      "apis": [
+        "contacts_list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "客户留言详情",
+      "module": "customer",
+      "apis": [
+        "contacts_info"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "更改留言状态",
+      "module": "customer",
+      "apis": [
+        "contacts_status"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "会员等级",
+      "module": "customervip",
+      "apis": [
+        "delete",
+        "enable-all-list",
+        "info",
+        "list",
+        "save"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "会员等级-删除",
+      "module": "customervip",
+      "apis": [
+        "delete"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "会员等级-全部激活列表",
+      "module": "customervip",
+      "apis": [
+        "enable-all-list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "会员等级-详细",
+      "module": "customervip",
+      "apis": [
+        "info"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "会员等级-列表",
+      "module": "customervip",
+      "apis": [
+        "list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "会员等级-保存",
+      "module": "customervip",
+      "apis": [
+        "save"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "自定义文件",
+      "module": "customfile",
+      "apis": [
+        "list",
+        "info",
+        "create",
+        "update",
+        "change-status",
+        "delete"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "自定义文件-列表",
+      "module": "customfile",
+      "apis": [
+        "list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "自定义文件-详细",
+      "module": "customfile",
+      "apis": [
+        "info"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "自定义文件-创建",
+      "module": "customfile",
+      "apis": [
+        "create"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "自定义文件-更新",
+      "module": "customfile",
+      "apis": [
+        "update"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "自定义文件-更改状态",
+      "module": "customfile",
+      "apis": [
+        "change-status"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "自定义文件-删除",
+      "module": "customfile",
+      "apis": [
+        "delete"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "订单强化召回",
+      "module": "emailrecall",
+      "apis": [
+        "activities-delete",
+        "activities-info",
+        "activities-list",
+        "activities-message-delete",
+        "activities-message-info",
+        "activities-message-list",
+        "activities-message-save",
+        "activities-save",
+        "get",
+        "message-email-default-theme",
+        "message-email-vars",
+        "message-sms-default-theme",
+        "message-sms-vars",
+        "message-system-example-email-theme",
+        "message-template-delete",
+        "message-template-info",
+        "message-template-list",
+        "message-template-save",
+        "message-template-select-list",
+        "order-info",
+        "order-list",
+        "set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "订单强化召回-召回活动-删除",
+      "module": "emailrecall",
+      "apis": [
+        "activities-delete"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "订单强化召回-召回活动-详情",
+      "module": "emailrecall",
+      "apis": [
+        "activities-info"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "订单强化召回-召回活动-列表",
+      "module": "emailrecall",
+      "apis": [
+        "activities-list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "订单强化召回-召回活动-消息-删除",
+      "module": "emailrecall",
+      "apis": [
+        "activities-message-delete"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "订单强化召回-召回活动-消息-详情",
+      "module": "emailrecall",
+      "apis": [
+        "activities-message-info"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "订单强化召回-召回活动-消息-列表",
+      "module": "emailrecall",
+      "apis": [
+        "activities-message-list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "订单强化召回-召回活动-消息-保存",
+      "module": "emailrecall",
+      "apis": [
+        "activities-message-save"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "订单强化召回-召回活动-保存",
+      "module": "emailrecall",
+      "apis": [
+        "activities-save"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "订单强化召回-获取配置",
+      "module": "emailrecall",
+      "apis": [
+        "get"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "订单强化召回-消息模版-默认邮件模版",
+      "module": "emailrecall",
+      "apis": [
+        "message-email-default-theme"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "订单强化召回-消息模版-邮件变量",
+      "module": "emailrecall",
+      "apis": [
+        "message-email-vars"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "订单强化召回-消息模版-默认短信模版",
+      "module": "emailrecall",
+      "apis": [
+        "message-sms-default-theme"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "订单强化召回-消息模版-短信变量",
+      "module": "emailrecall",
+      "apis": [
+        "message-sms-vars"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "订单强化召回-消息模版-系统示例邮件模版列表",
+      "module": "emailrecall",
+      "apis": [
+        "message-system-example-email-theme"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "订单强化召回-消息模版-删除",
+      "module": "emailrecall",
+      "apis": [
+        "message-template-delete"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "订单强化召回-消息模版-详细",
+      "module": "emailrecall",
+      "apis": [
+        "message-template-info"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "订单强化召回-消息模版-列表",
+      "module": "emailrecall",
+      "apis": [
+        "message-template-list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "订单强化召回-消息模版-保存",
+      "module": "emailrecall",
+      "apis": [
+        "message-template-save"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "订单强化召回-消息模版-下拉条列表",
+      "module": "emailrecall",
+      "apis": [
+        "message-template-select-list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "订单强化召回-营销订单-详细",
+      "module": "emailrecall",
+      "apis": [
+        "order-info"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "订单强化召回-营销订单-列表",
+      "module": "emailrecall",
+      "apis": [
+        "order-list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "订单强化召回-保存配置",
+      "module": "emailrecall",
+      "apis": [
+        "set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "facebook插件",
+      "module": "facebook",
+      "apis": [
+        "get",
+        "set",
+        "feed-list",
+        "feed-info",
+        "feed-save",
+        "feed-delete"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "facebook-获取配置",
+      "module": "facebook",
+      "apis": [
+        "get"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "facebook-保存配置",
+      "module": "facebook",
+      "apis": [
+        "set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "facebook-feed-列表",
+      "module": "facebook",
+      "apis": [
+        "feed-list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "facebook-feed-详细",
+      "module": "facebook",
+      "apis": [
+        "feed-info"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "facebook-feed-保存",
+      "module": "facebook",
+      "apis": [
+        "feed-save"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "facebook-feed-删除",
+      "module": "facebook",
+      "apis": [
+        "feed-delete"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "facebook登录",
+      "module": "fblogin",
+      "apis": [
+        "get",
+        "set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "facebook登录-获取配置",
+      "module": "fblogin",
+      "apis": [
+        "get"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "facebook登录-保存配置",
+      "module": "fblogin",
+      "apis": [
+        "set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "系统feed",
+      "module": "feed",
+      "apis": [
+        "generate",
+        "change-auto-update"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "生成feed",
+      "module": "feed",
+      "apis": [
+        "generate"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "更改feed自动更新状态",
+      "module": "feed",
+      "apis": [
+        "change-auto-update"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "文件上传助手",
+      "module": "fileupload",
+      "apis": [
+        "list",
+        "upload",
+        "delete"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "文件上传助手-列表",
+      "module": "fileupload",
+      "apis": [
+        "list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "文件上传助手-上传",
+      "module": "fileupload",
+      "apis": [
+        "upload"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "文件上传助手-删除",
+      "module": "fileupload",
+      "apis": [
+        "delete"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "购物车悬浮栏",
+      "module": "fixedcart",
+      "apis": [
+        "get",
+        "set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "购物车悬浮栏-获取配置",
+      "module": "fixedcart",
+      "apis": [
+        "get"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "购物车悬浮栏-保存配置",
+      "module": "fixedcart",
+      "apis": [
+        "set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "Cookie意见征求",
+      "module": "gcookie",
+      "apis": [
+        "get",
+        "set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "Cookie意见征求-获取配置",
+      "module": "gcookie",
+      "apis": [
+        "get"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "Cookie意见征求-保存配置",
+      "module": "gcookie",
+      "apis": [
+        "set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "GEO（Generative Engine Optimization）",
+      "module": "geo",
+      "apis": [
+        "get-geo-status",
+        "enable-geo",
+        "disable-geo",
+        "product-list",
+        "product-info",
+        "product-save",
+        "product-delete",
+        "collection-list",
+        "collection-info",
+        "collection-save",
+        "collection-delete",
+        "page-list",
+        "page-info",
+        "page-save",
+        "page-delete",
+        "blog-collection-list",
+        "blog-collection-info",
+        "blog-collection-save",
+        "blog-collection-delete",
+        "article-list",
+        "article-info",
+        "article-save",
+        "article-delete"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "GEO-获取状态",
+      "module": "geo",
+      "apis": [
+        "get-geo-status"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "GEO-开启功能",
+      "module": "geo",
+      "apis": [
+        "enable-geo"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "GEO-关闭功能",
+      "module": "geo",
+      "apis": [
+        "disable-geo"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "GEO-商品-列表",
+      "module": "geo",
+      "apis": [
+        "product-list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "GEO-商品-详细",
+      "module": "geo",
+      "apis": [
+        "product-info"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "GEO-商品-保存",
+      "module": "geo",
+      "apis": [
+        "product-save"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "GEO-商品-删除",
+      "module": "geo",
+      "apis": [
+        "product-delete"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "GEO-商品专辑-列表",
+      "module": "geo",
+      "apis": [
+        "collection-list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "GEO-商品专辑-详细",
+      "module": "geo",
+      "apis": [
+        "collection-info"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "GEO-商品专辑-保存",
+      "module": "geo",
+      "apis": [
+        "collection-save"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "GEO-商品专辑-删除",
+      "module": "geo",
+      "apis": [
+        "collection-delete"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "GEO-自定义页面-列表",
+      "module": "geo",
+      "apis": [
+        "page-list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "GEO-自定义页面-详细",
+      "module": "geo",
+      "apis": [
+        "page-info"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "GEO-自定义页面-保存",
+      "module": "geo",
+      "apis": [
+        "page-save"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "GEO-自定义页面-删除",
+      "module": "geo",
+      "apis": [
+        "page-delete"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "GEO-博客专辑-列表",
+      "module": "geo",
+      "apis": [
+        "blog-collection-list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "GEO-博客专辑-详细",
+      "module": "geo",
+      "apis": [
+        "blog-collection-info"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "GEO-博客专辑-保存",
+      "module": "geo",
+      "apis": [
+        "blog-collection-save"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "GEO-博客专辑-删除",
+      "module": "geo",
+      "apis": [
+        "blog-collection-delete"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "GEO-博客文章-列表",
+      "module": "geo",
+      "apis": [
+        "article-list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "GEO-博客文章-详细",
+      "module": "geo",
+      "apis": [
+        "article-info"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "GEO-博客文章-保存",
+      "module": "geo",
+      "apis": [
+        "article-save"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "GEO-博客文章-删除",
+      "module": "geo",
+      "apis": [
+        "article-delete"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "GOAFFPRO插件",
+      "module": "goaffpro",
+      "apis": [
+        "get",
+        "set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "GOAFFPRO-获取配置",
+      "module": "goaffpro",
+      "apis": [
+        "get"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "GOAFFPRO-保存配置",
+      "module": "goaffpro",
+      "apis": [
+        "set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "google插件",
+      "module": "google",
+      "apis": [
+        "analysis-get",
+        "analysis-set",
+        "advertise-get",
+        "advertise-set",
+        "advertise-goal-types",
+        "feed-list",
+        "feed-info",
+        "feed-save",
+        "feed-delete",
+        "feed-get",
+        "feed-set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "google analysis-获取配置",
+      "module": "google",
+      "apis": [
+        "analysis-get"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "google analysis-保存配置",
+      "module": "google",
+      "apis": [
+        "analysis-set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "google advertise-获取配置",
+      "module": "google",
+      "apis": [
+        "advertise-get"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "google advertise-保存配置",
+      "module": "google",
+      "apis": [
+        "advertise-set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "google advertise-Conversion Goal",
+      "module": "google",
+      "apis": [
+        "advertise-goal-types"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "google feed-列表",
+      "module": "google",
+      "apis": [
+        "feed-list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "google feed-详细",
+      "module": "google",
+      "apis": [
+        "feed-info"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "google feed-保存",
+      "module": "google",
+      "apis": [
+        "feed-save"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "google feed-删除",
+      "module": "google",
+      "apis": [
+        "feed-delete"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "google feed-获取配置",
+      "module": "google",
+      "apis": [
+        "feed-get"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "google feed-保存配置",
+      "module": "google",
+      "apis": [
+        "feed-set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "google登录",
+      "module": "googlelogin",
+      "apis": [
+        "get",
+        "set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "google登录-获取配置",
+      "module": "googlelogin",
+      "apis": [
+        "get"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "google登录-保存配置",
+      "module": "googlelogin",
+      "apis": [
+        "set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "Google SEO结构化数据",
+      "module": "goseo",
+      "apis": [
+        "get",
+        "set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "Google SEO结构化数据-获取",
+      "module": "goseo",
+      "apis": [
+        "get"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "Google SEO结构化数据-保存",
+      "module": "goseo",
+      "apis": [
+        "set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品组合购买",
+      "module": "groupbuy",
+      "apis": [
+        "list",
+        "info",
+        "create",
+        "update",
+        "delete",
+        "select-list",
+        "product-list",
+        "add-and-delete-product",
+        "delete-product"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品组合购买-列表",
+      "module": "groupbuy",
+      "apis": [
+        "list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品组合购买-详情",
+      "module": "groupbuy",
+      "apis": [
+        "info"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品组合购买-创建",
+      "module": "groupbuy",
+      "apis": [
+        "create"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品组合购买-更新",
+      "module": "groupbuy",
+      "apis": [
+        "update"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品组合购买-删除",
+      "module": "groupbuy",
+      "apis": [
+        "delete"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品组合购买-下拉列表",
+      "module": "groupbuy",
+      "apis": [
+        "select-list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品组合购买-商品列表",
+      "module": "groupbuy",
+      "apis": [
+        "product-list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品组合购买-更新商品",
+      "module": "groupbuy",
+      "apis": [
+        "add-and-delete-product"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品组合购买-删除商品",
+      "module": "groupbuy",
+      "apis": [
+        "delete-product"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "图片格式转webp",
+      "module": "imagetowebp",
+      "apis": [
+        "get",
+        "set",
+        "add-task"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "图片格式转webp-获取配置",
+      "module": "imagetowebp",
+      "apis": [
+        "get"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "图片格式转webp-保存配置",
+      "module": "imagetowebp",
+      "apis": [
+        "set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "图片格式转webp-Add Task",
+      "module": "imagetowebp",
+      "apis": [
+        "add-task"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "订单保险",
+      "module": "insurance",
+      "apis": [
+        "get",
+        "set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "订单保险-获取配置",
+      "module": "insurance",
+      "apis": [
+        "get"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "订单保险-保存配置",
+      "module": "insurance",
+      "apis": [
+        "set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "日本订单结账页",
+      "module": "japancheckout",
+      "apis": [
+        "get",
+        "set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "日本订单结账页-获取配置",
+      "module": "japancheckout",
+      "apis": [
+        "get"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "日本订单结账页-保存配置",
+      "module": "japancheckout",
+      "apis": [
+        "set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "多语言",
+      "module": "language",
+      "apis": [
+        "config-get",
+        "config-set",
+        "all-languages",
+        "shop-languages",
+        "save-language",
+        "translate-langs",
+        "get-collection-translate",
+        "save-collection-translate",
+        "get-blog-article-translate",
+        "save-blog-article-translate",
+        "get-blog-collection-translate",
+        "save-blog-collection-translate",
+        "get-page-translate",
+        "save-page-translate",
+        "get-menu-item-translate",
+        "save-menu-item-translate",
+        "get-home-seo-translate",
+        "save-home-seo-translate",
+        "get-product-translate-data",
+        "save-product-translate-body",
+        "get-option-translate",
+        "get-option-item-translate",
+        "save-product-option-translate",
+        "save-product-item-translate"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "获取多语言配置",
+      "module": "language",
+      "apis": [
+        "config-get"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "保存多语言配置",
+      "module": "language",
+      "apis": [
+        "config-set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "所有语言列表",
+      "module": "language",
+      "apis": [
+        "all-languages"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "店铺已配置语言",
+      "module": "language",
+      "apis": [
+        "shop-languages"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "保存店铺语言",
+      "module": "language",
+      "apis": [
+        "save-language"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "翻译语言列表",
+      "module": "language",
+      "apis": [
+        "translate-langs"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "获取专辑翻译",
+      "module": "language",
+      "apis": [
+        "get-collection-translate"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "保存专辑翻译",
+      "module": "language",
+      "apis": [
+        "save-collection-translate"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "获取博客文章翻译",
+      "module": "language",
+      "apis": [
+        "get-blog-article-translate"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "保存博客文章翻译",
+      "module": "language",
+      "apis": [
+        "save-blog-article-translate"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "获取博客专辑翻译",
+      "module": "language",
+      "apis": [
+        "get-blog-collection-translate"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "保存博客专辑翻译",
+      "module": "language",
+      "apis": [
+        "save-blog-collection-translate"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "获取自定义页面翻译",
+      "module": "language",
+      "apis": [
+        "get-page-translate"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "保存自定义页面翻译",
+      "module": "language",
+      "apis": [
+        "save-page-translate"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "获取菜单子项翻译",
+      "module": "language",
+      "apis": [
+        "get-menu-item-translate"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "保存菜单子项翻译",
+      "module": "language",
+      "apis": [
+        "save-menu-item-translate"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "获取首页SEO翻译",
+      "module": "language",
+      "apis": [
+        "get-home-seo-translate"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "保存首页SEO翻译",
+      "module": "language",
+      "apis": [
+        "save-home-seo-translate"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "获取商品翻译数据",
+      "module": "language",
+      "apis": [
+        "get-product-translate-data"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "保存商品主体翻译",
+      "module": "language",
+      "apis": [
+        "save-product-translate-body"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "获取商品Option翻译(分页)",
+      "module": "language",
+      "apis": [
+        "get-option-translate"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "获取商品Option Items翻译(分页)",
+      "module": "language",
+      "apis": [
+        "get-option-item-translate"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "保存商品Option翻译",
+      "module": "language",
+      "apis": [
+        "save-product-option-translate"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "保存商品Item翻译",
+      "module": "language",
+      "apis": [
+        "save-product-item-translate"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "在线聊天",
+      "module": "livechat",
+      "apis": [
+        "get",
+        "set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "在线聊天-获取配置",
+      "module": "livechat",
+      "apis": [
+        "get"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "在线聊天-保存配置",
+      "module": "livechat",
+      "apis": [
+        "set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "菜单管理",
+      "module": "menu",
+      "apis": [
+        "list",
+        "info",
+        "create",
+        "update",
+        "delete",
+        "url-select"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "菜单树列表",
+      "module": "menu",
+      "apis": [
+        "list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "菜单树详情",
+      "module": "menu",
+      "apis": [
+        "info"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "创建菜单树",
+      "module": "menu",
+      "apis": [
+        "create"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "更新菜单树",
+      "module": "menu",
+      "apis": [
+        "update"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "删除菜单树",
+      "module": "menu",
+      "apis": [
+        "delete"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "URL选择器",
+      "module": "menu",
+      "apis": [
+        "url-select"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "消息通知",
+      "module": "notice",
+      "apis": [
+        "email-config-get",
+        "email-config-set",
+        "categorys",
+        "types",
+        "theme-list",
+        "reload-all",
+        "reload-special",
+        "theme-info",
+        "theme-change-status",
+        "theme-update",
+        "theme-test-send",
+        "theme-get-languages",
+        "theme-save-languages",
+        "theme-delete-languages",
+        "sms-config-get",
+        "sms-config-set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "邮件配置-获取",
+      "module": "notice",
+      "apis": [
+        "email-config-get"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "邮件配置-保存",
+      "module": "notice",
+      "apis": [
+        "email-config-set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "邮件分类列表",
+      "module": "notice",
+      "apis": [
+        "categorys"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "邮件类型列表",
+      "module": "notice",
+      "apis": [
+        "types"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "邮件模版-列表",
+      "module": "notice",
+      "apis": [
+        "theme-list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "邮件模版-全部还原",
+      "module": "notice",
+      "apis": [
+        "reload-all"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "邮件模版-指定还原",
+      "module": "notice",
+      "apis": [
+        "reload-special"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "邮件模版-详细",
+      "module": "notice",
+      "apis": [
+        "theme-info"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "邮件模版-更改状态",
+      "module": "notice",
+      "apis": [
+        "theme-change-status"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "邮件模版-更新",
+      "module": "notice",
+      "apis": [
+        "theme-update"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "邮件模版-测试发送",
+      "module": "notice",
+      "apis": [
+        "theme-test-send"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "邮件模版-获取多语言",
+      "module": "notice",
+      "apis": [
+        "theme-get-languages"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "邮件模版-保存多语言",
+      "module": "notice",
+      "apis": [
+        "theme-save-languages"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "邮件模版-删除多语言",
+      "module": "notice",
+      "apis": [
+        "theme-delete-languages"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "短信配置-获取",
+      "module": "notice",
+      "apis": [
+        "sms-config-get"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "短信配置-保存",
+      "module": "notice",
+      "apis": [
+        "sms-config-set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "订单管理",
+      "module": "order",
+      "apis": [
+        "list-recalled",
+        "list-pending",
+        "info",
+        "history-log",
+        "address-get",
+        "address-set",
+        "tag-add",
+        "tag-delete",
+        "remark-save",
+        "archive",
+        "archive-cancel",
+        "create",
+        "cancel",
+        "force-pay",
+        "pending-cancel",
+        "pending-change-discount",
+        "pending-cancel-discount",
+        "fulfill-product-list",
+        "fulfill-dispatch",
+        "fulfill-shipped-list",
+        "fulfill-cancel",
+        "fulfill-receive",
+        "fulfill-cancel-receive",
+        "fulfill-update-shipping"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "待处理订单列表",
+      "module": "order",
+      "apis": [
+        "list-recalled"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "未完成订单列表",
+      "module": "order",
+      "apis": [
+        "list-pending"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "订单详情",
+      "module": "order",
+      "apis": [
+        "info"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "历史日志",
+      "module": "order",
+      "apis": [
+        "history-log"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "获取收货地址",
+      "module": "order",
+      "apis": [
+        "address-get"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "修改收货地址",
+      "module": "order",
+      "apis": [
+        "address-set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "添加标签",
+      "module": "order",
+      "apis": [
+        "tag-add"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "删除标签",
+      "module": "order",
+      "apis": [
+        "tag-delete"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "保存备注",
+      "module": "order",
+      "apis": [
+        "remark-save"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "归档订单",
+      "module": "order",
+      "apis": [
+        "archive"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "取消归档",
+      "module": "order",
+      "apis": [
+        "archive-cancel"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "后台创建订单",
+      "module": "order",
+      "apis": [
+        "create"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "待处理订单-取消",
+      "module": "order",
+      "apis": [
+        "cancel"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "未完成订单-强制支付",
+      "module": "order",
+      "apis": [
+        "force-pay"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "未完成订单-取消",
+      "module": "order",
+      "apis": [
+        "pending-cancel"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "未完成订单-更改优惠",
+      "module": "order",
+      "apis": [
+        "pending-change-discount"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "未完成订单-取消优惠",
+      "module": "order",
+      "apis": [
+        "pending-cancel-discount"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "可发货商品列表",
+      "module": "order",
+      "apis": [
+        "fulfill-product-list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "创建包裹发货",
+      "module": "order",
+      "apis": [
+        "fulfill-dispatch"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "已发货包裹列表",
+      "module": "order",
+      "apis": [
+        "fulfill-shipped-list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "取消发货",
+      "module": "order",
+      "apis": [
+        "fulfill-cancel"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "确认收货",
+      "module": "order",
+      "apis": [
+        "fulfill-receive"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "取消收货",
+      "module": "order",
+      "apis": [
+        "fulfill-cancel-receive"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "更新包裹物流",
+      "module": "order",
+      "apis": [
+        "fulfill-update-shipping"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "订单发票invoice",
+      "module": "orderinvoice",
+      "apis": [
+        "example",
+        "generate-html-theme",
+        "get-default-html-theme",
+        "get-html-theme",
+        "get",
+        "save-html-theme",
+        "set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "订单发票invoice-发票html模版示例",
+      "module": "orderinvoice",
+      "apis": [
+        "example"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "订单发票invoice-生成发票html模版",
+      "module": "orderinvoice",
+      "apis": [
+        "generate-html-theme"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "订单发票invoice-默认发票html模版",
+      "module": "orderinvoice",
+      "apis": [
+        "get-default-html-theme"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "订单发票invoice-获取发票html模版",
+      "module": "orderinvoice",
+      "apis": [
+        "get-html-theme"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "订单发票invoice-获取配置",
+      "module": "orderinvoice",
+      "apis": [
+        "get"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "订单发票invoice-保存发票html模版",
+      "module": "orderinvoice",
+      "apis": [
+        "save-html-theme"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "订单发票invoice-保存配置",
+      "module": "orderinvoice",
+      "apis": [
+        "set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "订单结账备注",
+      "module": "orderremark",
+      "apis": [
+        "get",
+        "set",
+        "list",
+        "info",
+        "save",
+        "delete"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "订单结账备注-获取配置",
+      "module": "orderremark",
+      "apis": [
+        "get"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "订单结账备注-保存配置",
+      "module": "orderremark",
+      "apis": [
+        "set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "订单结账备注-列表",
+      "module": "orderremark",
+      "apis": [
+        "list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "订单结账备注-详情",
+      "module": "orderremark",
+      "apis": [
+        "info"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "订单结账备注-保存",
+      "module": "orderremark",
+      "apis": [
+        "save"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "订单结账备注-删除",
+      "module": "orderremark",
+      "apis": [
+        "delete"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "订单小费",
+      "module": "ordertips",
+      "apis": [
+        "get",
+        "set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "订单小费-获取配置",
+      "module": "ordertips",
+      "apis": [
+        "get"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "订单小费-保存配置",
+      "module": "ordertips",
+      "apis": [
+        "set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "自定义页面",
+      "module": "page",
+      "apis": [
+        "list",
+        "info",
+        "create",
+        "update",
+        "delete"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "页面列表",
+      "module": "page",
+      "apis": [
+        "list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "页面详情",
+      "module": "page",
+      "apis": [
+        "info"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "创建页面",
+      "module": "page",
+      "apis": [
+        "create"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "更新页面",
+      "module": "page",
+      "apis": [
+        "update"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "删除页面",
+      "module": "page",
+      "apis": [
+        "delete"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "系统支付",
+      "module": "payment",
+      "apis": [
+        "list",
+        "active-list",
+        "update-status",
+        "set-top",
+        "cancel-top",
+        "info"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "系统支付-所有列表",
+      "module": "payment",
+      "apis": [
+        "list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "系统支付-已激活列表",
+      "module": "payment",
+      "apis": [
+        "active-list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "系统支付-更新状态",
+      "module": "payment",
+      "apis": [
+        "update-status"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "系统支付-置顶",
+      "module": "payment",
+      "apis": [
+        "set-top"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "系统支付-取消置顶",
+      "module": "payment",
+      "apis": [
+        "cancel-top"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "系统支付-详情",
+      "module": "payment",
+      "apis": [
+        "info"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "权限管理",
+      "module": "permission",
+      "apis": [
+        "resource-tree",
+        "role-create",
+        "role-delete",
+        "role-info",
+        "role-list",
+        "role-update",
+        "user-create",
+        "user-delete",
+        "user-info",
+        "user-list",
+        "user-role",
+        "user-status",
+        "user-update",
+        "role-select-list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "资源树信息",
+      "module": "permission",
+      "apis": [
+        "resource-tree"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "创建角色",
+      "module": "permission",
+      "apis": [
+        "role-create"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "删除角色",
+      "module": "permission",
+      "apis": [
+        "role-delete"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "角色详情",
+      "module": "permission",
+      "apis": [
+        "role-info"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "角色列表",
+      "module": "permission",
+      "apis": [
+        "role-list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "更新角色",
+      "module": "permission",
+      "apis": [
+        "role-update"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "创建操作员",
+      "module": "permission",
+      "apis": [
+        "user-create"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "删除操作员",
+      "module": "permission",
+      "apis": [
+        "user-delete"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "操作员详情",
+      "module": "permission",
+      "apis": [
+        "user-info"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "操作员列表",
+      "module": "permission",
+      "apis": [
+        "user-list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "更新操作员角色",
+      "module": "permission",
+      "apis": [
+        "user-role"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "更新操作员状态",
+      "module": "permission",
+      "apis": [
+        "user-status"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "更新操作员",
+      "module": "permission",
+      "apis": [
+        "user-update"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "权限-角色下拉列表",
+      "module": "permission",
+      "apis": [
+        "role-select-list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "pinterest插件",
+      "module": "pinterest",
+      "apis": [
+        "ads-get",
+        "ads-set",
+        "catalog-feed-list",
+        "catalog-feed-info",
+        "catalog-feed-save",
+        "catalog-feed-delete",
+        "rss-feed-list",
+        "rss-feed-info",
+        "rss-feed-save",
+        "rss-feed-delete"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "pinterest-获取配置",
+      "module": "pinterest",
+      "apis": [
+        "ads-get"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "pinterest-保存配置",
+      "module": "pinterest",
+      "apis": [
+        "ads-set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "pinterest-目录feed-列表",
+      "module": "pinterest",
+      "apis": [
+        "catalog-feed-list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "pinterest-目录feed-详细",
+      "module": "pinterest",
+      "apis": [
+        "catalog-feed-info"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "pinterest-目录feed-保存",
+      "module": "pinterest",
+      "apis": [
+        "catalog-feed-save"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "pinterest-目录feed-删除",
+      "module": "pinterest",
+      "apis": [
+        "catalog-feed-delete"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "pinterest-Rss feed-列表",
+      "module": "pinterest",
+      "apis": [
+        "rss-feed-list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "pinterest-Rss feed-详细",
+      "module": "pinterest",
+      "apis": [
+        "rss-feed-info"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "pinterest-Rss feed-保存",
+      "module": "pinterest",
+      "apis": [
+        "rss-feed-save"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "pinterest-Rssfeed-删除",
+      "module": "pinterest",
+      "apis": [
+        "rss-feed-delete"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "弹窗公告",
+      "module": "popup",
+      "apis": [
+        "list",
+        "info",
+        "create",
+        "update",
+        "delete",
+        "types",
+        "change-status",
+        "copy",
+        "get-rebate-info"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "弹窗公告-列表",
+      "module": "popup",
+      "apis": [
+        "list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "弹窗公告-详细",
+      "module": "popup",
+      "apis": [
+        "info"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "弹窗公告-创建",
+      "module": "popup",
+      "apis": [
+        "create"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "弹窗公告-更新",
+      "module": "popup",
+      "apis": [
+        "update"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "弹窗公告-删除",
+      "module": "popup",
+      "apis": [
+        "delete"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "弹窗公告-类型列表",
+      "module": "popup",
+      "apis": [
+        "types"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "弹窗公告-更改状态",
+      "module": "popup",
+      "apis": [
+        "change-status"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "弹窗公告-复制",
+      "module": "popup",
+      "apis": [
+        "copy"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "弹窗公告-得到满减活动详情",
+      "module": "popup",
+      "apis": [
+        "get-rebate-info"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品附加属性",
+      "module": "prodattr",
+      "apis": [
+        "get",
+        "set",
+        "attr-list",
+        "attr-select-list",
+        "attr-info",
+        "attr-create",
+        "attr-update",
+        "attr-delete",
+        "attr-and-items",
+        "items-list",
+        "items-save",
+        "items-save-all",
+        "items-delete",
+        "mutil-product-set-attr"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品附加属性-获取配置",
+      "module": "prodattr",
+      "apis": [
+        "get"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品附加属性-保存配置",
+      "module": "prodattr",
+      "apis": [
+        "set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品附加属性-属性列表",
+      "module": "prodattr",
+      "apis": [
+        "attr-list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品附加属性-属性下拉列表",
+      "module": "prodattr",
+      "apis": [
+        "attr-select-list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品附加属性-属性详情",
+      "module": "prodattr",
+      "apis": [
+        "attr-info"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品附加属性-属性创建",
+      "module": "prodattr",
+      "apis": [
+        "attr-create"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品附加属性-属性更新",
+      "module": "prodattr",
+      "apis": [
+        "attr-update"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品附加属性-属性删除",
+      "module": "prodattr",
+      "apis": [
+        "attr-delete"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品附加属性-所有属性及子项",
+      "module": "prodattr",
+      "apis": [
+        "attr-and-items"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品附加属性-子项列表",
+      "module": "prodattr",
+      "apis": [
+        "items-list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品附加属性-子项保存",
+      "module": "prodattr",
+      "apis": [
+        "items-save"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品附加属性-子项保存多个",
+      "module": "prodattr",
+      "apis": [
+        "items-save-all"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品附加属性-子项删除",
+      "module": "prodattr",
+      "apis": [
+        "items-delete"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品附加属性-商品批量设置",
+      "module": "prodattr",
+      "apis": [
+        "mutil-product-set-attr"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品禁售",
+      "module": "prodban",
+      "apis": [
+        "change-status",
+        "delete",
+        "get",
+        "info",
+        "list",
+        "product-list",
+        "save",
+        "set",
+        "update-product"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品禁售-更改状态",
+      "module": "prodban",
+      "apis": [
+        "change-status"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品禁售-删除",
+      "module": "prodban",
+      "apis": [
+        "delete"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品禁售-获取配置",
+      "module": "prodban",
+      "apis": [
+        "get"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品禁售-详细",
+      "module": "prodban",
+      "apis": [
+        "info"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品禁售-列表",
+      "module": "prodban",
+      "apis": [
+        "list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品禁售-商品列表",
+      "module": "prodban",
+      "apis": [
+        "product-list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品禁售-保存",
+      "module": "prodban",
+      "apis": [
+        "save"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品禁售-保存配置",
+      "module": "prodban",
+      "apis": [
+        "set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品禁售-更新商品",
+      "module": "prodban",
+      "apis": [
+        "update-product"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品专辑列表",
+      "module": "prodcollection",
+      "apis": [
+        "get",
+        "set",
+        "custom-filter-list",
+        "custom-filter-info",
+        "custom-filter-create",
+        "custom-filter-update",
+        "custom-filter-delete",
+        "collections-list",
+        "collections-info",
+        "collections-create",
+        "collections-update",
+        "collections-delete"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品专辑列表-获取配置",
+      "module": "prodcollection",
+      "apis": [
+        "get"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品专辑列表-保存配置",
+      "module": "prodcollection",
+      "apis": [
+        "set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "自定义专辑过滤-列表",
+      "module": "prodcollection",
+      "apis": [
+        "custom-filter-list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "自定义专辑过滤-详细",
+      "module": "prodcollection",
+      "apis": [
+        "custom-filter-info"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "自定义专辑过滤-创建",
+      "module": "prodcollection",
+      "apis": [
+        "custom-filter-create"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "自定义专辑过滤-更新",
+      "module": "prodcollection",
+      "apis": [
+        "custom-filter-update"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "自定义专辑过滤-删除",
+      "module": "prodcollection",
+      "apis": [
+        "custom-filter-delete"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "专辑列表页-列表",
+      "module": "prodcollection",
+      "apis": [
+        "collections-list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "专辑列表页-详细",
+      "module": "prodcollection",
+      "apis": [
+        "collections-info"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "专辑列表页-创建",
+      "module": "prodcollection",
+      "apis": [
+        "collections-create"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "专辑列表页-更新",
+      "module": "prodcollection",
+      "apis": [
+        "collections-update"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "专辑列表页-删除",
+      "module": "prodcollection",
+      "apis": [
+        "collections-delete"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品说明文件下载",
+      "module": "proddlfile",
+      "apis": [
+        "list",
+        "info",
+        "create",
+        "update",
+        "delete",
+        "product-list",
+        "add-and-delete-product",
+        "delete-product"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品说明文件下载-列表",
+      "module": "proddlfile",
+      "apis": [
+        "list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品说明文件下载-详细",
+      "module": "proddlfile",
+      "apis": [
+        "info"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品说明文件下载-创建",
+      "module": "proddlfile",
+      "apis": [
+        "create"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品说明文件下载-更新",
+      "module": "proddlfile",
+      "apis": [
+        "update"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品说明文件下载-删除",
+      "module": "proddlfile",
+      "apis": [
+        "delete"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品说明文件下载-商品列表",
+      "module": "proddlfile",
+      "apis": [
+        "product-list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品说明文件下载-更新商品",
+      "module": "proddlfile",
+      "apis": [
+        "add-and-delete-product"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品说明文件下载-删除商品",
+      "module": "proddlfile",
+      "apis": [
+        "delete-product"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品常见问答",
+      "module": "prodfaq",
+      "apis": [
+        "get",
+        "set",
+        "list",
+        "info",
+        "create",
+        "update",
+        "delete",
+        "change-status"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品常见问答-获取配置",
+      "module": "prodfaq",
+      "apis": [
+        "get"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品常见问答-保存配置",
+      "module": "prodfaq",
+      "apis": [
+        "set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品常见问答-列表",
+      "module": "prodfaq",
+      "apis": [
+        "list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品常见问答-详细",
+      "module": "prodfaq",
+      "apis": [
+        "info"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品常见问答-创建",
+      "module": "prodfaq",
+      "apis": [
+        "create"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品常见问答-更新",
+      "module": "prodfaq",
+      "apis": [
+        "update"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品常见问答-删除",
+      "module": "prodfaq",
+      "apis": [
+        "delete"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品常见问答-更改状态",
+      "module": "prodfaq",
+      "apis": [
+        "change-status"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品收藏",
+      "module": "prodfavorite",
+      "apis": [
+        "get",
+        "set",
+        "customer-favorite-list",
+        "top-100"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品收藏-获取配置",
+      "module": "prodfavorite",
+      "apis": [
+        "get"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品收藏-保存配置",
+      "module": "prodfavorite",
+      "apis": [
+        "set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "顾客-商品收藏列表",
+      "module": "prodfavorite",
+      "apis": [
+        "customer-favorite-list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品收藏个数-top100",
+      "module": "prodfavorite",
+      "apis": [
+        "top-100"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品组",
+      "module": "prodgroup",
+      "apis": [
+        "list",
+        "info",
+        "create",
+        "update",
+        "delete",
+        "product-list",
+        "add-product",
+        "delete-product",
+        "custom-title"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品组-列表",
+      "module": "prodgroup",
+      "apis": [
+        "list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品组-详细",
+      "module": "prodgroup",
+      "apis": [
+        "info"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品组-创建",
+      "module": "prodgroup",
+      "apis": [
+        "create"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品组-更新",
+      "module": "prodgroup",
+      "apis": [
+        "update"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品组-删除",
+      "module": "prodgroup",
+      "apis": [
+        "delete"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品组-商品列表",
+      "module": "prodgroup",
+      "apis": [
+        "product-list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品组-更新商品",
+      "module": "prodgroup",
+      "apis": [
+        "add-product"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品组-删除商品",
+      "module": "prodgroup",
+      "apis": [
+        "delete-product"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品组-自定义商品选项名称",
+      "module": "prodgroup",
+      "apis": [
+        "custom-title"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品列表描述",
+      "module": "prodlistattr",
+      "apis": [
+        "get",
+        "set",
+        "positions"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品列表描述-获取配置",
+      "module": "prodlistattr",
+      "apis": [
+        "get"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品列表描述-保存配置",
+      "module": "prodlistattr",
+      "apis": [
+        "set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品列表描述-位置列表",
+      "module": "prodlistattr",
+      "apis": [
+        "positions"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品评论汇总",
+      "module": "prodreview",
+      "apis": [
+        "get",
+        "set",
+        "list",
+        "info",
+        "save",
+        "delete"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品评论汇总-获取配置",
+      "module": "prodreview",
+      "apis": [
+        "get"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品评论汇总-保存配置",
+      "module": "prodreview",
+      "apis": [
+        "set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品评论汇总-评论菜单-列表",
+      "module": "prodreview",
+      "apis": [
+        "list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品评论汇总-评论菜单-详情",
+      "module": "prodreview",
+      "apis": [
+        "info"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品评论汇总-评论菜单-保存",
+      "module": "prodreview",
+      "apis": [
+        "save"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品评论汇总-评论菜单-删除",
+      "module": "prodreview",
+      "apis": [
+        "delete"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品详情页运费",
+      "module": "prodshipping",
+      "apis": [
+        "get",
+        "set",
+        "list",
+        "info",
+        "create",
+        "update",
+        "change-status",
+        "delete"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品详情页运费-获取配置",
+      "module": "prodshipping",
+      "apis": [
+        "get"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品详情页运费-保存配置",
+      "module": "prodshipping",
+      "apis": [
+        "set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品详情页运费-列表",
+      "module": "prodshipping",
+      "apis": [
+        "list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品详情页运费-详情",
+      "module": "prodshipping",
+      "apis": [
+        "info"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品详情页运费-创建",
+      "module": "prodshipping",
+      "apis": [
+        "create"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品详情页运费-更新",
+      "module": "prodshipping",
+      "apis": [
+        "update"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品详情页运费-更改状态",
+      "module": "prodshipping",
+      "apis": [
+        "change-status"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品详情页运费-删除",
+      "module": "prodshipping",
+      "apis": [
+        "delete"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品移入换图",
+      "module": "prodtwoimage",
+      "apis": [
+        "get",
+        "set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品移入换图-获取配置",
+      "module": "prodtwoimage",
+      "apis": [
+        "get"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品移入换图-保存配置",
+      "module": "prodtwoimage",
+      "apis": [
+        "set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品评论",
+      "module": "product-review",
+      "apis": [
+        "list",
+        "info",
+        "create",
+        "update",
+        "delete",
+        "publish",
+        "random_likes",
+        "reply",
+        "feature",
+        "show_page_all",
+        "product_list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "评论列表",
+      "module": "product-review",
+      "apis": [
+        "list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "评论详情",
+      "module": "product-review",
+      "apis": [
+        "info"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "创建评论",
+      "module": "product-review",
+      "apis": [
+        "create"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "更新评论",
+      "module": "product-review",
+      "apis": [
+        "update"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "删除评论",
+      "module": "product-review",
+      "apis": [
+        "delete"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "更改发布状态",
+      "module": "product-review",
+      "apis": [
+        "publish"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "随机点赞",
+      "module": "product-review",
+      "apis": [
+        "random_likes"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "评论回复",
+      "module": "product-review",
+      "apis": [
+        "reply"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "精选评论",
+      "module": "product-review",
+      "apis": [
+        "feature"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "设置汇总页显示",
+      "module": "product-review",
+      "apis": [
+        "show_page_all"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品评论列表",
+      "module": "product-review",
+      "apis": [
+        "product_list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品Tag",
+      "module": "product-tag",
+      "apis": [
+        "list",
+        "info",
+        "create",
+        "update",
+        "delete"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品Tag-列表",
+      "module": "product-tag",
+      "apis": [
+        "list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品Tag-详情",
+      "module": "product-tag",
+      "apis": [
+        "info"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品Tag-创建",
+      "module": "product-tag",
+      "apis": [
+        "create"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品Tag-更新",
+      "module": "product-tag",
+      "apis": [
+        "update"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品Tag-删除",
+      "module": "product-tag",
+      "apis": [
+        "delete"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品管理",
+      "module": "products",
+      "apis": [
+        "list",
+        "info",
+        "create",
+        "create_lang",
+        "update",
+        "update_lang",
+        "update_columns",
+        "update_columns_lang",
+        "update_status",
+        "update_stock",
+        "delete",
+        "google_categorys",
+        "get_product_translate_data",
+        "save_product_translate_data"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品列表",
+      "module": "products",
+      "apis": [
+        "list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品详情",
+      "module": "products",
+      "apis": [
+        "info"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "创建商品（普通文本）",
+      "module": "products",
+      "apis": [
+        "create"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "创建商品（多语言）",
+      "module": "products",
+      "apis": [
+        "create_lang"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "更新商品（全量·普通）",
+      "module": "products",
+      "apis": [
+        "update"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "更新商品（全量·多语言）",
+      "module": "products",
+      "apis": [
+        "update_lang"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "字段更新（普通）",
+      "module": "products",
+      "apis": [
+        "update_columns"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "字段更新（多语言）",
+      "module": "products",
+      "apis": [
+        "update_columns_lang"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "批量上下架",
+      "module": "products",
+      "apis": [
+        "update_status"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "更新库存",
+      "module": "products",
+      "apis": [
+        "update_stock"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "删除商品",
+      "module": "products",
+      "apis": [
+        "delete"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "Google商品分类",
+      "module": "products",
+      "apis": [
+        "google_categorys"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "获取商品翻译数据",
+      "module": "products",
+      "apis": [
+        "get_product_translate_data"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "保存商品翻译数据",
+      "module": "products",
+      "apis": [
+        "save_product_translate_data"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品视频",
+      "module": "prodvideo",
+      "apis": [
+        "get",
+        "set",
+        "image-icon-position",
+        "image-icon-size"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品视频-获取配置",
+      "module": "prodvideo",
+      "apis": [
+        "get"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品视频-保存配置",
+      "module": "prodvideo",
+      "apis": [
+        "set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品视频-图标位置下拉",
+      "module": "prodvideo",
+      "apis": [
+        "image-icon-position"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品视频-图标大小下拉",
+      "module": "prodvideo",
+      "apis": [
+        "image-icon-size"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品浏览记录",
+      "module": "prodviewed",
+      "apis": [
+        "get",
+        "set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品浏览记录-获取配置",
+      "module": "prodviewed",
+      "apis": [
+        "get"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品浏览记录-保存配置",
+      "module": "prodviewed",
+      "apis": [
+        "set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "满减活动",
+      "module": "rebate",
+      "apis": [
+        "types",
+        "list",
+        "info",
+        "create",
+        "update",
+        "copy",
+        "end"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "满减活动-类型",
+      "module": "rebate",
+      "apis": [
+        "types"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "满减活动-列表",
+      "module": "rebate",
+      "apis": [
+        "list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "满减活动-详细",
+      "module": "rebate",
+      "apis": [
+        "info"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "满减活动-创建",
+      "module": "rebate",
+      "apis": [
+        "create"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "满减活动-更新",
+      "module": "rebate",
+      "apis": [
+        "update"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "满减活动-复制",
+      "module": "rebate",
+      "apis": [
+        "copy"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "满减活动-结束活动",
+      "module": "rebate",
+      "apis": [
+        "end"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "自定义代码",
+      "module": "scripttag",
+      "apis": [
+        "list",
+        "info",
+        "save",
+        "delete"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "自定义代码-列表",
+      "module": "scripttag",
+      "apis": [
+        "list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "自定义代码-详细",
+      "module": "scripttag",
+      "apis": [
+        "info"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "自定义代码-保存",
+      "module": "scripttag",
+      "apis": [
+        "save"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "自定义代码-删除",
+      "module": "scripttag",
+      "apis": [
+        "delete"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "搜索引擎",
+      "module": "searchengines",
+      "apis": [
+        "add-sync-task",
+        "advance-get",
+        "advance-set",
+        "create-product-collection",
+        "create-upload-image-collection",
+        "delete-collections",
+        "get-addition-attrs",
+        "get-collection-data-info",
+        "get-collection-data-list",
+        "get-collection-default-addition-attrs",
+        "get-collection-default-variant-options",
+        "get-collection-exist-languages",
+        "get-variant-options",
+        "get",
+        "list-collections",
+        "set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "搜索引擎-数据同步",
+      "module": "searchengines",
+      "apis": [
+        "add-sync-task"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "搜索引擎-获取高级配置",
+      "module": "searchengines",
+      "apis": [
+        "advance-get"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "搜索引擎-保存高级配置",
+      "module": "searchengines",
+      "apis": [
+        "advance-set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "搜索引擎-商品搜索表-创建",
+      "module": "searchengines",
+      "apis": [
+        "create-product-collection"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "搜索引擎-商品图搜索表-创建",
+      "module": "searchengines",
+      "apis": [
+        "create-upload-image-collection"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "搜索引擎-商品搜索表-删除",
+      "module": "searchengines",
+      "apis": [
+        "delete-collections"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "搜索引擎-商品附加属性列表",
+      "module": "searchengines",
+      "apis": [
+        "get-addition-attrs"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "搜索引擎-搜索表数据-详情",
+      "module": "searchengines",
+      "apis": [
+        "get-collection-data-info"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "搜索引擎-搜索表数据-列表",
+      "module": "searchengines",
+      "apis": [
+        "get-collection-data-list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "搜索引擎-商品搜索表-默认勾选附加属性",
+      "module": "searchengines",
+      "apis": [
+        "get-collection-default-addition-attrs"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "搜索引擎-商品搜索表-默认勾选规格",
+      "module": "searchengines",
+      "apis": [
+        "get-collection-default-variant-options"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "搜索引擎-商品搜索表-多语言集合存在查询",
+      "module": "searchengines",
+      "apis": [
+        "get-collection-exist-languages"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "搜索引擎-商品规格列表",
+      "module": "searchengines",
+      "apis": [
+        "get-variant-options"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "搜索引擎-获取配置",
+      "module": "searchengines",
+      "apis": [
+        "get"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "搜索引擎-商品搜索表-列表",
+      "module": "searchengines",
+      "apis": [
+        "list-collections"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "搜索引擎-保存配置",
+      "module": "searchengines",
+      "apis": [
+        "set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "限时促销",
+      "module": "seckill",
+      "apis": [
+        "end-task",
+        "get-product-list",
+        "get-selected-collection-ids",
+        "get-selected-collection-product-ids",
+        "get-selected-product-ids",
+        "info",
+        "list",
+        "save"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "限时促销-停止活动",
+      "module": "seckill",
+      "apis": [
+        "end-task"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "限时促销-得到商品列表",
+      "module": "seckill",
+      "apis": [
+        "get-product-list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "限时促销-已勾选商品专辑",
+      "module": "seckill",
+      "apis": [
+        "get-selected-collection-ids"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "限时促销-得到专辑下的商品列表",
+      "module": "seckill",
+      "apis": [
+        "get-selected-collection-product-ids"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "限时促销-已勾选商品",
+      "module": "seckill",
+      "apis": [
+        "get-selected-product-ids"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "限时促销-详细",
+      "module": "seckill",
+      "apis": [
+        "info"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "限时促销-列表",
+      "module": "seckill",
+      "apis": [
+        "list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "限时促销-保存",
+      "module": "seckill",
+      "apis": [
+        "save"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "支付安全徽标",
+      "module": "securepay",
+      "apis": [
+        "site-secure-get-page-types",
+        "site-secure-get",
+        "site-secure-info",
+        "site-secure-list",
+        "site-secure-popup-get",
+        "site-secure-popup-set",
+        "site-secure-save",
+        "site-secure-set",
+        "trust-badge-delete",
+        "trust-badge-icon-list",
+        "trust-badge-info",
+        "trust-badge-list",
+        "trust-badge-save"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "网站安全-页面类型",
+      "module": "securepay",
+      "apis": [
+        "site-secure-get-page-types"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "网站安全-获取配置",
+      "module": "securepay",
+      "apis": [
+        "site-secure-get"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "网站安全-详细",
+      "module": "securepay",
+      "apis": [
+        "site-secure-info"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "网站安全-列表",
+      "module": "securepay",
+      "apis": [
+        "site-secure-list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "网站安全-弹窗-获取配置",
+      "module": "securepay",
+      "apis": [
+        "site-secure-popup-get"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "网站安全-弹窗-保存配置",
+      "module": "securepay",
+      "apis": [
+        "site-secure-popup-set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "网站安全-保存",
+      "module": "securepay",
+      "apis": [
+        "site-secure-save"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "网站安全-保存配置",
+      "module": "securepay",
+      "apis": [
+        "site-secure-set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "信任徽章-删除",
+      "module": "securepay",
+      "apis": [
+        "trust-badge-delete"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "信任徽章-icon图标列表",
+      "module": "securepay",
+      "apis": [
+        "trust-badge-icon-list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "信任徽章-详细",
+      "module": "securepay",
+      "apis": [
+        "trust-badge-info"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "信任徽章-列表",
+      "module": "securepay",
+      "apis": [
+        "trust-badge-list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "信任徽章-保存",
+      "module": "securepay",
+      "apis": [
+        "trust-badge-save"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "ShareASale插件",
+      "module": "shareasale",
+      "apis": [
+        "get",
+        "set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "ShareASale-获取配置",
+      "module": "shareasale",
+      "apis": [
+        "get"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "ShareASale-保存配置",
+      "module": "shareasale",
+      "apis": [
+        "set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "系统物流",
+      "module": "shipping",
+      "apis": [
+        "shipping-list",
+        "shipping-info",
+        "shipping-create",
+        "shipping-update",
+        "shipping-delete",
+        "shipping-change-status",
+        "zone-create",
+        "zone-info",
+        "zone-update",
+        "zone-delete",
+        "zone-countries"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "物流方案列表",
+      "module": "shipping",
+      "apis": [
+        "shipping-list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "物流方案详情",
+      "module": "shipping",
+      "apis": [
+        "shipping-info"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "创建物流方案",
+      "module": "shipping",
+      "apis": [
+        "shipping-create"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "更新物流方案",
+      "module": "shipping",
+      "apis": [
+        "shipping-update"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "删除物流方案",
+      "module": "shipping",
+      "apis": [
+        "shipping-delete"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "修改物流方案状态",
+      "module": "shipping",
+      "apis": [
+        "shipping-change-status"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "创建配送方案",
+      "module": "shipping",
+      "apis": [
+        "zone-create"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "配送方案详情",
+      "module": "shipping",
+      "apis": [
+        "zone-info"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "更新配送方案",
+      "module": "shipping",
+      "apis": [
+        "zone-update"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "删除配送方案",
+      "module": "shipping",
+      "apis": [
+        "zone-delete"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "已占用国家列表",
+      "module": "shipping",
+      "apis": [
+        "zone-countries"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "店铺配置",
+      "module": "shop-info",
+      "apis": [
+        "languages",
+        "currencies",
+        "template_types",
+        "init",
+        "timezone_list",
+        "reflush_cache",
+        "country_list",
+        "phone_codes",
+        "europe_countries",
+        "site_base_url",
+        "page_types",
+        "render_preview_token"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "店铺语言列表",
+      "module": "shop-info",
+      "apis": [
+        "languages"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "店铺货币列表",
+      "module": "shop-info",
+      "apis": [
+        "currencies"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "模板布局列表",
+      "module": "shop-info",
+      "apis": [
+        "template_types"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "店铺基本信息",
+      "module": "shop-info",
+      "apis": [
+        "init"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "网站时区列表",
+      "module": "shop-info",
+      "apis": [
+        "timezone_list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "刷新系统缓存",
+      "module": "shop-info",
+      "apis": [
+        "reflush_cache"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "国家与省份列表",
+      "module": "shop-info",
+      "apis": [
+        "country_list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "国际电话区号列表",
+      "module": "shop-info",
+      "apis": [
+        "phone_codes"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "欧洲国家简码列表",
+      "module": "shop-info",
+      "apis": [
+        "europe_countries"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "网站基础URL",
+      "module": "shop-info",
+      "apis": [
+        "site_base_url"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "页面类型列表",
+      "module": "shop-info",
+      "apis": [
+        "page_types"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "获取当前店铺短期渲染预览凭证",
+      "module": "shop-info",
+      "apis": [
+        "render_preview_token"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "B2B询盘",
+      "module": "shopb2b",
+      "apis": [
+        "config-get",
+        "config-set",
+        "list",
+        "info",
+        "save",
+        "change-status",
+        "soft-delete",
+        "recover"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "B2B询盘-获取配置",
+      "module": "shopb2b",
+      "apis": [
+        "config-get"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "B2B询盘-保存配置",
+      "module": "shopb2b",
+      "apis": [
+        "config-set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "B2B询盘-列表",
+      "module": "shopb2b",
+      "apis": [
+        "list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "B2B询盘-详细",
+      "module": "shopb2b",
+      "apis": [
+        "info"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "B2B询盘-保存",
+      "module": "shopb2b",
+      "apis": [
+        "save"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "B2B询盘-更改状态",
+      "module": "shopb2b",
+      "apis": [
+        "change-status"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "B2B询盘-软删除",
+      "module": "shopb2b",
+      "apis": [
+        "soft-delete"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "B2B询盘-软删除-恢复",
+      "module": "shopb2b",
+      "apis": [
+        "recover"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "sitemap",
+      "module": "sitemap",
+      "apis": [
+        "get-info",
+        "generate"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "sitemap-获取详情",
+      "module": "sitemap",
+      "apis": [
+        "get-info"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "sitemap-生成",
+      "module": "sitemap",
+      "apis": [
+        "generate"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "网站首页SEO",
+      "module": "siteseo",
+      "apis": [
+        "get",
+        "set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "网站首页SEO-获取",
+      "module": "siteseo",
+      "apis": [
+        "get"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "网站首页SEO-保存",
+      "module": "siteseo",
+      "apis": [
+        "set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "尺码表",
+      "module": "sizechart",
+      "apis": [
+        "get",
+        "set",
+        "unit-info",
+        "unit-ratio",
+        "list",
+        "info",
+        "create",
+        "update",
+        "change-status",
+        "delete"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "尺码表-获取配置",
+      "module": "sizechart",
+      "apis": [
+        "get"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "尺码表-保存配置",
+      "module": "sizechart",
+      "apis": [
+        "set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "尺码表-单位详细",
+      "module": "sizechart",
+      "apis": [
+        "unit-info"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "尺码表-单位转换比率",
+      "module": "sizechart",
+      "apis": [
+        "unit-ratio"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "尺码表-列表",
+      "module": "sizechart",
+      "apis": [
+        "list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "尺码表-详细",
+      "module": "sizechart",
+      "apis": [
+        "info"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "尺码表-创建",
+      "module": "sizechart",
+      "apis": [
+        "create"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "尺码表-更新",
+      "module": "sizechart",
+      "apis": [
+        "update"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "尺码表-更改状态",
+      "module": "sizechart",
+      "apis": [
+        "change-status"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "尺码表-删除",
+      "module": "sizechart",
+      "apis": [
+        "delete"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "店铺数据统计",
+      "module": "statistics",
+      "apis": [
+        "b2c-dashboard",
+        "b2b-dashboard",
+        "customer",
+        "order",
+        "product",
+        "product-sales",
+        "variant-sales"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "B2C经营概览",
+      "module": "statistics",
+      "apis": [
+        "b2c-dashboard"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "B2B经营概览",
+      "module": "statistics",
+      "apis": [
+        "b2b-dashboard"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "顾客统计图表",
+      "module": "statistics",
+      "apis": [
+        "customer"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "订单统计图表",
+      "module": "statistics",
+      "apis": [
+        "order"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品统计图表",
+      "module": "statistics",
+      "apis": [
+        "product"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品销售排行",
+      "module": "statistics",
+      "apis": [
+        "product-sales"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "变体销售排行",
+      "module": "statistics",
+      "apis": [
+        "variant-sales"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "系统设置",
+      "module": "system-settings",
+      "apis": [
+        "product_get",
+        "product_set",
+        "review_get",
+        "review_set",
+        "basic_get",
+        "basic_set",
+        "advance_get",
+        "advance_set",
+        "task_get",
+        "task_set",
+        "basic_set_currency",
+        "captcha_get",
+        "captcha_set",
+        "checkout_get",
+        "checkout_set",
+        "country_get",
+        "country_set",
+        "cache_get",
+        "cache_set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品配置-获取",
+      "module": "system-settings",
+      "apis": [
+        "product_get"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品配置-保存",
+      "module": "system-settings",
+      "apis": [
+        "product_set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品评论配置-获取",
+      "module": "system-settings",
+      "apis": [
+        "review_get"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品评论配置-保存",
+      "module": "system-settings",
+      "apis": [
+        "review_set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "系统基本设置-获取",
+      "module": "system-settings",
+      "apis": [
+        "basic_get"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "系统基本设置-保存",
+      "module": "system-settings",
+      "apis": [
+        "basic_set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "系统高级设置-获取",
+      "module": "system-settings",
+      "apis": [
+        "advance_get"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "系统高级设置-保存",
+      "module": "system-settings",
+      "apis": [
+        "advance_set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "任务设置-获取",
+      "module": "system-settings",
+      "apis": [
+        "task_get"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "任务设置-保存",
+      "module": "system-settings",
+      "apis": [
+        "task_set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "系统基本设置-保存货币",
+      "module": "system-settings",
+      "apis": [
+        "basic_set_currency"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "验证码设置-获取",
+      "module": "system-settings",
+      "apis": [
+        "captcha_get"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "验证码设置-保存",
+      "module": "system-settings",
+      "apis": [
+        "captcha_set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "交易设置-获取",
+      "module": "system-settings",
+      "apis": [
+        "checkout_get"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "交易设置-保存",
+      "module": "system-settings",
+      "apis": [
+        "checkout_set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "国家设置-获取",
+      "module": "system-settings",
+      "apis": [
+        "country_get"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "国家设置-保存",
+      "module": "system-settings",
+      "apis": [
+        "country_set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "缓存设置-获取",
+      "module": "system-settings",
+      "apis": [
+        "cache_get"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "缓存设置-保存",
+      "module": "system-settings",
+      "apis": [
+        "cache_set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "系统任务",
+      "module": "task",
+      "apis": [
+        "list",
+        "info",
+        "end-task",
+        "status-list",
+        "types-list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "Task列表",
+      "module": "task",
+      "apis": [
+        "list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "Task详情",
+      "module": "task",
+      "apis": [
+        "info"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "终止Task",
+      "module": "task",
+      "apis": [
+        "end-task"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "Task状态列表",
+      "module": "task",
+      "apis": [
+        "status-list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "Task类型列表",
+      "module": "task",
+      "apis": [
+        "types-list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "系统税费",
+      "module": "tax",
+      "apis": [
+        "base-list",
+        "base-info",
+        "base-save",
+        "base-change-status",
+        "custom-list",
+        "custom-info",
+        "custom-create",
+        "custom-update",
+        "custom-delete",
+        "custom-country-tax-list",
+        "custom-country-tax-save",
+        "custom-product-list",
+        "custom-product-update"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "基础税费列表",
+      "module": "tax",
+      "apis": [
+        "base-list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "基础税费详情",
+      "module": "tax",
+      "apis": [
+        "base-info"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "保存基础税费",
+      "module": "tax",
+      "apis": [
+        "base-save"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "修改基础税费状态",
+      "module": "tax",
+      "apis": [
+        "base-change-status"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "自定义税费方案列表",
+      "module": "tax",
+      "apis": [
+        "custom-list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "自定义税费方案详情",
+      "module": "tax",
+      "apis": [
+        "custom-info"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "创建自定义税费方案",
+      "module": "tax",
+      "apis": [
+        "custom-create"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "更新自定义税费方案名称",
+      "module": "tax",
+      "apis": [
+        "custom-update"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "删除自定义税费方案",
+      "module": "tax",
+      "apis": [
+        "custom-delete"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "自定义方案-国家税率列表",
+      "module": "tax",
+      "apis": [
+        "custom-country-tax-list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "自定义方案-保存国家税率",
+      "module": "tax",
+      "apis": [
+        "custom-country-tax-save"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "自定义方案-关联商品列表",
+      "module": "tax",
+      "apis": [
+        "custom-product-list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "自定义方案-更新关联商品",
+      "module": "tax",
+      "apis": [
+        "custom-product-update"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "模版装修",
+      "module": "theme",
+      "apis": [
+        "add-template-file",
+        "system-list",
+        "shop-add-theme",
+        "shop-list",
+        "shop-delete",
+        "shop-publish",
+        "shop-copy",
+        "shop-rename",
+        "center-list",
+        "center-add-shop",
+        "market-list",
+        "market-add-theme",
+        "file-tree",
+        "file-content-get",
+        "file-content-save",
+        "file-delete",
+        "fonts",
+        "get-diy-navigation-add-sections",
+        "get-liquid-html",
+        "get-page-type-select",
+        "get-page-content-diy-navigation-add-sections"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "增加 template 页面文件",
+      "module": "theme",
+      "apis": [
+        "add-template-file"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "系统模版列表",
+      "module": "theme",
+      "apis": [
+        "system-list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "添加到店铺",
+      "module": "theme",
+      "apis": [
+        "shop-add-theme"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "店铺模版列表",
+      "module": "theme",
+      "apis": [
+        "shop-list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "删除店铺模版",
+      "module": "theme",
+      "apis": [
+        "shop-delete"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "发布模版",
+      "module": "theme",
+      "apis": [
+        "shop-publish"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "复制模版",
+      "module": "theme",
+      "apis": [
+        "shop-copy"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "重命名模版",
+      "module": "theme",
+      "apis": [
+        "shop-rename"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "模版中心列表",
+      "module": "theme",
+      "apis": [
+        "center-list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "模版中心导入到店铺",
+      "module": "theme",
+      "apis": [
+        "center-add-shop"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "装修市场样式列表",
+      "module": "theme",
+      "apis": [
+        "market-list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "应用装修市场样式",
+      "module": "theme",
+      "apis": [
+        "market-add-theme"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "获取文件树",
+      "module": "theme",
+      "apis": [
+        "file-tree"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "读取文件内容",
+      "module": "theme",
+      "apis": [
+        "file-content-get"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "保存文件内容",
+      "module": "theme",
+      "apis": [
+        "file-content-save"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "删除文件",
+      "module": "theme",
+      "apis": [
+        "file-delete"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "所有字体",
+      "module": "theme",
+      "apis": [
+        "fonts"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "获取可添加 section 列表",
+      "module": "theme",
+      "apis": [
+        "get-diy-navigation-add-sections"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "装修卡片值渲染 HTML",
+      "module": "theme",
+      "apis": [
+        "get-liquid-html"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "获取可装修页面类型",
+      "module": "theme",
+      "apis": [
+        "get-page-type-select"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "页面内容可添加卡片列表",
+      "module": "theme",
+      "apis": [
+        "get-page-content-diy-navigation-add-sections"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "电商平台导流",
+      "module": "thirdbuy",
+      "apis": [
+        "get",
+        "set",
+        "platform-list",
+        "platform-info",
+        "platform-sort",
+        "platform-add-mutil",
+        "platform-update",
+        "platform-delete",
+        "platform-product-list",
+        "platform-product-update",
+        "platform-product-update-url",
+        "platform-update-country-info",
+        "update-coupon",
+        "update-coupon-mutil",
+        "platform-type-list",
+        "platform-types",
+        "platform-type-info",
+        "platform-type-save",
+        "platform-type-delete"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "电商平台导流-获取配置",
+      "module": "thirdbuy",
+      "apis": [
+        "get"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "电商平台导流-保存配置",
+      "module": "thirdbuy",
+      "apis": [
+        "set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "电商平台导流-平台-列表",
+      "module": "thirdbuy",
+      "apis": [
+        "platform-list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "电商平台导流-平台-详细",
+      "module": "thirdbuy",
+      "apis": [
+        "platform-info"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "电商平台导流-平台-排序",
+      "module": "thirdbuy",
+      "apis": [
+        "platform-sort"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "电商平台导流-添加多个平台",
+      "module": "thirdbuy",
+      "apis": [
+        "platform-add-mutil"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "电商平台导流-平台-更新",
+      "module": "thirdbuy",
+      "apis": [
+        "platform-update"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "电商平台导流-平台-删除",
+      "module": "thirdbuy",
+      "apis": [
+        "platform-delete"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "电商平台导流-平台-商品列表",
+      "module": "thirdbuy",
+      "apis": [
+        "platform-product-list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "电商平台导流-平台-更新商品",
+      "module": "thirdbuy",
+      "apis": [
+        "platform-product-update"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "电商平台导流-平台-更新商品跳转链接",
+      "module": "thirdbuy",
+      "apis": [
+        "platform-product-update-url"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "电商平台导流-平台-更新国家信息",
+      "module": "thirdbuy",
+      "apis": [
+        "platform-update-country-info"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "电商平台导流-更新优惠券",
+      "module": "thirdbuy",
+      "apis": [
+        "update-coupon"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "电商平台导流-批量更新优惠券",
+      "module": "thirdbuy",
+      "apis": [
+        "update-coupon-mutil"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "电商平台导流-平台类型-列表",
+      "module": "thirdbuy",
+      "apis": [
+        "platform-type-list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "电商平台导流-平台类型-下拉条列表",
+      "module": "thirdbuy",
+      "apis": [
+        "platform-types"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "电商平台导流-平台类型-详细",
+      "module": "thirdbuy",
+      "apis": [
+        "platform-type-info"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "电商平台导流-平台类型-保存",
+      "module": "thirdbuy",
+      "apis": [
+        "platform-type-save"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "电商平台导流-平台类型-删除",
+      "module": "thirdbuy",
+      "apis": [
+        "platform-type-delete"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "tiktok插件",
+      "module": "tiktok",
+      "apis": [
+        "get",
+        "set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "tiktok-获取配置",
+      "module": "tiktok",
+      "apis": [
+        "get"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "tiktok-保存配置",
+      "module": "tiktok",
+      "apis": [
+        "set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "URL重定向",
+      "module": "url-redirect",
+      "apis": [
+        "list",
+        "info",
+        "types",
+        "create",
+        "update",
+        "delete"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "重定向列表",
+      "module": "url-redirect",
+      "apis": [
+        "list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "重定向详情",
+      "module": "url-redirect",
+      "apis": [
+        "info"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "重定向类型列表",
+      "module": "url-redirect",
+      "apis": [
+        "types"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "创建重定向",
+      "module": "url-redirect",
+      "apis": [
+        "create"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "更新重定向",
+      "module": "url-redirect",
+      "apis": [
+        "update"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "删除重定向",
+      "module": "url-redirect",
+      "apis": [
+        "delete"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品规格图片",
+      "module": "variantimage",
+      "apis": [
+        "get",
+        "set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品规格图片-获取配置",
+      "module": "variantimage",
+      "apis": [
+        "get"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品规格图片-保存配置",
+      "module": "variantimage",
+      "apis": [
+        "set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品规格多图",
+      "module": "variantmutilimage",
+      "apis": [
+        "get",
+        "set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品规格多图-获取配置",
+      "module": "variantmutilimage",
+      "apis": [
+        "get"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品规格多图-保存配置",
+      "module": "variantmutilimage",
+      "apis": [
+        "set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "虚拟物流",
+      "module": "virtualshipping",
+      "apis": [
+        "get",
+        "set",
+        "list",
+        "info",
+        "create",
+        "update",
+        "delete"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "虚拟物流-获取配置",
+      "module": "virtualshipping",
+      "apis": [
+        "get"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "虚拟物流-保存配置",
+      "module": "virtualshipping",
+      "apis": [
+        "set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "虚拟物流-列表",
+      "module": "virtualshipping",
+      "apis": [
+        "list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "虚拟物流-详情",
+      "module": "virtualshipping",
+      "apis": [
+        "info"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "虚拟物流-创建",
+      "module": "virtualshipping",
+      "apis": [
+        "create"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "虚拟物流-更新",
+      "module": "virtualshipping",
+      "apis": [
+        "update"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "虚拟物流-删除",
+      "module": "virtualshipping",
+      "apis": [
+        "delete"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "webhook",
+      "module": "webhook",
+      "apis": [
+        "delete",
+        "event-type-select-list",
+        "generate-secret-key",
+        "get",
+        "info",
+        "list",
+        "log-info",
+        "log-list",
+        "save",
+        "select-list",
+        "set",
+        "update-event-types"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "webhook-订阅-删除",
+      "module": "webhook",
+      "apis": [
+        "delete"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "webhook-订阅-事件类型下拉条",
+      "module": "webhook",
+      "apis": [
+        "event-type-select-list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "webhook-订阅-生成密钥",
+      "module": "webhook",
+      "apis": [
+        "generate-secret-key"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "webhook-获取配置",
+      "module": "webhook",
+      "apis": [
+        "get"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "webhook-订阅-详细",
+      "module": "webhook",
+      "apis": [
+        "info"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "webhook-订阅-列表",
+      "module": "webhook",
+      "apis": [
+        "list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "webhook-推送-日志详细",
+      "module": "webhook",
+      "apis": [
+        "log-info"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "webhook-推送-日志列表",
+      "module": "webhook",
+      "apis": [
+        "log-list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "webhook-订阅-保存",
+      "module": "webhook",
+      "apis": [
+        "save"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "webhook-订阅-下拉条列表",
+      "module": "webhook",
+      "apis": [
+        "select-list"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "webhook-保存配置",
+      "module": "webhook",
+      "apis": [
+        "set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "webhook-订阅-更新事件类型",
+      "module": "webhook",
+      "apis": [
+        "update-event-types"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "微信h5登录与分享",
+      "module": "wechat",
+      "apis": [
+        "get",
+        "set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "微信h5登录与分享-获取配置",
+      "module": "wechat",
+      "apis": [
+        "get"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "微信h5登录与分享-保存配置",
+      "module": "wechat",
+      "apis": [
+        "set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品批发价格",
+      "module": "wholesale",
+      "apis": [
+        "get",
+        "set"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品批发价格-获取配置",
+      "module": "wholesale",
+      "apis": [
+        "get"
+      ],
+      "source": "auto"
+    },
+    {
+      "intent": "商品批发价格-保存配置",
+      "module": "wholesale",
+      "apis": [
+        "set"
+      ],
+      "source": "auto"
+    }
+  ],
+  "curated": [
+    {
+      "id": "intent-1",
+      "intents": [
+        "创建商品",
+        "添加商品",
+        "新增商品",
+        "发布商品"
+      ],
+      "module": "products",
+      "apis": [
+        "create",
+        "create_lang"
+      ],
+      "workflow": "docs/products/workflow-product-diy.md",
+      "source": "curated"
+    },
+    {
+      "id": "intent-2",
+      "intents": [
+        "编辑商品",
+        "修改商品",
+        "更新商品"
+      ],
+      "module": "products",
+      "apis": [
+        "update",
+        "update_columns"
+      ],
+      "workflow": "docs/products/workflow-product-diy.md",
+      "source": "curated"
+    },
+    {
+      "id": "intent-3",
+      "intents": [
+        "删除商品",
+        "移除商品"
+      ],
+      "module": "products",
+      "apis": [
+        "delete"
+      ],
+      "workflow": "",
+      "source": "curated"
+    },
+    {
+      "id": "intent-4",
+      "intents": [
+        "商品列表",
+        "查询商品",
+        "搜索商品",
+        "商品库存"
+      ],
+      "module": "products",
+      "apis": [
+        "list",
+        "update_stock"
+      ],
+      "workflow": "",
+      "source": "curated"
+    },
+    {
+      "id": "intent-5",
+      "intents": [
+        "商品上下架",
+        "商品状态",
+        "启用商品",
+        "停用商品"
+      ],
+      "module": "products",
+      "apis": [
+        "update_status"
+      ],
+      "workflow": "",
+      "source": "curated"
+    },
+    {
+      "id": "intent-6",
+      "intents": [
+        "商品翻译",
+        "翻译商品",
+        "规格翻译",
+        "规格名翻译",
+        "规格值翻译"
+      ],
+      "module": "language",
+      "apis": [
+        "get-product-translate-data",
+        "save-product-translate-body",
+        "get-option-translate",
+        "save-product-option-translate",
+        "get-option-item-translate",
+        "save-product-item-translate"
+      ],
+      "workflow": "docs/language/workflow-product-translate.md",
+      "source": "curated"
+    },
+    {
+      "id": "intent-7",
+      "intents": [
+        "商品翻译数据",
+        "获取翻译数据",
+        "保存翻译数据"
+      ],
+      "module": "products",
+      "apis": [
+        "get_product_translate_data",
+        "save_product_translate_data"
+      ],
+      "workflow": "",
+      "source": "curated"
+    },
+    {
+      "id": "intent-8",
+      "intents": [
+        "Google分类",
+        "Google商品分类",
+        "google_product_category"
+      ],
+      "module": "products",
+      "apis": [
+        "google_categorys"
+      ],
+      "workflow": "",
+      "source": "curated"
+    },
+    {
+      "id": "intent-9",
+      "intents": [
+        "商品标签",
+        "商品Tag",
+        "标签管理",
+        "创建标签"
+      ],
+      "module": "product-tag",
+      "apis": [
+        "create",
+        "list",
+        "info",
+        "update",
+        "delete"
+      ],
+      "workflow": "",
+      "source": "curated"
+    },
+    {
+      "id": "intent-10",
+      "intents": [
+        "上传商品图片",
+        "上传图片",
+        "图片列表",
+        "删除图片"
+      ],
+      "module": "base-images",
+      "apis": [
+        "upload",
+        "list",
+        "delete"
+      ],
+      "workflow": "",
+      "source": "curated"
+    },
+    {
+      "id": "intent-11",
+      "intents": [
+        "CSV导入商品",
+        "批量导入商品",
+        "导入Shopify商品"
+      ],
+      "module": "product-csv-import",
+      "apis": [],
+      "workflow": "docs/product-csv-import/shopify-csv-product-import.md",
+      "source": "curated"
+    },
+    {
+      "id": "intent-12",
+      "intents": [
+        "创建专辑",
+        "新建专辑",
+        "商品专辑"
+      ],
+      "module": "collections",
+      "apis": [
+        "create",
+        "update"
+      ],
+      "workflow": "docs/collections/workflow-collection-batch.md",
+      "source": "curated"
+    },
+    {
+      "id": "intent-13",
+      "intents": [
+        "专辑添加商品",
+        "专辑商品",
+        "专辑移除商品"
+      ],
+      "module": "collections",
+      "apis": [
+        "update_products",
+        "unbind_product"
+      ],
+      "workflow": "",
+      "source": "curated"
+    },
+    {
+      "id": "intent-14",
+      "intents": [
+        "批量专辑",
+        "批量创建专辑",
+        "批量更新专辑"
+      ],
+      "module": "collections",
+      "apis": [
+        "create"
+      ],
+      "workflow": "docs/collections/workflow-collection-batch.md",
+      "source": "curated"
+    },
+    {
+      "id": "intent-15",
+      "intents": [
+        "订单列表",
+        "待处理订单",
+        "查询订单"
+      ],
+      "module": "order",
+      "apis": [
+        "list-pending",
+        "list-recalled"
+      ],
+      "workflow": "",
+      "source": "curated"
+    },
+    {
+      "id": "intent-16",
+      "intents": [
+        "订单详情",
+        "查看订单"
+      ],
+      "module": "order",
+      "apis": [
+        "info"
+      ],
+      "workflow": "",
+      "source": "curated"
+    },
+    {
+      "id": "intent-17",
+      "intents": [
+        "订单发货",
+        "发货",
+        "填写物流"
+      ],
+      "module": "order",
+      "apis": [
+        "fulfill-dispatch",
+        "fulfill-update-shipping"
+      ],
+      "workflow": "docs/order/workflow-ship.md",
+      "source": "curated"
+    },
+    {
+      "id": "intent-18",
+      "intents": [
+        "取消订单",
+        "退款",
+        "订单归档",
+        "修改订单地址"
+      ],
+      "module": "order",
+      "apis": [
+        "cancel",
+        "archive",
+        "archive-cancel",
+        "address-set"
+      ],
+      "workflow": "",
+      "source": "curated"
+    },
+    {
+      "id": "intent-19",
+      "intents": [
+        "创建订单",
+        "后台下单",
+        "手动下单"
+      ],
+      "module": "order",
+      "apis": [
+        "create"
+      ],
+      "workflow": "",
+      "source": "curated"
+    },
+    {
+      "id": "intent-20",
+      "intents": [
+        "订单备注",
+        "订单标签",
+        "添加订单标签"
+      ],
+      "module": "order",
+      "apis": [
+        "remark-save",
+        "tag-add",
+        "tag-delete"
+      ],
+      "workflow": "",
+      "source": "curated"
+    },
+    {
+      "id": "intent-21",
+      "intents": [
+        "创建客户",
+        "新增客户",
+        "客户列表",
+        "客户详情"
+      ],
+      "module": "customer",
+      "apis": [
+        "create",
+        "list",
+        "info"
+      ],
+      "workflow": "",
+      "source": "curated"
+    },
+    {
+      "id": "intent-22",
+      "intents": [
+        "创建博客文章",
+        "博客文章",
+        "编辑博客"
+      ],
+      "module": "blog-article",
+      "apis": [
+        "create",
+        "update",
+        "list"
+      ],
+      "workflow": "",
+      "source": "curated"
+    },
+    {
+      "id": "intent-23",
+      "intents": [
+        "创建博客专辑",
+        "博客专辑"
+      ],
+      "module": "blog-collection",
+      "apis": [
+        "create",
+        "update",
+        "list"
+      ],
+      "workflow": "",
+      "source": "curated"
+    },
+    {
+      "id": "intent-24",
+      "intents": [
+        "创建页面",
+        "新建页面",
+        "编辑页面",
+        "页面列表"
+      ],
+      "module": "page",
+      "apis": [
+        "create",
+        "update",
+        "list"
+      ],
+      "workflow": "docs/page/workflow-page-diy.md",
+      "source": "curated"
+    },
+    {
+      "id": "intent-25",
+      "intents": [
+        "页面装修",
+        "页面DIY",
+        "装修页面"
+      ],
+      "module": "page",
+      "apis": [
+        "create",
+        "update"
+      ],
+      "workflow": "docs/page/workflow-page-diy.md",
+      "source": "curated"
+    },
+    {
+      "id": "intent-26",
+      "intents": [
+        "装修主题",
+        "主题装修",
+        "装饰模板",
+        "装修模板",
+        "美化网站"
+      ],
+      "module": "theme",
+      "apis": [
+        "shop-add-theme",
+        "shop-rename"
+      ],
+      "workflow": "docs/theme.md",
+      "source": "curated"
+    },
+    {
+      "id": "intent-27",
+      "intents": [
+        "主题列表",
+        "店铺模板",
+        "模板列表",
+        "模板中心"
+      ],
+      "module": "theme",
+      "apis": [
+        "shop-list",
+        "center-list",
+        "system-list"
+      ],
+      "workflow": "",
+      "source": "curated"
+    },
+    {
+      "id": "intent-28",
+      "intents": [
+        "主题文件",
+        "保存主题文件",
+        "文件树"
+      ],
+      "module": "theme",
+      "apis": [
+        "file-tree",
+        "file-content-get",
+        "file-content-save",
+        "file-delete"
+      ],
+      "workflow": "",
+      "source": "curated"
+    },
+    {
+      "id": "intent-29",
+      "intents": [
+        "翻译专辑",
+        "翻译页面",
+        "翻译博客",
+        "翻译菜单",
+        "翻译文章",
+        "翻译首页SEO",
+        "首页SEO翻译",
+        "SEO翻译"
+      ],
+      "module": "language",
+      "apis": [
+        "get-home-seo-translate",
+        "save-home-seo-translate"
+      ],
+      "workflow": "docs/language.md",
+      "source": "curated"
+    },
+    {
+      "id": "intent-30",
+      "intents": [
+        "多语言设置",
+        "语言设置",
+        "语言列表"
+      ],
+      "module": "language",
+      "apis": [
+        "config-set",
+        "save-language",
+        "shop-languages"
+      ],
+      "workflow": "",
+      "source": "curated"
+    },
+    {
+      "id": "intent-31",
+      "intents": [
+        "店铺信息",
+        "店铺配置",
+        "站点URL",
+        "时区",
+        "语言货币"
+      ],
+      "module": "shop-info",
+      "apis": [
+        "languages",
+        "currencies",
+        "template_types",
+        "timezone_list",
+        "site_base_url",
+        "country_list",
+        "phone_codes",
+        "europe_countries",
+        "page_types"
+      ],
+      "workflow": "",
+      "source": "curated"
+    },
+    {
+      "id": "intent-32",
+      "intents": [
+        "下载文件",
+        "文件列表",
+        "上传文件",
+        "文件类型",
+        "删除文件"
+      ],
+      "module": "base-download",
+      "apis": [
+        "list",
+        "types",
+        "upload",
+        "delete"
+      ],
+      "workflow": "",
+      "source": "curated"
+    },
+    {
+      "id": "intent-33",
+      "intents": [
+        "系统设置",
+        "基础设置",
+        "高级设置",
+        "缓存设置",
+        "验证码设置"
+      ],
+      "module": "system-settings",
+      "apis": [
+        "basic_get",
+        "basic_set",
+        "advance_get",
+        "advance_set",
+        "task_get",
+        "task_set"
+      ],
+      "workflow": "",
+      "source": "curated"
+    },
+    {
+      "id": "intent-34",
+      "intents": [
+        "物流设置",
+        "配送区域",
+        "运费规则",
+        "物流方案"
+      ],
+      "module": "shipping",
+      "apis": [
+        "shipping-create",
+        "zone-create",
+        "zone-update"
+      ],
+      "workflow": "docs/shipping/workflow-setup.md",
+      "source": "curated"
+    },
+    {
+      "id": "intent-35",
+      "intents": [
+        "税费设置",
+        "税率",
+        "自定义税费"
+      ],
+      "module": "tax",
+      "apis": [
+        "base-save",
+        "custom-create",
+        "custom-update"
+      ],
+      "workflow": "",
+      "source": "curated"
+    },
+    {
+      "id": "intent-36",
+      "intents": [
+        "支付方式",
+        "系统支付",
+        "支付设置",
+        "支付列表"
+      ],
+      "module": "payment",
+      "apis": [
+        "list",
+        "active-list",
+        "update-status",
+        "set-top",
+        "cancel-top",
+        "info"
+      ],
+      "workflow": "",
+      "source": "curated"
+    },
+    {
+      "id": "intent-37",
+      "intents": [
+        "生成feed",
+        "feed自动更新",
+        "feed设置"
+      ],
+      "module": "feed",
+      "apis": [
+        "generate",
+        "change-auto-update"
+      ],
+      "workflow": "",
+      "source": "curated"
+    },
+    {
+      "id": "intent-38",
+      "intents": [
+        "权限管理",
+        "角色",
+        "操作员"
+      ],
+      "module": "permission",
+      "apis": [
+        "role-create",
+        "role-update",
+        "user-create",
+        "user-update"
+      ],
+      "workflow": "",
+      "source": "curated"
+    },
+    {
+      "id": "intent-39",
+      "intents": [
+        "菜单管理",
+        "创建菜单",
+        "菜单树"
+      ],
+      "module": "menu",
+      "apis": [
+        "create",
+        "update",
+        "list"
+      ],
+      "workflow": "docs/menu/workflow-build.md",
+      "source": "curated"
+    },
+    {
+      "id": "intent-40",
+      "intents": [
+        "货币设置",
+        "多货币",
+        "汇率"
+      ],
+      "module": "currency",
+      "apis": [
+        "get",
+        "set",
+        "get-rate",
+        "all-currencies"
+      ],
+      "workflow": "",
+      "source": "curated"
+    },
+    {
+      "id": "intent-41",
+      "intents": [
+        "SEO设置",
+        "首页SEO"
+      ],
+      "module": "siteseo",
+      "apis": [
+        "get",
+        "set"
+      ],
+      "workflow": "docs/siteseo.md",
+      "source": "curated"
+    },
+    {
+      "id": "intent-42",
+      "intents": [
+        "GEO优化",
+        "GEO数据",
+        "生成GEO数据",
+        "GEO商品数据",
+        "GEO页面数据",
+        "GEO博客数据",
+        "GEO专辑数据",
+        "GEO开启",
+        "GEO关闭",
+        "GEO状态"
+      ],
+      "module": "geo",
+      "apis": [
+        "get-geo-status",
+        "enable-geo",
+        "disable-geo",
+        "product-save",
+        "product-list",
+        "product-info",
+        "collection-save",
+        "collection-list",
+        "page-save",
+        "page-list",
+        "blog-collection-save",
+        "blog-collection-list",
+        "article-save",
+        "article-list"
+      ],
+      "workflow": "docs/workflows/geo/index.md",
+      "source": "curated"
+    },
+    {
+      "id": "intent-43",
+      "intents": [
+        "Google SEO",
+        "Google SEO设置",
+        "Google SEO结构化数据",
+        "结构化数据",
+        "SEO结构化数据",
+        "Google 结构化数据"
+      ],
+      "module": "goseo",
+      "apis": [
+        "get",
+        "set"
+      ],
+      "workflow": "docs/goseo.md",
+      "source": "curated"
+    },
+    {
+      "id": "intent-44",
+      "intents": [
+        "自定义文件",
+        "创建文件",
+        "robots.txt",
+        "robots文件",
+        "爬虫协议文件",
+        "验证文件",
+        "支付验证",
+        "自定义URL路径",
+        "静态页面文件"
+      ],
+      "module": "customfile",
+      "apis": [
+        "list",
+        "create",
+        "update",
+        "change-status",
+        "delete"
+      ],
+      "workflow": "docs/customfile.md",
+      "source": "curated"
+    },
+    {
+      "id": "intent-45",
+      "intents": [
+        "商品移入换图",
+        "移入换图",
+        "商品悬停换图",
+        "悬停切换图片",
+        "鼠标悬停换图"
+      ],
+      "module": "prodtwoimage",
+      "apis": [
+        "get",
+        "set"
+      ],
+      "workflow": "docs/prodtwoimage.md",
+      "source": "curated"
+    },
+    {
+      "id": "intent-46",
+      "intents": [
+        "优惠券",
+        "创建优惠券",
+        "优惠券列表",
+        "优惠券统计"
+      ],
+      "module": "coupon",
+      "apis": [
+        "create",
+        "update",
+        "list",
+        "statistics-all"
+      ],
+      "workflow": "",
+      "source": "curated"
+    },
+    {
+      "id": "intent-47",
+      "intents": [
+        "数据统计",
+        "销售排行",
+        "订单统计",
+        "客户统计",
+        "图表"
+      ],
+      "module": "statistics",
+      "apis": [
+        "product-sales",
+        "variant-sales",
+        "order",
+        "customer",
+        "product"
+      ],
+      "workflow": "",
+      "source": "curated"
+    },
+    {
+      "id": "intent-48",
+      "intents": [
+        "邮件模板",
+        "邮件通知",
+        "短信配置",
+        "消息通知"
+      ],
+      "module": "notice",
+      "apis": [
+        "email-config-get",
+        "email-config-set",
+        "sms-config-get",
+        "sms-config-set",
+        "categorys",
+        "types",
+        "theme-list"
+      ],
+      "workflow": "",
+      "source": "curated"
+    },
+    {
+      "id": "intent-49",
+      "intents": [
+        "刷新缓存",
+        "清除缓存"
+      ],
+      "module": "shop-info",
+      "apis": [
+        "reflush_cache"
+      ],
+      "workflow": "docs/shop-info/reflush_cache.md",
+      "source": "curated"
+    },
+    {
+      "id": "intent-50",
+      "intents": [
+        "AI生成图片",
+        "AI图片",
+        "文生图"
+      ],
+      "module": "image-gen",
+      "apis": [],
+      "workflow": "docs/image-gen.md",
+      "source": "curated"
+    },
+    {
+      "id": "intent-51",
+      "intents": [
+        "B2B询盘",
+        "询盘列表",
+        "询盘配置"
+      ],
+      "module": "shopb2b",
+      "apis": [
+        "list",
+        "info",
+        "save",
+        "change-status",
+        "config-get",
+        "config-set"
+      ],
+      "workflow": "",
+      "source": "curated"
+    },
+    {
+      "id": "intent-52",
+      "intents": [
+        "B2C询盘",
+        "B2C商品询盘",
+        "商品询盘管理"
+      ],
+      "module": "b2cinquire",
+      "apis": [
+        "config-get",
+        "config-set",
+        "list",
+        "info",
+        "save",
+        "change-status",
+        "soft-delete",
+        "recover"
+      ],
+      "workflow": "docs/b2cinquire.md",
+      "source": "curated"
+    },
+    {
+      "id": "intent-53",
+      "intents": [
+        "sitemap",
+        "网站地图",
+        "生成sitemap",
+        "sitemap.xml"
+      ],
+      "module": "sitemap",
+      "apis": [
+        "get-info",
+        "generate"
+      ],
+      "workflow": "docs/sitemap.md",
+      "source": "curated"
+    },
+    {
+      "id": "intent-54",
+      "intents": [
+        "商品组",
+        "商品组管理",
+        "创建商品组",
+        "商品组商品"
+      ],
+      "module": "prodgroup",
+      "apis": [
+        "list",
+        "info",
+        "create",
+        "update",
+        "delete",
+        "product-list",
+        "add-product",
+        "delete-product",
+        "custom-title"
+      ],
+      "workflow": "docs/prodgroup.md",
+      "source": "curated"
+    },
+    {
+      "id": "intent-55",
+      "intents": [
+        "商品附加属性",
+        "附加属性",
+        "商品属性管理",
+        "设置商品属性"
+      ],
+      "module": "prodattr",
+      "apis": [
+        "get",
+        "set",
+        "attr-list",
+        "attr-select-list",
+        "attr-info",
+        "attr-create",
+        "attr-update",
+        "attr-delete",
+        "attr-and-items",
+        "items-list",
+        "items-save",
+        "items-save-all",
+        "items-delete",
+        "mutil-product-set-attr"
+      ],
+      "workflow": "docs/prodattr.md",
+      "source": "curated"
+    },
+    {
+      "id": "intent-56",
+      "intents": [
+        "商品组合购买",
+        "组合购买",
+        "搭配组合",
+        "搭配购买"
+      ],
+      "module": "groupbuy",
+      "apis": [
+        "list",
+        "info",
+        "create",
+        "update",
+        "delete",
+        "select-list",
+        "product-list",
+        "add-and-delete-product",
+        "delete-product"
+      ],
+      "workflow": "docs/groupbuy.md",
+      "source": "curated"
+    },
+    {
+      "id": "intent-57",
+      "intents": [
+        "商品常见问答",
+        "商品FAQ",
+        "常见问答",
+        "FAQ管理"
+      ],
+      "module": "prodfaq",
+      "apis": [
+        "get",
+        "set",
+        "list",
+        "info",
+        "create",
+        "update",
+        "delete",
+        "change-status"
+      ],
+      "workflow": "docs/prodfaq.md",
+      "source": "curated"
+    },
+    {
+      "id": "intent-58",
+      "intents": [
+        "cloudflare saas",
+        "CF SaaS",
+        "Cloudflare配置"
+      ],
+      "module": "cfsaas",
+      "apis": [
+        "get",
+        "set"
+      ],
+      "workflow": "docs/cfsaas.md",
+      "source": "curated"
+    },
+    {
+      "id": "intent-59",
+      "intents": [
+        "商品浏览记录",
+        "浏览记录",
+        "历史浏览"
+      ],
+      "module": "prodviewed",
+      "apis": [
+        "get",
+        "set"
+      ],
+      "workflow": "docs/prodviewed.md",
+      "source": "curated"
+    },
+    {
+      "id": "intent-60",
+      "intents": [
+        "商品视频",
+        "商品视频配置",
+        "视频播放设置"
+      ],
+      "module": "prodvideo",
+      "apis": [
+        "get",
+        "set",
+        "image-icon-position",
+        "image-icon-size"
+      ],
+      "workflow": "docs/prodvideo.md",
+      "source": "curated"
+    },
+    {
+      "id": "intent-61",
+      "intents": [
+        "商品规格多图",
+        "规格多图",
+        "变体多图"
+      ],
+      "module": "variantmutilimage",
+      "apis": [
+        "get",
+        "set"
+      ],
+      "workflow": "docs/variantmutilimage.md",
+      "source": "curated"
+    },
+    {
+      "id": "intent-62",
+      "intents": [
+        "商品自定义属性",
+        "自定义属性",
+        "加购属性"
+      ],
+      "module": "additionattr",
+      "apis": [
+        "list",
+        "info",
+        "save",
+        "delete",
+        "select-list",
+        "products",
+        "add-and-delete-products",
+        "delete-products"
+      ],
+      "workflow": "docs/additionattr.md",
+      "source": "curated"
+    },
+    {
+      "id": "intent-63",
+      "intents": [
+        "尺码表",
+        "尺码表管理",
+        "尺码图"
+      ],
+      "module": "sizechart",
+      "apis": [
+        "get",
+        "set",
+        "unit-info",
+        "unit-ratio",
+        "list",
+        "info",
+        "create",
+        "update",
+        "change-status",
+        "delete"
+      ],
+      "workflow": "docs/sizechart.md",
+      "source": "curated"
+    },
+    {
+      "id": "intent-64",
+      "intents": [
+        "商品规格图片",
+        "规格图片",
+        "变体图片"
+      ],
+      "module": "variantimage",
+      "apis": [
+        "get",
+        "set"
+      ],
+      "workflow": "docs/variantimage.md",
+      "source": "curated"
+    },
+    {
+      "id": "intent-65",
+      "intents": [
+        "商品说明文件下载",
+        "说明书下载",
+        "文件下载管理"
+      ],
+      "module": "proddlfile",
+      "apis": [
+        "list",
+        "info",
+        "create",
+        "update",
+        "delete",
+        "product-list",
+        "add-and-delete-product",
+        "delete-product"
+      ],
+      "workflow": "docs/proddlfile.md",
+      "source": "curated"
+    },
+    {
+      "id": "intent-66",
+      "intents": [
+        "商品批发价格",
+        "批发价格",
+        "批发价"
+      ],
+      "module": "wholesale",
+      "apis": [
+        "get",
+        "set"
+      ],
+      "workflow": "docs/wholesale.md",
+      "source": "curated"
+    },
+    {
+      "id": "intent-67",
+      "intents": [
+        "商品属性色卡",
+        "色卡",
+        "色卡管理"
+      ],
+      "module": "colorcard",
+      "apis": [
+        "get",
+        "set",
+        "list",
+        "info",
+        "create",
+        "update",
+        "delete"
+      ],
+      "workflow": "docs/colorcard.md",
+      "source": "curated"
+    },
+    {
+      "id": "intent-68",
+      "intents": [
+        "商品专辑列表",
+        "专辑列表页",
+        "专辑过滤"
+      ],
+      "module": "prodcollection",
+      "apis": [
+        "get",
+        "set",
+        "custom-filter-list",
+        "custom-filter-info",
+        "custom-filter-create",
+        "custom-filter-update",
+        "custom-filter-delete",
+        "collections-list",
+        "collections-info",
+        "collections-create",
+        "collections-update",
+        "collections-delete"
+      ],
+      "workflow": "docs/prodcollection.md",
+      "source": "curated"
+    },
+    {
+      "id": "intent-69",
+      "intents": [
+        "云存储",
+        "存储配置",
+        "图片存储"
+      ],
+      "module": "cloudstorage",
+      "apis": [
+        "get",
+        "set",
+        "aliyun-bucket-list",
+        "cos-bucket-list",
+        "storage-engines",
+        "image-press-rates"
+      ],
+      "workflow": "docs/cloudstorage.md",
+      "source": "curated"
+    },
+    {
+      "id": "intent-70",
+      "intents": [
+        "商品列表描述",
+        "列表描述",
+        "列表属性"
+      ],
+      "module": "prodlistattr",
+      "apis": [
+        "get",
+        "set",
+        "positions"
+      ],
+      "workflow": "docs/prodlistattr.md",
+      "source": "curated"
+    },
+    {
+      "id": "intent-71",
+      "intents": [
+        "专辑商品广告",
+        "专辑广告",
+        "商品广告位"
+      ],
+      "module": "colladvertise",
+      "apis": [
+        "list",
+        "info",
+        "create",
+        "update",
+        "change-status",
+        "delete"
+      ],
+      "workflow": "docs/colladvertise.md",
+      "source": "curated"
+    },
+    {
+      "id": "intent-72",
+      "intents": [
+        "专辑规格主图",
+        "规格主图",
+        "专辑规格图"
+      ],
+      "module": "collvariantimage",
+      "apis": [
+        "get",
+        "set"
+      ],
+      "workflow": "docs/collvariantimage.md",
+      "source": "curated"
+    },
+    {
+      "id": "intent-73",
+      "intents": [
+        "商品加购限制",
+        "加购限制",
+        "最低起购金额"
+      ],
+      "module": "cartlimit",
+      "apis": [
+        "get",
+        "set"
+      ],
+      "workflow": "docs/cartlimit.md",
+      "source": "curated"
+    },
+    {
+      "id": "intent-74",
+      "intents": [
+        "屏蔽价格",
+        "隐藏价格",
+        "价格屏蔽"
+      ],
+      "module": "blockprice",
+      "apis": [
+        "get",
+        "set"
+      ],
+      "workflow": "docs/blockprice.md",
+      "source": "curated"
+    },
+    {
+      "id": "intent-75",
+      "intents": [
+        "商品详情页运费",
+        "详情页运费",
+        "运费方案"
+      ],
+      "module": "prodshipping",
+      "apis": [
+        "get",
+        "set",
+        "list",
+        "info",
+        "create",
+        "update",
+        "change-status",
+        "delete"
+      ],
+      "workflow": "docs/prodshipping.md",
+      "source": "curated"
+    },
+    {
+      "id": "intent-76",
+      "intents": [
+        "购物车悬浮栏",
+        "悬浮购物车",
+        "底部购物车"
+      ],
+      "module": "fixedcart",
+      "apis": [
+        "get",
+        "set"
+      ],
+      "workflow": "docs/fixedcart.md",
+      "source": "curated"
+    },
+    {
+      "id": "intent-77",
+      "intents": [
+        "虚拟物流",
+        "虚拟物流节点",
+        "备货流程"
+      ],
+      "module": "virtualshipping",
+      "apis": [
+        "get",
+        "set",
+        "list",
+        "info",
+        "create",
+        "update",
+        "delete"
+      ],
+      "workflow": "docs/virtualshipping.md",
+      "source": "curated"
+    },
+    {
+      "id": "intent-78",
+      "intents": [
+        "弹窗公告",
+        "弹窗活动",
+        "订阅弹窗",
+        "弹窗管理"
+      ],
+      "module": "popup",
+      "apis": [
+        "list",
+        "info",
+        "types",
+        "create",
+        "update",
+        "delete",
+        "change-status",
+        "copy",
+        "get-rebate-info"
+      ],
+      "workflow": "docs/popup.md",
+      "source": "curated"
+    },
+    {
+      "id": "intent-79",
+      "intents": [
+        "满减活动",
+        "满减",
+        "满减优惠",
+        "满减活动管理"
+      ],
+      "module": "rebate",
+      "apis": [
+        "types",
+        "list",
+        "info",
+        "create",
+        "update",
+        "copy",
+        "end"
+      ],
+      "workflow": "docs/rebate.md",
+      "source": "curated"
+    },
+    {
+      "id": "intent-80",
+      "intents": [
+        "电商平台导流",
+        "平台导流",
+        "第三方平台",
+        "导流平台"
+      ],
+      "module": "thirdbuy",
+      "apis": [
+        "get",
+        "set",
+        "platform-list",
+        "platform-info",
+        "platform-sort",
+        "platform-add-mutil",
+        "platform-update",
+        "platform-delete",
+        "platform-product-list",
+        "platform-product-update",
+        "platform-product-update-url",
+        "platform-update-country-info",
+        "update-coupon",
+        "update-coupon-mutil",
+        "platform-type-list",
+        "platform-types",
+        "platform-type-info",
+        "platform-type-save",
+        "platform-type-delete"
+      ],
+      "workflow": "docs/thirdbuy.md",
+      "source": "curated"
+    },
+    {
+      "id": "intent-81",
+      "intents": [
+        "专辑商品动态排序",
+        "专辑动态排序",
+        "商品动态排序",
+        "showspu"
+      ],
+      "module": "collsort",
+      "apis": [
+        "get",
+        "set"
+      ],
+      "workflow": "docs/collsort.md",
+      "source": "curated"
+    },
+    {
+      "id": "intent-82",
+      "intents": [
+        "商品购买弹幕",
+        "购买弹幕",
+        "弹幕",
+        "购买弹幕配置"
+      ],
+      "module": "barrage",
+      "apis": [
+        "get",
+        "set"
+      ],
+      "workflow": "docs/barrage.md",
+      "source": "curated"
+    },
+    {
+      "id": "intent-83",
+      "intents": [
+        "自定义代码",
+        "自定义JS",
+        "注入代码",
+        "script标签",
+        "第三方代码"
+      ],
+      "module": "scripttag",
+      "apis": [
+        "list",
+        "info",
+        "save",
+        "delete"
+      ],
+      "workflow": "docs/scripttag.md",
+      "source": "curated"
+    },
+    {
+      "id": "intent-84",
+      "intents": [
+        "图片格式转webp",
+        "图片转webp",
+        "webp转换",
+        "webp"
+      ],
+      "module": "imagetowebp",
+      "apis": [
+        "get",
+        "set",
+        "add-task"
+      ],
+      "workflow": "docs/imagetowebp.md",
+      "source": "curated"
+    },
+    {
+      "id": "intent-85",
+      "intents": [
+        "地址信息自动补全",
+        "地址自动补全",
+        "收货地址补全",
+        "Google地址补全"
+      ],
+      "module": "autoaddress",
+      "apis": [
+        "get",
+        "set"
+      ],
+      "workflow": "docs/autoaddress.md",
+      "source": "curated"
+    },
+    {
+      "id": "intent-86",
+      "intents": [
+        "商品评论汇总",
+        "评论汇总",
+        "评论瀑布流",
+        "评论菜单"
+      ],
+      "module": "prodreview",
+      "apis": [
+        "get",
+        "set",
+        "list",
+        "info",
+        "save",
+        "delete"
+      ],
+      "workflow": "docs/prodreview.md",
+      "source": "curated"
+    },
+    {
+      "id": "intent-87",
+      "intents": [
+        "节日装扮",
+        "节日装饰",
+        "节日氛围",
+        "节日头饰"
+      ],
+      "module": "atmosphere",
+      "apis": [
+        "list",
+        "info",
+        "save",
+        "delete",
+        "change-status"
+      ],
+      "workflow": "docs/atmosphere.md",
+      "source": "curated"
+    },
+    {
+      "id": "intent-88",
+      "intents": [
+        "google插件",
+        "google analysis",
+        "google advertise",
+        "google ads",
+        "google feed",
+        "GMC feed",
+        "Google Analytics",
+        "GA配置",
+        "谷歌广告"
+      ],
+      "module": "google",
+      "apis": [
+        "analysis-get",
+        "analysis-set",
+        "advertise-get",
+        "advertise-set",
+        "advertise-goal-types",
+        "feed-list",
+        "feed-info",
+        "feed-save",
+        "feed-delete",
+        "feed-get",
+        "feed-set"
+      ],
+      "workflow": "docs/google.md",
+      "source": "curated"
+    },
+    {
+      "id": "intent-89",
+      "intents": [
+        "facebook",
+        "facebook像素",
+        "facebook pixel",
+        "FB像素",
+        "facebook feed",
+        "FB Catalog"
+      ],
+      "module": "facebook",
+      "apis": [
+        "get",
+        "set",
+        "feed-list",
+        "feed-info",
+        "feed-save",
+        "feed-delete"
+      ],
+      "workflow": "docs/facebook.md",
+      "source": "curated"
+    },
+    {
+      "id": "intent-90",
+      "intents": [
+        "pinterest",
+        "pinterest广告",
+        "pinterest目录",
+        "pinterest feed",
+        "pinterest rss"
+      ],
+      "module": "pinterest",
+      "apis": [
+        "ads-get",
+        "ads-set",
+        "catalog-feed-list",
+        "catalog-feed-info",
+        "catalog-feed-save",
+        "catalog-feed-delete",
+        "rss-feed-list",
+        "rss-feed-info",
+        "rss-feed-save",
+        "rss-feed-delete"
+      ],
+      "workflow": "docs/pinterest.md",
+      "source": "curated"
+    },
+    {
+      "id": "intent-91",
+      "intents": [
+        "bing",
+        "bing广告",
+        "bing ads",
+        "UET Tag",
+        "bing clarity",
+        "微软Clarity",
+        "bing feed"
+      ],
+      "module": "bing",
+      "apis": [
+        "ads-get",
+        "ads-set",
+        "clarity-get",
+        "clarity-set",
+        "feed-list",
+        "feed-info",
+        "feed-save",
+        "feed-delete"
+      ],
+      "workflow": "docs/bing.md",
+      "source": "curated"
+    },
+    {
+      "id": "intent-92",
+      "intents": [
+        "tiktok",
+        "tiktok像素",
+        "tiktok pixel",
+        "tk像素",
+        "tiktok广告"
+      ],
+      "module": "tiktok",
+      "apis": [
+        "get",
+        "set"
+      ],
+      "workflow": "docs/tiktok.md",
+      "source": "curated"
+    },
+    {
+      "id": "intent-93",
+      "intents": [
+        "ShareASale",
+        "SAS联盟",
+        "shareasale配置",
+        "联盟营销"
+      ],
+      "module": "shareasale",
+      "apis": [
+        "get",
+        "set"
+      ],
+      "workflow": "docs/shareasale.md",
+      "source": "curated"
+    },
+    {
+      "id": "intent-94",
+      "intents": [
+        "GOAFFPRO",
+        "Goaffpro",
+        "goaffpro配置",
+        "联盟追踪"
+      ],
+      "module": "goaffpro",
+      "apis": [
+        "get",
+        "set"
+      ],
+      "workflow": "docs/goaffpro.md",
+      "source": "curated"
+    },
+    {
+      "id": "intent-95",
+      "intents": [
+        "文件上传助手",
+        "上传助手",
+        "fileupload",
+        "任意文件上传"
+      ],
+      "module": "fileupload",
+      "apis": [
+        "list",
+        "upload",
+        "delete"
+      ],
+      "workflow": "docs/fileupload.md",
+      "source": "curated"
+    },
+    {
+      "id": "intent-96",
+      "intents": [
+        "订单小费",
+        "小费",
+        "小费配置",
+        "结账小费"
+      ],
+      "module": "ordertips",
+      "apis": [
+        "get",
+        "set"
+      ],
+      "workflow": "docs/ordertips.md",
+      "source": "curated"
+    },
+    {
+      "id": "intent-97",
+      "intents": [
+        "订单结账备注",
+        "结账备注",
+        "备注方案"
+      ],
+      "module": "orderremark",
+      "apis": [
+        "get",
+        "set",
+        "list",
+        "info",
+        "save",
+        "delete"
+      ],
+      "workflow": "docs/orderremark.md",
+      "source": "curated"
+    },
+    {
+      "id": "intent-98",
+      "intents": [
+        "屏蔽国家访问",
+        "国家屏蔽",
+        "屏蔽国家",
+        "限制国家访问"
+      ],
+      "module": "blockaccess",
+      "apis": [
+        "get",
+        "set"
+      ],
+      "workflow": "docs/blockaccess.md",
+      "source": "curated"
+    },
+    {
+      "id": "intent-99",
+      "intents": [
+        "商品评论",
+        "评论列表",
+        "评论审核",
+        "评论回复"
+      ],
+      "module": "product-review",
+      "apis": [
+        "list",
+        "create",
+        "update",
+        "reply",
+        "publish"
+      ],
+      "workflow": "",
+      "source": "curated"
+    },
+    {
+      "id": "intent-100",
+      "intents": [
+        "Cookie设置",
+        "Cookie意见征求",
+        "Cookie弹窗",
+        "Cookie同意",
+        "Cookie政策弹窗"
+      ],
+      "module": "gcookie",
+      "apis": [
+        "get",
+        "set"
+      ],
+      "workflow": "",
+      "source": "curated"
+    },
+    {
+      "id": "intent-101",
+      "intents": [
+        "商品收藏",
+        "收藏配置",
+        "收藏列表",
+        "收藏排行",
+        "收藏Top100"
+      ],
+      "module": "prodfavorite",
+      "apis": [
+        "get",
+        "set",
+        "customer-favorite-list",
+        "top-100"
+      ],
+      "workflow": "",
+      "source": "curated"
+    },
+    {
+      "id": "intent-102",
+      "intents": [
+        "商品禁售",
+        "禁售方案",
+        "商品禁售配置",
+        "禁售商品"
+      ],
+      "module": "prodban",
+      "apis": [
+        "change-status",
+        "delete",
+        "get",
+        "info",
+        "list",
+        "product-list",
+        "save",
+        "set",
+        "update-product"
+      ],
+      "workflow": "docs/prodban.md",
+      "source": "curated"
+    },
+    {
+      "id": "intent-103",
+      "intents": [
+        "搜索引擎",
+        "搜索表",
+        "TypeSense",
+        "搜索引擎配置",
+        "商品搜索表"
+      ],
+      "module": "searchengines",
+      "apis": [
+        "add-sync-task",
+        "advance-get",
+        "advance-set",
+        "create-product-collection",
+        "create-upload-image-collection",
+        "delete-collections",
+        "get-addition-attrs",
+        "get-collection-data-info",
+        "get-collection-data-list",
+        "get-collection-default-addition-attrs",
+        "get-collection-default-variant-options",
+        "get-collection-exist-languages",
+        "get-variant-options",
+        "get",
+        "list-collections",
+        "set"
+      ],
+      "workflow": "docs/searchengines.md",
+      "source": "curated"
+    },
+    {
+      "id": "intent-104",
+      "intents": [
+        "订单召回",
+        "订单强化召回",
+        "召回邮件",
+        "召回短信",
+        "营销活动"
+      ],
+      "module": "emailrecall",
+      "apis": [
+        "activities-delete",
+        "activities-info",
+        "activities-list",
+        "activities-message-delete",
+        "activities-message-info",
+        "activities-message-list",
+        "activities-message-save",
+        "activities-save",
+        "get",
+        "message-email-default-theme",
+        "message-email-vars",
+        "message-sms-default-theme",
+        "message-sms-vars",
+        "message-system-example-email-theme",
+        "message-template-delete",
+        "message-template-info",
+        "message-template-list",
+        "message-template-save",
+        "message-template-select-list",
+        "order-info",
+        "order-list",
+        "set"
+      ],
+      "workflow": "docs/emailrecall.md",
+      "source": "curated"
+    },
+    {
+      "id": "intent-105",
+      "intents": [
+        "自定义表单",
+        "contacts表单",
+        "表单字段",
+        "表单管理"
+      ],
+      "module": "contactsform",
+      "apis": [
+        "change-position",
+        "delete",
+        "get",
+        "info",
+        "list",
+        "save",
+        "set"
+      ],
+      "workflow": "docs/contactsform.md",
+      "source": "curated"
+    },
+    {
+      "id": "intent-106",
+      "intents": [
+        "支付安全徽标",
+        "安全徽标",
+        "信任徽章",
+        "trust badge",
+        "网站安全"
+      ],
+      "module": "securepay",
+      "apis": [
+        "site-secure-get-page-types",
+        "site-secure-get",
+        "site-secure-info",
+        "site-secure-list",
+        "site-secure-popup-get",
+        "site-secure-popup-set",
+        "site-secure-save",
+        "site-secure-set",
+        "trust-badge-delete",
+        "trust-badge-icon-list",
+        "trust-badge-info",
+        "trust-badge-list",
+        "trust-badge-save"
+      ],
+      "workflow": "docs/securepay.md",
+      "source": "curated"
+    },
+    {
+      "id": "intent-107",
+      "intents": [
+        "访客国家货币弹窗",
+        "国家货币弹窗",
+        "自动切换货币",
+        "货币弹窗"
+      ],
+      "module": "autocurrency",
+      "apis": [
+        "get",
+        "page-types",
+        "set"
+      ],
+      "workflow": "docs/autocurrency.md",
+      "source": "curated"
+    },
+    {
+      "id": "intent-108",
+      "intents": [
+        "webhook",
+        "网络钩子",
+        "事件推送",
+        "webhook订阅"
+      ],
+      "module": "webhook",
+      "apis": [
+        "delete",
+        "event-type-select-list",
+        "generate-secret-key",
+        "get",
+        "info",
+        "list",
+        "log-info",
+        "log-list",
+        "save",
+        "select-list",
+        "set",
+        "update-event-types"
+      ],
+      "workflow": "docs/webhook.md",
+      "source": "curated"
+    },
+    {
+      "id": "intent-109",
+      "intents": [
+        "限时促销",
+        "秒杀",
+        "特价活动",
+        "限时特价"
+      ],
+      "module": "seckill",
+      "apis": [
+        "end-task",
+        "get-product-list",
+        "get-selected-collection-ids",
+        "get-selected-collection-product-ids",
+        "get-selected-product-ids",
+        "info",
+        "list",
+        "save"
+      ],
+      "workflow": "docs/seckill.md",
+      "source": "curated"
+    },
+    {
+      "id": "intent-110",
+      "intents": [
+        "日本订单结账页",
+        "日本结账",
+        "日式结账"
+      ],
+      "module": "japancheckout",
+      "apis": [
+        "get",
+        "set"
+      ],
+      "workflow": "docs/japancheckout.md",
+      "source": "curated"
+    },
+    {
+      "id": "intent-111",
+      "intents": [
+        "会员等级",
+        "会员级别",
+        "VIP会员",
+        "会员等级管理"
+      ],
+      "module": "customervip",
+      "apis": [
+        "delete",
+        "enable-all-list",
+        "info",
+        "list",
+        "save"
+      ],
+      "workflow": "docs/customervip.md",
+      "source": "curated"
+    },
+    {
+      "id": "intent-112",
+      "intents": [
+        "订单保险",
+        "保险配置",
+        "运输保险",
+        "结账保险"
+      ],
+      "module": "insurance",
+      "apis": [
+        "get",
+        "set"
+      ],
+      "workflow": "docs/insurance.md",
+      "source": "curated"
+    },
+    {
+      "id": "intent-113",
+      "intents": [
+        "订单发票",
+        "invoice发票",
+        "发票模板",
+        "发票主题"
+      ],
+      "module": "orderinvoice",
+      "apis": [
+        "example",
+        "generate-html-theme",
+        "get-default-html-theme",
+        "get-html-theme",
+        "get",
+        "save-html-theme",
+        "set"
+      ],
+      "workflow": "docs/orderinvoice.md",
+      "source": "curated"
+    },
+    {
+      "id": "intent-114",
+      "intents": [
+        "在线聊天",
+        "在线客服",
+        "livechat"
+      ],
+      "module": "livechat",
+      "apis": [
+        "get",
+        "set"
+      ],
+      "workflow": "docs/livechat.md",
+      "source": "curated"
+    },
+    {
+      "id": "intent-115",
+      "intents": [
+        "facebook登录",
+        "FB登录",
+        "Facebook登录"
+      ],
+      "module": "fblogin",
+      "apis": [
+        "get",
+        "set"
+      ],
+      "workflow": "docs/fblogin.md",
+      "source": "curated"
+    },
+    {
+      "id": "intent-116",
+      "intents": [
+        "google登录",
+        "Google登录",
+        "谷歌登录"
+      ],
+      "module": "googlelogin",
+      "apis": [
+        "get",
+        "set"
+      ],
+      "workflow": "docs/googlelogin.md",
+      "source": "curated"
+    },
+    {
+      "id": "intent-117",
+      "intents": [
+        "微信登录",
+        "微信分享",
+        "微信h5",
+        "微信h5登录"
+      ],
+      "module": "wechat",
+      "apis": [
+        "get",
+        "set"
+      ],
+      "workflow": "docs/wechat.md",
+      "source": "curated"
+    }
+  ]
+}

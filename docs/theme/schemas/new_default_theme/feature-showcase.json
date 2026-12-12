@@ -1,0 +1,531 @@
+{
+  "name": {
+    "text": "图文三栏展示",
+    "lang_params": {
+      "en": "Feature Showcase",
+      "tw": "圖文三欄展示"
+    }
+  },
+  "class": "f-feature-showcase",
+  "disabled_on": {
+    "groups": [
+      "header",
+      "footer"
+    ]
+  },
+  "settings": [
+    {
+      "type": "header",
+      "content": {
+        "text": "通用设置",
+        "lang_params": {
+          "en": "General",
+          "tw": "通用設置"
+        }
+      }
+    },
+    {
+      "type": "checkbox",
+      "id": "visibility",
+      "label": {
+        "text": "显示卡片",
+        "lang_params": {
+          "en": "Show section",
+          "tw": "顯示卡片"
+        }
+      },
+      "default": true
+    },
+    {
+      "type": "select",
+      "id": "container",
+      "label": {
+        "text": "容器类型",
+        "lang_params": {
+          "en": "Container type",
+          "tw": "容器類型"
+        }
+      },
+      "default": "container-fluid",
+      "options": [
+        {
+          "value": "container-fluid",
+          "label": {
+            "text": "默认",
+            "lang_params": {
+              "en": "Default",
+              "tw": "默認"
+            }
+          }
+        },
+        {
+          "value": "w-full",
+          "label": {
+            "text": "全宽",
+            "lang_params": {
+              "en": "Full width",
+              "tw": "全寬"
+            }
+          }
+        },
+        {
+          "value": "container",
+          "label": {
+            "text": "使用容器框",
+            "lang_params": {
+              "en": "Use container box",
+              "tw": "使用容器框"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": {
+        "text": "卡片配色方案",
+        "lang_params": {
+          "en": "Card color scheme",
+          "tw": "卡片配色方案"
+        }
+      }
+    },
+    {
+      "type": "color_scheme",
+      "id": "module_color_scheme",
+      "label": {
+        "text": "左右图文模块配色方案",
+        "lang_params": {
+          "en": "Side modules color scheme",
+          "tw": "左右圖文模組配色方案"
+        }
+      }
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "标题区域",
+        "lang_params": {
+          "en": "Header",
+          "tw": "標題區域"
+        }
+      }
+    },
+    {
+      "type": "language_input",
+      "id": "subheading",
+      "label": {
+        "text": "副标题",
+        "lang_params": {
+          "en": "Subheading",
+          "tw": "副標題"
+        }
+      },
+      "default": ""
+    },
+    {
+      "type": "language_input",
+      "id": "heading",
+      "input_type": "textarea",
+      "rows": 3,
+      "label": {
+        "text": "标题",
+        "lang_params": {
+          "en": "Heading",
+          "tw": "標題"
+        }
+      },
+      "default": ""
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "中间图片",
+        "lang_params": {
+          "en": "Middle image",
+          "tw": "中間圖片"
+        }
+      }
+    },
+    {
+      "type": "image_picker",
+      "id": "middle_image",
+      "label": {
+        "text": "中间图片",
+        "lang_params": {
+          "en": "Middle image",
+          "tw": "中間圖片"
+        }
+      },
+      "recommended_image_size": {
+        "width": 600,
+        "height": 800
+      },
+      "info": {
+        "text": "建议使用竖版图片 600 x 800 像素",
+        "lang_params": {
+          "en": "Portrait image 600 x 800px recommended",
+          "tw": "建議使用豎版圖片 600 x 800 像素"
+        }
+      }
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "左侧模块",
+        "lang_params": {
+          "en": "Left modules",
+          "tw": "左側模組"
+        }
+      }
+    },
+    {
+      "type": "image_picker",
+      "id": "left_top_image",
+      "label": {
+        "text": "左上模块图标",
+        "lang_params": {
+          "en": "Left top icon",
+          "tw": "左上模組圖標"
+        }
+      },
+      "recommended_image_size": {
+        "width": 80,
+        "height": 80
+      }
+    },
+    {
+      "type": "language_input",
+      "id": "left_top_title",
+      "label": {
+        "text": "左上模块标题",
+        "lang_params": {
+          "en": "Left top title",
+          "tw": "左上模組標題"
+        }
+      },
+      "default": ""
+    },
+    {
+      "type": "language_input",
+      "id": "left_top_description",
+      "input_type": "textarea",
+      "rows": 4,
+      "label": {
+        "text": "左上模块描述",
+        "lang_params": {
+          "en": "Left top description",
+          "tw": "左上模組描述"
+        }
+      },
+      "default": ""
+    },
+    {
+      "type": "image_picker",
+      "id": "left_bottom_image",
+      "label": {
+        "text": "左下模块图标",
+        "lang_params": {
+          "en": "Left bottom icon",
+          "tw": "左下模組圖標"
+        }
+      },
+      "recommended_image_size": {
+        "width": 80,
+        "height": 80
+      }
+    },
+    {
+      "type": "language_input",
+      "id": "left_bottom_title",
+      "label": {
+        "text": "左下模块标题",
+        "lang_params": {
+          "en": "Left bottom title",
+          "tw": "左下模組標題"
+        }
+      },
+      "default": ""
+    },
+    {
+      "type": "language_input",
+      "id": "left_bottom_description",
+      "input_type": "textarea",
+      "rows": 4,
+      "label": {
+        "text": "左下模块描述",
+        "lang_params": {
+          "en": "Left bottom description",
+          "tw": "左下模組描述"
+        }
+      },
+      "default": ""
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "右侧模块",
+        "lang_params": {
+          "en": "Right modules",
+          "tw": "右側模組"
+        }
+      }
+    },
+    {
+      "type": "image_picker",
+      "id": "right_top_image",
+      "label": {
+        "text": "右上模块图标",
+        "lang_params": {
+          "en": "Right top icon",
+          "tw": "右上模組圖標"
+        }
+      },
+      "recommended_image_size": {
+        "width": 80,
+        "height": 80
+      }
+    },
+    {
+      "type": "language_input",
+      "id": "right_top_title",
+      "label": {
+        "text": "右上模块标题",
+        "lang_params": {
+          "en": "Right top title",
+          "tw": "右上模組標題"
+        }
+      },
+      "default": ""
+    },
+    {
+      "type": "language_input",
+      "id": "right_top_description",
+      "input_type": "textarea",
+      "rows": 4,
+      "label": {
+        "text": "右上模块描述",
+        "lang_params": {
+          "en": "Right top description",
+          "tw": "右上模組描述"
+        }
+      },
+      "default": ""
+    },
+    {
+      "type": "image_picker",
+      "id": "right_bottom_image",
+      "label": {
+        "text": "右下模块图标",
+        "lang_params": {
+          "en": "Right bottom icon",
+          "tw": "右下模組圖標"
+        }
+      },
+      "recommended_image_size": {
+        "width": 80,
+        "height": 80
+      }
+    },
+    {
+      "type": "language_input",
+      "id": "right_bottom_title",
+      "label": {
+        "text": "右下模块标题",
+        "lang_params": {
+          "en": "Right bottom title",
+          "tw": "右下模組標題"
+        }
+      },
+      "default": ""
+    },
+    {
+      "type": "language_input",
+      "id": "right_bottom_description",
+      "input_type": "textarea",
+      "rows": 4,
+      "label": {
+        "text": "右下模块描述",
+        "lang_params": {
+          "en": "Right bottom description",
+          "tw": "右下模組描述"
+        }
+      },
+      "default": ""
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "分区内边距",
+        "lang_params": {
+          "en": "Section Padding",
+          "tw": "分區內邊距"
+        }
+      }
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": {
+        "text": "上内边距",
+        "lang_params": {
+          "en": "Padding Top",
+          "tw": "上內邊距"
+        }
+      },
+      "default": 50,
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": {
+        "text": "下内边距",
+        "lang_params": {
+          "en": "Padding Bottom",
+          "tw": "下內邊距"
+        }
+      },
+      "default": 50,
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "unit": "px"
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "动画效果",
+        "lang_params": {
+          "en": "Animations",
+          "tw": "動畫效果"
+        }
+      }
+    },
+    {
+      "type": "select",
+      "id": "animations",
+      "label": {
+        "text": "视图中可见动画",
+        "lang_params": {
+          "en": "Visible in the view animation",
+          "tw": "視圖中可見動畫"
+        }
+      },
+      "default": "inherit",
+      "options": [
+        {
+          "value": "inherit",
+          "label": {
+            "text": "继承全局设置",
+            "lang_params": {
+              "en": "Inherit global setting",
+              "tw": "繼承全局設置"
+            }
+          }
+        },
+        {
+          "value": "fade-in",
+          "label": {
+            "text": "淡入",
+            "lang_params": {
+              "en": "Fade in",
+              "tw": "淡入"
+            }
+          }
+        },
+        {
+          "value": "fade-in-up",
+          "label": {
+            "text": "向上淡入",
+            "lang_params": {
+              "en": "Fade in up",
+              "tw": "向上淡入"
+            }
+          }
+        },
+        {
+          "value": "fade-in-left",
+          "label": {
+            "text": "向左淡入",
+            "lang_params": {
+              "en": "Fade in left",
+              "tw": "向左淡入"
+            }
+          }
+        },
+        {
+          "value": "fade-in-right",
+          "label": {
+            "text": "向右淡入",
+            "lang_params": {
+              "en": "Fade in right",
+              "tw": "向右淡入"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "header",
+      "content": {
+        "text": "自定义属性",
+        "lang_params": {
+          "en": "Custom attributes",
+          "tw": "自訂屬性"
+        }
+      }
+    },
+    {
+      "type": "text",
+      "id": "custom_class",
+      "label": {
+        "text": "自定义classes",
+        "lang_params": {
+          "en": "Custom classes",
+          "tw": "自訂classes"
+        }
+      }
+    },
+    {
+      "type": "text",
+      "id": "custom_css",
+      "input_type": "textarea",
+      "rows": 4,
+      "label": {
+        "text": "自定义css代码",
+        "lang_params": {
+          "en": "Custom css code",
+          "tw": "自訂css程式碼"
+        }
+      },
+      "default": ""
+    }
+  ],
+  "blocks": [],
+  "max_blocks": 0,
+  "presets": [
+    {
+      "name": {
+        "text": "图文三栏展示",
+        "lang_params": {
+          "en": "Feature Showcase",
+          "tw": "圖文三欄展示"
+        }
+      },
+      "card_type": "static",
+      "category": {
+        "text": "图片",
+        "lang_params": {
+          "en": "Image",
+          "tw": "圖片"
+        }
+      },
+      "blocks": []
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+# 依赖（发布包不含 node_modules，安装时 npm ci --omit=dev）
+node_modules/
+
+# 运行时产物（默认写入系统临时目录，此处兜底）
+temp/
+sessions/
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+*.log
+
+# 本地凭据/密钥（严禁入库）
+.env
+.env.*
+*.key
+*.pem

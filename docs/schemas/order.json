@@ -1,0 +1,635 @@
+{
+  "module": "order",
+  "label": "订单管理",
+  "apis": [
+    {
+      "id": "list-recalled",
+      "label": "待处理订单列表",
+      "method": "GET",
+      "path": "/api/skill/order/get-order-list",
+      "params": {},
+      "note": "分页查询已提交完成的待处理订单，涵盖待发货、部分/全部发货、已收货等；不等同于已支付。成功下单时间（召回成功时间）recalled_at 是订单 recall_status 更改为 3 时的时间。所有筛选参数选填。",
+      "returns": "code, message, data.list（含 items/shippingAddress/txnid/recalled_at/payment_status）, data.total, data.pageSize, data.totalPage；recalled_at 为成功下单时间，不是创建时间或支付时间。",
+      "warning": "时间筛选必须成对传入 begin/end，单独传一端不生效；recalled_at_begin + recalled_at_end 按成功下单时间筛选，orderBy=recalled_at 可按该时间排序。",
+      "params_query": {
+        "pageNum": {
+          "type": "int",
+          "required": false,
+          "note": "页码，默认 `1`；页码，默认 `1"
+        },
+        "pageSize": {
+          "type": "int",
+          "required": false,
+          "note": "每页记录数"
+        },
+        "customer_id": {
+          "type": "int",
+          "required": false,
+          "note": "顾客 ID，筛选指定顾客的订单"
+        },
+        "orderBy": {
+          "type": "string",
+          "required": false,
+          "note": "排序字段，如 `id`、`recalled_at"
+        },
+        "orderDirect": {
+          "type": "string",
+          "required": false,
+          "note": "排序方向。`desc` = 降序，`asc` = 升序"
+        },
+        "order_processing_status": {
+          "type": "int",
+          "required": false,
+          "note": "订单处理状态。`1` = 待发货，`2` = 已发货，`3` = 已完成, `4` = 已存档"
+        },
+        "created_at_begin": {
+          "type": "string",
+          "required": false,
+          "note": "订单创建时间区间起始"
+        },
+        "created_at_end": {
+          "type": "string",
+          "required": false,
+          "note": "订单创建时间区间结束"
+        },
+        "recalled_at_begin": {
+          "type": "string",
+          "required": false,
+          "note": "成功下单时间（召回成功时间）区间：开始时间，按 recalled_at 筛选，需与 recalled_at_end 成对传入"
+        },
+        "recalled_at_end": {
+          "type": "string",
+          "required": false,
+          "note": "成功下单时间（召回成功时间）区间：结束时间，按 recalled_at 筛选，需与 recalled_at_begin 成对传入"
+        },
+        "payed_at_begin": {
+          "type": "string",
+          "required": false,
+          "note": "订单支付时间区间起始"
+        },
+        "payed_at_end": {
+          "type": "string",
+          "required": false,
+          "note": "订单支付时间区间结束"
+        },
+        "fulfilled_at_begin": {
+          "type": "string",
+          "required": false,
+          "note": "订单发货时间区间起始"
+        },
+        "fulfilled_at_end": {
+          "type": "string",
+          "required": false,
+          "note": "订单发货时间区间结束"
+        },
+        "search_key": {
+          "type": "string",
+          "required": false,
+          "note": "搜索字段，配合 `search_val` 使用。可选值：`order_number`、`order_id`、`fist_loading_url`、`customer_email`、`customer_phone`、`coupon_code"
+        },
+        "search_val": {
+          "type": "string",
+          "required": false,
+          "note": "搜索值，配合 `search_key` 使用"
+        }
+      }
+    },
+    {
+      "id": "list-pending",
+      "label": "未完成订单列表",
+      "method": "GET",
+      "path": "/api/skill/order/get-pending-order-list",
+      "params": {},
+      "note": "分页查询结账流程未完成的订单，包括仅填收货地址、提交未支付、支付失败等。recall_status 请求筛选值 1=可召回、2=已召回，与响应值 1=不可召回、2=可召回、3=已召回不同。",
+      "returns": "code, message, data.list（含 items/shippingAddress/txnid/recall_status/recalled_at）, data.total, data.pageSize, data.totalPage；recalled_at 为成功下单时间（订单 recall_status 更改为 3 时），0 或 null 表示未成功下单。",
+      "warning": "created_at_begin + created_at_end 需成对传入；不支持待处理列表的 recalled_at_begin/recalled_at_end 筛选。",
+      "params_query": {
+        "pageNum": {
+          "type": "int",
+          "required": false,
+          "note": "页码，默认 `1`；页码，默认 `1"
+        },
+        "pageSize": {
+          "type": "int",
+          "required": false,
+          "note": "每页记录数"
+        },
+        "customer_id": {
+          "type": "int",
+          "required": false,
+          "note": "顾客 ID，筛选指定顾客的订单"
+        },
+        "recall_status": {
+          "type": "int",
+          "required": false,
+          "note": "召回状态筛选（请求参数取值）：`1` = 可召回，`2` = 已召回。注意与返回数据中 `recall_status` 字段的取值含义不同（返回字段：`1` 不可召回、`2` 可召回、`3` 已召回）"
+        },
+        "created_at_begin": {
+          "type": "string",
+          "required": false,
+          "note": "订单创建时间区间起始"
+        },
+        "created_at_end": {
+          "type": "string",
+          "required": false,
+          "note": "订单创建时间区间结束"
+        },
+        "search_key": {
+          "type": "string",
+          "required": false,
+          "note": "搜索字段，配合 `search_val` 使用。可选值：`order_number`、`order_id`、`fist_loading_url`、`customer_email`、`customer_phone`、`coupon_code"
+        },
+        "search_val": {
+          "type": "string",
+          "required": false,
+          "note": "搜索值，配合 `search_key` 使用"
+        }
+      }
+    },
+    {
+      "id": "info",
+      "label": "订单详情",
+      "method": "GET",
+      "path": "/api/skill/order/get-order-info",
+      "params": {},
+      "note": "所有订单操作的前置入口。仅支持必填 order_number，order_id 无效。返回订单全貌、data 顶层 can_* 权限字段、顾客统计与客户端信息。data.order_info.recalled_at 为成功下单时间（召回成功时间），即订单 recall_status 更改为 3 时的时间。",
+      "returns": "order_info(订单详情)/items(商品)/shippingAddress/billingAddress/clientDetails/txnid/customer_info/can_*权限字段/fulfillments/status汇总；返回字段: order_info, second_order_items, order_is_show_second, paypal_transaction_info, post_sale_curr_refunded_amount, final_curr_grand_total, status, pay_txn_id, customer_info, client_detail, fulfillments, post_sale_status",
+      "warning": "recall_status 双层含义：data.recall_status=0 表示待处理，未完成时为 1/2/3；data.order_info.recall_status 为 1不可召回/2可召回/3已召回（成功下单）。支付状态另看 payment_status/payed_at；操作前检查 data.can_*。",
+      "params_query": {
+        "order_number": {
+          "type": "string",
+          "required": true,
+          "note": "订单编号"
+        }
+      }
+    },
+    {
+      "id": "history-log",
+      "label": "历史日志",
+      "method": "GET",
+      "path": "/api/skill/order/get-order-logs",
+      "params": {},
+      "note": "按时间倒序排列。note/label为多语言格式(cn/tw/en)。add_data新增数据/update_data变更数据。",
+      "returns": "日志列表(含note多语言/add_data/update_data/created_at)；返回字段: code, message, data",
+      "params_query": {
+        "order_id": {
+          "type": "int",
+          "required": true,
+          "note": "订单 ID"
+        }
+      }
+    },
+    {
+      "id": "address-get",
+      "label": "获取收货地址",
+      "method": "GET",
+      "path": "/api/skill/order/get-shipping-address",
+      "params": {},
+      "note": "修改收货地址前必须先调用此接口获取地址并检查isCanChangeAddress。",
+      "returns": "[object Object]；返回字段: code, message",
+      "params_query": {
+        "order_id": {
+          "type": "int",
+          "required": true,
+          "note": "订单 ID"
+        }
+      }
+    },
+    {
+      "id": "address-set",
+      "label": "修改收货地址",
+      "method": "POST",
+      "path": "/api/skill/order/change-shipping-address",
+      "params": {
+        "order_id": {
+          "type": "int",
+          "required": true,
+          "note": "订单 ID"
+        },
+        "shipping_address": {
+          "type": "object",
+          "required": true,
+          "note": "修改后的收货地址信息；含first_name/last_name/phone/email/country_code/province_code/city/address_1/address_2/company/zip/order_id"
+        }
+      },
+      "note": "修改前必须先通过address-get检查isCanChangeAddress。country_code/province_code需有效简码。shipping_address.order_id与顶层order_id一致。",
+      "returns": "[object Object]；返回字段: code, message, data"
+    },
+    {
+      "id": "tag-add",
+      "label": "添加标签",
+      "method": "POST",
+      "path": "/api/skill/order/add-order-tag",
+      "params": {
+        "order_id": {
+          "type": "int",
+          "required": true,
+          "note": "订单 ID"
+        },
+        "tag": {
+          "type": "string",
+          "required": true,
+          "note": "标签内容"
+        }
+      },
+      "note": "可多次调用添加多个标签。标签在order-info的tags字段查看(多个以|||分隔)。",
+      "returns": "[object Object]；返回字段: code, message, data",
+      "params_query": {}
+    },
+    {
+      "id": "tag-delete",
+      "label": "删除标签",
+      "method": "POST",
+      "path": "/api/skill/order/delete-order-tag",
+      "params": {
+        "order_id": {
+          "type": "int",
+          "required": true,
+          "note": "订单 ID"
+        },
+        "tag": {
+          "type": "string",
+          "required": true,
+          "note": "要删除的标签内容"
+        }
+      },
+      "note": "tag必须已存在，否则报错。",
+      "returns": "[object Object]；返回字段: code, message, data",
+      "params_query": {}
+    },
+    {
+      "id": "remark-save",
+      "label": "保存备注",
+      "method": "POST",
+      "path": "/api/skill/order/update-order-note",
+      "params": {
+        "order_id": {
+          "type": "int",
+          "required": true,
+          "note": "订单 ID"
+        },
+        "note": {
+          "type": "string",
+          "required": true,
+          "note": "备注内容"
+        }
+      },
+      "note": "⚠️全量覆盖原有备注。这是后台备注(note)，不是顾客备注(remark)。",
+      "returns": "[object Object]；返回字段: code, message, data",
+      "warning": "全量覆盖",
+      "params_query": {}
+    },
+    {
+      "id": "archive",
+      "label": "归档订单",
+      "method": "POST",
+      "path": "/api/skill/order/order-archive",
+      "params": {
+        "order_numbers": {
+          "type": "Array[string]",
+          "required": true,
+          "note": "订单编号数组，支持批量归档"
+        }
+      },
+      "note": "归档前必须通过order-info检查can_archived为true。条件: 所有包裹售后完成+已收货。",
+      "returns": "[object Object]；返回字段: code, message",
+      "params_query": {}
+    },
+    {
+      "id": "archive-cancel",
+      "label": "取消归档",
+      "method": "POST",
+      "path": "/api/skill/order/order-archive-cancel",
+      "params": {
+        "order_numbers": {
+          "type": "Array[string]",
+          "required": true,
+          "note": "订单编号数组，支持批量取消归档"
+        }
+      },
+      "note": "操作前需检查can_cancel_archived为true。与archive互为逆操作。",
+      "returns": "[object Object]；返回字段: code, message",
+      "params_query": {}
+    },
+    {
+      "id": "create",
+      "label": "后台创建订单",
+      "method": "POST",
+      "path": "/api/skill/order/create-order",
+      "params": {
+        "order": {
+          "type": "object",
+          "required": true,
+          "note": "含first_name/last_name/phone/email/country_code/province_code/city/address_1/address_2/zip/items[]/shipping_method_name(必填)/discount_amount?/shipping_amount?/tags[]?/note?"
+        },
+        "order.items[].product_id": {
+          "type": "int",
+          "required": true
+        },
+        "order.items[].variant_id": {
+          "type": "int",
+          "required": true
+        },
+        "order.items[].qty": {
+          "type": "int|string",
+          "required": true,
+          "note": "支持string"
+        },
+        "order.items": {
+          "type": "Array",
+          "required": false,
+          "note": "",
+          "items": {
+            "product_id": {
+              "type": "int",
+              "required": true,
+              "note": "商品 ID"
+            },
+            "variant_id": {
+              "type": "int",
+              "required": true,
+              "note": "规格变体 ID"
+            },
+            "qty": {
+              "type": "int",
+              "required": true,
+              "note": "购买数量"
+            }
+          }
+        }
+      },
+      "note": "discount_amount/shipping_method_name/shipping_amount/tags/note为可选。items[].qty支持int或string。",
+      "returns": "[object Object]；返回字段: code, message"
+    },
+    {
+      "id": "cancel",
+      "label": "待处理订单-取消",
+      "method": "POST",
+      "path": "/api/skill/order/order-cancel",
+      "params": {
+        "order_number": {
+          "type": "string",
+          "required": true,
+          "note": "订单编号"
+        }
+      },
+      "note": "仅待处理订单可用: order_info.recall_status须为3且can_cancel须为true。取消后order_status变为4。类型: 单个取消。",
+      "returns": "[object Object]；返回字段: code, message, data",
+      "params_query": {}
+    },
+    {
+      "id": "force-pay",
+      "label": "未完成订单-强制支付",
+      "method": "POST",
+      "path": "/api/skill/order/order-force-payed",
+      "params": {
+        "order_number": {
+          "type": "string",
+          "required": true,
+          "note": "订单编号"
+        }
+      },
+      "note": "仅已完成结账流程(step≥5)只差支付的未完成订单可用。操作后: recall_status→3, payment_status→3, 扣库存, 从未完成→待处理。适用于Webhook丢失场景。",
+      "returns": "[object Object]；返回字段: code, message, data",
+      "params_query": {}
+    },
+    {
+      "id": "pending-cancel",
+      "label": "未完成订单-取消",
+      "method": "POST",
+      "path": "/api/skill/order/cancel-pending-order",
+      "params": {
+        "order_numbers": {
+          "type": "Array[string]",
+          "required": true,
+          "note": "订单编号数组，支持批量取消"
+        }
+      },
+      "note": "仅未完成订单可用: recall_status须为1或2。与order-cancel区分: 本接口用order_numbers数组批量。取消后order_status变为4。",
+      "returns": "[object Object]；返回字段: code, message, data",
+      "params_query": {}
+    },
+    {
+      "id": "pending-change-discount",
+      "label": "未完成订单-更改优惠",
+      "method": "POST",
+      "path": "/api/skill/order/change-pending-order-discount-amount",
+      "params": {
+        "order_number": {
+          "type": "string",
+          "required": true,
+          "note": "订单编号"
+        },
+        "discount_amount": {
+          "type": "number",
+          "required": true,
+          "note": "折扣金额"
+        },
+        "discount_type": {
+          "type": "int",
+          "required": true,
+          "note": "折扣类型。`1` = 固定金额折扣，`2` = 按比例折扣。当 `discount_type = 2` 时，`discount_amount` 为百分比数值，折扣金额 = 商品总金额 × `discount_amount`%（例如 `discount_type = 2, discount_amount = 10`，折扣金额 = 商品总金额 × 10%）"
+        }
+      },
+      "note": "仅未完成订单可用(recall_status=1或2, can_change_discount=true)。discount_amount必须为string。",
+      "returns": "[object Object]；返回字段: code, message, data",
+      "params_query": {}
+    },
+    {
+      "id": "pending-cancel-discount",
+      "label": "未完成订单-取消优惠",
+      "method": "POST",
+      "path": "/api/skill/order/remove-pending-order-discount",
+      "params": {
+        "order_number": {
+          "type": "string",
+          "required": true,
+          "note": "订单编号"
+        }
+      },
+      "note": "仅未完成订单可用(recall_status=1或2, can_remove_discount=true)。与pending-change-discount互为设置/移除关系。",
+      "returns": "[object Object]；返回字段: code, message, data",
+      "params_query": {}
+    },
+    {
+      "id": "fulfill-product-list",
+      "label": "可发货商品列表",
+      "method": "GET",
+      "path": "/api/skill/order/get-order-fulfill-product-list",
+      "params": {},
+      "note": "发货前获取未发商品。返回的id即order_item_id，创建发货时使用。",
+      "returns": "[object Object]；返回字段: code, message",
+      "params_query": {
+        "order_number": {
+          "type": "string",
+          "required": false,
+          "note": "订单编号（`order_number` 和 `order_id` 至少有一个有值）"
+        },
+        "order_id": {
+          "type": "int",
+          "required": false,
+          "note": "订单 ID（`order_number` 和 `order_id` 至少有一个有值）"
+        }
+      }
+    },
+    {
+      "id": "fulfill-dispatch",
+      "label": "创建包裹发货",
+      "method": "POST",
+      "path": "/api/skill/order/order-fulfill",
+      "params": {
+        "tracking_company": {
+          "type": "string",
+          "required": true,
+          "note": "物流公司"
+        },
+        "tracking_number": {
+          "type": "string",
+          "required": true,
+          "note": "物流单号/快递单号"
+        },
+        "order_number": {
+          "type": "string",
+          "required": true,
+          "note": "订单编号"
+        },
+        "items": {
+          "type": "Array[Object]",
+          "required": true,
+          "note": "本次发货的商品列表",
+          "items": {
+            "order_item_id": {
+              "type": "int",
+              "required": true,
+              "note": "订单商品记录 ID（来自 [订单-可发货商品](order/fulfill-product-list.md) 返回的 `id`）"
+            },
+            "variant_id": {
+              "type": "int",
+              "required": true,
+              "note": "规格变体 ID"
+            },
+            "qty": {
+              "type": "int",
+              "required": true,
+              "note": "本次发货数量"
+            }
+          }
+        }
+      },
+      "note": "一个订单可分多个包裹发货，每次只传本次包裹商品。发货后fulfillment_status自动更新。",
+      "returns": "[object Object]；返回字段: code, message, data",
+      "params_query": {}
+    },
+    {
+      "id": "fulfill-shipped-list",
+      "label": "已发货包裹列表",
+      "method": "GET",
+      "path": "/api/skill/order/get-shiped-package-list",
+      "params": {},
+      "note": "每个包裹含status(1待发/2已发/3已收)+can_cancel_fulfill+fulfillmentItems。包裹id即fulfillment_id用于后续操作。",
+      "returns": "包裹列表(含status/tracking/fulfillmentItems/can_cancel_fulfill)；返回字段: code, message, data",
+      "params_query": {
+        "order_id": {
+          "type": "int",
+          "required": true,
+          "note": "订单 ID"
+        }
+      }
+    },
+    {
+      "id": "fulfill-cancel",
+      "label": "取消发货",
+      "method": "POST",
+      "path": "/api/skill/order/order-fulfill-cancel",
+      "params": {
+        "order_number": {
+          "type": "string",
+          "required": true,
+          "note": "订单编号"
+        },
+        "fulfillment_id": {
+          "type": "int",
+          "required": true,
+          "note": "物流包裹 ID"
+        }
+      },
+      "note": "仅status=2(已发货)的包裹可取消。取消后商品恢复可发货。",
+      "returns": "[object Object]；返回字段: code, message, data",
+      "params_query": {}
+    },
+    {
+      "id": "fulfill-receive",
+      "label": "确认收货",
+      "method": "POST",
+      "path": "/api/skill/order/order-receive",
+      "params": {
+        "order_number": {
+          "type": "string",
+          "required": true,
+          "note": "订单编号"
+        },
+        "fulfillment_id": {
+          "type": "int",
+          "required": false,
+          "note": "物流包裹 ID。不传时对该订单所有已发货包裹执行收货操作"
+        }
+      },
+      "note": "标记包裹已收货，status→3。多包裹可部分收货。",
+      "returns": "[object Object]；返回字段: code, message, data",
+      "params_query": {}
+    },
+    {
+      "id": "fulfill-cancel-receive",
+      "label": "取消收货",
+      "method": "POST",
+      "path": "/api/skill/order/order-receive-cancel",
+      "params": {
+        "order_number": {
+          "type": "string",
+          "required": true,
+          "note": "订单编号"
+        },
+        "fulfillment_id": {
+          "type": "int",
+          "required": true,
+          "note": "物流包裹 ID"
+        }
+      },
+      "note": "⚠️仅多包裹场景可用。操作前必须检查fulfill-shipped-list中包裹的can_cancel_fulfill为true。",
+      "returns": "[object Object]；返回字段: code, message, data",
+      "warning": "仅多包裹场景可用，必须检查can_cancel_fulfill",
+      "params_query": {}
+    },
+    {
+      "id": "fulfill-update-shipping",
+      "label": "更新包裹物流",
+      "method": "POST",
+      "path": "/api/skill/order/update-order-fulfill",
+      "params": {
+        "order_number": {
+          "type": "string",
+          "required": true,
+          "note": "订单编号"
+        },
+        "fulfillment_id": {
+          "type": "int",
+          "required": true,
+          "note": "物流包裹 ID"
+        },
+        "tracking_company": {
+          "type": "string",
+          "required": true,
+          "note": "物流公司名称"
+        },
+        "tracking_number": {
+          "type": "string",
+          "required": true,
+          "note": "物流单号/快递单号"
+        }
+      },
+      "note": "仅status=2(已发货)时可修改物流信息。status=3(已收货)不可修改。用于修正错误物流信息或补充单号。",
+      "returns": "[object Object]；返回字段: code, message, data",
+      "params_query": {}
+    }
+  ]
+}
