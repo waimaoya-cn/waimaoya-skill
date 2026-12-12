@@ -4,10 +4,12 @@
 
 ## 一、发布版一览
 
-| 版本 | 包名（目录名） | Release 附件 | 体积 | SHA256 | 发布时间 | 发布入口 |
+| 版本 | 包名（目录名） | Release 附件 | 体积 | SHA256 | 发布日期 | 发布入口 |
 | --- | --- | --- | ---: | --- | --- | --- |
-| **6.0.0** | `waimaoya-site-manager-v6` | `waimaoya_skill_v6.zip` | 5,374,508 B | `b0c7a01fd39ef0587b7018f99b48cbfe090eb424087d3580456db4bb2d38f8f3` | 2026-12-12 10:52（UTC+8） | [v6.0.0](https://github.com/waimaoya-cn/waimaoya-skill/releases/tag/v6.0.0) |
+| **6.0.0** | `waimaoya-site-manager-v6` | `waimaoya_skill_v6.zip` | 5,374,508 B | `b0c7a01fd39ef0587b7018f99b48cbfe090eb424087d3580456db4bb2d38f8f3` | 2026-12-12 | [v6.0.0](https://github.com/waimaoya-cn/waimaoya-skill/releases/tag/v6.0.0) |
 | 5.0.0 | `waimaoya-site-manager-v5` | `waimaoya_skill_v5.zip` | 5,282,146 B | `c6dfe668df26003d500090659cda023fc2fdbb028892d51f19a260b819f41a7a` | — | **未发布**（仅历史归档，无 tag、无 Release） |
+
+> 表中体积与 SHA256 由 `tools/release.py` 在发版时从实际文件计算并写入，**不要手改数值**；分钟级发布时间以各 Release 页面为准。`5.0.0` 行是人工登记的历史归档记录，脚本不会改动它。
 
 现行版本：**6.0.0**。`main` 分支为源码主干。
 
