@@ -63,3 +63,10 @@ package.json          运行时依赖与自检脚本
 ## 版本
 
 发布版以 Git tag 与 Release 附件（`waimaoya_skill_vX.Y.Z.zip`）为准，`main` 分支为源码主干。
+
+| 版本 | 发布时间 | 附件 |
+| --- | --- | --- |
+| 6.0.0（现行） | 2026-12-12 | [`waimaoya_skill_v6.zip`](https://github.com/waimaoya-cn/waimaoya-skill/releases/download/v6.0.0/waimaoya_skill_v6.zip) |
+| 5.0.0 | 未发布（历史归档，勿分发） | — |
+
+各发布包的体积、SHA256 与校验方法见 [RELEASES.md](RELEASES.md)。
