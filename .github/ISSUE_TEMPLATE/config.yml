@@ -1,11 +1,11 @@
 blank_issues_enabled: false
 contact_links:
   - name: 安装与环境要求
-    url: https://github.com/vospc88-bot/waimaoya-skill/blob/main/INSTALL.md
+    url: https://github.com/waimaoya-cn/waimaoya-skill/blob/main/INSTALL.md
     about: Node.js / Python / Chrome 依赖、会话隔离与凭据写入方式，先看这里
   - name: WaiMaoYa 官方网站
     url: https://www.waimaoya.com/
     about: 产品介绍、方案与定价；账号、订阅与授权相关请走官网渠道
   - name: 使用文档与功能检索
-    url: https://github.com/vospc88-bot/waimaoya-skill/blob/main/SKILL.md
+    url: https://github.com/waimaoya-cn/waimaoya-skill/blob/main/SKILL.md
     about: 功能是什么、支持哪些店铺类型、怎么操作

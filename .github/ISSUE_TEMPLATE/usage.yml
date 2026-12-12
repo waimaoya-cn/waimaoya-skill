@@ -7,7 +7,7 @@ body:
     attributes:
       value: |
         提问前请先确认走对了通道：**功能介绍**查本地知识库（无 API），**实际操作**才走 API。
-        详见 [SKILL.md](https://github.com/vospc88-bot/waimaoya-skill/blob/main/SKILL.md) 的 §3 与 §4。
+        详见 [SKILL.md](https://github.com/waimaoya-cn/waimaoya-skill/blob/main/SKILL.md) 的 §3 与 §4。
 
         ⚠️ 请勿粘贴 Token、API Key、店铺真实客户数据或未脱敏后台截图。
   - type: dropdown

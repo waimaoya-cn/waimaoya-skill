@@ -9,7 +9,7 @@
 把本仓库内容放进宿主支持的 Skills 目录，目录名使用 `waimaoya-site-manager-v6/`；仓库内已直接包含 `SKILL.md`，**不要再套一层目录**。
 
 ```bash
-git clone https://github.com/vospc88-bot/waimaoya-skill.git waimaoya-site-manager-v6
+git clone https://github.com/waimaoya-cn/waimaoya-skill.git waimaoya-site-manager-v6
 cd waimaoya-site-manager-v6
 npm ci --omit=dev   # 仅需 SVG/图标渲染能力时安装 @resvg/resvg-js
 ```
