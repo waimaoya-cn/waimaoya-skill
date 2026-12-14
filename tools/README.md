@@ -43,5 +43,5 @@ tools/release.sh 6.1.0              # 真正发版
 ## 注意
 
 - 改发版行为只改本目录的 `release.py`；`D:\外贸鸭\外贸鸭Skill\release.py` 与 `release.sh` 只是转发壳。
-- 改完「发布记录 / 校验段」的拼装逻辑，先跑 `python tools/test_release_docs.py`（纯函数回归，不联网不写文件）。
+- 改完「发布记录 / 校验段」的拼装逻辑，先跑 `python tools/test_release_docs.py`（纯函数回归，不联网不写文件）。改动 `tools/**` 时 GitHub Actions 也会自动跑同一份（`.github/workflows/tools-test.yml`）。
 - 本目录的改动要单独提交（`chore(tools): ...`），不要混在发布包导入的提交里，便于回溯。
