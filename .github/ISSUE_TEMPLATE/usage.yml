@@ -34,7 +34,7 @@ body:
       options:
         - B2C
         - B2B
-        - B2B + B2C 双模
+        - B2B + B2C
         - 不确定
     validations:
       required: true

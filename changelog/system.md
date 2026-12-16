@@ -1,6 +1,6 @@
 # WaiMaoYa Skill 更新日志：系统与传输层（system）
 
-> v3/v4：双模版隔离、统一传输层、初始化收敛。
+> v3/v4：B2C/B2B 两套模板隔离、统一传输层、初始化收敛。
 > 说明：第一层 SKILL.md 不再承载更新日志（v6.39 三层结构，rules #103）；历史条目按模块拆分至此。
 
 - **Skill v4.13.0 (2026-09-06)**：建立跨工作流 `llms.txt` 全局协议。智能建站、单独 `geo-runner.js`、full/incremental/repair 及其他更新方式统一强制写入 product/collection/page/blog-collection/blog-article 的 10 组 identifier + `GEO` + `/capi/geo/*` 记录；更新先读取线上现有全文并默认保留用户内容。新增宿主 AI 宽松语义核验和删除审计硬门禁，仅允许删除被商城事实直接否定或与网站完全无关的内容；GEO DAG 增加 prepare/review/publish 三阶段，最终公开回读成为完成依赖；full scope 的 dry-run 严格只读，不再触发 reset/归档。
@@ -81,4 +81,4 @@
 
 - **v4 (2026-08-08)**：统一传输层 / TLS 默认校验 / ensureTempDir / init 收敛 / env-check。
 
-- **v3 (2026-07-11)**：B2C/B2B 双模版隔离、图片尺寸按 identity 分离、HTML 文字替换保护。
+- **v3 (2026-07-11)**：B2C/B2B 两套模板隔离、图片尺寸按 identity 分离、HTML 文字替换保护。

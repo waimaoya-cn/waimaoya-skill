@@ -44,7 +44,7 @@
 12. **模板自带图片全部 AI 替换** — 用 `.liquid` schema 的 `image_picker` 扫描（不用 home.json 文本搜 http）。
 13. **图片三层扫描** — ① schema `image_picker` ② `custom_css` 的 `background-image: url(...)` ③ custom-content HTML `<img>`，三者全查。
 
-108. **图片上传双模式铁律** — 上传图片时：本地文件→方式一（`image_base64encode`+`image_name`）；**在线图片 URL→方式二（`img_url` 直传，服务器下载存储），禁止先下载到本地再 base64 上传（非常慢）**。两种方式二选一，禁止同时传 `img_url` 与 base64 参数；统一走 `scripts/base/upload-image.js`（URL 自动方式二、本地自动方式一），规范见 [upload](../base-images/upload.md)。
+108. **图片上传两种方式铁律** — 上传图片时：本地文件→方式一（`image_base64encode`+`image_name`）；**在线图片 URL→方式二（`img_url` 直传，服务器下载存储），禁止先下载到本地再 base64 上传（非常慢）**。两种方式二选一，禁止同时传 `img_url` 与 base64 参数；统一走 `scripts/base/upload-image.js`（URL 自动方式二、本地自动方式一），规范见 [upload](../base-images/upload.md)。
 
 109. **🚨🚨 装修内容质量铁律（v6.102）** — 任何装修文案生成前必须先走 [content-quality.md](./content-quality.md) 的 8 阶段流程（店铺上下文 → 商业模式策略 → 模块角色定义 → 差异化内容 → 去重 → 评分优化）。**每个模块必须有明确商业目的；每张卡片必须回答不同的买家问题并使用不同内容角度；同一页面相似度 >70% 必须重写；Feature/Card 描述 ≥40 词、About ≥150 词；禁止高频无事实营销词（high quality/best/excellent/professional/leading/top/premium）；未确认事实（年限/面积/认证/客户名/产能）一律不写，占位用明显占位符**。内容评分 <80 分自动重写；装修后运行 `node scripts/theme/check-content-quality.js <theme_id>` 硬门禁（v6.105）：营销词密集（单字段 ≥2 次或整页 ≥8 次无事实支撑营销词）与同 section 卡片相似度 >0.7 均为违规 exit 2。
 
