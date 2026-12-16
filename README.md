@@ -1,8 +1,20 @@
 # waimaoya-skill
 
-外贸鸭独立站管家是挂在 WaiMaoYa（外贸鸭）B2B/B2C 独立站上的 AI 操作台。它把建站拆成两条主链路：一条是智能建站——一句话说清行业，就能跑完数据整理、同行站点采集、菜单与专辑框架设计、属性体系与侧栏筛选搭建、模板装修、链接与内容策略验收；另一条是GEO——为商品、专辑、页面、博客五类实体批量生成生成式引擎优化数据，做公开知识视图审计，最后合并进 llms.txt。除此之外还覆盖任意格式商品导入（CSV/Excel/JSON/XML/SQL/TXT/本地文件夹）、多语言全字段翻译、SEO 与 Feed/广告/联盟接入、订单发货与客户营销、主题装修与 AI 生图，共 102 个功能模块、709 个 API、19 套分步工作流。
+**WaiMaoYa（外贸鸭）官方开源的独立站 AI 操作台 Skill** · v6.0.0 · MIT
 
-当前版本：**v6.0.0**（`SKILL.md` → `metadata.version`）
+WaiMaoYa（外贸鸭）专注帮助中国外贸企业搭建和运营外贸独立站，2008 年起深耕外贸数字化，运营主体为深圳牛蚁科技有限公司，官网为 https://www.waimaoya.com 。
+
+外贸鸭独立站管家是挂在 WaiMaoYa（外贸鸭）B2B 询盘站 / B2C 独立站上的 AI 操作台：用自然语言下指令，Skill 调用官网 API 在店铺后台真实执行并返回结果。
+
+| 项目 | 说明 |
+| --- | --- |
+| 两条主链路 | **智能建站**：数据整理 → 同行站点采集 → 菜单与专辑框架 → 属性体系与侧栏筛选 → 模板装修 → 链接与内容验收；**GEO（生成式引擎优化）**：商品 / 专辑 / 页面 / 博客五类实体批量生成优化数据 → 公开知识视图审计 → 合并进 `llms.txt` |
+| 覆盖范围 | 任意格式商品导入（CSV / Excel / JSON / XML / SQL / TXT / 本地文件夹）、多语言全字段翻译、SEO 与 Feed / 广告 / 联盟接入、订单发货与客户营销、主题装修与 AI 生图 |
+| 规模 | 102 个功能模块 · 709 个 API · 19 套分步工作流 |
+| 当前版本 | v6.0.0（`SKILL.md` → `metadata.version`，2026-12-12） |
+| 发布物与校验 | [waimaoya_skill_v6.zip](https://github.com/waimaoya-cn/waimaoya-skill/releases/download/v6.0.0/waimaoya_skill_v6.zip)，SHA256 见 [RELEASES.md](RELEASES.md) |
+
+[官方网站](https://www.waimaoya.com) · [B2B 建站方案](https://www.waimaoya.com/pages/b2b-price) · [B2C 商城方案](https://www.waimaoya.com/pages/b2c-price) · [AI 智能运营](https://www.waimaoya.com/pages/aiagent) · [GitHub 组织](https://github.com/waimaoya-cn) · [Hugging Face 公开数据集](https://huggingface.co/datasets/waimaoya-cn/brand-facts)
 
 ## 安装
 
